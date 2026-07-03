@@ -1,4 +1,4 @@
-"""Compact label-free chart icons for map sprites and hierarchy previews."""
+"""Compact label-free circle-chart icons for the map runtime."""
 
 from __future__ import annotations
 

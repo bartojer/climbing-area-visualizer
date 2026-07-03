@@ -58,7 +58,6 @@ data/idaho_catalog/f0824c1430e62b6f-c2/
   hierarchy/
     index.json
     a-*/node.json
-    a-*/icon.svg
   runtime/
     catalog.json
     icons/*.svg
@@ -69,6 +68,10 @@ Folder segments are short UUID-derived identifiers to remain portable on
 Windows. Human-readable names and relative paths are available in
 `hierarchy/index.json`.
 
+The catalog's only visual assets are the deduplicated circle charts in
+`runtime/icons`. Hierarchy folders contain audit data only; they do not duplicate
+the SVGs.
+
 ## Verification
 
 ```powershell
@@ -78,14 +81,17 @@ Windows. Human-readable names and relative paths are available in
 The catalog build additionally fails if tree ownership is inconsistent, route
 accounting does not reconcile, a positive node is unmappable, semantic zoom
 duplicates or loses an included matrix, or spatial clustering leaves icons
-within the configured collision distance.
+within the configured collision distance. The cross-check fails if any runtime
+icon is missing or orphaned, if the manifest count differs, or if a visual asset
+appears anywhere outside `runtime/icons/*.svg`.
 
 ## Next Boundary
 
-The basemap and application are intentionally not part of this data build. The
-next phase can consume the stable catalog contract to add:
+The validated Dierkes PMTiles pilot and its source audit are documented in
+`DIERKES_BASEMAP_AUDIT.md`. The next phase can consume that small archive and
+the stable catalog contract to add:
 
-1. a permitted Idaho Protomaps PMTiles extract
-2. localized style, fonts, and sprites
-3. raster sprite assembly from the SVG sources
-4. a minimal offline MapLibre application
+1. a localized sprite-free basemap style and its label glyphs
+2. a chart-only raster sprite atlas assembled from the SVG sources
+3. a minimal offline MapLibre application
+4. an Idaho Protomaps extract after the Dierkes airplane-mode test passes

@@ -840,8 +840,6 @@ class CatalogBuilder:
             (folder / "node.json").write_text(
                 json.dumps(self._node_json(node), indent=2), encoding="utf-8"
             )
-            if node.icon_id:
-                (folder / "icon.svg").write_text(icons[node.icon_id], encoding="utf-8")
             for child_id in node.child_ids:
                 write_hierarchy(child_id, folder)
 

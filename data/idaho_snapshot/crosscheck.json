@@ -10,6 +10,17 @@
   "catalog_build_id": "f0824c1430e62b6f-c2",
   "catalog_candidate_route_count": 3920,
   "catalog_zoom_conservation": true,
+  "catalog_manifest_icon_count": 471,
+  "catalog_circle_chart_file_count": 471,
+  "catalog_node_icon_reference_count": 344,
+  "catalog_zoom_icon_reference_count": 355,
+  "catalog_total_icon_reference_count": 471,
+  "catalog_missing_icon_count": 0,
+  "catalog_orphan_icon_count": 0,
+  "catalog_unexpected_visual_asset_count": 0,
+  "catalog_missing_icons": [],
+  "catalog_orphan_icons": [],
+  "catalog_unexpected_visual_assets": [],
   "passed": true,
   "failures": {}
 }

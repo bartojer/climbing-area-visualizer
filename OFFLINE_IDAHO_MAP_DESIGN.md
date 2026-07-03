@@ -72,9 +72,10 @@ Parquet remains useful for validation, but not as the canonical map build input.
 Separate files are useful for inspection but inefficient for a map renderer.
 MapLibre works best when features select named images from a sprite.
 
-Revised decision: keep optional per-node SVGs for debugging, but merge all
-runtime chart icons into a 2x PNG sprite and JSON index. Map features reference
-an `icon_id`.
+Revised decision: retain one deduplicated SVG source for each circle-chart
+matrix under `runtime/icons`; do not copy icons into hierarchy folders. The pack
+phase rasterizes those sources into a 2x PNG sprite and JSON index. Map features
+reference an `icon_id`.
 
 ### 4.3 A large basemap should not be blindly precached
 
@@ -253,12 +254,13 @@ map is inspected.
 - Raster source: 64 x 64 PNG at 2x pixel density.
 - Center text: exact count through `999`; compact form such as `1.2k` above it.
 - Empty nodes do not receive map icons.
-- Optional per-node SVGs remain in the audit hierarchy.
+- Hierarchy folders contain JSON audit data, not duplicate visual assets.
 - Runtime icons are packed into a sprite atlas with a JSON index.
 
 The runtime GeoJSON stores `icon_id`; MapLibre uses it through a symbol layer.
-The basemap and climbing sprite assets are merged during the pack build so the
-style has one offline sprite source.
+The raster atlas contains only circle charts. The basemap style uses fills,
+lines, circles, and text labels without a separate POI/icon sprite, so no other
+visual asset family is introduced.
 
 ## 12. Idaho Asset Pack
 
@@ -272,12 +274,12 @@ packs/
         idaho.pmtiles
         style.json
         fonts/
-        app-sprite.png
-        app-sprite@2x.png
-        app-sprite.json
-        app-sprite@2x.json
       climbing/
         catalog.json
+        chart-sprite.png
+        chart-sprite@2x.png
+        chart-sprite.json
+        chart-sprite@2x.json
         zoom/
           z04.geojson
           z05.geojson
@@ -287,7 +289,6 @@ packs/
         a-1db1e8baa40e/
           a-f4466c3f1d59/
             node.json
-            icon.svg
             ...
 ```
 
@@ -300,8 +301,9 @@ the real Idaho tree exceeded Windows path limits at normal hierarchy depth.
 basemap date, geographic bounds, zoom range, file checksums, and licenses.
 
 The basemap is a permitted Protomaps PMTiles extract rather than scraped tiles
-from `tile.openstreetmap.org`. Required OpenStreetMap/Protomaps attribution is
-always visible in the map.
+from `tile.openstreetmap.org`. Its local style deliberately omits non-chart
+sprite imagery. Required OpenStreetMap/Protomaps attribution is always visible
+in the map.
 
 ## 13. Runtime Application
 
@@ -309,7 +311,7 @@ The first application is deliberately small:
 
 - TypeScript with MapLibre GL JS and pmtiles.js
 - no React requirement
-- all JavaScript, CSS, fonts, sprites, style, GeoJSON, and climbing data local
+- all JavaScript, CSS, fonts, chart sprites, style, GeoJSON, and climbing data local
 - map pan, pinch zoom, wheel zoom, and semantic marker replacement
 - no route details or popups in the first milestone
 - visible data and basemap attribution
@@ -400,9 +402,9 @@ emit runtime GeoJSON. Keep sprite packaging out of the catalog contract.
 
 ### Phase 5: Runtime sprite and basemap pack
 
-Rasterize and pack the deduplicated SVG sources, extract an Idaho Protomaps
-archive, localize style/fonts/sprites, merge sprites, and assemble a checksummed
-pack.
+Rasterize and pack the deduplicated SVG sources into a chart-only atlas, extract
+an Idaho Protomaps archive, localize the sprite-free style and label glyphs, and
+assemble a checksummed pack.
 
 ### Phase 6: Offline map shell
 
@@ -430,6 +432,9 @@ against the real tree changed several parts of the design:
   capture. Midpoint and ancestor fallbacks remain tested safeguards.
 - The normalized capture and weekly flat Parquet matched exactly: 3,920 UUIDs,
   zero duplicates, zero missing records, and zero shared-field mismatches.
+- The 471 deduplicated circle-chart SVGs cover every node and zoom-cluster icon
+  reference, with zero missing or orphaned files. No other visual assets are
+  retained in the catalog.
 
 The data-side redesign now has no known considerable downside for the Idaho
 scope. Its remaining limitations are deliberately isolated future work: raster

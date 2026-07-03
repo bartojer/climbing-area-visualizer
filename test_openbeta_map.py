@@ -22,6 +22,7 @@ from openbeta_map.catalog import (
 )
 from openbeta_map.icons import compact_count, render_compact_icon_svg
 from openbeta_map.snapshot import IdahoSnapshotBuilder
+from validate_idaho_build import inspect_catalog_assets
 
 
 ROOT_UUID = "11111111-1111-1111-1111-111111111111"
@@ -230,6 +231,16 @@ class SnapshotTests(unittest.TestCase):
             self.assertEqual(catalog_manifest["included_route_count"], 2)
             self.assertEqual(catalog_manifest["excluded_route_count"], 0)
             self.assertTrue(catalog_manifest["validation"]["zoom_conservation"])
+            self.assertEqual(list((catalog.output_dir / "hierarchy").rglob("*.svg")), [])
+
+            asset_report = inspect_catalog_assets(catalog.output_dir / "manifest.json")
+            self.assertEqual(asset_report["catalog_missing_icon_count"], 0)
+            self.assertEqual(asset_report["catalog_orphan_icon_count"], 0)
+            self.assertEqual(asset_report["catalog_unexpected_visual_asset_count"], 0)
+            self.assertEqual(
+                asset_report["catalog_manifest_icon_count"],
+                asset_report["catalog_circle_chart_file_count"],
+            )
 
             expected_synthetic_id = str(
                 __import__("uuid").uuid5(
