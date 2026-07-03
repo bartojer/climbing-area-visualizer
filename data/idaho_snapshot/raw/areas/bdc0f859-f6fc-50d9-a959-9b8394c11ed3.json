@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Pullout Boulders",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0+"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Bite the Bullet",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3c333261-d663-55cc-ac28-84c8bc5f480e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0-"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Pullout Finger Crack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6c951903-526b-51be-b4c6-f9fec1a1bded"
+      }
+    ],
+    "metadata": {
+      "lat": 43.2494,
+      "lng": -116.3772
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Swan Falls",
+      "Pullout Boulders"
+    ],
+    "uuid": "bdc0f859-f6fc-50d9-a959-9b8394c11ed3"
+  },
+  "fetched_at": "2026-07-03T19:20:01.201823+00:00",
+  "parent_uuid": "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8"
+}

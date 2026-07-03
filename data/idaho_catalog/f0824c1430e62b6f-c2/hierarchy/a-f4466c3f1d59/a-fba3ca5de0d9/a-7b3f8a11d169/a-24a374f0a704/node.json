@@ -1,0 +1,70 @@
+{
+  "node_id": "24a374f0-a704-5cc2-a997-031dfed6604f",
+  "source_area_uuid": "24a374f0-a704-5cc2-a997-031dfed6604f",
+  "parent_id": "7b3f8a11-d169-5cfe-acf8-877c731ab11a",
+  "name": "Roadside Rock",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Mores Mountain",
+    "Roadside Rock"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 8,
+  "candidate_count": 8,
+  "included_count": 8,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.8002,
+  "longitude": -116.0865,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.0865,
+    43.8002,
+    -116.0865,
+    43.8002
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-c78b81a7cefa6c43"
+}

@@ -1,0 +1,73 @@
+{
+  "area": {
+    "area_name": "Swan Falls",
+    "children": [
+      {
+        "area_name": "Toro",
+        "uuid": "e981d050-dad0-5940-a47e-a2a7b618f09d"
+      },
+      {
+        "area_name": "Taj  Mahal, The",
+        "uuid": "55d27e6a-d7c5-5f6a-85ef-71e29234cb3f"
+      },
+      {
+        "area_name": "Split Boulder Area",
+        "uuid": "f32fc9c1-95e7-54b1-9e7c-9b946debf42f"
+      },
+      {
+        "area_name": "Spice Girls Area",
+        "uuid": "e3c8a6fb-213d-5503-9f86-b3efbd2b756b"
+      },
+      {
+        "area_name": "Pullout Boulders",
+        "uuid": "bdc0f859-f6fc-50d9-a959-9b8394c11ed3"
+      },
+      {
+        "area_name": "Promised Land",
+        "uuid": "56719860-0815-54ed-bddb-c6ceccad8b84"
+      },
+      {
+        "area_name": "Orgasmo Boulder",
+        "uuid": "d76d98ac-1081-588e-b959-1e564f7e37e7"
+      },
+      {
+        "area_name": "Mondo",
+        "uuid": "a72b6365-b91f-58fb-9b6f-46f80d4ec2fa"
+      },
+      {
+        "area_name": "Hairpin Boulders",
+        "uuid": "71f5b784-b55a-56fe-a780-d4e5812fce54"
+      },
+      {
+        "area_name": "Black Slabbath Area",
+        "uuid": "e1f5c165-3236-516f-a7a6-6d6c1cbdf2d8"
+      },
+      {
+        "area_name": "Bad Ass Boulder Area",
+        "uuid": "351951d2-b8e7-50d4-88cf-abf54b2a9203"
+      },
+      {
+        "area_name": "Inbred Boulder",
+        "uuid": "2a2f5071-6492-5663-bb2e-d157dca2112e"
+      },
+      {
+        "area_name": "Mogway Area",
+        "uuid": "5ab7e2f9-986f-5787-b3a6-5c0a5b68e00b"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.25123,
+      "lng": -116.38126307692306
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Swan Falls"
+    ],
+    "uuid": "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8"
+  },
+  "fetched_at": "2026-07-03T19:19:50.220738+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

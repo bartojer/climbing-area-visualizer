@@ -1,0 +1,213 @@
+{
+  "area": {
+    "area_name": "Elephant Rock - East",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.06739,
+          "lng": -113.70894
+        },
+        "name": "Wash Out",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4539668f-08f3-56cc-9117-4ccb93d64a44"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.06739,
+          "lng": -113.70894
+        },
+        "name": "Pretzel Logic",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "68bf5b55-0f44-5b61-a7ad-34f4b2551055"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.06739,
+          "lng": -113.70894
+        },
+        "name": "Sinsemilla",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6db7ce08-c8f1-5a61-b1cd-06ccda503401"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.06739,
+          "lng": -113.70894
+        },
+        "name": "Rye Crisp",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a57dc59c-fe72-57d0-9f27-e87fbaf539bc"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.06739,
+          "lng": -113.70894
+        },
+        "name": "Columbian Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b1396d27-a4e0-525c-a5fb-05df0eae3043"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.06739,
+          "lng": -113.70894
+        },
+        "name": "Just Say No",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c4a91616-d35c-5678-9e50-e3fc79599005"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.06739,
+          "lng": -113.70894
+        },
+        "name": "The Pygmies Got Stoned",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c750e740-ffd6-5637-970c-c2143a9fdcd9"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.06739,
+          "lng": -113.70894
+        },
+        "name": "Tres Amigos",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d4662ef7-32e9-5eab-a0ec-9e0fc23524a2"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.06739,
+          "lng": -113.70894
+        },
+        "name": "Heironimous Bosch",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dee7e784-4b6d-597f-8699-663cdca2e827"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.06739,
+          "lng": -113.70894
+        },
+        "name": "Wheat Thin",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f57e2f21-f72a-5a45-ab47-37fd0c3a43cf"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06739,
+      "lng": -113.70894
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Elephant Rock",
+      "Elephant Rock - East"
+    ],
+    "uuid": "4bbf05df-0a67-5e80-8cea-b7f30119ecbd"
+  },
+  "fetched_at": "2026-07-03T19:20:29.252269+00:00",
+  "parent_uuid": "76d5c5ba-8b18-5226-85cc-ec15ed04cb89"
+}

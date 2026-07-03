@@ -1,0 +1,83 @@
+{
+  "node_id": "1513c56c-d3b1-5a01-87f9-34c9a545ee4a",
+  "source_area_uuid": "1513c56c-d3b1-5a01-87f9-34c9a545ee4a",
+  "parent_id": "4f1004e9-b96c-5f00-937a-57896aba7430",
+  "name": "Projects, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Riggins Limestone",
+    "Projects, The"
+  ],
+  "child_ids": [
+    "b1a83c9c-2871-5dcb-bbfb-4b31964fb716",
+    "cc7816d5-2f7a-5f04-8aba-cf231e24281c",
+    "6cf58f64-3f19-5c06-b4d4-274bf24b0feb",
+    "89780413-a345-5101-987c-116a7b2a1be3",
+    "3e3e0a10-b755-59ac-81ce-8d6313dce262",
+    "3dc0ae50-fd76-54d8-9d9c-a5479c47f34e"
+  ],
+  "runtime_child_ids": [
+    "b1a83c9c-2871-5dcb-bbfb-4b31964fb716",
+    "cc7816d5-2f7a-5f04-8aba-cf231e24281c",
+    "89780413-a345-5101-987c-116a7b2a1be3",
+    "3e3e0a10-b755-59ac-81ce-8d6313dce262",
+    "3dc0ae50-fd76-54d8-9d9c-a5479c47f34e"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 14,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 16,
+  "included_count": 16,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.383,
+  "longitude": -116.45446833333334,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.45447,
+    45.383,
+    -116.45446,
+    45.383
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 16,
+  "icon_id": "chart-54e5ca607fc21779"
+}

@@ -1,0 +1,79 @@
+{
+  "node_id": "1ac30e92-c6eb-577d-aea3-56bc61879d8a",
+  "source_area_uuid": "1ac30e92-c6eb-577d-aea3-56bc61879d8a",
+  "parent_id": "02ac3e51-11bc-5ac4-a837-7c27e05506b4",
+  "name": "Salmon Idaho Bouldering",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Salmon Idaho Bouldering"
+  ],
+  "child_ids": [
+    "b7e72f7f-fd1e-5bce-bea4-51bf30590360",
+    "1e9ee297-79d2-5f2a-abc5-036ad8ceeb71",
+    "aef47858-accf-538c-9826-0c99a590ae92",
+    "e9e29bc0-41ad-5b32-a795-626f6f21f75c",
+    "b727e8db-b163-54d9-8608-ceefe85c9e93",
+    "c1112302-8688-5cc9-979c-8196d478057f",
+    "b49b41a4-0363-5231-a126-246fd889b4eb"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 19,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 19
+  },
+  "latitude": 45.27351142857144,
+  "longitude": -113.9358857142857,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.94872,
+    45.21745,
+    -113.90627,
+    45.31071
+  ],
+  "depth": 2,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

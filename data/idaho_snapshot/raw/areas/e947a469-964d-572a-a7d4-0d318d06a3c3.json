@@ -1,0 +1,135 @@
+{
+  "area": {
+    "area_name": "Yankee Fork Crag",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 44.28391,
+          "lng": -114.7273
+        },
+        "name": "Feeling Frisky",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "044a9c46-227c-5f61-8cb8-dcd58194fafa"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 44.28391,
+          "lng": -114.7273
+        },
+        "name": "You Be Lichen It",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "44ef5ce8-b9d6-5841-8996-c6d679627c6e"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 44.28391,
+          "lng": -114.7273
+        },
+        "name": "Kind Veggie Brother",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7cb618d3-73fe-5c4f-b7e1-5279bee60e2d"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 44.28391,
+          "lng": -114.7273
+        },
+        "name": "Little Bear Hug",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "904a3b0b-2186-52d4-a481-72fc7190d0e3"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 44.28391,
+          "lng": -114.7273
+        },
+        "name": "Rusty Knife",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dd73eba3-52c8-5cc8-9a3c-6a85a9dcb201"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 44.28391,
+          "lng": -114.7273
+        },
+        "name": "Butt-dial From Satan",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e2d23104-9ffc-5829-bba2-7759e26c479f"
+      }
+    ],
+    "metadata": {
+      "lat": 44.28391,
+      "lng": -114.7273
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Yankee Fork Crag"
+    ],
+    "uuid": "e947a469-964d-572a-a7d4-0d318d06a3c3"
+  },
+  "fetched_at": "2026-07-03T19:19:49.155451+00:00",
+  "parent_uuid": "02ac3e51-11bc-5ac4-a837-7c27e05506b4"
+}

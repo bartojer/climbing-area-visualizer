@@ -1,0 +1,212 @@
+{
+  "area": {
+    "area_name": "New Fringe, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.53648,
+          "lng": -116.08677
+        },
+        "name": "All the Way Home",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "02cbbd97-0ca2-505c-a368-e5a11dd0870c"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 43.53648,
+          "lng": -116.08677
+        },
+        "name": "Rhus Radicans",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1c0e4102-7261-5f93-bf59-7566791e6a45"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 43.53648,
+          "lng": -116.08677
+        },
+        "name": "Bushwhacker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "337b6ea8-557b-5680-882c-ef269a5b3260"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.53648,
+          "lng": -116.08677
+        },
+        "name": "The King With A Crowbar",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "696b5394-2980-516e-86b4-ee1e747da99c"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 43.53648,
+          "lng": -116.08677
+        },
+        "name": "Epic for the Masses",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ad87e762-9eb5-5d75-aa04-6cc1ab1ce86b"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.53648,
+          "lng": -116.08677
+        },
+        "name": "Ugly Duckling",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "af0d792b-8a4e-5f48-b77d-009001e50922"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.53648,
+          "lng": -116.08677
+        },
+        "name": "Stone Tools",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d15194f1-ceac-51bf-8b21-ad84dffd977a"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.53648,
+          "lng": -116.08677
+        },
+        "name": "Bryan's Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dc1ffd31-579d-5b11-8501-0539b39ea2ac"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.53648,
+          "lng": -116.08677
+        },
+        "name": "Funky",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e7476d7e-6704-515b-939a-0d064ab527bb"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.53648,
+          "lng": -116.08677
+        },
+        "name": "Sweet Thing",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ec0ad97d-0c8c-5ad9-839a-7b591e6d2b7d"
+      }
+    ],
+    "metadata": {
+      "lat": 43.53648,
+      "lng": -116.08677
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Black Cliffs",
+      "New Fringe, The"
+    ],
+    "uuid": "bb71818d-40f3-5370-afd7-b9101b6e5d4a"
+  },
+  "fetched_at": "2026-07-03T19:20:04.890048+00:00",
+  "parent_uuid": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c"
+}

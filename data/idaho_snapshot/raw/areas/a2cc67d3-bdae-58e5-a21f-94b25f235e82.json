@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "West Face",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 48.78687,
+          "lng": -116.71792
+        },
+        "name": "Catacombs",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e691b52f-1eb7-53d6-a9f7-8a10d3d3b631"
+      }
+    ],
+    "metadata": {
+      "lat": 48.78687,
+      "lng": -116.71792
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Lion's Head",
+      "West Face"
+    ],
+    "uuid": "a2cc67d3-bdae-58e5-a21f-94b25f235e82"
+  },
+  "fetched_at": "2026-07-03T19:20:13.692960+00:00",
+  "parent_uuid": "948ebe41-ebb2-591c-af7c-9714e770e94f"
+}

@@ -1,0 +1,71 @@
+{
+  "node_id": "85b706a0-d3cf-501c-91c9-e6476835040e",
+  "source_area_uuid": "85b706a0-d3cf-501c-91c9-e6476835040e",
+  "parent_id": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611",
+  "name": "Shark's Fin Rock",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "East Sector",
+    "Shark's Fin Rock"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 6,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.1344,
+  "longitude": -113.6659,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.6659,
+    42.1344,
+    -113.6659,
+    42.1344
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-8c7643eb2c20627f"
+}

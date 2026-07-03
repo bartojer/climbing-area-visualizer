@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "2 Rocks",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3-4"
+        },
+        "metadata": {
+          "lat": 47.19716,
+          "lng": -116.02208
+        },
+        "name": "Peanut Butter and Hand-Jam",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "64f54e7e-5e70-52b8-9c02-1a36967810b9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 47.19716,
+          "lng": -116.02208
+        },
+        "name": "Stray Cats",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "72a46727-23db-5096-a261-7742069ce71e"
+      }
+    ],
+    "metadata": {
+      "lat": 47.19716,
+      "lng": -116.02208
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Daveggio Knob",
+      "2 Rocks"
+    ],
+    "uuid": "c0aed16d-7605-59d0-90f8-22ece1399cb5"
+  },
+  "fetched_at": "2026-07-03T19:20:14.575392+00:00",
+  "parent_uuid": "c6fa057d-350e-584e-8788-b61dac797d9b"
+}

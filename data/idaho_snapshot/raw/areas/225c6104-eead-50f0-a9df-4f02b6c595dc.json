@@ -1,0 +1,384 @@
+{
+  "area": {
+    "area_name": "Right Flank, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "Middlemiss",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2f78d235-4f10-5d49-acd6-24c4749c28a5"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "The Rat And The Drainpipe",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "30f0be02-2e53-5774-ba55-3462ab3e73b5"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "JW 12b",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "38fa4c46-0081-519b-b518-dc6cff2460ae"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "Way Up The Hill",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3b0f852d-2156-5255-be68-d8f9ec04cf5b"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "A Wing And A Pereyra",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5e27b45c-44df-5149-bb11-6735bc2bba9c"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "Mr. B Meson",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5e47c98f-5c5c-5aaa-b746-d5ed902f33eb"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "Hammerhead",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7f2e91ac-d903-5043-b0b4-ac9c50ddd0e4"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "Harmy Route 1",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "87ca81d5-bdd2-53ff-91a7-4807f4caae62"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "Alternative Fact",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "87f07262-2bec-5afc-8dbd-35c9ea8e55c7"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "duplicate please delete",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "91eb7141-c419-5bd6-8a43-e6c723a580fb"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "JW 10d",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b45a9361-6d93-5522-8354-572734c2f8d1"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "Chert Highway",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b68e7e03-f2d8-5eb5-ae2b-982a24bd4d18"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "Harmy Route 2",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cea9ae77-86ab-5f8f-86cb-abbed3e8bb2d"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "CH3",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e34e81ff-3f8e-5db5-bdd8-d7d0bc5153ee"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "No Chert, No Chews, No...",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ebbd9dfc-1d59-541d-8e28-afc86a3f35f5"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "JW Other",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f1e14925-baf0-5796-b5c0-aef7d0ac3fb7"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "Luddite",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f4cb2273-1cca-5c1a-9054-d2763737cf5e"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "vertically challenged traverse",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f9647b4a-dc2f-574b-8234-7e73e461661c"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.98847,
+          "lng": -113.49441
+        },
+        "name": "Hair Chert",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fa03a681-3c03-5d77-9206-c9d30410de38"
+      }
+    ],
+    "metadata": {
+      "lat": 43.98847,
+      "lng": -113.49441
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Bear Creek Wall",
+      "Right Flank, The"
+    ],
+    "uuid": "225c6104-eead-50f0-a9df-4f02b6c595dc"
+  },
+  "fetched_at": "2026-07-03T19:20:23.606753+00:00",
+  "parent_uuid": "7498becc-451e-5984-b08b-2d04a9d5f36f"
+}

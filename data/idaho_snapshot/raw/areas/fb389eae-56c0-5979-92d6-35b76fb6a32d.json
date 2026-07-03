@@ -1,0 +1,118 @@
+{
+  "area": {
+    "area_name": "Bath Rock - South",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.07486,
+          "lng": -113.72163
+        },
+        "name": "Pope's on a Date",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "33c25b95-b119-5659-b4d2-4fdd0f3c029d"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.07486,
+          "lng": -113.72163
+        },
+        "name": "Euro Beast",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5bdfcb69-6f5d-5e7d-83da-39e1364ae1cf"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.07486,
+          "lng": -113.72163
+        },
+        "name": "Sunday Meeting",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "75aa0126-6614-511e-ba73-f5d043ee7f34"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.07486,
+          "lng": -113.72163
+        },
+        "name": "The Pope Got Pumped",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a473b7a7-f042-52cd-9094-00a780e76c4c"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.07486,
+          "lng": -113.72163
+        },
+        "name": "Old Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d1d28adc-8eec-50a7-865f-187ca48839a6"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07486,
+      "lng": -113.72163
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Bath Rock",
+      "Bath Rock - South"
+    ],
+    "uuid": "fb389eae-56c0-5979-92d6-35b76fb6a32d"
+  },
+  "fetched_at": "2026-07-03T19:20:30.937073+00:00",
+  "parent_uuid": "01dd8e0f-2fb2-5c5f-9917-7c996dc01b1d"
+}

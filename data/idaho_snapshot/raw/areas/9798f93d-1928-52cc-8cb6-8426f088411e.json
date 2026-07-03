@@ -1,0 +1,33 @@
+{
+  "area": {
+    "area_name": "Bloomington Lake",
+    "children": [
+      {
+        "area_name": "Lakeside Boulders",
+        "uuid": "f21d377f-2903-54db-89f2-e0686602171f"
+      },
+      {
+        "area_name": "Bloom Boulders",
+        "uuid": "71bf00d1-2c1e-55a5-b2ee-9ab5f79737eb"
+      },
+      {
+        "area_name": "Amphitheater Boulders",
+        "uuid": "c59cf384-84dd-58f7-963e-4e0da9c4c3cb"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.14413666666667,
+      "lng": -111.57517
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Bloomington Lake"
+    ],
+    "uuid": "9798f93d-1928-52cc-8cb6-8426f088411e"
+  },
+  "fetched_at": "2026-07-03T19:19:55.082007+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

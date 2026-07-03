@@ -1,0 +1,155 @@
+{
+  "area": {
+    "area_name": "Bridgeview",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.60287,
+          "lng": -114.45624
+        },
+        "name": "Majid's Laugh",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3c66556b-1018-5fe8-8525-6c3308a39d8d"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 42.60287,
+          "lng": -114.45624
+        },
+        "name": "Will-Tay-Mul",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5f0aa2f8-c631-5c74-80dc-ec6e588234c1"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.60287,
+          "lng": -114.45624
+        },
+        "name": "Par 3",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6e93604b-28ee-57e9-b46d-2f36f7ae31b3"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.60287,
+          "lng": -114.45624
+        },
+        "name": "Battle of the Bulge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "73edcf21-0906-5021-85d2-fafd4971fc06"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.60287,
+          "lng": -114.45624
+        },
+        "name": "Pinky Power",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cd971257-4cf2-5a17-9bc3-f4ed5e366e78"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.60287,
+          "lng": -114.45624
+        },
+        "name": "Ropegun Henry",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ee71bbfe-640c-53b7-8a7f-1e64ed44d06b"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.60287,
+          "lng": -114.45624
+        },
+        "name": "Ride 'Em Cowboy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ee98ad3c-734d-5763-a692-97042e1978d7"
+      }
+    ],
+    "metadata": {
+      "lat": 42.60287,
+      "lng": -114.45624
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Bridgeview"
+    ],
+    "uuid": "3105060f-3df1-513b-80b8-ed43cef3cf22"
+  },
+  "fetched_at": "2026-07-03T19:20:06.553197+00:00",
+  "parent_uuid": "33ef9968-1363-5930-96e6-07b124cace10"
+}

@@ -1,0 +1,43 @@
+{
+  "area": {
+    "area_name": "Fat Albert Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 45.82145,
+          "lng": -115.85363
+        },
+        "name": "Fat Albert",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b77e6cf2-0230-5cdb-a0b3-cbf9b2888f24"
+      }
+    ],
+    "metadata": {
+      "lat": 45.82145,
+      "lng": -115.85363
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "South Fork of the Clearwater",
+      "Lightning Dome",
+      "Lightning Dome - Left Side",
+      "Fat Albert Area"
+    ],
+    "uuid": "41de6421-3304-5593-be8f-580cf11fb0cc"
+  },
+  "fetched_at": "2026-07-03T19:20:56.851278+00:00",
+  "parent_uuid": "05545efe-f26a-561c-9a78-e7cee62e121d"
+}

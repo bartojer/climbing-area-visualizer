@@ -1,0 +1,118 @@
+{
+  "area": {
+    "area_name": "Via Ferrata Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 44.12278,
+          "lng": -113.80835
+        },
+        "name": "Little Dark Cloud",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "37f670b8-957b-59db-b534-8b9b25e66c05"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 44.12278,
+          "lng": -113.80835
+        },
+        "name": "Soft Serve",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "46e9c85c-60ea-5e06-b2e6-22efbed527aa"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 44.12278,
+          "lng": -113.80835
+        },
+        "name": "One Rainy Wish",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "62719ff4-e6f4-5fd6-b57f-eb34dee1c666"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 44.12278,
+          "lng": -113.80835
+        },
+        "name": "Bonsai Tree",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d372c02d-1936-5dca-a7b9-918ba9e3326e"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 44.12278,
+          "lng": -113.80835
+        },
+        "name": "Thumbs Down",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e69013c6-743c-5026-bc24-12195cce3ee7"
+      }
+    ],
+    "metadata": {
+      "lat": 44.12278,
+      "lng": -113.80835
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Cedar Creek",
+      "Via Ferrata Wall"
+    ],
+    "uuid": "6b306178-c25c-54e5-84a0-a836c0d3e096"
+  },
+  "fetched_at": "2026-07-03T19:20:23.331217+00:00",
+  "parent_uuid": "204e9db8-1bac-50d1-a0fa-1f105adc9eed"
+}

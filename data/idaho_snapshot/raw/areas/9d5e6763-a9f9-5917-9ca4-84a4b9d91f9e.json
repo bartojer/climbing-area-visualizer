@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "Alcove Left/South",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.59688,
+          "lng": -114.39109
+        },
+        "name": "Fire in the Hole",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4a89ad13-a699-5591-87a3-5cfbd9919fc6"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.59688,
+          "lng": -114.39109
+        },
+        "name": "Fire Pit",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7d7cff72-95b1-54e4-9efe-a8f0ecff374d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.59688,
+          "lng": -114.39109
+        },
+        "name": "Crisper",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a369096f-a1c0-5c55-8416-1cf4eeed5ee5"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59688,
+          "lng": -114.39109
+        },
+        "name": "Sweet Pea",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b95c7010-856a-5292-b76e-124314eb79d7"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.59688,
+          "lng": -114.39109
+        },
+        "name": "No Hands Slab",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b96c5f6e-59e3-5ff7-b2e0-a16fa7d41934"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.59688,
+          "lng": -114.39109
+        },
+        "name": "Yaniro Exit",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fe26033e-0a92-545b-9fad-6206badefea7"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59688,
+      "lng": -114.39109
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake Bouldering",
+      "Alcove Left/South"
+    ],
+    "uuid": "9d5e6763-a9f9-5917-9ca4-84a4b9d91f9e"
+  },
+  "fetched_at": "2026-07-03T19:20:25.853028+00:00",
+  "parent_uuid": "17c5670f-1249-5c73-8098-e4965c74a559"
+}

@@ -1,0 +1,47 @@
+{
+  "area": {
+    "area_name": "Lightning Dome - Left Side",
+    "children": [
+      {
+        "area_name": "Upper Ledges",
+        "uuid": "b8712a36-e46b-5cd9-914b-bdf9d4d50aea"
+      },
+      {
+        "area_name": "Rawl Wall",
+        "uuid": "ad61fc14-29a6-547d-a04c-f865a697a6e5"
+      },
+      {
+        "area_name": "Parasite Wall",
+        "uuid": "dd6c40dd-2650-5c97-8f68-2b32b0829a43"
+      },
+      {
+        "area_name": "Midnight Fright Area",
+        "uuid": "79d6de1b-5659-521d-aebc-9047c2cdeaa0"
+      },
+      {
+        "area_name": "Black Pine Area",
+        "uuid": "c7c95ce2-d47d-5d72-a550-b4d74b626c66"
+      },
+      {
+        "area_name": "Fat Albert Area",
+        "uuid": "41de6421-3304-5593-be8f-580cf11fb0cc"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 45.82068,
+      "lng": -115.85310166666666
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "South Fork of the Clearwater",
+      "Lightning Dome",
+      "Lightning Dome - Left Side"
+    ],
+    "uuid": "05545efe-f26a-561c-9a78-e7cee62e121d"
+  },
+  "fetched_at": "2026-07-03T19:20:23.868748+00:00",
+  "parent_uuid": "5e8ef5d2-3eca-5d87-a0aa-a689179cbf1d"
+}

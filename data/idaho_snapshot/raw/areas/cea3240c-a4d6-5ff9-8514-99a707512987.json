@@ -1,0 +1,36 @@
+{
+  "area": {
+    "area_name": "Underworld Cluster",
+    "children": [
+      {
+        "area_name": "Trojan",
+        "uuid": "20b18bd4-7853-541e-81fd-1c8e283bef41"
+      },
+      {
+        "area_name": "Phalanx",
+        "uuid": "c318ce7b-d353-513c-960c-466c832131a5"
+      },
+      {
+        "area_name": "Hades",
+        "uuid": "9da20414-1b39-5f23-aace-97869237c68a"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.681189999999994,
+      "lng": -112.98637666666666
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Garden of the Gods",
+      "Underworld Cluster"
+    ],
+    "uuid": "cea3240c-a4d6-5ff9-8514-99a707512987"
+  },
+  "fetched_at": "2026-07-03T19:20:58.467935+00:00",
+  "parent_uuid": "dea86ff8-60e2-5126-b294-acab312f80b3"
+}

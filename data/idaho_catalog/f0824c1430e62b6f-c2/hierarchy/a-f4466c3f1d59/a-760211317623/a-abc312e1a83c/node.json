@@ -1,0 +1,69 @@
+{
+  "node_id": "abc312e1-a83c-55ed-9903-26850c546e2f",
+  "source_area_uuid": "abc312e1-a83c-55ed-9903-26850c546e2f",
+  "parent_id": "76021131-7623-5f5b-9efb-5dda911ccca8",
+  "name": "Connor Columns",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Connor Columns"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 5,
+  "candidate_count": 5,
+  "included_count": 5,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.3365,
+  "longitude": -113.48625,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.48625,
+    42.3365,
+    -113.48625,
+    42.3365
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 17,
+  "icon_id": "chart-2855b8c2dd834d76"
+}

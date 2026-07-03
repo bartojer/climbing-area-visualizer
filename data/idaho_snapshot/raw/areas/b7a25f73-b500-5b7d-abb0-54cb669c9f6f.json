@@ -1,0 +1,26 @@
+{
+  "area": {
+    "area_name": "Owl Rock",
+    "children": [
+      {
+        "area_name": "Owl Rock - West",
+        "uuid": "9c869c27-b91f-584c-a429-bf330ea47058"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.0856,
+      "lng": -113.72833
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Owl Rock"
+    ],
+    "uuid": "b7a25f73-b500-5b7d-abb0-54cb669c9f6f"
+  },
+  "fetched_at": "2026-07-03T19:20:08.697244+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

@@ -1,0 +1,71 @@
+{
+  "node_id": "f9a8fcd8-85f8-5614-8668-ff99c9e95161",
+  "source_area_uuid": "f9a8fcd8-85f8-5614-8668-ff99c9e95161",
+  "parent_id": "d3183e5a-b6bc-5168-8b9b-512c68f16a6f",
+  "name": "Drilling Fields, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Drilling Fields",
+    "Drilling Fields, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 5,
+  "candidate_count": 5,
+  "included_count": 5,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.08183,
+  "longitude": -113.71814,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.71814,
+    42.08183,
+    -113.71814,
+    42.08183
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-624b3739df808561"
+}

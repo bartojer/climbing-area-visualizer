@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "Cement Pipe Boulder",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.90425,
+      "lng": -111.54588
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Cement Pipe Boulder"
+    ],
+    "uuid": "deb0255f-5183-5124-a059-42d79d934772"
+  },
+  "fetched_at": "2026-07-03T19:20:16.834514+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

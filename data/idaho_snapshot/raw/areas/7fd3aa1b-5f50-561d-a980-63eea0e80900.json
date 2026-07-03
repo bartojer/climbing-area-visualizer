@@ -1,0 +1,270 @@
+{
+  "area": {
+    "area_name": "Taco, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.13666,
+          "lng": -113.66701
+        },
+        "name": "Vote for Pedro",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "24e20674-62e3-53a0-9972-df0b07668fce"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.13666,
+          "lng": -113.66701
+        },
+        "name": "Mol\u00e9 Poblano",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "392e8387-39eb-5b4f-9891-97f93c132e1e"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.13666,
+          "lng": -113.66701
+        },
+        "name": "Not a Taco",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4f3906dc-b0de-5632-81b2-62b249ede4ac"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.13666,
+          "lng": -113.66701
+        },
+        "name": "Bandito",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5ed09818-da60-58a9-9116-75a17365a5dc"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13666,
+          "lng": -113.66701
+        },
+        "name": "South Ridge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5ff6b1de-ad77-5640-9da2-9f6a03dbdc89"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8-"
+        },
+        "metadata": {
+          "lat": 42.13666,
+          "lng": -113.66701
+        },
+        "name": "Conejito",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "635d041b-6f19-5f00-8a21-edfb09cbd11c"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13666,
+          "lng": -113.66701
+        },
+        "name": "Taco Time",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "763d037f-8c26-5d5a-a1b0-954158350a47"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.13666,
+          "lng": -113.66701
+        },
+        "name": "Leapin' Leaner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "776f05f8-980c-5533-ab90-f90a4b9a1243"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.13666,
+          "lng": -113.66701
+        },
+        "name": "Horchata",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8f218b24-45ed-59c1-91e0-e1c1b3436f1e"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.13666,
+          "lng": -113.66701
+        },
+        "name": "Taco Supreme",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b3a7f769-636a-5398-8588-ba5f5fa00833"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.13666,
+          "lng": -113.66701
+        },
+        "name": "La Cruz de la Norte",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c264f426-326c-5c4c-8a83-7cf47f43a826"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 42.13666,
+          "lng": -113.66701
+        },
+        "name": "Nacho Libre",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c6df4d6f-7562-5aee-be68-dd7957906dac"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.13666,
+          "lng": -113.66701
+        },
+        "name": "Taco Chip",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "fbd5d75f-0b28-5d2e-aa73-a3958d4cf121"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13666,
+      "lng": -113.66701
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "Taco, The"
+    ],
+    "uuid": "7fd3aa1b-5f50-561d-a980-63eea0e80900"
+  },
+  "fetched_at": "2026-07-03T19:20:32.309121+00:00",
+  "parent_uuid": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611"
+}

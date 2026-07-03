@@ -1,0 +1,76 @@
+{
+  "node_id": "031e8c58-3e58-576d-b48b-5714c05bfbf4",
+  "source_area_uuid": "031e8c58-3e58-576d-b48b-5714c05bfbf4",
+  "parent_id": "ad2a37f4-8c08-5e60-910d-bfbb1b703748",
+  "name": "Gunsight Peak",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Selkirk Crest, The",
+    "Gunsight Peak"
+  ],
+  "child_ids": [
+    "c397109e-52de-58df-aada-a433e1754481",
+    "769aac49-45b8-591b-869e-70ad0b474ead"
+  ],
+  "runtime_child_ids": [
+    "c397109e-52de-58df-aada-a433e1754481",
+    "769aac49-45b8-591b-869e-70ad0b474ead"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 2,
+  "included_count": 2,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.58484,
+  "longitude": -116.693605,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.69414,
+    48.58419,
+    -116.69307,
+    48.58549
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 9,
+  "max_zoom": 16,
+  "icon_id": "chart-abc7ea5976daa95e"
+}

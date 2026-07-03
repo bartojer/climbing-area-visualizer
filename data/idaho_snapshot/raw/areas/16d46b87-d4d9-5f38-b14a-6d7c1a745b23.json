@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "Rabbit Rock -West",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Coyote Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "31193a74-5714-5879-8803-dacd1d48dc6e"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "A-rester",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7e56eb7e-222a-5059-a826-dadd15fec085"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Rio",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a111315d-5472-5978-8a6d-51d56b14b207"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Dressed to Kill",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cceef227-8b69-5213-9719-3da9b7ee3a9b"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Dance to the Music",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d6e01ed3-c6cb-592e-95a6-d8dcb0c3c70e"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Midlife Crisis",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e39569ac-8267-55bb-94be-cc01f8658ff2"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08358,
+      "lng": -113.72075
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Rabbit Rock",
+      "Rabbit Rock -West"
+    ],
+    "uuid": "16d46b87-d4d9-5f38-b14a-6d7c1a745b23"
+  },
+  "fetched_at": "2026-07-03T19:20:27.945535+00:00",
+  "parent_uuid": "52463b99-18c4-5cdb-bcec-8fade08baf21"
+}

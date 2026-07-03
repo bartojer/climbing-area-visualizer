@@ -1,0 +1,34 @@
+{
+  "area": {
+    "area_name": "07. The Sandbox Area",
+    "children": [
+      {
+        "area_name": "03. Africa Wall",
+        "uuid": "a13fad41-9e02-5471-bbeb-98501ff9bd53"
+      },
+      {
+        "area_name": "02. Barrier Wall",
+        "uuid": "0a45994b-69e8-5ad0-8739-33476f30b2c4"
+      },
+      {
+        "area_name": "01. The Sandbox",
+        "uuid": "404b01d4-5c7b-56bd-8b08-aa47fa563fe9"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.715583333333335,
+      "lng": -113.07414999999999
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "07. The Sandbox Area"
+    ],
+    "uuid": "754aae29-c71b-547b-8422-d5cd47342cec"
+  },
+  "fetched_at": "2026-07-03T19:20:17.184702+00:00",
+  "parent_uuid": "90daed56-2f77-5441-ab9f-234bade219df"
+}

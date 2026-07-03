@@ -1,0 +1,46 @@
+{
+  "area": {
+    "area_name": "Owl Cove Area",
+    "children": [
+      {
+        "area_name": "Rubble Wall",
+        "uuid": "f65cca65-2597-54d4-b902-d89488434c2d"
+      },
+      {
+        "area_name": "Owl Wall",
+        "uuid": "8d2ac696-127a-59cd-a9cd-fac782ae8970"
+      },
+      {
+        "area_name": "Lower Tier of the Asylum Wall",
+        "uuid": "07a23c39-bb94-500a-ac41-2b57e6acb650"
+      },
+      {
+        "area_name": "Jail House Wall",
+        "uuid": "0b5632f9-e68b-51fe-a483-97115afff61d"
+      },
+      {
+        "area_name": "Cling/Clang Wall",
+        "uuid": "7f37ab18-906a-5952-b260-4ee0eab3b3f7"
+      },
+      {
+        "area_name": "Asylum Wall",
+        "uuid": "0b79214f-32b6-5df4-8fe5-cd20bfb4b87e"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.67307666666667,
+      "lng": -113.00106833333332
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Owl Cove Area"
+    ],
+    "uuid": "6cdac8c3-d9cc-5613-898d-8b81f7e499ef"
+  },
+  "fetched_at": "2026-07-03T19:20:19.989098+00:00",
+  "parent_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+}

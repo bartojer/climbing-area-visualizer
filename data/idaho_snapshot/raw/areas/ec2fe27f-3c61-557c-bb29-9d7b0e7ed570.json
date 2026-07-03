@@ -1,0 +1,29 @@
+{
+  "area": {
+    "area_name": "Bogus Boulders",
+    "children": [
+      {
+        "area_name": "Balance Boulder and Shamalama",
+        "uuid": "8e2f5af6-add6-546f-b489-aa26512b2299"
+      },
+      {
+        "area_name": "Playground, The",
+        "uuid": "e8b28eda-0e30-5e27-bc40-960712c4fa33"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.75224,
+      "lng": -116.12243
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Bogus Boulders"
+    ],
+    "uuid": "ec2fe27f-3c61-557c-bb29-9d7b0e7ed570"
+  },
+  "fetched_at": "2026-07-03T19:19:51.394259+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

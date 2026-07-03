@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Reach Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.67786,
+          "lng": -112.98766
+        },
+        "name": "Reach",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4c502da5-f830-59f7-afdf-3762c2fef3b2"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.67786,
+          "lng": -112.98766
+        },
+        "name": "Reach-No hands (aka Douche Canoe)",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6eaa0dc2-10a5-5582-9225-b67429b7a08b"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67786,
+      "lng": -112.98766
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Reach Boulder"
+    ],
+    "uuid": "70853e7c-9ae0-5b39-88f9-d58c4ee76e00"
+  },
+  "fetched_at": "2026-07-03T19:20:51.866626+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

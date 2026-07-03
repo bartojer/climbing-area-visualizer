@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Site 18",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.0927,
+          "lng": -113.70359
+        },
+        "name": "Looker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "00adae31-e17a-5067-a769-8e8e0263a839"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.0927,
+          "lng": -113.70359
+        },
+        "name": "Skin the Cat",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "24a1e02d-9aa6-5212-891b-e8fc04cae4a1"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.0927,
+          "lng": -113.70359
+        },
+        "name": "2 Bolt Pump",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6868f9c5-fdd2-53ec-9d8a-0255ce9e7edf"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.0927,
+          "lng": -113.70359
+        },
+        "name": "Bomber",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "be2f0bd9-8f5b-5194-9aa1-3fd7045ab116"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.0927,
+          "lng": -113.70359
+        },
+        "name": "Indiscretion",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f476dc94-e730-5b6a-83c1-8162a0e3ddf4"
+      }
+    ],
+    "metadata": {
+      "lat": 42.0927,
+      "lng": -113.70359
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Site 18"
+    ],
+    "uuid": "e1b37023-6bb6-5f42-aff6-8209e682e5bf"
+  },
+  "fetched_at": "2026-07-03T19:20:07.783463+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

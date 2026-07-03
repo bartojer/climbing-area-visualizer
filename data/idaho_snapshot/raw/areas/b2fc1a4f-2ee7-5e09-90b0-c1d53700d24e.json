@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Tree Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0+"
+        },
+        "metadata": {
+          "lat": 42.67742,
+          "lng": -113.01255
+        },
+        "name": "Leaning Tree",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "06251f96-b62b-5ecc-8cbe-9db830f2982e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.67742,
+          "lng": -113.01255
+        },
+        "name": "Charlie Browns Christmas Tree",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "29a932af-10bd-54d7-b6cc-7fc4b66f7d89"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.67742,
+          "lng": -113.01255
+        },
+        "name": "There's A Snake in My Boot",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "41a7adcc-ae91-526b-a049-9178bb65f408"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-"
+        },
+        "metadata": {
+          "lat": 42.67742,
+          "lng": -113.01255
+        },
+        "name": "Lumberjack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e4a20e37-7459-5821-bc6d-fcf6ce565044"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67742,
+      "lng": -113.01255
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Tree Boulder"
+    ],
+    "uuid": "b2fc1a4f-2ee7-5e09-90b0-c1d53700d24e"
+  },
+  "fetched_at": "2026-07-03T19:20:19.335120+00:00",
+  "parent_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+}

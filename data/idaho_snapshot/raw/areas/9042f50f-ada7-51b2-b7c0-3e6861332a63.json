@@ -1,0 +1,174 @@
+{
+  "area": {
+    "area_name": "Steinfell's Dome",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.09646,
+          "lng": -113.68672
+        },
+        "name": "Orange Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0a4b198c-e52c-5d63-aeda-ed83743930cf"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.09646,
+          "lng": -113.68672
+        },
+        "name": "Theater of Shadows",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "57bcddf6-d4fc-5269-9a25-da033e480628"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 42.09646,
+          "lng": -113.68672
+        },
+        "name": "Southern Arches",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8ca1a87c-1950-5bf4-bc15-25b8def50b81"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.09646,
+          "lng": -113.68672
+        },
+        "name": "Southeast Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b59fdb1f-4e3e-5107-95ef-7e650430f9d9"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.09646,
+          "lng": -113.68672
+        },
+        "name": "Sinocranium",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b88ba56b-774d-5001-92d5-058472895b1a"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 42.09646,
+          "lng": -113.68672
+        },
+        "name": "Old School, New School",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "be03a4c0-f4fc-5534-93e5-6df92ec9736d"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.09646,
+          "lng": -113.68672
+        },
+        "name": "Felspfeiler",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c350d29a-7afa-540f-8c90-4c33ff2353b0"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.09646,
+          "lng": -113.68672
+        },
+        "name": "Andromeda",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c655fbfb-b598-534c-8845-ca3d42acf9d1"
+      }
+    ],
+    "metadata": {
+      "lat": 42.09646,
+      "lng": -113.68672
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Steinfell's Dome"
+    ],
+    "uuid": "9042f50f-ada7-51b2-b7c0-3e6861332a63"
+  },
+  "fetched_at": "2026-07-03T19:20:07.473937+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "Bloom Boulders",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.14423,
+          "lng": -111.57794
+        },
+        "name": "Arch",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "103d82da-976d-5167-bf5d-bfa490dab3e7"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.14423,
+          "lng": -111.57794
+        },
+        "name": "Butterfly Slab",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7f22d65a-7bde-5835-ae00-4b1e475dba33"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.14423,
+          "lng": -111.57794
+        },
+        "name": "Lakeside traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "88e1efa3-8cea-53fc-afa7-a75e5d03bc44"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.14423,
+          "lng": -111.57794
+        },
+        "name": "The grotto",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bb8f1530-ae14-5268-b349-4d4ac0e3c2f3"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.14423,
+          "lng": -111.57794
+        },
+        "name": "The Bloom",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ccf28156-7733-51ea-b66e-a89158ed6317"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.14423,
+          "lng": -111.57794
+        },
+        "name": "Slap the Dong",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f33f7b28-a669-5f07-9a03-dcdb4277c2f8"
+      }
+    ],
+    "metadata": {
+      "lat": 42.14423,
+      "lng": -111.57794
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Bloomington Lake",
+      "Bloom Boulders"
+    ],
+    "uuid": "71bf00d1-2c1e-55a5-b2ee-9ab5f79737eb"
+  },
+  "fetched_at": "2026-07-03T19:20:20.645263+00:00",
+  "parent_uuid": "9798f93d-1928-52cc-8cb6-8426f088411e"
+}

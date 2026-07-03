@@ -1,0 +1,70 @@
+{
+  "node_id": "13cb5e19-4928-53e3-b18b-2b5a39971f84",
+  "source_area_uuid": "13cb5e19-4928-53e3-b18b-2b5a39971f84",
+  "parent_id": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c",
+  "name": "Mid Cliffs",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Black Cliffs",
+    "Mid Cliffs"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 6,
+      "Sport": 10,
+      "Trad": 19
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 10,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 6,
+      "Sport": 10,
+      "Trad": 19
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 10,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 47,
+  "candidate_count": 47,
+  "included_count": 47,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.53804,
+  "longitude": -116.08996,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.08996,
+    43.53804,
+    -116.08996,
+    43.53804
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-6933478bf6328fb5"
+}

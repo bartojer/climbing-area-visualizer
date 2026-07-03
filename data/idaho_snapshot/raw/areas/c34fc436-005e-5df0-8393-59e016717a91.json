@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "South Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Seeking Sleazy Squeezes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "58fefe28-a6f9-502c-bb50-323297e32045"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12c/d"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Rock Ninja",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "6e96f5d1-6b14-5f17-90ed-5a18b209969a"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Pigeon crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8a5a8a29-68ed-506b-b38e-06f14cdae892"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Retro Man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "957ee22b-c1eb-5886-b28f-d48b8f14315a"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Hanging Humor",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d04bf011-925c-5bbe-a48e-b2c307d9c1a8"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Wango Tango",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f9b9db93-a0f1-5838-9af1-3ffa458dec6f"
+      }
+    ],
+    "metadata": {
+      "lat": 43.6361,
+      "lng": -111.6744
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Heise Rock",
+      "South Wall"
+    ],
+    "uuid": "c34fc436-005e-5df0-8393-59e016717a91"
+  },
+  "fetched_at": "2026-07-03T19:20:20.358990+00:00",
+  "parent_uuid": "f039be0b-9033-5b46-b8cf-89a0b2ef84c2"
+}

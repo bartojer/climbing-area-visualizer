@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Big Nose",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46238,
+          "lng": -114.34987
+        },
+        "name": "Sneeze",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7505de79-92be-53a2-b495-728fc90200d8"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46238,
+          "lng": -114.34987
+        },
+        "name": "Booger",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "852d1a4a-4bb9-5b25-aa9b-4b4118f4015d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.46238,
+          "lng": -114.34987
+        },
+        "name": "Snot Rocket sit",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "96056b06-aad1-5d7d-b6d1-bcc1cd3b9239"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.46238,
+          "lng": -114.34987
+        },
+        "name": "Scent of a Man",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c47fe0dd-8cf9-5735-b406-78ce65313f14"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.46238,
+          "lng": -114.34987
+        },
+        "name": "Snot rocket",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e0894515-fdfb-51d1-a5c6-d0de19885fd5"
+      }
+    ],
+    "metadata": {
+      "lat": 43.46238,
+      "lng": -114.34987
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Rock Creek (Croy) Bouldering",
+      "Big Nose"
+    ],
+    "uuid": "748f1b34-6c45-5a5f-acac-94357e34f645"
+  },
+  "fetched_at": "2026-07-03T19:19:56.159405+00:00",
+  "parent_uuid": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3"
+}

@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Lookout Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.07576,
+          "lng": -113.71046
+        },
+        "name": "Lookout Ridge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "017ac24f-cb02-5696-89aa-768fb3590b2f"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.07576,
+          "lng": -113.71046
+        },
+        "name": "West Chimney",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "678b9a79-d629-59f8-98eb-949054064e9d"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07576,
+      "lng": -113.71046
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Lookout Rock"
+    ],
+    "uuid": "a30cb2e3-cd5f-5bc3-9a52-dbabe3add7d2"
+  },
+  "fetched_at": "2026-07-03T19:20:08.971095+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

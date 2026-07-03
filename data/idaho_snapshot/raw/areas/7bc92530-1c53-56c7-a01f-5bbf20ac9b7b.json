@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Rodeo Flips Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 43.5391,
+          "lng": -116.0972
+        },
+        "name": "No Bolts To Blind You",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1a4ecea8-3171-5816-924d-45b2ab82dcec"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.5391,
+          "lng": -116.0972
+        },
+        "name": "Rodeo Flips",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "3a1a00ba-6c36-50b4-bcec-0fc819a2a5f4"
+      }
+    ],
+    "metadata": {
+      "lat": 43.5391,
+      "lng": -116.0972
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Black Cliffs",
+      "Rodeo Flips Wall"
+    ],
+    "uuid": "7bc92530-1c53-56c7-a01f-5bbf20ac9b7b"
+  },
+  "fetched_at": "2026-07-03T19:20:04.890048+00:00",
+  "parent_uuid": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c"
+}

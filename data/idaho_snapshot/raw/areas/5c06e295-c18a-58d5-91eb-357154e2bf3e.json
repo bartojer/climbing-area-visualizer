@@ -1,0 +1,155 @@
+{
+  "area": {
+    "area_name": "\"Big\" Cave, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.15593,
+          "lng": -114.32176
+        },
+        "name": "Unknown 5.10",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1bb69575-332c-575f-8b49-ed89c74cceff"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.15593,
+          "lng": -114.32176
+        },
+        "name": "420 variation",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "380594a2-c928-520c-b9b1-ddd8ace27dc9"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 43.15593,
+          "lng": -114.32176
+        },
+        "name": "Slug Bait",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "74936df2-7507-5dae-9287-7accf9c7a9d6"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 43.15593,
+          "lng": -114.32176
+        },
+        "name": "Weezer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7e23d154-89d7-5f75-8df0-3a9d4bcf598d"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.15593,
+          "lng": -114.32176
+        },
+        "name": "Knocked Out Loaded",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "821d2a46-ec72-563d-af38-b83a04c193ac"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.15593,
+          "lng": -114.32176
+        },
+        "name": "Lefty",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ce049a6d-509a-5f83-baca-092f66cede3e"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.15593,
+          "lng": -114.32176
+        },
+        "name": "Geezer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d1ff7c8e-e0f1-5fa5-9550-8a26d7df3a53"
+      }
+    ],
+    "metadata": {
+      "lat": 43.15593,
+      "lng": -114.32176
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Shoshone Lava Tubes",
+      "\"Big\" Cave, The"
+    ],
+    "uuid": "5c06e295-c18a-58d5-91eb-357154e2bf3e"
+  },
+  "fetched_at": "2026-07-03T19:20:06.887517+00:00",
+  "parent_uuid": "309f11b3-a3b4-5f83-9d1d-74e4f9d650e9"
+}

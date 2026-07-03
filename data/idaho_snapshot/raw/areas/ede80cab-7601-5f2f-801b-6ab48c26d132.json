@@ -1,0 +1,77 @@
+{
+  "area": {
+    "area_name": "Table Rock",
+    "children": [
+      {
+        "area_name": "Trail Boulder",
+        "uuid": "5876e532-748e-539a-b8b4-d4bb16b78933"
+      },
+      {
+        "area_name": "Table Boulder, The",
+        "uuid": "0a7809d4-80f0-574f-8c1d-2b66ac33e5da"
+      },
+      {
+        "area_name": "Propeller Area",
+        "uuid": "ebd6ff33-8507-5a91-b11f-5d8ec53806e3"
+      },
+      {
+        "area_name": "North-East Face, The",
+        "uuid": "53fd2fe5-58ef-520b-be78-13176cc9e095"
+      },
+      {
+        "area_name": "Little Quarry, The",
+        "uuid": "2a3d0fa9-0e43-52eb-9440-7069f449ed50"
+      },
+      {
+        "area_name": "Fortress, The",
+        "uuid": "02f26826-d561-51b8-a8f4-d025179da73c"
+      },
+      {
+        "area_name": "Electric Cross Area",
+        "uuid": "7555e190-a0dd-5cde-92ef-5c49bf383019"
+      },
+      {
+        "area_name": "Dog Wall",
+        "uuid": "4ae91ef1-14d4-5c59-a9bd-4507a35b9072"
+      },
+      {
+        "area_name": "Boulders, The",
+        "uuid": "bda9de5e-dff6-5a86-a3c6-b7bc3fe77de0"
+      },
+      {
+        "area_name": "Bob's Nose",
+        "uuid": "065c159e-d30e-59b9-a84c-8a7469bea443"
+      },
+      {
+        "area_name": "Blasted Wall",
+        "uuid": "eb8d85ea-6e94-5e83-9d52-f0f056e33ba8"
+      },
+      {
+        "area_name": "Big Times Area",
+        "uuid": "dc9c2f1a-4cee-5bb9-96b3-50cba738c700"
+      },
+      {
+        "area_name": "Balcony, The",
+        "uuid": "0c4116c3-e2c5-50c5-aae5-f1bf748e6246"
+      },
+      {
+        "area_name": "Arena, The",
+        "uuid": "15e10939-dcff-5eeb-a02e-5fb53e0724e7"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.59426285714286,
+      "lng": -116.14604785714286
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Table Rock"
+    ],
+    "uuid": "ede80cab-7601-5f2f-801b-6ab48c26d132"
+  },
+  "fetched_at": "2026-07-03T19:19:50.220738+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

@@ -1,0 +1,80 @@
+{
+  "node_id": "7498becc-451e-5984-b08b-2d04a9d5f36f",
+  "source_area_uuid": "7498becc-451e-5984-b08b-2d04a9d5f36f",
+  "parent_id": "74992ab8-2456-5299-9b77-355c41f08e90",
+  "name": "Bear Creek Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Lost River Range",
+    "Bear Creek Wall"
+  ],
+  "child_ids": [
+    "225c6104-eead-50f0-a9df-4f02b6c595dc",
+    "6349be71-e26c-533c-aec4-4a5c3c40f19d",
+    "11f19dd9-c5bc-59c7-8ed7-d3750e6895aa",
+    "3a7e3872-d7f2-5060-a8b5-74908498b732"
+  ],
+  "runtime_child_ids": [
+    "225c6104-eead-50f0-a9df-4f02b6c595dc",
+    "6349be71-e26c-533c-aec4-4a5c3c40f19d",
+    "11f19dd9-c5bc-59c7-8ed7-d3750e6895aa",
+    "3a7e3872-d7f2-5060-a8b5-74908498b732"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 12,
+      "Trad": 32
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 45,
+  "included_count": 45,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.9879825,
+  "longitude": -113.49402500000001,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.49442,
+    43.9876,
+    -113.49358,
+    43.98847
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 16,
+  "icon_id": "chart-eaf6a52d34d5dce3"
+}

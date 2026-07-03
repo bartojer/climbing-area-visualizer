@@ -1,0 +1,70 @@
+{
+  "node_id": "5e821d0d-f5c1-5f55-99bd-ad707c35ba9a",
+  "source_area_uuid": "5e821d0d-f5c1-5f55-99bd-ad707c35ba9a",
+  "parent_id": "1e77ee73-5196-5665-9dd6-fea631efdec2",
+  "name": "East Face/Chimney Rock",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Chimney Rock",
+    "East Face/Chimney Rock"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 7
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 7
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 7,
+  "candidate_count": 7,
+  "included_count": 7,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.6191,
+  "longitude": -116.6967,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.6967,
+    48.6191,
+    -116.6967,
+    48.6191
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-32974c3e1a252693"
+}

@@ -1,0 +1,251 @@
+{
+  "area": {
+    "area_name": "Window Rock - East",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08603,
+          "lng": -113.72268
+        },
+        "name": "Deep Dream",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "051c1e10-759c-50c9-b9da-96b914acd468"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08603,
+          "lng": -113.72268
+        },
+        "name": "Crunk Cowgirl",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2426ea98-844e-56b5-840b-ca3ce030f374"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.08603,
+          "lng": -113.72268
+        },
+        "name": "Good Times",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2ee40943-44a1-5c79-9834-8d17ea7e6701"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 42.08603,
+          "lng": -113.72268
+        },
+        "name": "One Step Beyond",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "4d17ec45-0918-5467-822b-3545fbb4d48d"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.08603,
+          "lng": -113.72268
+        },
+        "name": "Expect No Mercy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "523d5e02-53c9-5853-9491-d23682ba2c31"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08603,
+          "lng": -113.72268
+        },
+        "name": "Indian Summer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6e78ccc4-3a2c-5ebd-a4cd-11834a082cc7"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08603,
+          "lng": -113.72268
+        },
+        "name": "Masochist Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a15b1f82-c3a4-5e6b-a132-48755a6dfcb2"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08603,
+          "lng": -113.72268
+        },
+        "name": "Destroy all Planets",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a58bb5c1-e970-557c-8655-fd59b9e5c587"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08603,
+          "lng": -113.72268
+        },
+        "name": "Failure to Launch",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cbd50c8c-f18b-5161-afa0-741efdd7df2b"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.08603,
+          "lng": -113.72268
+        },
+        "name": "Juniper Jam",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d44425d5-c5be-5636-95ed-2398b7047198"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08603,
+          "lng": -113.72268
+        },
+        "name": "Drunken Cowboy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "de5d6952-5ed9-5850-ad45-58375c34b548"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.08603,
+          "lng": -113.72268
+        },
+        "name": "Pure Pleasure",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "fdc5e487-5749-5752-9833-5b62bd031c20"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08603,
+      "lng": -113.72268
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Window Rock",
+      "Window Rock - East"
+    ],
+    "uuid": "c1d94d8b-67eb-539c-be97-be7ca0bf5fd6"
+  },
+  "fetched_at": "2026-07-03T19:20:27.434653+00:00",
+  "parent_uuid": "ab78d129-309c-5f6d-8085-f9f23df201ae"
+}

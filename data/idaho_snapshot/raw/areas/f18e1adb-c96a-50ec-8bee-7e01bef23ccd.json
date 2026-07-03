@@ -1,0 +1,631 @@
+{
+  "area": {
+    "area_name": "4 All Star Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Mass-A- Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "08090cd6-15ab-5512-83ad-43a7957d9c7c"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Yolanda",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "16a1776e-c326-57e7-81e2-6071e940c4f0"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "White Thrash",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "27d1a6af-98b0-56eb-ad8e-5e72f6903cd8"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Voodoo Child",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2b54e362-afdb-5aab-bcdf-7c626405ab75"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Jack the Whipper",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3835162a-d4cd-54a9-a2dd-e7a5279c6386"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Joy Ride",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3d8ab6a4-5491-5423-961c-cfa8047b91fa"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Crank Calls",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3e774816-0a9c-5a7a-a051-216f3943c76b"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Nasty Dread Locks",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5535120f-9a98-5d28-a5b5-e6bea76ca35f"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Get Primate or Fly Mate",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5da32339-a242-54db-9756-a760a9cae8c0"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Debra Winger",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "63702365-3b97-5c00-8e39-9d8a2cc728b3"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Wingin' in the Rain",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "639a1386-a1fe-59c4-8639-658ecba83098"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Totally Tubular",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6e73f7ae-bb5b-5621-aaf7-f13328cbce6c"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Snow Job",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "726c9208-1275-53a0-8892-c74b3fe8f166"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Ho! Yo-Yo-Yo!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "74d16c17-dc51-509c-af38-13457878b9c5"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Good Flyday",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "74e1b20e-f55d-50be-a8c9-d9208043fd9b"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "The Mummy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "78ee374d-29d2-5cc6-a319-789e62d4471d"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Waylaid",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7e53889e-0b7a-5ded-a669-6ec82b6eb135"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Gravitron",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "84c2ec60-6b9a-54e5-b409-7ff02a55a3b9"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "The Bully at Muscle Beach",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8ea45474-3c3c-5d00-9da3-0ef42425fb7b"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Career of the 90's",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "955deb81-39d1-5a91-abc7-c4be92431c13"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Mommy's Little Monster",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9a0a18ff-f39d-572e-97c6-d0bfc978b97f"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Dirty Dancing",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a91e9b94-58d1-5e46-bf9d-404bdb9c88d3"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Meltdown",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ab504e39-a9cf-5ebf-979d-a86c1b80f853"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Honey Come Down",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cbd100e3-7db9-58ea-906f-8f9465d12905"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Time Keeps on Slip'n, Slip'n, Slip'n",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cd1ff4e7-32ef-5b9b-9139-43b9c4ad212e"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Castles Made of Sand",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ce9770fe-5164-5450-a3fe-0422387665fd"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Get a Grip",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d1b5365f-f448-54dd-a50f-ed9a3e61c3ae"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Toxic Socks Syndrome",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ddf613af-8fab-5ee1-944a-bf78d0f2895d"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Disturbing the Peace",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "de1c3c8f-2983-5fdc-b796-f98eb1edf33d"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Lock-Up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e0d2ee77-c414-523e-b9f6-5396a36f339a"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Missing Link",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f1307cb7-c1b4-5ad7-99eb-a4f663bfdf3e"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Waylaid Pillar",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f5c624e6-79aa-5fe4-869f-c52adaa5ac48"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67509,
+      "lng": -112.99827
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Main Wall",
+      "4 All Star Wall"
+    ],
+    "uuid": "f18e1adb-c96a-50ec-8bee-7e01bef23ccd"
+  },
+  "fetched_at": "2026-07-03T19:20:54.999936+00:00",
+  "parent_uuid": "7c378e70-5a23-541c-beca-8d6b7977e7aa"
+}

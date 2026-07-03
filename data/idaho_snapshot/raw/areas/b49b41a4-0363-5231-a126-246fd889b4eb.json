@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "3 Bar Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0-1"
+        },
+        "metadata": {
+          "lat": 45.26717,
+          "lng": -113.92166
+        },
+        "name": "3 Bar",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d4730a5f-850e-552d-be5f-44a7423de029"
+      }
+    ],
+    "metadata": {
+      "lat": 45.26717,
+      "lng": -113.92166
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Salmon Idaho Bouldering",
+      "3 Bar Boulder"
+    ],
+    "uuid": "b49b41a4-0363-5231-a126-246fd889b4eb"
+  },
+  "fetched_at": "2026-07-03T19:20:00.328318+00:00",
+  "parent_uuid": "1ac30e92-c6eb-577d-aea3-56bc61879d8a"
+}

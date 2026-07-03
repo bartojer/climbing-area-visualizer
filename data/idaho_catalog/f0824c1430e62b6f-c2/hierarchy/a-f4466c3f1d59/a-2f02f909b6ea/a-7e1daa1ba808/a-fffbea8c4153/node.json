@@ -1,0 +1,70 @@
+{
+  "node_id": "fffbea8c-4153-51fc-978a-ed41f51aed29",
+  "source_area_uuid": "fffbea8c-4153-51fc-978a-ed41f51aed29",
+  "parent_id": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b",
+  "name": "Outback Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Q'Emilin Park",
+    "Outback Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 6,
+      "Sport": 3,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 6,
+      "Sport": 3,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 12,
+  "candidate_count": 12,
+  "included_count": 12,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 47.70493,
+  "longitude": -116.96347,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.96347,
+    47.70493,
+    -116.96347,
+    47.70493
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-b43951edce33bd41"
+}

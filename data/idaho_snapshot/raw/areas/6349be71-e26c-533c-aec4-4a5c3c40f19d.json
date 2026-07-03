@@ -1,0 +1,232 @@
+{
+  "area": {
+    "area_name": "Main Wall, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.98802,
+          "lng": -113.49442
+        },
+        "name": "World Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0efffb66-a8a6-5b5a-ae4e-bf8c63a9bb34"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.98802,
+          "lng": -113.49442
+        },
+        "name": "Guevedoces",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "33a6d3ad-4818-54a0-9bab-8d765f52a516"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.98802,
+          "lng": -113.49442
+        },
+        "name": "Pereyra Wheel",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "590ed9a9-234e-5e40-ab84-04dac147d4b0"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.98802,
+          "lng": -113.49442
+        },
+        "name": "Happy Bunny",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "591e9e44-fb51-54a6-ab80-5071eac72632"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 43.98802,
+          "lng": -113.49442
+        },
+        "name": "JW route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "963a322c-0159-508c-952d-f78d40a251fc"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 43.98802,
+          "lng": -113.49442
+        },
+        "name": "J Dub Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9aebfb8a-bbc8-5a30-b9f2-8d45e8d1f8f6"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.98802,
+          "lng": -113.49442
+        },
+        "name": "The Eleven Plus Exam",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b477f78d-9c75-58bb-8ab9-4e7aa0f0be9f"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 43.98802,
+          "lng": -113.49442
+        },
+        "name": "Layback Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cfe5e3b8-5821-51fe-b5f2-bb1d006ccd62"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 43.98802,
+          "lng": -113.49442
+        },
+        "name": "Belay Bunny Blues",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "dd90b6d5-c1a3-5243-adf9-f9c37e53a259"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.98802,
+          "lng": -113.49442
+        },
+        "name": "Drama Queen",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "fbc85147-3f4c-5ec1-96f2-c2b51e5863c7"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.98802,
+          "lng": -113.49442
+        },
+        "name": "Chert Albert",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "fdba1291-5a30-502f-bf22-adb94be0614c"
+      }
+    ],
+    "metadata": {
+      "lat": 43.98802,
+      "lng": -113.49442
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Bear Creek Wall",
+      "Main Wall, The"
+    ],
+    "uuid": "6349be71-e26c-533c-aec4-4a5c3c40f19d"
+  },
+  "fetched_at": "2026-07-03T19:20:23.606753+00:00",
+  "parent_uuid": "7498becc-451e-5984-b08b-2d04a9d5f36f"
+}

@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "Three Pool Boulders",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4-5"
+        },
+        "metadata": {
+          "lat": 42.12289,
+          "lng": -113.67635
+        },
+        "name": "Pow Pow",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1fbbe726-504a-53b3-a0f7-37653d15fc94"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.12289,
+          "lng": -113.67635
+        },
+        "name": "Southern Sauce",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1fd9773f-0e3d-5641-8449-9734891b9c3f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3-4"
+        },
+        "metadata": {
+          "lat": 42.12289,
+          "lng": -113.67635
+        },
+        "name": "Unknown",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "243856b4-51af-590b-886b-745954cc2735"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12289,
+      "lng": -113.67635
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks Bouldering",
+      "Three Pool Boulders"
+    ],
+    "uuid": "3f492a11-c624-5d91-89b4-4335988cc34f"
+  },
+  "fetched_at": "2026-07-03T19:20:34.140618+00:00",
+  "parent_uuid": "a55b47ad-8d37-5aba-a8c1-c9a74482c738"
+}

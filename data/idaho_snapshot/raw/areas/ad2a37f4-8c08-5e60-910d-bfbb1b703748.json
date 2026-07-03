@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Selkirk Crest, The",
+    "children": [
+      {
+        "area_name": "Silver Dollar Peak",
+        "uuid": "d45cfbe1-9a2b-599b-91d7-c1bd42c75466"
+      },
+      {
+        "area_name": "Lookout Dome",
+        "uuid": "41a11eea-e21e-5687-b6e8-f4d3d18121a2"
+      },
+      {
+        "area_name": "Lion's Creek",
+        "uuid": "2befd812-712e-5262-b250-e541d030e320"
+      },
+      {
+        "area_name": "Harrison Peak",
+        "uuid": "d0ef304d-0888-5574-8b9d-c95d36549b8f"
+      },
+      {
+        "area_name": "Gunsight Peak",
+        "uuid": "031e8c58-3e58-576d-b48b-5714c05bfbf4"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 48.687214,
+      "lng": -116.69759700000002
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Selkirk Crest, The"
+    ],
+    "uuid": "ad2a37f4-8c08-5e60-910d-bfbb1b703748"
+  },
+  "fetched_at": "2026-07-03T19:19:52.453383+00:00",
+  "parent_uuid": "2f02f909-b6ea-50fb-ac23-8155de306359"
+}

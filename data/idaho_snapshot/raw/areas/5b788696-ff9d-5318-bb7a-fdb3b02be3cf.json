@@ -1,0 +1,270 @@
+{
+  "area": {
+    "area_name": "Left of the Alcove",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 42.59693,
+          "lng": -114.39102
+        },
+        "name": "Dudditz",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "03f7a060-aa87-5004-a949-d33957bea56b"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 42.59693,
+          "lng": -114.39102
+        },
+        "name": "Mr. Grey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "17b67b1f-ac6c-5ce7-aa29-a58038e34a26"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.59693,
+          "lng": -114.39102
+        },
+        "name": "Ladybug",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3493cac5-ed65-503d-9aab-82d35e36353b"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.59693,
+          "lng": -114.39102
+        },
+        "name": "Dust in your eyes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "47fb3b32-8b0b-58fe-b9c6-9ded880fcd09"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.59693,
+          "lng": -114.39102
+        },
+        "name": "Lichen the Jam",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "56730657-0bde-5111-af34-f3b0ff6108be"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.59693,
+          "lng": -114.39102
+        },
+        "name": "The Neophyte",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "59bda1ce-311b-56e4-ad0f-bba54648c949"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.59693,
+          "lng": -114.39102
+        },
+        "name": "Where's Jake",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6fe94f16-f3f0-580f-a211-f0084fcfc980"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.59693,
+          "lng": -114.39102
+        },
+        "name": "First Timer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "70033125-0586-5f46-a493-70a466050981"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.59693,
+          "lng": -114.39102
+        },
+        "name": "Ursa Major",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "99f29d41-8b71-5ddf-acd4-bec8fbf82d7c"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.59693,
+          "lng": -114.39102
+        },
+        "name": "Sparky",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "a48f1899-97d5-5085-972c-b751fd998865"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.59693,
+          "lng": -114.39102
+        },
+        "name": "The Rookie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "ca5a172e-50c4-5afc-ad53-dcc70611c09b"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.59693,
+          "lng": -114.39102
+        },
+        "name": "Bizzarro",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d0735943-407f-51b7-9288-45452e860c67"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.59693,
+          "lng": -114.39102
+        },
+        "name": "The Greenhorn",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "f244bd45-e76d-5914-9c45-58418edcecdc"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59693,
+      "lng": -114.39102
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake",
+      "Left of the Alcove"
+    ],
+    "uuid": "5b788696-ff9d-5318-bb7a-fdb3b02be3cf"
+  },
+  "fetched_at": "2026-07-03T19:20:26.948638+00:00",
+  "parent_uuid": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea"
+}

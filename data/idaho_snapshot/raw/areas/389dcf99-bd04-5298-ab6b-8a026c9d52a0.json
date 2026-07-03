@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "Hornet Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.12475,
+          "lng": -113.67021
+        },
+        "name": "Unknown",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0c36d609-8d8c-5ef1-9b14-ef36cbe30087"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.12475,
+          "lng": -113.67021
+        },
+        "name": "Hornet's Prow",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "420c245b-6d4e-55b8-beed-7d58bb07b86d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.12475,
+          "lng": -113.67021
+        },
+        "name": "Mad as a Hornet",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7d96b1ef-e949-51e5-97c9-9aa5735b37d1"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12475,
+      "lng": -113.67021
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks Bouldering",
+      "Hornet Boulder"
+    ],
+    "uuid": "389dcf99-bd04-5298-ab6b-8a026c9d52a0"
+  },
+  "fetched_at": "2026-07-03T19:20:34.140618+00:00",
+  "parent_uuid": "a55b47ad-8d37-5aba-a8c1-c9a74482c738"
+}

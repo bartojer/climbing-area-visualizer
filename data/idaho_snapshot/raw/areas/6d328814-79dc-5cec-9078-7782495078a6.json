@@ -1,0 +1,403 @@
+{
+  "area": {
+    "area_name": "Stairs Right/South",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Infamous Fingertip Mantle",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1a5ef8ee-45f8-55b3-95d7-67ce1eae0983"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Slip, Slap, Slide",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1ee9f737-3880-5e0d-b792-afcce9a17a1d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Chris Hill Problem",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "29ef604c-f76f-5b12-b554-71eb5907e8c9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Mail Slot",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "32e846f3-2364-57c1-9b84-48090fbb7207"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Cobra Center",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "45ecdfe9-e8da-594c-8603-d510298219a6"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5-"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Pinch Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4ea0fc04-da43-5668-a829-2abcb613a4cc"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Stepladder",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5b5fc4ba-6138-5768-868d-ed7a6fc14a0d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Finger Crack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5c05a755-af22-57f9-a200-bd369b502035"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Flexy Flakes",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6668908d-6a7b-58de-967d-04153855d234"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2+"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Lhotse left",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6b8add0f-ff22-5a03-8e0d-f478fc48f3f4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Mail Slot Corner",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "712ba15d-2ba0-5f42-88bc-066176fb9f7f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "High Holes",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "89dbdbc2-f09d-52fc-b67e-e915672e8a61"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3-4"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "McCrimpin",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "963473c4-c756-512b-8a1c-8b59bef5d2f4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Fingerlockin' Good",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a3d420e7-eab8-59b7-9656-9b7f4d76d62e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Snakebite",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c4424376-7872-56c0-8c60-5b84a6378ba3"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Cobra Right",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d5aa5294-f7ea-5f44-b959-ff304448c0ec"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "King Cobra",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d657a9f3-e08b-530a-a174-0ffd83d15c70"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Dimples",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "da7af276-1ca3-5853-bd97-b57c6120f5b1"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Snatch Bar",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "db911b05-1348-5c98-9b9f-663f6e520deb"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59678,
+          "lng": -114.38993
+        },
+        "name": "Crack is Whack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e1e2a2db-e799-5ef7-a2df-e81a651baf34"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59678,
+      "lng": -114.38993
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake Bouldering",
+      "Stairs Right/South"
+    ],
+    "uuid": "6d328814-79dc-5cec-9078-7782495078a6"
+  },
+  "fetched_at": "2026-07-03T19:20:25.267638+00:00",
+  "parent_uuid": "17c5670f-1249-5c73-8098-e4965c74a559"
+}

@@ -1,0 +1,80 @@
+{
+  "node_id": "987547f7-de1b-591f-99e9-37b4393b3eec",
+  "source_area_uuid": "987547f7-de1b-591f-99e9-37b4393b3eec",
+  "parent_id": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2",
+  "name": "City of Rocks Bouldering",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "City of Rocks Bouldering"
+  ],
+  "child_ids": [
+    "1480a8b0-7c90-5cb3-b5aa-fdf3d365f82b",
+    "070f06c3-fd26-52a7-8471-3afbc54959d0",
+    "79ff96fb-854e-5f02-a3a3-0982f648028c",
+    "117b2d2f-7e70-5b86-866f-70220ad7be81",
+    "ff974629-f3eb-5cc4-b7c5-b7cdb919e9f8",
+    "f5d3a149-5ed9-54c5-b0f2-e24bd8046e18",
+    "4114cad6-60cb-5d15-936d-0798a862a6ce"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 40,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 40
+  },
+  "latitude": 42.06973,
+  "longitude": -113.71235607142857,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.72887,
+    42.06369,
+    -113.70383,
+    42.08601
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

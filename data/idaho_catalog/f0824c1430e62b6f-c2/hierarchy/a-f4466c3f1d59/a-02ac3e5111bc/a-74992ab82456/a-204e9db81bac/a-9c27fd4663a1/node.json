@@ -1,0 +1,71 @@
+{
+  "node_id": "9c27fd46-63a1-5cd9-9538-9b6d7d4e1c2c",
+  "source_area_uuid": "9c27fd46-63a1-5cd9-9538-9b6d7d4e1c2c",
+  "parent_id": "204e9db8-1bac-50d1-a0fa-1f105adc9eed",
+  "name": "GFC Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Lost River Range",
+    "Cedar Creek",
+    "GFC Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 44.1227,
+  "longitude": -113.80916,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.80916,
+    44.1227,
+    -113.80916,
+    44.1227
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-fbf5c8df75b5dd1f"
+}

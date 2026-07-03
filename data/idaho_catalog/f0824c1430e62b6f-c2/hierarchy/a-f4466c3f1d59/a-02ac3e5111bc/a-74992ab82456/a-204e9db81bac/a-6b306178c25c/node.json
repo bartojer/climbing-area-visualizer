@@ -1,0 +1,71 @@
+{
+  "node_id": "6b306178-c25c-54e5-84a0-a836c0d3e096",
+  "source_area_uuid": "6b306178-c25c-54e5-84a0-a836c0d3e096",
+  "parent_id": "204e9db8-1bac-50d1-a0fa-1f105adc9eed",
+  "name": "Via Ferrata Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Lost River Range",
+    "Cedar Creek",
+    "Via Ferrata Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 5,
+  "candidate_count": 5,
+  "included_count": 5,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 44.12278,
+  "longitude": -113.80835,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.80835,
+    44.12278,
+    -113.80835,
+    44.12278
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-b8505e642db5aa2b"
+}

@@ -1,0 +1,30 @@
+{
+  "area": {
+    "area_name": "01. The Pit and Juniper Wall",
+    "children": [
+      {
+        "area_name": "2. Juniper Wall",
+        "uuid": "4d84ace0-0d37-553c-b28e-7ffb11665462"
+      },
+      {
+        "area_name": "1. The Pit",
+        "uuid": "64d200bb-d3cf-56ab-ad9d-2a8969dc528d"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.722525000000005,
+      "lng": -113.06995
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "01. The Pit and Juniper Wall"
+    ],
+    "uuid": "8180562f-abee-596d-9d9d-cad7a5df8c2b"
+  },
+  "fetched_at": "2026-07-03T19:20:17.947229+00:00",
+  "parent_uuid": "90daed56-2f77-5441-ab9f-234bade219df"
+}

@@ -1,0 +1,71 @@
+{
+  "node_id": "d96a64cf-0835-5c37-b32d-b5603a85b328",
+  "source_area_uuid": "d96a64cf-0835-5c37-b32d-b5603a85b328",
+  "parent_id": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa",
+  "name": "Johnny Cash",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "Castle Rocks",
+    "Johnny Cash"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 5
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 5
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 7,
+  "candidate_count": 7,
+  "included_count": 7,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.1272,
+  "longitude": -113.6762,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.6762,
+    42.1272,
+    -113.6762,
+    42.1272
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-5706fdc9ecded5a8"
+}

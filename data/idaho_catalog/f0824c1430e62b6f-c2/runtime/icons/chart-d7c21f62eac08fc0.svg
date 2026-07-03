@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<circle cx="32.0" cy="32.0" r="31.04" fill="#fff" fill-opacity="0.94"/>
+<path d="M 32.000 9.920 A 22.08 22.08 0 0 1 33.979 53.991 L 33.176 45.067 A 13.12 13.12 0 0 0 32.000 18.880 Z" fill="#A8C85A" stroke="#fff" stroke-width="0.80"/>
+<path d="M 32.000 0.960 A 31.04 31.04 0 0 1 37.542 1.459 L 36.171 9.015 A 23.36 23.36 0 0 0 32.000 8.640 Z" fill="#0B8F87" stroke="#fff" stroke-width="0.80"/>
+<path d="M 37.542 1.459 A 31.04 31.04 0 0 1 34.782 62.915 L 34.094 55.266 A 23.36 23.36 0 0 0 36.171 9.015 Z" fill="#E2B33D" stroke="#fff" stroke-width="0.80"/>
+<path d="M 33.979 53.991 A 22.08 22.08 0 1 1 32.000 9.920 L 32.000 18.880 A 13.12 13.12 0 1 0 33.176 45.067 Z" fill="#E17854" stroke="#fff" stroke-width="0.80"/>
+<path d="M 34.782 62.915 A 31.04 31.04 0 0 1 23.742 61.921 L 25.785 54.518 A 23.36 23.36 0 0 0 34.094 55.266 Z" fill="#173F73" stroke="#fff" stroke-width="0.80"/>
+<path d="M 23.742 61.921 A 31.04 31.04 0 0 1 32.000 0.960 L 32.000 8.640 A 23.36 23.36 0 0 0 25.785 54.518 Z" fill="#E2B33D" stroke="#fff" stroke-width="0.80"/>
+<circle cx="32.0" cy="32.0" r="12.319999999999999" fill="#fffdf7"/>
+<text x="32.0" y="37.22" font-family="Trebuchet MS,Segoe UI,sans-serif" font-size="15.36" font-weight="700" text-anchor="middle" fill="#17231f">35</text>
+</svg>

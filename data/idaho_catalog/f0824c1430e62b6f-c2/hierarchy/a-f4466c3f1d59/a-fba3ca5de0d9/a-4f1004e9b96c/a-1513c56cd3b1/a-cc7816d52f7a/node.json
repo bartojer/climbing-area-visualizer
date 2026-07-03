@@ -1,0 +1,71 @@
+{
+  "node_id": "cc7816d5-2f7a-5f04-8aba-cf231e24281c",
+  "source_area_uuid": "cc7816d5-2f7a-5f04-8aba-cf231e24281c",
+  "parent_id": "1513c56c-d3b1-5a01-87f9-34c9a545ee4a",
+  "name": "Undertow Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Riggins Limestone",
+    "Projects, The",
+    "Undertow Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 5,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 5,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 5,
+  "candidate_count": 5,
+  "included_count": 5,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.383,
+  "longitude": -116.45447,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.45447,
+    45.383,
+    -116.45447,
+    45.383
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-f60d57d05b646156"
+}

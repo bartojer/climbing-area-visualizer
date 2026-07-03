@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Lady Jessica's Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.0841,
+          "lng": -113.71386
+        },
+        "name": "Lady J",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "263c9b40-b8a0-5411-a710-977da04ee244"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.0841,
+          "lng": -113.71386
+        },
+        "name": "Tommy Knocker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "60164d6a-072d-5426-bec5-9765b8c6f956"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.0841,
+          "lng": -113.71386
+        },
+        "name": "Sacrifice",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d6a1a1fe-e852-5e49-a9f0-cd559bca4461"
+      }
+    ],
+    "metadata": {
+      "lat": 42.0841,
+      "lng": -113.71386
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Lady Jessica's Rock"
+    ],
+    "uuid": "6f627494-a45b-586a-ad9b-f14c1a4f853a"
+  },
+  "fetched_at": "2026-07-03T19:20:08.971095+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

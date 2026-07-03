@@ -1,0 +1,70 @@
+{
+  "node_id": "bf7c69d5-ba9c-5729-b11c-90464a39ab27",
+  "source_area_uuid": "bf7c69d5-ba9c-5729-b11c-90464a39ab27",
+  "parent_id": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2",
+  "name": "Checkered Demon",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Checkered Demon"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 9,
+  "candidate_count": 9,
+  "included_count": 9,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.06539,
+  "longitude": -113.70937,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.70937,
+    42.06539,
+    -113.70937,
+    42.06539
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 17,
+  "icon_id": "chart-d9a054cdd82bf5ae"
+}

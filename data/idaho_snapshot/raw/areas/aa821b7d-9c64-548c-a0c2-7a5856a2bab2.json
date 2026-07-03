@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Cut Fin Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 47.19723,
+          "lng": -116.02214
+        },
+        "name": "Boo-Nana",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "132320c8-9860-5ec0-b4d5-e63d2b7de03d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 47.19723,
+          "lng": -116.02214
+        },
+        "name": "Crawdad",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "94d42fe2-82bd-5214-adc3-dbb8315b7ea1"
+      }
+    ],
+    "metadata": {
+      "lat": 47.19723,
+      "lng": -116.02214
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Daveggio Knob",
+      "Cut Fin Boulder"
+    ],
+    "uuid": "aa821b7d-9c64-548c-a0c2-7a5856a2bab2"
+  },
+  "fetched_at": "2026-07-03T19:20:14.293155+00:00",
+  "parent_uuid": "c6fa057d-350e-584e-8788-b61dac797d9b"
+}

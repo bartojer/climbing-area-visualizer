@@ -1,0 +1,71 @@
+{
+  "node_id": "2d1a77b9-88e9-5dd1-98d8-863f1fda46a6",
+  "source_area_uuid": "2d1a77b9-88e9-5dd1-98d8-863f1fda46a6",
+  "parent_id": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa",
+  "name": "Cryin Shame Boulder",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "Castle Rocks",
+    "Cryin Shame Boulder"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 2,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 2,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 2,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.47967,
+  "longitude": -114.19215,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.19215,
+    42.47967,
+    -114.19215,
+    42.47967
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-8ead7a93bfc2690a"
+}

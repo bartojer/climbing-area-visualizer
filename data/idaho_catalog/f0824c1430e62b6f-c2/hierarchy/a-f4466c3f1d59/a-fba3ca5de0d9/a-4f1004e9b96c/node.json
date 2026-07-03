@@ -1,0 +1,75 @@
+{
+  "node_id": "4f1004e9-b96c-5f00-937a-57896aba7430",
+  "source_area_uuid": "4f1004e9-b96c-5f00-937a-57896aba7430",
+  "parent_id": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad",
+  "name": "Riggins Limestone",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Riggins Limestone"
+  ],
+  "child_ids": [
+    "89f3c83b-f157-5c06-92c2-362e1f91efcc",
+    "1513c56c-d3b1-5a01-87f9-34c9a545ee4a"
+  ],
+  "runtime_child_ids": [
+    "89f3c83b-f157-5c06-92c2-362e1f91efcc",
+    "1513c56c-d3b1-5a01-87f9-34c9a545ee4a"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 22,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 11,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 35,
+  "included_count": 35,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.385745,
+  "longitude": -116.44489416666667,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.45447,
+    45.383,
+    -116.43532,
+    45.38849
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 13,
+  "icon_id": "chart-b92360d8fb968af3"
+}

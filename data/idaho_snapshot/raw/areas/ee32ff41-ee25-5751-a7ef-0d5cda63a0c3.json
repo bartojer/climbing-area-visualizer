@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "Kid Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.1261,
+          "lng": -113.6694
+        },
+        "name": "Child's Play",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "4df723a0-a569-5110-abe8-036663f1fabb"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.1261,
+          "lng": -113.6694
+        },
+        "name": "Small Fry",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "76bc07da-152a-58e8-bc2a-df20e371b368"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.1261,
+          "lng": -113.6694
+        },
+        "name": "Darn Boor",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9d2175d5-7d12-5cf5-b462-a45c732f18d6"
+      }
+    ],
+    "metadata": {
+      "lat": 42.1261,
+      "lng": -113.6694
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "Kid Rock"
+    ],
+    "uuid": "ee32ff41-ee25-5751-a7ef-0d5cda63a0c3"
+  },
+  "fetched_at": "2026-07-03T19:20:48.895854+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

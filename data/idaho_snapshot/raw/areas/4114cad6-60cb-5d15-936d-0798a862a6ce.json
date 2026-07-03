@@ -1,0 +1,47 @@
+{
+  "area": {
+    "area_name": "Campground 5-19 Circuit",
+    "children": [
+      {
+        "area_name": "Worm Boulder",
+        "uuid": "466cdd81-34d0-52e9-8080-2af1d9a8e847"
+      },
+      {
+        "area_name": "UFO Boulder",
+        "uuid": "36d3d2e1-a013-54d9-8cdd-fbc2e9618ac9"
+      },
+      {
+        "area_name": "Site C",
+        "uuid": "19d17911-c460-5f37-9639-5f83c23def9b"
+      },
+      {
+        "area_name": "Crumbly Boulder (Site 17)",
+        "uuid": "8fed3dd8-be4d-572e-8390-d64ee5aa74d0"
+      },
+      {
+        "area_name": "Backside Band",
+        "uuid": "421abf7d-53d0-5edf-b543-8de91200562e"
+      },
+      {
+        "area_name": "Campground 18",
+        "uuid": "f910754c-7168-5cf7-bde3-61aba2ec3665"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.07192166666667,
+      "lng": -113.70872583333333
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Campground 5-19 Circuit"
+    ],
+    "uuid": "4114cad6-60cb-5d15-936d-0798a862a6ce"
+  },
+  "fetched_at": "2026-07-03T19:20:29.821230+00:00",
+  "parent_uuid": "987547f7-de1b-591f-99e9-37b4393b3eec"
+}

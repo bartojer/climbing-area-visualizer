@@ -1,0 +1,71 @@
+{
+  "node_id": "1f99c861-e505-5005-9725-7b0016f75c3d",
+  "source_area_uuid": "1f99c861-e505-5005-9725-7b0016f75c3d",
+  "parent_id": "b744ebcb-cf71-5e46-8260-0782e39f6b96",
+  "name": "Moss Rock",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Twin Falls and the Snake River Canyon",
+    "Auger Falls Park",
+    "Moss Rock"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 6,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 6,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 6,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.62379,
+  "longitude": -114.51493,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.51493,
+    42.62379,
+    -114.51493,
+    42.62379
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-c2cd6839591cd847"
+}

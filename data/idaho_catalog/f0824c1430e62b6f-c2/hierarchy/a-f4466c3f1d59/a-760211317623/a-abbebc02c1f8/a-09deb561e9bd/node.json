@@ -1,0 +1,70 @@
+{
+  "node_id": "09deb561-e9bd-50d3-9fe8-8564a2d87136",
+  "source_area_uuid": "09deb561-e9bd-50d3-9fe8-8564a2d87136",
+  "parent_id": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2",
+  "name": "Buzzard Perch",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Buzzard Perch"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 6,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.08525,
+  "longitude": -113.72139,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.72139,
+    42.08525,
+    -113.72139,
+    42.08525
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 17,
+  "icon_id": "chart-93d527d3c0cf2980"
+}

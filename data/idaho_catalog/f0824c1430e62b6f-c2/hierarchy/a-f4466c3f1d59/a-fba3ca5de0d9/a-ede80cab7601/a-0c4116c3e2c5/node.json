@@ -1,0 +1,74 @@
+{
+  "node_id": "0c4116c3-e2c5-50c5-aae5-f1bf748e6246",
+  "source_area_uuid": "0c4116c3-e2c5-50c5-aae5-f1bf748e6246",
+  "parent_id": "ede80cab-7601-5f2f-801b-6ab48c26d132",
+  "name": "Balcony, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Table Rock",
+    "Balcony, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 2
+  },
+  "exclusions": {
+    "bouldering": 2
+  },
+  "latitude": 43.59407,
+  "longitude": -116.14715,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.14715,
+    43.59407,
+    -116.14715,
+    43.59407
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

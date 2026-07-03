@@ -1,0 +1,74 @@
+{
+  "node_id": "0e5912a5-2ced-59fa-b89b-46b91b0d9d8c",
+  "source_area_uuid": "0e5912a5-2ced-59fa-b89b-46b91b0d9d8c",
+  "parent_id": "79b04311-2adb-5ce1-8b17-22e366cef64b",
+  "name": "Chick Rock (BDB cluster)",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Teton Dam (Lower Teton River Canyon)",
+    "Chick Rock (BDB cluster)"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 3
+  },
+  "exclusions": {
+    "bouldering": 3
+  },
+  "latitude": 43.9084,
+  "longitude": -111.5371,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.5371,
+    43.9084,
+    -111.5371,
+    43.9084
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

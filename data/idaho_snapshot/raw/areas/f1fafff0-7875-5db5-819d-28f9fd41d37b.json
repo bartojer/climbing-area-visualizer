@@ -1,0 +1,20 @@
+{
+  "area": {
+    "area_name": "Copper Falls",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 48.97132,
+      "lng": -116.14358
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Copper Falls"
+    ],
+    "uuid": "f1fafff0-7875-5db5-819d-28f9fd41d37b"
+  },
+  "fetched_at": "2026-07-03T19:19:52.770850+00:00",
+  "parent_uuid": "2f02f909-b6ea-50fb-ac23-8155de306359"
+}

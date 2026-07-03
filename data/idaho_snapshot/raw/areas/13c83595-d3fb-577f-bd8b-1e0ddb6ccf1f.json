@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Crystal Cow",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.06983,
+          "lng": -113.70408
+        },
+        "name": "Crystal Cow",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4efbabc8-96b2-5361-8b1c-6b1b3ed6a82f"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.06983,
+          "lng": -113.70408
+        },
+        "name": "Udder Delight",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bbd4b1c1-dd98-5e7b-ae18-c2c36da540fe"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06983,
+      "lng": -113.70408
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Crystal Cow"
+    ],
+    "uuid": "13c83595-d3fb-577f-bd8b-1e0ddb6ccf1f"
+  },
+  "fetched_at": "2026-07-03T19:20:10.076844+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

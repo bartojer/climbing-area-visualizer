@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Rearing stallion peak",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.78182,
+          "lng": -114.12954
+        },
+        "name": "Sky Pilot",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1478d422-f9d3-56c2-8a02-6cfa5bf8b27c"
+      }
+    ],
+    "metadata": {
+      "lat": 43.78182,
+      "lng": -114.12954
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Pioneer Range",
+      "Rearing stallion peak"
+    ],
+    "uuid": "bef28241-7c92-5577-9850-e58dce868956"
+  },
+  "fetched_at": "2026-07-03T19:19:56.483489+00:00",
+  "parent_uuid": "1626afb3-800a-58e7-a542-0812588298c8"
+}

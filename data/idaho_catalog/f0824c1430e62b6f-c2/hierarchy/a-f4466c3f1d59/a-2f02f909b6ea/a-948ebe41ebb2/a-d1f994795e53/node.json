@@ -1,0 +1,70 @@
+{
+  "node_id": "d1f99479-5e53-5cc1-9c51-8bbc42609143",
+  "source_area_uuid": "d1f99479-5e53-5cc1-9c51-8bbc42609143",
+  "parent_id": "948ebe41-ebb2-591c-af7c-9714e770e94f",
+  "name": "South Face",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Lion's Head",
+    "South Face"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 0,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.78559,
+  "longitude": -116.72045,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.72045,
+    48.78559,
+    -116.72045,
+    48.78559
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

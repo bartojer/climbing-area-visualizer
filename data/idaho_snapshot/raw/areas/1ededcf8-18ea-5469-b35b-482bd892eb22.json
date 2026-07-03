@@ -1,0 +1,78 @@
+{
+  "area": {
+    "area_name": "Rattlesnake Station",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 43.2027,
+          "lng": -115.5552
+        },
+        "name": "Stickup",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "49f0211c-d842-5c45-afd8-b3fdac0e8872"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.2027,
+          "lng": -115.5552
+        },
+        "name": "Pedestal",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "ab5400a6-607d-514b-b758-5f36d458ff57"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.2027,
+          "lng": -115.5552
+        },
+        "name": "Eagle Powers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "e80d454e-9788-56ba-b870-e2a4ff2d8ffc"
+      }
+    ],
+    "metadata": {
+      "lat": 43.2027,
+      "lng": -115.5552
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Rattlesnake Station"
+    ],
+    "uuid": "1ededcf8-18ea-5469-b35b-482bd892eb22"
+  },
+  "fetched_at": "2026-07-03T19:19:50.220738+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

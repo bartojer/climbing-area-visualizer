@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "Peter Pan Boulder",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.08,
+      "lng": -113.722
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Peter Pan Boulder"
+    ],
+    "uuid": "1335aaf4-15d4-5fa2-bc6f-7c40c65f3d84"
+  },
+  "fetched_at": "2026-07-03T19:20:08.044247+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

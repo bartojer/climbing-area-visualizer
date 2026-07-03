@@ -1,0 +1,70 @@
+{
+  "node_id": "1f50c541-1bef-5ee9-ac88-ca9a640ecc62",
+  "source_area_uuid": "1f50c541-1bef-5ee9-ac88-ca9a640ecc62",
+  "parent_id": "ee49da5a-2539-54e5-b190-7ad5ece21316",
+  "name": "Summer Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Summer Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 4,
+  "candidate_count": 4,
+  "included_count": 4,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.68063,
+  "longitude": -113.00582,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.00582,
+    42.68063,
+    -113.00582,
+    42.68063
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-57a3b4b1c3946e22"
+}

@@ -1,0 +1,70 @@
+{
+  "node_id": "bd5dd66f-a695-5ec9-bcac-9257d7d72048",
+  "source_area_uuid": "bd5dd66f-a695-5ec9-bcac-9257d7d72048",
+  "parent_id": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c",
+  "name": "Tall Cliffs",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Black Cliffs",
+    "Tall Cliffs"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 3,
+      "Sport": 8,
+      "Trad": 7
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 3,
+      "Sport": 8,
+      "Trad": 7
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 22,
+  "candidate_count": 22,
+  "included_count": 22,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.5363,
+  "longitude": -116.0857,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.0857,
+    43.5363,
+    -116.0857,
+    43.5363
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-b814040257e36bba"
+}

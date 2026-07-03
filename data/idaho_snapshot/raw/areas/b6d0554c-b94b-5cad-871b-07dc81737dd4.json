@@ -1,0 +1,138 @@
+{
+  "area": {
+    "area_name": "Demon Daze Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V12"
+        },
+        "metadata": {
+          "lat": 42.06551,
+          "lng": -113.70971
+        },
+        "name": "Ex Machina",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1751083e-57be-5608-84a1-5d66ff27340c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V10"
+        },
+        "metadata": {
+          "lat": 42.06551,
+          "lng": -113.70971
+        },
+        "name": "Static Cheese",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "23e66304-a562-55c8-87a9-84643dadd862"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V11-12"
+        },
+        "metadata": {
+          "lat": 42.06551,
+          "lng": -113.70971
+        },
+        "name": "Tres Huecos",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "33baa2d9-1ccf-57b1-ae6a-1440cd7accd4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8-9"
+        },
+        "metadata": {
+          "lat": 42.06551,
+          "lng": -113.70971
+        },
+        "name": "[Redacted]",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b45cb95d-9d31-5a05-9648-e885a333f6bd"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.06551,
+          "lng": -113.70971
+        },
+        "name": "The Zoo",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d0f710b4-19eb-5889-b307-d348233f98fb"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V10"
+        },
+        "metadata": {
+          "lat": 42.06551,
+          "lng": -113.70971
+        },
+        "name": "Demon Daze",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f1fc4d22-b121-5900-a21a-81d5cd38610e"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06551,
+      "lng": -113.70971
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Checkered Demon",
+      "Demon Daze Boulder"
+    ],
+    "uuid": "b6d0554c-b94b-5cad-871b-07dc81737dd4"
+  },
+  "fetched_at": "2026-07-03T19:20:57.460847+00:00",
+  "parent_uuid": "f5d3a149-5ed9-54c5-b0f2-e24bd8046e18"
+}

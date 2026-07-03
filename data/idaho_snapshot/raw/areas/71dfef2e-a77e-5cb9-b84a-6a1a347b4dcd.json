@@ -1,0 +1,101 @@
+{
+  "area": {
+    "area_name": "Egyptian",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Akhenaten",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4e9f1b78-4f3a-50f6-b2a9-894daf45be91"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Eye of Horus",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4effc520-a651-590a-9d49-ab3bf4afa52e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Journey to the Afterlife",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4f8e7716-373e-5310-8590-e58b2d2e876e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "King Tut",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8600f625-4b50-545e-96f7-b1dc46707913"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68163,
+      "lng": -112.98597
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Garden of the Gods",
+      "Ancient Cluster",
+      "Egyptian"
+    ],
+    "uuid": "71dfef2e-a77e-5cb9-b84a-6a1a347b4dcd"
+  },
+  "fetched_at": "2026-07-03T19:21:00.052823+00:00",
+  "parent_uuid": "be9afceb-0dbb-56bd-a98c-4651305bb9e2"
+}

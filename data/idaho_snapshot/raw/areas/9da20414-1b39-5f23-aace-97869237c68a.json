@@ -1,0 +1,63 @@
+{
+  "area": {
+    "area_name": "Hades",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98638
+        },
+        "name": "Underworld",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4d3d11d6-e10e-56f2-aba1-4b5ff0bcd51c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98638
+        },
+        "name": "Cerberus",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "569fbf4a-c231-542f-8b49-54f0d69c9131"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68119,
+      "lng": -112.98638
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Garden of the Gods",
+      "Underworld Cluster",
+      "Hades"
+    ],
+    "uuid": "9da20414-1b39-5f23-aace-97869237c68a"
+  },
+  "fetched_at": "2026-07-03T19:20:59.412559+00:00",
+  "parent_uuid": "cea3240c-a4d6-5ff9-8514-99a707512987"
+}

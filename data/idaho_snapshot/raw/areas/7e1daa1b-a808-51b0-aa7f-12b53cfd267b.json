@@ -1,0 +1,85 @@
+{
+  "area": {
+    "area_name": "Q'Emilin Park",
+    "children": [
+      {
+        "area_name": "Rocky Wall",
+        "uuid": "3d63a4f9-903b-5170-879d-ff95f3799494"
+      },
+      {
+        "area_name": "Upper Fifth Canyon",
+        "uuid": "796e173b-466e-574f-8d88-a01461904d60"
+      },
+      {
+        "area_name": "Spice of Life",
+        "uuid": "c558f775-90e9-590c-a6c2-d41168048ff5"
+      },
+      {
+        "area_name": "Post Wall",
+        "uuid": "11b14911-0d5f-5484-bfea-d8e8549317f1"
+      },
+      {
+        "area_name": "Outlaw Wall",
+        "uuid": "d7ae7c22-2f4d-5c7e-bdda-c01ef19eef69"
+      },
+      {
+        "area_name": "Outback Wall",
+        "uuid": "fffbea8c-4153-51fc-978a-ed41f51aed29"
+      },
+      {
+        "area_name": "Lower Ledge Area",
+        "uuid": "810ecee0-29bc-5ea6-b3de-d94a71885952"
+      },
+      {
+        "area_name": "Lower Fifth Canyon",
+        "uuid": "ca5a274e-8877-56aa-b0b9-699db7db6f53"
+      },
+      {
+        "area_name": "Grotto, The",
+        "uuid": "9173a743-4143-5687-96e9-e80018d1f906"
+      },
+      {
+        "area_name": "Garden Boulder",
+        "uuid": "d7cd19c0-4330-59ac-a3ff-213215333379"
+      },
+      {
+        "area_name": "Fern, The",
+        "uuid": "b62a5d7a-a603-5e95-98d4-854e4f202dbe"
+      },
+      {
+        "area_name": "Death Fall Wall",
+        "uuid": "389ae101-9dd8-5844-b2c4-11d4545223c1"
+      },
+      {
+        "area_name": "Damn Boulders",
+        "uuid": "31a1598e-c7f2-53dd-8c80-edb759921342"
+      },
+      {
+        "area_name": "Block, The",
+        "uuid": "0e0e7ddd-9643-563a-9bfd-4b8cad1f7cf5"
+      },
+      {
+        "area_name": "Alpha Wall",
+        "uuid": "36f6bf2c-3a47-53af-b94f-889badba5c84"
+      },
+      {
+        "area_name": "Garden Wall",
+        "uuid": "0b75bf78-3766-55e9-b0df-5869f087276e"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 47.70369125,
+      "lng": -116.95879625
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park"
+    ],
+    "uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+  },
+  "fetched_at": "2026-07-03T19:19:52.770850+00:00",
+  "parent_uuid": "2f02f909-b6ea-50fb-ac23-8155de306359"
+}

@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Upper Ledge",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12+"
+        },
+        "metadata": {
+          "lat": 43.61569,
+          "lng": -111.53955
+        },
+        "name": "Margin Walker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "149a53f1-921f-5eb1-b74e-92927deb2524"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 43.61569,
+          "lng": -111.53955
+        },
+        "name": "Bitty",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "79f1f65b-3c7a-57dc-aee0-de0c9cd9678d"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 43.61569,
+          "lng": -111.53955
+        },
+        "name": "Occult",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fa29ee7d-2085-5015-82c9-587bed6bc485"
+      }
+    ],
+    "metadata": {
+      "lat": 43.61569,
+      "lng": -111.53955
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Arcane",
+      "Upper Ledge"
+    ],
+    "uuid": "55361d37-7364-5234-86b4-8bd4aa65bd32"
+  },
+  "fetched_at": "2026-07-03T19:20:21.286764+00:00",
+  "parent_uuid": "e0e049b8-e56d-563d-8f92-5bcb071616b0"
+}

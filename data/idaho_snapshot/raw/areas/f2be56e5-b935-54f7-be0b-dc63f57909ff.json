@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "No Start Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.08595,
+          "lng": -113.71191
+        },
+        "name": "Vertical Turtle",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "24e51259-ba94-5a41-bd68-44c67f2f6da7"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08595,
+          "lng": -113.71191
+        },
+        "name": "Pig Arete",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4b45f11b-4a71-58f1-ad32-74aacfc99c0e"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.08595,
+          "lng": -113.71191
+        },
+        "name": "Big Pig",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fdb28dd7-30f6-554c-ae59-b21ff743d6b7"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08595,
+      "lng": -113.71191
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "No Start Wall"
+    ],
+    "uuid": "f2be56e5-b935-54f7-be0b-dc63f57909ff"
+  },
+  "fetched_at": "2026-07-03T19:20:08.044247+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

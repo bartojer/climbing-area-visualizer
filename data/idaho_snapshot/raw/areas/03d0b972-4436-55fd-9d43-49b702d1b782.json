@@ -1,0 +1,421 @@
+{
+  "area": {
+    "area_name": "02. The Head Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Chain Smoker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "09721352-ec86-561a-b956-33b281c28188"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "D\u00e9j\u00e0 Vu",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0a74fda0-5937-54a1-a1ba-aa5f78485f68"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Block Party",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3769c569-9889-5a7a-bc99-12f432b53b07"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Seismic Event",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "512b7731-9d18-5886-b2c4-6fb7e7082098"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Demon Monkey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "55e880b8-eaad-5374-90ea-c3b2c99cd614"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "DOPAPOD",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5e40b2ff-2abf-5385-a152-800d39b3dfe5"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Black Magic",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6fcf83db-a838-5157-963c-6f934e1f1a83"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Head Stone",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "718f583e-fab5-5c18-9f96-76d1c159e48a"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Ramble On",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "77dc8a7a-bca0-5733-8400-0a749e989557"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Sole Sacrifice",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7ddfa493-cad1-5b30-beb8-1b0d95df516c"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Upside Down",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "81aed9ed-4933-5df1-98da-96844abc217a"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Avalanche",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "846cfb39-c12c-5fcf-b6c6-0c60a43180e8"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Run the Gauntlet",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8a44f018-9c69-59f3-b38e-b755ed8c9ede"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Rock Junkies",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9025d3a6-b7fe-5cfb-bee9-5e931c096d9a"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Blackout",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9ad6c81f-ebe8-5eac-ac4b-89414de62135"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Rock Head",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9b2cf318-573d-5326-817f-610b4ea962b7"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Coffin Nails",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a38d572c-4355-5879-bee5-7f99243e808e"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "A Stone\u2019s Throw Away",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a6f1eacc-0fbf-58c3-9bbb-5990baaccd7d"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Dune",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bb7df29d-e66f-52bb-aa1f-d6acfe1e9bce"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Miss Trixie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d1eb7ca7-2190-5b2d-8b79-a926aa61bbcc"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.72209,
+          "lng": -113.06897
+        },
+        "name": "Burly Girl",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fe8087f6-25e5-5e5f-9ccd-3607227ad65c"
+      }
+    ],
+    "metadata": {
+      "lat": 42.72209,
+      "lng": -113.06897
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "02. The Head Wall"
+    ],
+    "uuid": "03d0b972-4436-55fd-9d43-49b702d1b782"
+  },
+  "fetched_at": "2026-07-03T19:20:17.184702+00:00",
+  "parent_uuid": "90daed56-2f77-5441-ab9f-234bade219df"
+}

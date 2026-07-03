@@ -1,0 +1,156 @@
+{
+  "area": {
+    "area_name": "Anteater - West",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.08229,
+          "lng": -113.7218
+        },
+        "name": "track marks",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1802c130-3537-5894-9946-953fbfa93639"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08229,
+          "lng": -113.7218
+        },
+        "name": "Velveeta",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "46b00f6b-a13a-5932-914e-3924f4f62fbe"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08229,
+          "lng": -113.7218
+        },
+        "name": "Scream Cheese",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5ed38c9e-ee85-554c-958e-4c9727edd4f6"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08229,
+          "lng": -113.7218
+        },
+        "name": "Swiss Cheese",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c76ba54c-7e69-506e-a724-07e589dd5643"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08229,
+          "lng": -113.7218
+        },
+        "name": "Holding Out For a Hero",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "dd170b19-c7a9-5293-bc15-2146a9a5c3b0"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08229,
+          "lng": -113.7218
+        },
+        "name": "Smurf Smasher",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e14fb51d-6988-5b8a-acd7-cf31a4db761a"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08229,
+          "lng": -113.7218
+        },
+        "name": "She Bop",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f38c6abc-662a-5653-a447-ab0998c62b3a"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08229,
+      "lng": -113.7218
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Anteater Rock",
+      "Anteater - West"
+    ],
+    "uuid": "cc6ffa6f-94b2-58b4-9709-bfffafb6d351"
+  },
+  "fetched_at": "2026-07-03T19:20:30.937073+00:00",
+  "parent_uuid": "9eaf6699-196a-584d-82d7-b273c524bbe6"
+}

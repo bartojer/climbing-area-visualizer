@@ -1,0 +1,70 @@
+{
+  "node_id": "a0c79ed6-219b-5236-bee7-def75becd0ed",
+  "source_area_uuid": "a0c79ed6-219b-5236-bee7-def75becd0ed",
+  "parent_id": "9dd4583d-1bd9-572f-8ece-b46ef26b17d7",
+  "name": "Westside",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Hells Gate",
+    "Westside"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 4
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 5,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 4
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 5,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 14,
+  "candidate_count": 14,
+  "included_count": 14,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 46.34293,
+  "longitude": -117.03815,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -117.03815,
+    46.34293,
+    -117.03815,
+    46.34293
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-4e2aa82f29e8ad1a"
+}

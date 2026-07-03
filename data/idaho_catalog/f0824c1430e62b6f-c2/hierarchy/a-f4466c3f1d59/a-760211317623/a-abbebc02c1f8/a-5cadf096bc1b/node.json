@@ -1,0 +1,76 @@
+{
+  "node_id": "5cadf096-bc1b-5718-9ad2-33d2e79839d9",
+  "source_area_uuid": "5cadf096-bc1b-5718-9ad2-33d2e79839d9",
+  "parent_id": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2",
+  "name": "Building Blocks",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Building Blocks"
+  ],
+  "child_ids": [
+    "8e476770-24cb-54ec-acbf-66c0c239e2fc",
+    "fdada0d1-1bf3-557d-9d7d-d22de968426e"
+  ],
+  "runtime_child_ids": [
+    "8e476770-24cb-54ec-acbf-66c0c239e2fc",
+    "fdada0d1-1bf3-557d-9d7d-d22de968426e"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 10,
+      "Trad": 5
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 15,
+  "included_count": 15,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.08494,
+  "longitude": -113.69766,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.69766,
+    42.08494,
+    -113.69766,
+    42.08494
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 16,
+  "icon_id": "chart-a6fa57d738da69ac"
+}

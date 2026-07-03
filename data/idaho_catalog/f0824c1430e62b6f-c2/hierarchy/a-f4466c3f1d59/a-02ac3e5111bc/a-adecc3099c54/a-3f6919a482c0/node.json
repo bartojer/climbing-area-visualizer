@@ -1,0 +1,70 @@
+{
+  "node_id": "3f6919a4-82c0-588d-ac50-01fe837ab692",
+  "source_area_uuid": "3f6919a4-82c0-588d-ac50-01fe837ab692",
+  "parent_id": "adecc309-9c54-5f6e-95a5-3dc8bf795a41",
+  "name": "Bell Mountain",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Lemhi Range",
+    "Bell Mountain"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 44.23627,
+  "longitude": -113.19519,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.19519,
+    44.23627,
+    -113.19519,
+    44.23627
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 9,
+  "max_zoom": 17,
+  "icon_id": "chart-360c4d7471e55a0f"
+}

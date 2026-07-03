@@ -1,0 +1,26 @@
+{
+  "area": {
+    "area_name": "Needles",
+    "children": [
+      {
+        "area_name": "Gold Finger Rock",
+        "uuid": "2c010a15-2c21-5c38-86cb-0602949bf3cc"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.73277,
+      "lng": -115.82764
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Pins And Needles (McCall Area)",
+      "Needles"
+    ],
+    "uuid": "c761c6ed-7ff4-5a63-bd1a-c8a41fd882df"
+  },
+  "fetched_at": "2026-07-03T19:20:03.831573+00:00",
+  "parent_uuid": "3057c7b0-1efe-5f0c-a2fb-44322d73a358"
+}

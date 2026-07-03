@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Finger of Fate",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 44.0262,
+          "lng": -114.96179
+        },
+        "name": "TIPTOES",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "39b6df0e-7684-5852-946f-bc4eb2a790c5"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 44.0262,
+          "lng": -114.96179
+        },
+        "name": "Open Book",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "445dd137-9e29-5857-ba0d-2b7c4274c512"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 44.0262,
+          "lng": -114.96179
+        },
+        "name": "Bino's Book",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f04df8af-b594-56d1-a722-6155244e47e1"
+      }
+    ],
+    "metadata": {
+      "lat": 44.0262,
+      "lng": -114.96179
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Sawtooth Range, The",
+      "Finger of Fate"
+    ],
+    "uuid": "d98fcb60-c47c-53ff-8ed9-882a2e77de93"
+  },
+  "fetched_at": "2026-07-03T19:19:59.113862+00:00",
+  "parent_uuid": "8266fe69-367d-5b54-85ff-1179675b468e"
+}

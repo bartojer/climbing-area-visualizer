@@ -1,0 +1,70 @@
+{
+  "node_id": "1c71392d-5109-569c-84d3-080c16a8c9e9",
+  "source_area_uuid": "1c71392d-5109-569c-84d3-080c16a8c9e9",
+  "parent_id": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2",
+  "name": "Go West",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Go West"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.0863,
+  "longitude": -113.7327,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.7327,
+    42.0863,
+    -113.7327,
+    42.0863
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 17,
+  "icon_id": "chart-f54dc506dc3767ac"
+}

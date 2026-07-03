@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Bardini Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10c/d"
+        },
+        "metadata": {
+          "lat": 43.86921,
+          "lng": -112.91735
+        },
+        "name": "Bardini Wall",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "61d79660-0107-5001-9ff4-04e34ba5f74e"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.86921,
+          "lng": -112.91735
+        },
+        "name": "Coral Sea",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "831de839-46d7-5991-9b27-6e364533f63b"
+      }
+    ],
+    "metadata": {
+      "lat": 43.86921,
+      "lng": -112.91735
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Box Canyon",
+      "Bardini Wall"
+    ],
+    "uuid": "7240b540-5a6e-53bf-834f-3051462958d6"
+  },
+  "fetched_at": "2026-07-03T19:19:59.763111+00:00",
+  "parent_uuid": "c9b92ca8-27ab-5725-80f5-7c6302875b3c"
+}

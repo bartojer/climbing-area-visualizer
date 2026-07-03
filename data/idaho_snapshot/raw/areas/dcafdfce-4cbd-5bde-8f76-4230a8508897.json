@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Nameless Tower",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.09858,
+          "lng": -113.70916
+        },
+        "name": "Naked Ape",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6636e0f8-47c4-5b37-a5dc-52e65f9895c9"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.09858,
+          "lng": -113.70916
+        },
+        "name": "Peppermint Patty",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d41b81bd-43e1-530b-8757-96afa32bc0f6"
+      }
+    ],
+    "metadata": {
+      "lat": 42.09858,
+      "lng": -113.70916
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Nameless Tower"
+    ],
+    "uuid": "dcafdfce-4cbd-5bde-8f76-4230a8508897"
+  },
+  "fetched_at": "2026-07-03T19:20:08.334006+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

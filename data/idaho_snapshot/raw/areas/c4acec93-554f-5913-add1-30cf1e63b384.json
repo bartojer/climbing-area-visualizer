@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Picnic Crag",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 42.59555,
+          "lng": -114.39716
+        },
+        "name": "Peter Pan",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "af5025e4-ac18-5f6f-bd57-437e1b4f022f"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59555,
+      "lng": -114.39716
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Picnic Crag"
+    ],
+    "uuid": "c4acec93-554f-5913-add1-30cf1e63b384"
+  },
+  "fetched_at": "2026-07-03T19:20:05.566674+00:00",
+  "parent_uuid": "33ef9968-1363-5930-96e6-07b124cace10"
+}

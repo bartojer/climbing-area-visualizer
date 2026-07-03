@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Animal Cracker Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08716,
+          "lng": -113.72271
+        },
+        "name": "Columbine",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "59aafe5b-a56e-5f4d-85c6-8f3e03e3795e"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08716,
+          "lng": -113.72271
+        },
+        "name": "Animal Cracker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "86c2091c-3ccf-50eb-a6f9-f7d9b86cf75c"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08716,
+      "lng": -113.72271
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Animal Cracker Rock"
+    ],
+    "uuid": "a975632a-58d7-540d-984d-74f01bd016bd"
+  },
+  "fetched_at": "2026-07-03T19:20:11.531422+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

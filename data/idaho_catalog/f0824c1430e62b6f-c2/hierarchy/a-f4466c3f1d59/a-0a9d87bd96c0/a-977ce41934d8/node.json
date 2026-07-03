@@ -1,0 +1,69 @@
+{
+  "node_id": "977ce419-34d8-52a0-b5c5-a5e2b30353c2",
+  "source_area_uuid": "977ce419-34d8-52a0-b5c5-a5e2b30353c2",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "Midget Widget",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Midget Widget"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 13
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 6
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 13
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 6
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 22,
+  "candidate_count": 22,
+  "included_count": 22,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.53249,
+  "longitude": -111.70104,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.70104,
+    43.53249,
+    -111.70104,
+    43.53249
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 17,
+  "icon_id": "chart-07c729f50a517210"
+}

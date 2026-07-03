@@ -1,0 +1,154 @@
+{
+  "area": {
+    "area_name": "Atomic Boulders",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.74086,
+          "lng": -116.12112
+        },
+        "name": "Blast Off",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3c3470e5-193a-5536-829f-4f81326b0ceb"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.74086,
+          "lng": -116.12112
+        },
+        "name": "Superman Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "4493df3a-b244-51e6-a9f5-5b3b71a41096"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.74086,
+          "lng": -116.12112
+        },
+        "name": "Easy Thirteen",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7510e567-d534-5e6e-a668-6de6c4c66f93"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.74086,
+          "lng": -116.12112
+        },
+        "name": "Slabs in Heat",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ab0f0e15-5f4b-595d-b0e4-881acc59eadf"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.74086,
+          "lng": -116.12112
+        },
+        "name": "Burnt Shadow",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bd48d5a2-f0bc-5875-8ad7-f5b640f6a1af"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 43.74086,
+          "lng": -116.12112
+        },
+        "name": "Top Down dirty",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d068e084-5a46-5b73-ae97-0db6bc933c4d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 43.74086,
+          "lng": -116.12112
+        },
+        "name": "Down Climb/ Mantel",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dc503fde-5d71-5b34-a598-7f97d7f8aa72"
+      }
+    ],
+    "metadata": {
+      "lat": 43.74086,
+      "lng": -116.12112
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Atomic Boulders"
+    ],
+    "uuid": "489248fe-5339-54db-afa2-321a39afee9d"
+  },
+  "fetched_at": "2026-07-03T19:19:51.058094+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

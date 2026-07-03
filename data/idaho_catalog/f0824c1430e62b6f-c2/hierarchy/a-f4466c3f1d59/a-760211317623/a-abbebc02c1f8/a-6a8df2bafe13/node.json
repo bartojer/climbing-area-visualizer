@@ -1,0 +1,70 @@
+{
+  "node_id": "6a8df2ba-fe13-5a4a-b27f-da3fc9958188",
+  "source_area_uuid": "6a8df2ba-fe13-5a4a-b27f-da3fc9958188",
+  "parent_id": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2",
+  "name": "Toad Rock",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Toad Rock"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.06953,
+  "longitude": -113.70961,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.70961,
+    42.06953,
+    -113.70961,
+    42.06953
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 17,
+  "icon_id": "chart-360c4d7471e55a0f"
+}

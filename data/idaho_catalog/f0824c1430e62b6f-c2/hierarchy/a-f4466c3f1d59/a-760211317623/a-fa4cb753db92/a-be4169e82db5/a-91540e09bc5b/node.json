@@ -1,0 +1,71 @@
+{
+  "node_id": "91540e09-bc5b-5473-a5a8-b75d69c82394",
+  "source_area_uuid": "91540e09-bc5b-5473-a5a8-b75d69c82394",
+  "parent_id": "be4169e8-2db5-5891-9c40-c0a04f8399d7",
+  "name": "Jug Wall - CLOSED TO CLIMBING!!",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "South Hills",
+    "Jug Wall - CLOSED TO CLIMBING!!"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 2,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.13313,
+  "longitude": -113.67457,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.67457,
+    42.13313,
+    -113.67457,
+    42.13313
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 15,
+  "max_zoom": 17,
+  "icon_id": "chart-49265546bece18ee"
+}

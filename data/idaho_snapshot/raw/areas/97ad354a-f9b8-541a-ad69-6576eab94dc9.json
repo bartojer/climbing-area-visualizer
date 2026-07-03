@@ -1,0 +1,156 @@
+{
+  "area": {
+    "area_name": "00. Gateway Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 43.72084,
+          "lng": -113.07571
+        },
+        "name": "Whip",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1fb75b48-0dfa-522b-bce7-6c5e3c04195a"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 43.72084,
+          "lng": -113.07571
+        },
+        "name": "The Boys are Back in Town",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "210097b8-a8af-59dd-8b32-878fd1110f8c"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 43.72084,
+          "lng": -113.07571
+        },
+        "name": "Swangin'",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3bc4012c-edd3-54f4-9abb-d14819ae1772"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.72084,
+          "lng": -113.07571
+        },
+        "name": "Reeling in the Years",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "487b5c62-d3bd-5cb3-bc3e-e27ecdb2639b"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 43.72084,
+          "lng": -113.07571
+        },
+        "name": "Momma Told Me Not to Come",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6a7a068a-840e-5b3f-9067-55b8b68beb63"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.72084,
+          "lng": -113.07571
+        },
+        "name": "Sharp Dressed Man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e0bff714-b1c1-5951-8374-fdec7000c208"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 43.72084,
+          "lng": -113.07571
+        },
+        "name": "Grateful Deadpoint",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f5b96fa3-b509-5c49-bfa0-598aa1c6c8a5"
+      }
+    ],
+    "metadata": {
+      "lat": 43.72084,
+      "lng": -113.07571
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Mortal Earth",
+      "00. Gateway Rock"
+    ],
+    "uuid": "97ad354a-f9b8-541a-ad69-6576eab94dc9"
+  },
+  "fetched_at": "2026-07-03T19:20:22.746260+00:00",
+  "parent_uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+}

@@ -1,0 +1,70 @@
+{
+  "node_id": "570efdb4-b94f-5c59-8827-65daba3dc012",
+  "source_area_uuid": "570efdb4-b94f-5c59-8827-65daba3dc012",
+  "parent_id": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c",
+  "name": "Green Acres",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Black Cliffs",
+    "Green Acres"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 4
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 5
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 4
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 5
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 10,
+  "candidate_count": 10,
+  "included_count": 10,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.5373,
+  "longitude": -116.0958,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.0958,
+    43.5373,
+    -116.0958,
+    43.5373
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-8db2dc5f642ef5db"
+}

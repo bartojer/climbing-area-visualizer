@@ -1,0 +1,29 @@
+{
+  "area": {
+    "area_name": "Garden Creek Gap",
+    "children": [
+      {
+        "area_name": "South Side",
+        "uuid": "ac537316-6887-5417-b7cb-ddfab952a497"
+      },
+      {
+        "area_name": "North Side",
+        "uuid": "0f15c897-dd9e-54b5-8b4a-60f9d69105bb"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.57338,
+      "lng": -112.30985
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Garden Creek Gap"
+    ],
+    "uuid": "d2c35978-ea3c-580b-b371-f10ab493e741"
+  },
+  "fetched_at": "2026-07-03T19:19:55.082007+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

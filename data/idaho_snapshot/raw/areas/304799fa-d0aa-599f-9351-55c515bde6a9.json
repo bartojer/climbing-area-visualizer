@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Gas station wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.83773,
+          "lng": -112.40901
+        },
+        "name": "Gas station grass",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "82baadf9-c062-55f2-b1c7-18dcfde00e87"
+      }
+    ],
+    "metadata": {
+      "lat": 42.83773,
+      "lng": -112.40901
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Gas station wall"
+    ],
+    "uuid": "304799fa-d0aa-599f-9351-55c515bde6a9"
+  },
+  "fetched_at": "2026-07-03T19:20:19.014275+00:00",
+  "parent_uuid": "97e572f4-a0e6-55fa-aa4d-4aedf4dee8a6"
+}

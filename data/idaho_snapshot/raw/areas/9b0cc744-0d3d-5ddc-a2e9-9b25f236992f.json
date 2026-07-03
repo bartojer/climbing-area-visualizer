@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Bouldering Cave",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 43.52992,
+          "lng": -116.07412
+        },
+        "name": "Smelly Dark Hole",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a50a1c98-cb4e-51ba-8ac1-be575e2edabd"
+      }
+    ],
+    "metadata": {
+      "lat": 43.52992,
+      "lng": -116.07412
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Black Cliffs",
+      "Bouldering Cave"
+    ],
+    "uuid": "9b0cc744-0d3d-5ddc-a2e9-9b25f236992f"
+  },
+  "fetched_at": "2026-07-03T19:20:05.566674+00:00",
+  "parent_uuid": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c"
+}

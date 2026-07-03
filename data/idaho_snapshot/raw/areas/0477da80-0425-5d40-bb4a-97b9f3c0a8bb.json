@@ -1,0 +1,44 @@
+{
+  "area": {
+    "area_name": "Apollo",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7-8"
+        },
+        "metadata": {
+          "lat": 42.68117,
+          "lng": -112.9864
+        },
+        "name": "Apollo",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fc7aa714-e369-5a39-98eb-7a53e6665eaf"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68117,
+      "lng": -112.9864
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Garden of the Gods",
+      "Olympic Cluster",
+      "Apollo"
+    ],
+    "uuid": "0477da80-0425-5d40-bb4a-97b9f3c0a8bb"
+  },
+  "fetched_at": "2026-07-03T19:20:59.796893+00:00",
+  "parent_uuid": "b2d6cbaa-c844-500f-af10-3d97dcbbffe2"
+}

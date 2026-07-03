@@ -1,0 +1,71 @@
+{
+  "node_id": "225c6104-eead-50f0-a9df-4f02b6c595dc",
+  "source_area_uuid": "225c6104-eead-50f0-a9df-4f02b6c595dc",
+  "parent_id": "7498becc-451e-5984-b08b-2d04a9d5f36f",
+  "name": "Right Flank, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Lost River Range",
+    "Bear Creek Wall",
+    "Right Flank, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 13
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 13
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 19,
+  "candidate_count": 19,
+  "included_count": 19,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.98847,
+  "longitude": -113.49441,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.49441,
+    43.98847,
+    -113.49441,
+    43.98847
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-2a5aa3b95541d5c2"
+}

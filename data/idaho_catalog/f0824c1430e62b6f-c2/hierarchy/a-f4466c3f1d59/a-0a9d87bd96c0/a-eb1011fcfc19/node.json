@@ -1,0 +1,69 @@
+{
+  "node_id": "eb1011fc-fc19-51ad-bfdc-6e7491c5bd1a",
+  "source_area_uuid": "eb1011fc-fc19-51ad-bfdc-6e7491c5bd1a",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "Crank Cave",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Crank Cave"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 9,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 9,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 14,
+  "candidate_count": 14,
+  "included_count": 14,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.25773,
+  "longitude": -112.03624,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.03624,
+    43.25773,
+    -112.03624,
+    43.25773
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 17,
+  "icon_id": "chart-be1a516a17245aea"
+}

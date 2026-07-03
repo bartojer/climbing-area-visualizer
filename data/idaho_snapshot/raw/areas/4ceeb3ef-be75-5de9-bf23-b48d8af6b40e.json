@@ -1,0 +1,194 @@
+{
+  "area": {
+    "area_name": "Eagle Rock Grove",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.13564,
+          "lng": -113.66251
+        },
+        "name": "My Corona",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1ded60dd-123b-5e49-82ef-3ac714325aec"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.13564,
+          "lng": -113.66251
+        },
+        "name": "Aguila",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "27c23812-165b-5cb3-bea8-37d5f08b3538"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.13564,
+          "lng": -113.66251
+        },
+        "name": "Jolly Rancher (aka Carrion's Delight)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2b8b5391-93bb-5857-a186-85dcb9fb3007"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 42.13564,
+          "lng": -113.66251
+        },
+        "name": "Lollipop Lamb Chop",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "74f2b408-d532-5d70-af42-6bf741db7d04"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.13564,
+          "lng": -113.66251
+        },
+        "name": "Eagle Eyes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9c70a76c-462e-543a-bf72-9fa1373f1b64"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13564,
+          "lng": -113.66251
+        },
+        "name": "Kaya Bunga",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a40fef8d-5017-5491-8c2e-d20d52e8c0a0"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.13564,
+          "lng": -113.66251
+        },
+        "name": "Heel Thyself",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c8e81b46-02a6-5a63-b7f9-b0cdcdb84c55"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 42.13564,
+          "lng": -113.66251
+        },
+        "name": "Wings of Wax",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e1210706-0351-5cbc-bc39-917f4ef0fec2"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.13564,
+          "lng": -113.66251
+        },
+        "name": "Fool Value",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "fb2638ad-c29c-5250-980f-dcb25578ab74"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13564,
+      "lng": -113.66251
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "Eagle Rock Grove"
+    ],
+    "uuid": "4ceeb3ef-be75-5de9-bf23-b48d8af6b40e"
+  },
+  "fetched_at": "2026-07-03T19:20:33.353673+00:00",
+  "parent_uuid": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611"
+}

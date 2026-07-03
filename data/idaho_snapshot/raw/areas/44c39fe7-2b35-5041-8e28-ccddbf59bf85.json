@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "White Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.09138,
+          "lng": -113.70465
+        },
+        "name": "Pale Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0ff226d6-76af-5f32-8911-474a643b329c"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.09138,
+          "lng": -113.70465
+        },
+        "name": "Wonderbread",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2ebcfd2b-774b-585d-bc48-47264b764497"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.09138,
+          "lng": -113.70465
+        },
+        "name": "Excrement Adventure",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5ee4714f-ce91-54f5-bb68-99974a73e6c3"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.09138,
+          "lng": -113.70465
+        },
+        "name": "Touch of Gray",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e79b285d-0486-5c3a-b2c9-a4650592c9a3"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.09138,
+          "lng": -113.70465
+        },
+        "name": "Renegade",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f067b37e-8208-56db-bfa1-de245ba43041"
+      }
+    ],
+    "metadata": {
+      "lat": 42.09138,
+      "lng": -113.70465
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "White Wall"
+    ],
+    "uuid": "44c39fe7-2b35-5041-8e28-ccddbf59bf85"
+  },
+  "fetched_at": "2026-07-03T19:20:06.887517+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

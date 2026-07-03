@@ -1,0 +1,156 @@
+{
+  "area": {
+    "area_name": "King on the Throne - West",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.08476,
+          "lng": -113.72663
+        },
+        "name": "Fa Sanshazi",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "14f79aca-0225-5818-8e53-cf7eb90c2fa1"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.08476,
+          "lng": -113.72663
+        },
+        "name": "Groovy Toprope",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "872459ec-26e9-506d-aeb2-735ada083d80"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.08476,
+          "lng": -113.72663
+        },
+        "name": "Sorcerer of Death's Construction",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8f3e91dc-9c1f-5f43-8953-48dab37966a1"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.08476,
+          "lng": -113.72663
+        },
+        "name": "Water Groove",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "af5b372f-46d3-521e-ba62-59dfce6892ba"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.08476,
+          "lng": -113.72663
+        },
+        "name": "Groovy Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d663ac17-5f2c-54f1-bed8-2756c6974ef0"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.08476,
+          "lng": -113.72663
+        },
+        "name": "Double Cracks",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e9af1d7d-9af2-57c6-bd8c-dd20913d1c1b"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08476,
+          "lng": -113.72663
+        },
+        "name": "The Awakening",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "efd4ec90-dfbf-5a3a-b160-fcc054740b9b"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08476,
+      "lng": -113.72663
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "King on the Throne",
+      "King on the Throne - West"
+    ],
+    "uuid": "78e5f77d-0fa7-5ed9-99a1-9581bfe114b7"
+  },
+  "fetched_at": "2026-07-03T19:20:28.727204+00:00",
+  "parent_uuid": "6418f078-2f13-5a29-97eb-07e1ff3d6df3"
+}

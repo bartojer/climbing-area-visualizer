@@ -1,0 +1,57 @@
+{
+  "area": {
+    "area_name": "South Fork of the Clearwater",
+    "children": [
+      {
+        "area_name": "Rolling Stone Wall",
+        "uuid": "6cac2868-b2e6-5444-b6ac-3d4e50e24986"
+      },
+      {
+        "area_name": "Roadside Slabs",
+        "uuid": "09a9456e-b3be-544d-a643-adaa6affb000"
+      },
+      {
+        "area_name": "Road Warrior Wall",
+        "uuid": "a3eb1886-377d-5871-9689-fc61de31deb3"
+      },
+      {
+        "area_name": "Huddleson Bluff",
+        "uuid": "38b46b0c-fdf4-5e0c-bf49-7a03ae0f4604"
+      },
+      {
+        "area_name": "Golden Wall",
+        "uuid": "ed89af25-af3e-541e-b01c-7aabd868f6b7"
+      },
+      {
+        "area_name": "Fin, The",
+        "uuid": "af3146af-f074-5628-b3fb-0defed5ba18d"
+      },
+      {
+        "area_name": "Blob, The",
+        "uuid": "642d7588-9701-5004-850b-73e4625296a0"
+      },
+      {
+        "area_name": "Bastille Wall",
+        "uuid": "2e4a7d5c-4338-5056-9eeb-4201387a0e23"
+      },
+      {
+        "area_name": "Lightning Dome",
+        "uuid": "5e8ef5d2-3eca-5d87-a0aa-a689179cbf1d"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 45.81910111111111,
+      "lng": -115.83444787037037
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "South Fork of the Clearwater"
+    ],
+    "uuid": "f956d297-58e8-5dcd-86e2-1c544d110fad"
+  },
+  "fetched_at": "2026-07-03T19:19:50.220738+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

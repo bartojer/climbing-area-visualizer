@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Inbred Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 43.25571,
+          "lng": -116.3886
+        },
+        "name": "Inbred Direct",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "30ae837b-0de0-5aee-8279-01bad6e2fc7b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.25571,
+          "lng": -116.3886
+        },
+        "name": "Inbred",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dfc0ea0d-d563-5a2b-96fa-a64a174f84d9"
+      }
+    ],
+    "metadata": {
+      "lat": 43.25571,
+      "lng": -116.3886
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Swan Falls",
+      "Inbred Boulder"
+    ],
+    "uuid": "2a2f5071-6492-5663-bb2e-d157dca2112e"
+  },
+  "fetched_at": "2026-07-03T19:20:01.998814+00:00",
+  "parent_uuid": "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8"
+}

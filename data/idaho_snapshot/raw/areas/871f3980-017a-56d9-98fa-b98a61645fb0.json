@@ -1,0 +1,118 @@
+{
+  "area": {
+    "area_name": "Chamber of Secrets - CLOSED TO CLIMBING!!",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.13354,
+          "lng": -113.67771
+        },
+        "name": "Down And Out",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "22d00d6b-8876-58fa-873d-3ae640381eee"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.13354,
+          "lng": -113.67771
+        },
+        "name": "Figure Four",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2b66487a-6d12-5d02-b3fb-11b6869eaf3a"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.13354,
+          "lng": -113.67771
+        },
+        "name": "Iron Cross",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b32f97e3-5a7d-504a-be0e-c649a16254f1"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.13354,
+          "lng": -113.67771
+        },
+        "name": "North by Northwest",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ba78d520-8385-5866-93ca-d1ebdd708f0c"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13354,
+          "lng": -113.67771
+        },
+        "name": "Dungeon Master",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e970488e-5de2-5baf-8f43-952e62f80b43"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13354,
+      "lng": -113.67771
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "South Hills",
+      "Chamber of Secrets - CLOSED TO CLIMBING!!"
+    ],
+    "uuid": "871f3980-017a-56d9-98fa-b98a61645fb0"
+  },
+  "fetched_at": "2026-07-03T19:20:31.631304+00:00",
+  "parent_uuid": "be4169e8-2db5-5891-9c40-c0a04f8399d7"
+}

@@ -1,0 +1,76 @@
+{
+  "node_id": "76d5c5ba-8b18-5226-85cc-ec15ed04cb89",
+  "source_area_uuid": "76d5c5ba-8b18-5226-85cc-ec15ed04cb89",
+  "parent_id": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2",
+  "name": "Elephant Rock",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Elephant Rock"
+  ],
+  "child_ids": [
+    "7e173fc3-4056-5ca2-a7ce-74398439c9b0",
+    "4bbf05df-0a67-5e80-8cea-b7f30119ecbd"
+  ],
+  "runtime_child_ids": [
+    "7e173fc3-4056-5ca2-a7ce-74398439c9b0",
+    "4bbf05df-0a67-5e80-8cea-b7f30119ecbd"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 5
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 5
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 18,
+  "included_count": 18,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.067275,
+  "longitude": -113.70917,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.7094,
+    42.06716,
+    -113.70894,
+    42.06739
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 16,
+  "icon_id": "chart-30d9a15efb4d69a7"
+}

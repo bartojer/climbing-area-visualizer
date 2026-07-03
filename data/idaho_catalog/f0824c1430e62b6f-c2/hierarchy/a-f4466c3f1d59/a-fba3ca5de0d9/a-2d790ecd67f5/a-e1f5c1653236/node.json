@@ -1,0 +1,74 @@
+{
+  "node_id": "e1f5c165-3236-516f-a7a6-6d6c1cbdf2d8",
+  "source_area_uuid": "e1f5c165-3236-516f-a7a6-6d6c1cbdf2d8",
+  "parent_id": "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8",
+  "name": "Black Slabbath Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Swan Falls",
+    "Black Slabbath Area"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 15,
+  "candidate_count": 15,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 15
+  },
+  "exclusions": {
+    "bouldering": 15
+  },
+  "latitude": 43.26713,
+  "longitude": -116.40032,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.40032,
+    43.26713,
+    -116.40032,
+    43.26713
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

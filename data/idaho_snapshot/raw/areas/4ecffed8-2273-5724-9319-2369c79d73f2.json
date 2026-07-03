@@ -1,0 +1,194 @@
+{
+  "area": {
+    "area_name": "Window Rock - West",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08533,
+          "lng": -113.72273
+        },
+        "name": "Singapore",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5cb1b1ad-8758-5cbf-a91a-540362a2cd15"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.08533,
+          "lng": -113.72273
+        },
+        "name": "Fear Factor",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "66dbe041-7db9-5fb2-bb86-140c37dddb01"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 42.08533,
+          "lng": -113.72273
+        },
+        "name": "Brutal",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6c197d90-d197-5d71-a8a6-5bc9f7aee8e7"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.08533,
+          "lng": -113.72273
+        },
+        "name": "She's the Bosch",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "73123bfb-4d72-51e4-9de3-25ff1703cc84"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08533,
+          "lng": -113.72273
+        },
+        "name": "Battle of the Bulges",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8b8cb898-747a-561a-9821-341284c553f2"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 42.08533,
+          "lng": -113.72273
+        },
+        "name": "Jet Lag",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9edb1e33-b90e-5a11-a231-255d6a6e39b3"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.08533,
+          "lng": -113.72273
+        },
+        "name": "Reaper",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b16c86d1-a162-53fc-bd2e-258eb61e9ba9"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.08533,
+          "lng": -113.72273
+        },
+        "name": "Harvest",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ca090863-ecd5-539d-80a8-c7daf36fa894"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 42.08533,
+          "lng": -113.72273
+        },
+        "name": "Chaos",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cb1ec88a-74a7-5b65-9e0e-e22605310cb8"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08533,
+      "lng": -113.72273
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Window Rock",
+      "Window Rock - West"
+    ],
+    "uuid": "4ecffed8-2273-5724-9319-2369c79d73f2"
+  },
+  "fetched_at": "2026-07-03T19:20:27.434653+00:00",
+  "parent_uuid": "ab78d129-309c-5f6d-8085-f9f23df201ae"
+}

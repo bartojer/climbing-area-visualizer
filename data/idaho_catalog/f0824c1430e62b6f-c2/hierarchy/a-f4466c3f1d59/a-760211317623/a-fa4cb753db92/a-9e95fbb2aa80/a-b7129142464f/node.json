@@ -1,0 +1,71 @@
+{
+  "node_id": "b7129142-464f-5225-9586-44e0b48cc1dd",
+  "source_area_uuid": "b7129142-464f-5225-9586-44e0b48cc1dd",
+  "parent_id": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611",
+  "name": "Sailor Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "East Sector",
+    "Sailor Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.13649,
+  "longitude": -113.66699,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.66699,
+    42.13649,
+    -113.66699,
+    42.13649
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-0416b9afe413c865"
+}

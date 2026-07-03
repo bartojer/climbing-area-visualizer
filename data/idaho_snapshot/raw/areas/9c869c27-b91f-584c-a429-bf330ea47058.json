@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "Owl Rock - West",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.0856,
+          "lng": -113.72833
+        },
+        "name": "Night Vision",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0babd58a-669f-5f9c-9021-706d8a9bf8ca"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.0856,
+          "lng": -113.72833
+        },
+        "name": "Snack Break",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "553ccb52-8afb-5d78-9032-37779ae43c22"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.0856,
+          "lng": -113.72833
+        },
+        "name": "Snack Break Direct",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6816a606-34fa-5f90-8c58-b1e16c4bb1c8"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.0856,
+          "lng": -113.72833
+        },
+        "name": "Full Fledged",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "69f1d5e7-ef61-5b6c-aad2-04641bc41f4c"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.0856,
+          "lng": -113.72833
+        },
+        "name": "Fledgling",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b4aa0e99-67c7-539f-a268-c4c24f39b6e1"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.0856,
+          "lng": -113.72833
+        },
+        "name": "Owl Roof",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "bfb11082-9188-5889-a5da-75c0aefe5b4e"
+      }
+    ],
+    "metadata": {
+      "lat": 42.0856,
+      "lng": -113.72833
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Owl Rock",
+      "Owl Rock - West"
+    ],
+    "uuid": "9c869c27-b91f-584c-a429-bf330ea47058"
+  },
+  "fetched_at": "2026-07-03T19:20:28.727204+00:00",
+  "parent_uuid": "b7a25f73-b500-5b7d-abb0-54cb669c9f6f"
+}

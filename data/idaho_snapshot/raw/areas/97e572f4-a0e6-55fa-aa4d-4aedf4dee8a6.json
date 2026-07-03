@@ -1,0 +1,53 @@
+{
+  "area": {
+    "area_name": "Pocatello Area Bouldering",
+    "children": [
+      {
+        "area_name": "WaveWall",
+        "uuid": "af350baf-e4d4-5358-8976-b5e834602958"
+      },
+      {
+        "area_name": "South Fork Canyon",
+        "uuid": "977b82ad-8d21-533e-badf-edc8e35e217b"
+      },
+      {
+        "area_name": "Redhill Trail Bouldering",
+        "uuid": "3deaf8ef-0be5-5149-aa71-9ea766dd95e4"
+      },
+      {
+        "area_name": "Indian Rocks State Park",
+        "uuid": "a84f32d7-581f-5707-aab6-9b668d7b71dd"
+      },
+      {
+        "area_name": "Massacre Rocks State Park",
+        "uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+      },
+      {
+        "area_name": "Tumbleweeds, The",
+        "uuid": "4f5a3076-706d-521b-83c3-58541dca297f"
+      },
+      {
+        "area_name": "Ross Park Bouldering",
+        "uuid": "42e8f463-4dfc-51da-9161-42cacd85f3db"
+      },
+      {
+        "area_name": "Gas station wall",
+        "uuid": "304799fa-d0aa-599f-9351-55c515bde6a9"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.82297851822917,
+      "lng": -112.48876350874255
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering"
+    ],
+    "uuid": "97e572f4-a0e6-55fa-aa4d-4aedf4dee8a6"
+  },
+  "fetched_at": "2026-07-03T19:19:54.670321+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

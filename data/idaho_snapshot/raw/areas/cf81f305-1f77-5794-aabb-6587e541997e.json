@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Floating Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.67745,
+          "lng": -112.98753
+        },
+        "name": "Hope Floats",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f3fe852e-89dc-593a-9e4e-ae301663936d"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67745,
+      "lng": -112.98753
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Floating Boulder"
+    ],
+    "uuid": "cf81f305-1f77-5794-aabb-6587e541997e"
+  },
+  "fetched_at": "2026-07-03T19:20:53.633434+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

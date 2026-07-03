@@ -1,0 +1,77 @@
+{
+  "node_id": "86f60d04-5764-5d82-bc26-b2c2c33ea2a0",
+  "source_area_uuid": "86f60d04-5764-5d82-bc26-b2c2c33ea2a0",
+  "parent_id": "ee49da5a-2539-54e5-b190-7ad5ece21316",
+  "name": "Le Petite Covette",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Le Petite Covette"
+  ],
+  "child_ids": [
+    "f78ed223-5e0e-5fde-b4dc-58d748a64c3b",
+    "e5342b20-3769-5762-a759-066822b5181f",
+    "99041b3f-ac27-5da2-88ce-756dc126c5a7"
+  ],
+  "runtime_child_ids": [
+    "f78ed223-5e0e-5fde-b4dc-58d748a64c3b",
+    "99041b3f-ac27-5da2-88ce-756dc126c5a7"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 3,
+      "Sport": 14,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 18,
+  "included_count": 18,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.677486666666674,
+  "longitude": -113.00212,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.00336,
+    42.67714,
+    -113.00141,
+    42.67787
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 16,
+  "icon_id": "chart-276b795300b89191"
+}

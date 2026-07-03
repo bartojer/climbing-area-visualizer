@@ -1,0 +1,94 @@
+{
+  "node_id": "be4169e8-2db5-5891-9c40-c0a04f8399d7",
+  "source_area_uuid": "be4169e8-2db5-5891-9c40-c0a04f8399d7",
+  "parent_id": "fa4cb753-db92-5c55-a1c5-a6d400b57edd",
+  "name": "South Hills",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "South Hills"
+  ],
+  "child_ids": [
+    "68d4a30d-1580-51c7-a6d6-42551e2c86d3",
+    "53a51618-f378-5391-909b-267421f64227",
+    "bc70514b-4c2a-5c43-8caf-923c2df7d22f",
+    "af6106cc-4474-53dd-8bac-a9deb0529fe0",
+    "0ddeb273-10dd-53b0-8916-a7b0ad29f54c",
+    "91540e09-bc5b-5473-a5a8-b75d69c82394",
+    "572b3fcf-fec5-5fa1-b967-26c69f8de058",
+    "9d77b94a-b2f0-529b-9aae-115164a56d44",
+    "871f3980-017a-56d9-98fa-b98a61645fb0",
+    "741268e0-09cc-5a73-b56c-4d371f7ed55b",
+    "44311394-491e-5cff-af5c-b9d59d0df67f"
+  ],
+  "runtime_child_ids": [
+    "68d4a30d-1580-51c7-a6d6-42551e2c86d3",
+    "53a51618-f378-5391-909b-267421f64227",
+    "bc70514b-4c2a-5c43-8caf-923c2df7d22f",
+    "af6106cc-4474-53dd-8bac-a9deb0529fe0",
+    "0ddeb273-10dd-53b0-8916-a7b0ad29f54c",
+    "91540e09-bc5b-5473-a5a8-b75d69c82394",
+    "572b3fcf-fec5-5fa1-b967-26c69f8de058",
+    "9d77b94a-b2f0-529b-9aae-115164a56d44",
+    "871f3980-017a-56d9-98fa-b98a61645fb0",
+    "741268e0-09cc-5a73-b56c-4d371f7ed55b",
+    "44311394-491e-5cff-af5c-b9d59d0df67f"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 9,
+      "Trad": 5
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 9,
+      "Trad": 13
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 36,
+  "included_count": 36,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.133244545454545,
+  "longitude": -113.6737209090909,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.67771,
+    42.13133,
+    -113.67132,
+    42.13543
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 15,
+  "icon_id": "chart-8aad7a7e01789060"
+}

@@ -1,0 +1,75 @@
+{
+  "node_id": "eabc5227-465a-5c94-8c8b-3aabd90517d1",
+  "source_area_uuid": "eabc5227-465a-5c94-8c8b-3aabd90517d1",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "Palisades Creek",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Palisades Creek"
+  ],
+  "child_ids": [
+    "924e0d2b-671c-5209-9109-e754cc2be100",
+    "0f716076-9cc5-5761-846d-f1eae7a72c7f"
+  ],
+  "runtime_child_ids": [
+    "924e0d2b-671c-5209-9109-e754cc2be100",
+    "0f716076-9cc5-5761-846d-f1eae7a72c7f"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 8,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 14,
+  "included_count": 14,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.389675,
+  "longitude": -111.2208,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.22179,
+    43.38883,
+    -111.21981,
+    43.39052
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 16,
+  "icon_id": "chart-af267fee7830edb3"
+}

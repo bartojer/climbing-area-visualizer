@@ -1,0 +1,38 @@
+{
+  "area": {
+    "area_name": "Bath Rock",
+    "children": [
+      {
+        "area_name": "Bath Rock - West",
+        "uuid": "591c1322-2b40-58a0-b7bb-6376e1a70ad9"
+      },
+      {
+        "area_name": "Bath Rock - Southwest",
+        "uuid": "f328e0fb-af8e-504b-a18a-a7ba5b0736dc"
+      },
+      {
+        "area_name": "Bath Rock - East",
+        "uuid": "2fb03539-0c12-500f-9308-b6589486a1f2"
+      },
+      {
+        "area_name": "Bath Rock - South",
+        "uuid": "fb389eae-56c0-5979-92d6-35b76fb6a32d"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.07535,
+      "lng": -113.72210749999999
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Bath Rock"
+    ],
+    "uuid": "01dd8e0f-2fb2-5c5f-9917-7c996dc01b1d"
+  },
+  "fetched_at": "2026-07-03T19:20:11.531422+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

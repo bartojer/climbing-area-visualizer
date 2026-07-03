@@ -1,0 +1,382 @@
+{
+  "area": {
+    "area_name": "Kittle Rocks",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "Knee'd More Diamonds",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0a830b6f-1b6f-5d77-8926-ff2a45183c07"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "Dr. Gonzo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "43245309-a010-545a-93ea-9a38f44b9f82"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "Right L",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "4e889f76-a417-5f8c-8ed6-fc2b7662a291"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6-"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "Good Juju",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "54210049-cd80-5793-8367-46c9b4737664"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "Overthrow the Crown",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "654c4cdb-2b1d-5977-a173-0bd6ff14cda0"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "Culture Revolution",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "67366609-18c9-5a46-b149-74656e10879c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "Blame It On My Youth",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8233bd6b-175e-5422-b5cf-f1ccf0dfeaec"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "Recognition",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "849bf5f8-a9e1-504e-9628-3336de0a2d22"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "Kitty Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "890083f5-ecc8-5990-8b87-2bd32b591eaa"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "Only Human",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8a4a0f18-1f17-56ec-948f-8ffead853183"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "Stza Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "8b387b3e-4451-5471-8cb9-0638d3ea43a9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "Ascend the Throne",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8bee589b-afde-588f-ad1c-290db670fb62"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "Hookerbot3000",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "b7b44562-0642-54dc-806c-71b207380b15"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "Left L",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "c00490d4-d0c5-55ec-8695-469b6c0110ff"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "The Usurper",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ccef2842-5a9f-560e-acf3-812aaa6d8772"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "Arya's Ledge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "cd4ba103-8c88-56ee-9184-3b1b9d90f053"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "Believer",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d3b14562-b8d0-58ee-8d48-26400c3be6b4"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "The Chimaney",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "dc133143-bc13-567b-b9aa-b0c218c307d6"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 47.26954,
+          "lng": -116.59751
+        },
+        "name": "ShitBalls",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "dd9b51c8-6e00-5263-9512-e7c3a5aed704"
+      }
+    ],
+    "metadata": {
+      "lat": 47.26954,
+      "lng": -116.59751
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Kittle Rocks"
+    ],
+    "uuid": "0dad1b67-0297-5c55-89e2-4a1212260d77"
+  },
+  "fetched_at": "2026-07-03T19:19:52.770850+00:00",
+  "parent_uuid": "2f02f909-b6ea-50fb-ac23-8155de306359"
+}

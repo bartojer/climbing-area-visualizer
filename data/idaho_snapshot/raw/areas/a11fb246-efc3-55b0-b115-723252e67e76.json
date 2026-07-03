@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Pontuffe Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.12684,
+          "lng": -113.66929
+        },
+        "name": "Pork Chop",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6bae97fa-e833-5895-85cf-d371f8e69af6"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.12684,
+          "lng": -113.66929
+        },
+        "name": "Dark Heart",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bb5bcc87-be2f-53d4-af81-32395d9fab80"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12684,
+      "lng": -113.66929
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks Bouldering",
+      "Pontuffe Boulder"
+    ],
+    "uuid": "a11fb246-efc3-55b0-b115-723252e67e76"
+  },
+  "fetched_at": "2026-07-03T19:20:34.513755+00:00",
+  "parent_uuid": "a55b47ad-8d37-5aba-a8c1-c9a74482c738"
+}

@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "Hidden Cliff",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.59729,
+          "lng": -114.38546
+        },
+        "name": "Primitive Man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0328290d-ebd6-52ea-a94a-060441a80a0d"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.59729,
+          "lng": -114.38546
+        },
+        "name": "Styling",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "33bd00bd-73d5-57c1-823c-22878a11b797"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.59729,
+          "lng": -114.38546
+        },
+        "name": "Whipper",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "44bd9a27-2b90-57cd-9936-8a5829c73182"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.59729,
+          "lng": -114.38546
+        },
+        "name": "Dude",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "72b4e1b4-7a47-577b-a684-fccbefc69a8b"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.59729,
+          "lng": -114.38546
+        },
+        "name": "Boys, Like Jen",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b33811e8-8876-5496-80eb-67101efd604e"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.59729,
+          "lng": -114.38546
+        },
+        "name": "Knuckle Buster",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cf211a02-1ff0-52d1-9f23-d8fb6f26158f"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59729,
+      "lng": -114.38546
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake",
+      "Hidden Cliff"
+    ],
+    "uuid": "5cd701e0-8cc6-5598-ace0-01ec1951f50a"
+  },
+  "fetched_at": "2026-07-03T19:20:26.948638+00:00",
+  "parent_uuid": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea"
+}

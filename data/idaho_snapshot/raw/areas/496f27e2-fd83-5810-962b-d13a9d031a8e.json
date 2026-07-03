@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Nemesis Cliff (AKA Granite Point)",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 46.81226,
+          "lng": -116.88094
+        },
+        "name": "Exclusion",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "3a6efe5a-796f-5e9c-8d4c-6f16985ccdfa"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 46.81226,
+          "lng": -116.88094
+        },
+        "name": "Cool Arete Thing",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "79a2107d-7e83-562f-87e5-3a51b4a22341"
+      },
+      {
+        "grades": {
+          "french": "4a",
+          "yds": "5.4"
+        },
+        "metadata": {
+          "lat": 46.81226,
+          "lng": -116.88094
+        },
+        "name": "5.4 crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a0d50fb2-bf51-5072-97d0-e34e4d8e153a"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 46.81226,
+          "lng": -116.88094
+        },
+        "name": "Unknown Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "a31c0010-c8dc-546c-a26f-97bd84446a8a"
+      }
+    ],
+    "metadata": {
+      "lat": 46.81226,
+      "lng": -116.88094
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Moscow Mountain",
+      "Nemesis Cliff (AKA Granite Point)"
+    ],
+    "uuid": "496f27e2-fd83-5810-962b-d13a9d031a8e"
+  },
+  "fetched_at": "2026-07-03T19:20:13.692960+00:00",
+  "parent_uuid": "0eb2935c-6456-5c96-ac08-c44bd9a9f1b6"
+}

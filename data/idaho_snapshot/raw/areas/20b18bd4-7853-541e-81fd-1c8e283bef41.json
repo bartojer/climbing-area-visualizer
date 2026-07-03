@@ -1,0 +1,101 @@
+{
+  "area": {
+    "area_name": "Trojan",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98638
+        },
+        "name": "Styx",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "22b20c52-cf31-53ba-97cf-95ffa8d42e75"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98638
+        },
+        "name": "Kleos: Glory in War",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4a09f88c-0eac-5fbe-bc2c-e5f0bd980c8c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98638
+        },
+        "name": "Achilles Heel",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "589df307-143b-5bd5-9323-21d0e3f0312b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98638
+        },
+        "name": "Achaean Deception",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d51a6428-e26d-5939-9356-2647b0211d9e"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68119,
+      "lng": -112.98638
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Garden of the Gods",
+      "Underworld Cluster",
+      "Trojan"
+    ],
+    "uuid": "20b18bd4-7853-541e-81fd-1c8e283bef41"
+  },
+  "fetched_at": "2026-07-03T19:20:59.412559+00:00",
+  "parent_uuid": "cea3240c-a4d6-5ff9-8514-99a707512987"
+}

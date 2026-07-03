@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Go West",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.0863,
+          "lng": -113.7327
+        },
+        "name": "Make It Hurt",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6d44d5ec-9b6e-5ca4-b168-e69088e98e45"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.0863,
+          "lng": -113.7327
+        },
+        "name": "Backpacking",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c408cc78-0610-51c2-9d16-a58ee07dbfce"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.0863,
+          "lng": -113.7327
+        },
+        "name": "Make It Hurt More",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e7c53d22-7d1e-5d28-bd7c-47e600d7855c"
+      }
+    ],
+    "metadata": {
+      "lat": 42.0863,
+      "lng": -113.7327
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Go West"
+    ],
+    "uuid": "1c71392d-5109-569c-84d3-080c16a8c9e9"
+  },
+  "fetched_at": "2026-07-03T19:20:09.366866+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

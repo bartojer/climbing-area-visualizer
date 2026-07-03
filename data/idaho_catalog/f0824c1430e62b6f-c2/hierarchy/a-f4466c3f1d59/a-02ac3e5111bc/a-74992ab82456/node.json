@@ -1,0 +1,89 @@
+{
+  "node_id": "74992ab8-2456-5299-9b77-355c41f08e90",
+  "source_area_uuid": "74992ab8-2456-5299-9b77-355c41f08e90",
+  "parent_id": "02ac3e51-11bc-5ac4-a837-7c27e05506b4",
+  "name": "Lost River Range",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Lost River Range"
+  ],
+  "child_ids": [
+    "fbb9c3b5-1f9a-5864-957e-46aeef6d8f71",
+    "a278ffca-bf12-53e5-82fa-43051be4adcc",
+    "a6813b74-2eff-58a2-9fbd-8dc5e399ce72",
+    "bb2a0d17-e9fa-5519-b40d-09a70f2f954a",
+    "744d6197-20e5-5753-bc50-e8def2970f58",
+    "06fb1d1f-3682-592c-afd2-4aaa0fec8135",
+    "204e9db8-1bac-50d1-a0fa-1f105adc9eed",
+    "7498becc-451e-5984-b08b-2d04a9d5f36f",
+    "c06ecb79-fe57-5606-bd41-b82dd1dbc478"
+  ],
+  "runtime_child_ids": [
+    "a278ffca-bf12-53e5-82fa-43051be4adcc",
+    "a6813b74-2eff-58a2-9fbd-8dc5e399ce72",
+    "bb2a0d17-e9fa-5519-b40d-09a70f2f954a",
+    "06fb1d1f-3682-592c-afd2-4aaa0fec8135",
+    "204e9db8-1bac-50d1-a0fa-1f105adc9eed",
+    "7498becc-451e-5984-b08b-2d04a9d5f36f",
+    "c06ecb79-fe57-5606-bd41-b82dd1dbc478"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 8,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 2,
+      "Sport": 26,
+      "Trad": 33
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 75,
+  "included_count": 73,
+  "direct_exclusions": {},
+  "exclusions": {
+    "mixed": 2
+  },
+  "latitude": 44.109512037037035,
+  "longitude": -113.69385296296296,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.21525,
+    43.83661,
+    -113.28541,
+    44.65803
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 7,
+  "icon_id": "chart-f5b7dc0a465e8364"
+}

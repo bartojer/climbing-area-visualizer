@@ -1,0 +1,23 @@
+{
+  "area": {
+    "area_name": "Worm Boulder",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.07173,
+      "lng": -113.70915
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Campground 5-19 Circuit",
+      "Worm Boulder"
+    ],
+    "uuid": "466cdd81-34d0-52e9-8080-2af1d9a8e847"
+  },
+  "fetched_at": "2026-07-03T19:20:57.460847+00:00",
+  "parent_uuid": "4114cad6-60cb-5d15-936d-0798a862a6ce"
+}

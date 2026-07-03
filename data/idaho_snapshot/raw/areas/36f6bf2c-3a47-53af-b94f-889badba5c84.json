@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "Alpha Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 47.703,
+          "lng": -116.95714
+        },
+        "name": "Fredrick",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2b862841-ecc8-5509-9576-364b66a286ca"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10c/d"
+        },
+        "metadata": {
+          "lat": 47.703,
+          "lng": -116.95714
+        },
+        "name": "Courtney Love",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4c7c442f-0b3a-59c7-b236-e65334e1ed21"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 47.703,
+          "lng": -116.95714
+        },
+        "name": "Blowout",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "6c4a5e39-30c4-5841-932c-318aa5239d21"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 47.703,
+          "lng": -116.95714
+        },
+        "name": "A Climb Named Sue",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "a9d9207a-a17e-5806-adb2-44927a7dce8d"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 47.703,
+          "lng": -116.95714
+        },
+        "name": "Alpha one",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cb3bacf2-9a77-5e9a-a885-dffd3cda82fe"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 47.703,
+          "lng": -116.95714
+        },
+        "name": "Inspiration Day",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "ff1051bc-5148-5837-be56-860cd482d689"
+      }
+    ],
+    "metadata": {
+      "lat": 47.703,
+      "lng": -116.95714
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park",
+      "Alpha Wall"
+    ],
+    "uuid": "36f6bf2c-3a47-53af-b94f-889badba5c84"
+  },
+  "fetched_at": "2026-07-03T19:20:13.692960+00:00",
+  "parent_uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+}

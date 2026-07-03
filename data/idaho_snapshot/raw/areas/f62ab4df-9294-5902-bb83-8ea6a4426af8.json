@@ -1,0 +1,29 @@
+{
+  "area": {
+    "area_name": "Ross Park",
+    "children": [
+      {
+        "area_name": "Shady Side",
+        "uuid": "4c12fc9b-95f6-5e99-9e43-af61c74626c1"
+      },
+      {
+        "area_name": "Sunny Side",
+        "uuid": "125b1b94-8367-5d5d-8c24-af7ead7ac83a"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.841055000000004,
+      "lng": -112.41855166666667
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Ross Park"
+    ],
+    "uuid": "f62ab4df-9294-5902-bb83-8ea6a4426af8"
+  },
+  "fetched_at": "2026-07-03T19:19:54.128761+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

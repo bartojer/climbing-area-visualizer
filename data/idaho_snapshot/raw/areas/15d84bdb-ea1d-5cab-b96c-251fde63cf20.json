@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Saddle Horn",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.12869,
+          "lng": -113.65659
+        },
+        "name": "Fool For the City",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "97a931c7-32e8-552b-9deb-eb5206ca21d1"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12869,
+      "lng": -113.65659
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "Saddle Horn"
+    ],
+    "uuid": "15d84bdb-ea1d-5cab-b96c-251fde63cf20"
+  },
+  "fetched_at": "2026-07-03T19:20:44.086959+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

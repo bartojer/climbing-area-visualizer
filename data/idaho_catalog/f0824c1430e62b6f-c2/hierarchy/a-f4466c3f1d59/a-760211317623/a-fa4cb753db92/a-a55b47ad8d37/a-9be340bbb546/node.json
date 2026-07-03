@@ -1,0 +1,75 @@
+{
+  "node_id": "9be340bb-b546-5f9e-b848-b3735f4ea1f4",
+  "source_area_uuid": "9be340bb-b546-5f9e-b848-b3735f4ea1f4",
+  "parent_id": "a55b47ad-8d37-5aba-a8c1-c9a74482c738",
+  "name": "Green Wall, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "Castle Rocks Bouldering",
+    "Green Wall, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 8,
+  "candidate_count": 8,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 8
+  },
+  "exclusions": {
+    "bouldering": 8
+  },
+  "latitude": 42.13758,
+  "longitude": -113.6672,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.6672,
+    42.13758,
+    -113.6672,
+    42.13758
+  ],
+  "depth": 4,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

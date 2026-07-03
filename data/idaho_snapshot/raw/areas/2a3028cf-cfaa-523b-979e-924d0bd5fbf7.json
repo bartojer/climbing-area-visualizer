@@ -1,0 +1,139 @@
+{
+  "area": {
+    "area_name": "Hindu",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Ganesh",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0a3d037f-aa5e-54bb-8e72-3e4f12e65c14"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Hanuman",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "111eee9c-84d5-51f5-ac87-0d542a72be27"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Ravana",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "400fccf2-743a-50dc-8a58-fa53af64dc26"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Shiva the Destroyer",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "95abce7e-b079-5625-9802-367467e28b17"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Kama Sutra",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "aba125cc-f125-55e1-9998-fbebadbe9e8f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Dharma Daze",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c3c855d6-c2ef-5579-bb12-e98ad72ffe91"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68163,
+      "lng": -112.98597
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Garden of the Gods",
+      "Ancient Cluster",
+      "Hindu"
+    ],
+    "uuid": "2a3028cf-cfaa-523b-979e-924d0bd5fbf7"
+  },
+  "fetched_at": "2026-07-03T19:20:59.796893+00:00",
+  "parent_uuid": "be9afceb-0dbb-56bd-a98c-4651305bb9e2"
+}

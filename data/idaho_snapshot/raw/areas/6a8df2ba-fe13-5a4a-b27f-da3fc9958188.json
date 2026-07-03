@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Toad Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "3+",
+          "yds": "5.3"
+        },
+        "metadata": {
+          "lat": 42.06953,
+          "lng": -113.70961
+        },
+        "name": "Toddlers and Toadstools",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "17e55193-9830-58d2-803d-8b77325d53e9"
+      },
+      {
+        "grades": {
+          "french": "4a",
+          "yds": "5.4"
+        },
+        "metadata": {
+          "lat": 42.06953,
+          "lng": -113.70961
+        },
+        "name": "Mr. Toad's Wild Ride",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7aeecc6d-f5b7-5f9d-a5a6-9da1408620b9"
+      },
+      {
+        "grades": {
+          "french": "2-",
+          "yds": "5.0"
+        },
+        "metadata": {
+          "lat": 42.06953,
+          "lng": -113.70961
+        },
+        "name": "Fingers and Toads",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cd1a7aaa-8169-5297-99d1-458cc5024be1"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06953,
+      "lng": -113.70961
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Toad Rock"
+    ],
+    "uuid": "6a8df2ba-fe13-5a4a-b27f-da3fc9958188"
+  },
+  "fetched_at": "2026-07-03T19:20:07.200048+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

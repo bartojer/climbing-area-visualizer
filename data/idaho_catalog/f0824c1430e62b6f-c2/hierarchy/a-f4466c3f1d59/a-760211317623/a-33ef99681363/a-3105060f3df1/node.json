@@ -1,0 +1,70 @@
+{
+  "node_id": "3105060f-3df1-513b-80b8-ed43cef3cf22",
+  "source_area_uuid": "3105060f-3df1-513b-80b8-ed43cef3cf22",
+  "parent_id": "33ef9968-1363-5930-96e6-07b124cace10",
+  "name": "Bridgeview",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Twin Falls and the Snake River Canyon",
+    "Bridgeview"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 7,
+  "candidate_count": 7,
+  "included_count": 7,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.60287,
+  "longitude": -114.45624,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.45624,
+    42.60287,
+    -114.45624,
+    42.60287
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 17,
+  "icon_id": "chart-38d977b016ce96f5"
+}

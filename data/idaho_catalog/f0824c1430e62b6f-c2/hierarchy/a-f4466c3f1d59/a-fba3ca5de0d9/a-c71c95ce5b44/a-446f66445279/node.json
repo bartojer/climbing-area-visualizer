@@ -1,0 +1,70 @@
+{
+  "node_id": "446f6644-5279-5d46-959a-4848cb565da4",
+  "source_area_uuid": "446f6644-5279-5d46-959a-4848cb565da4",
+  "parent_id": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c",
+  "name": "Populace Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Black Cliffs",
+    "Populace Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 7
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 7
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 13,
+  "candidate_count": 13,
+  "included_count": 13,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.53639,
+  "longitude": -116.08633,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.08633,
+    43.53639,
+    -116.08633,
+    43.53639
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-17daf4a1b73ce0d8"
+}

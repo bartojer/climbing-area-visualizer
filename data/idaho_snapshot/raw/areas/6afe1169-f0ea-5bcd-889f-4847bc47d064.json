@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "North Towers, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.1457,
+          "lng": -113.6676
+        },
+        "name": "Meadowlark",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "51340384-65a3-55f1-9b6c-593682874eab"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.1457,
+          "lng": -113.6676
+        },
+        "name": "In Without Knocking",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d84cf1d2-edbc-5a4b-a29e-b88d2ce0b906"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.1457,
+          "lng": -113.6676
+        },
+        "name": "Morning Red",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ebcafc50-3203-5e28-9d14-ec95c0210620"
+      }
+    ],
+    "metadata": {
+      "lat": 42.1457,
+      "lng": -113.6676
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "North Towers, The"
+    ],
+    "uuid": "6afe1169-f0ea-5bcd-889f-4847bc47d064"
+  },
+  "fetched_at": "2026-07-03T19:20:32.309121+00:00",
+  "parent_uuid": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611"
+}

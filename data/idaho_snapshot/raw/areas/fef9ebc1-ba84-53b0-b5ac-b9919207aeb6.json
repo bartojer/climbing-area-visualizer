@@ -1,0 +1,53 @@
+{
+  "area": {
+    "area_name": "Fins, The",
+    "children": [
+      {
+        "area_name": "Yellow Cake",
+        "uuid": "b6de5fe2-94ba-5d86-97d5-339d934106eb"
+      },
+      {
+        "area_name": "Solstice",
+        "uuid": "0487be35-e81d-5baa-8e10-726d321f3874"
+      },
+      {
+        "area_name": "Solar Inversion Wall",
+        "uuid": "4d49c65f-1fb8-54b7-8286-7d400eb46fd8"
+      },
+      {
+        "area_name": "Mortal Earth",
+        "uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+      },
+      {
+        "area_name": "Honing Stone, The",
+        "uuid": "dc001d06-ac9a-5d6a-ade6-56e41ed4b1fe"
+      },
+      {
+        "area_name": "Head Wall, The",
+        "uuid": "6ae12bf0-a965-5edb-b111-d73570a5e57c"
+      },
+      {
+        "area_name": "56 Wall, The",
+        "uuid": "203327a6-9afc-5098-a1b4-194a57ac274a"
+      },
+      {
+        "area_name": "Discovery Wall, The",
+        "uuid": "af76c2ce-3961-5581-b998-1bd01df6c5ea"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.728543333333334,
+      "lng": -113.08250000000001
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The"
+    ],
+    "uuid": "fef9ebc1-ba84-53b0-b5ac-b9919207aeb6"
+  },
+  "fetched_at": "2026-07-03T19:19:49.155451+00:00",
+  "parent_uuid": "02ac3e51-11bc-5ac4-a837-7c27e05506b4"
+}

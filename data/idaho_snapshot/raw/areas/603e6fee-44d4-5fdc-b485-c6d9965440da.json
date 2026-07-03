@@ -1,0 +1,288 @@
+{
+  "area": {
+    "area_name": "Boulder Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67435,
+          "lng": -113.01514
+        },
+        "name": "The Horror",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "09efab7e-be90-54ad-b8e0-901ff01d0744"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.67435,
+          "lng": -113.01514
+        },
+        "name": "Little Miss Can't Be Wrong",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "19987439-5451-5fbc-afc3-d165df83f019"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.67435,
+          "lng": -113.01514
+        },
+        "name": "Cat on a Leash",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3d3f7dd0-7702-5db3-82cc-1fb7aad35694"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67435,
+          "lng": -113.01514
+        },
+        "name": "Anchors Away",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "62dde033-236c-544f-9739-79b4915167b5"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67435,
+          "lng": -113.01514
+        },
+        "name": "Comeback Kid",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8d8b00f1-ee0c-5e9a-9d19-c275c86109ab"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67435,
+          "lng": -113.01514
+        },
+        "name": "Path Illogical",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b59414ca-d0af-55a1-9c0e-405735af6156"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67435,
+          "lng": -113.01514
+        },
+        "name": "Happiness is a Warm Gun",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bca637f0-ac4b-53fa-9634-23581afd9749"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67435,
+          "lng": -113.01514
+        },
+        "name": "Resistance is Futile",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cb1ef830-aea5-578b-85c7-46ea008f6a9f"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67435,
+          "lng": -113.01514
+        },
+        "name": "Lonesome Dove",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cc89a2a2-fd43-52d5-9ec4-9f229d8aa5cd"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 42.67435,
+          "lng": -113.01514
+        },
+        "name": "Hands Up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d23b7b8d-cf60-58c7-9c04-01900b905568"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67435,
+          "lng": -113.01514
+        },
+        "name": "Dukes of Hazard",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "dc1f4350-4cd8-5db2-8a40-e87038c07fb8"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67435,
+          "lng": -113.01514
+        },
+        "name": "Your Hine Ass",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ec282c1d-9dc3-521d-ad54-73d590bfd2a1"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67435,
+          "lng": -113.01514
+        },
+        "name": "Termite Velocity",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f792bd8d-6f92-5417-a17f-370b442ba03e"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67435,
+          "lng": -113.01514
+        },
+        "name": "Doggie Doo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fc5d6f3f-8ad3-5226-89db-52d8fa991926"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67435,
+      "lng": -113.01514
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Boulder Wall"
+    ],
+    "uuid": "603e6fee-44d4-5fdc-b485-c6d9965440da"
+  },
+  "fetched_at": "2026-07-03T19:20:19.674579+00:00",
+  "parent_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+}

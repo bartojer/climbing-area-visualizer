@@ -1,0 +1,650 @@
+{
+  "area": {
+    "area_name": "Eagle Wall - Left & Center",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "One Bad Stud",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "00cd68c3-1257-591e-b5ae-e7a6495bd212"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "The Eagle Has Landed",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0baaf8bd-9800-5469-8367-e0284aba3d4b"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "She Ain't Pretty, She Just Looks That Way",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "159ee14f-da01-57ec-ac8f-67c77a4d4dcc"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Big Hair",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "38942402-a256-551c-8f61-d8dc5ce9691d"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Sideswiped",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3b1c8f9d-272d-53c5-bcef-398bdb4299d5"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Smooth Talker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3d3656c2-0d22-51eb-a9b8-5aa717dd3293"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Helter Skelter",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "474c86a7-fecf-58ec-bf8b-31e19dace4f7"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "D.O.A. (aka Dan's Out of Action)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "493e5dd0-5d7d-5361-a174-52fedbfa2aaf"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Free Bird",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5929974f-bcf0-5b6a-99cb-08f5e36ba39b"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Ruffled Feathers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5d69e190-45e7-538e-a519-753bafcde77d"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Easy Does It",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "65dd331f-dcbc-5efc-b6ae-adcf1cf309aa"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Rap-Tour",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6bc0284a-d0d9-5deb-a8c0-9b1a0765e88d"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Fire Away",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7218b587-d3db-5f4a-bf2e-3e03a2d9f3d2"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Wildfire",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "74dcbcb0-ff1c-5daa-9f0b-1b21f26faf24"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Cow Town Stud",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7c63b3b4-4b7a-5f20-9099-258b69407b9e"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Layla",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7d927e03-34e9-5aa5-9e05-c56d17e34bd4"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Free As A Bird",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7ff09510-d45f-53f0-ab45-dd32185763fa"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "The Diving Board",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "805012c6-71bf-58ba-a9d6-f083d5705691"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Stumped",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8859915a-1027-5281-83aa-dcaa5b0f43af"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Cornholio",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9297207a-9511-5747-8e84-412ccd341341"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Bullets and Butterfly Wings",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9611c32e-c717-5c1b-9ac9-23c73d29ebb0"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Tour de Pump",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "96684c8f-8bd1-57f9-8c6c-61f617e56476"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Scary Little Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a2b1b73e-033b-5b49-b670-6eb2db812885"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "She's A Screamer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "aa1c4c98-dc96-5b91-8b40-4e259da92e9a"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Eagle Feather",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bbfa167f-1181-52a1-8601-c61af037f9b9"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Flies On A Hotdog",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ccd3387e-2de5-588a-8e2c-f0286db2f269"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Birdcage",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d1a555f4-6d1b-54df-9cc4-0a928dfedbce"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "The Perch",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "df732ee0-eea1-555c-a11d-dffd2b665721"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "My Main Squeeze",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ec1e10a0-72c6-5805-b98f-dda468a07b74"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Big Balls in Cow Town",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ed1c334b-ebde-5622-8c8e-6ed937855ed8"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Air Of The Dog",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fa186d08-0d74-5283-be77-4a32b57f9ecd"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Barely There",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "faa7bdf3-534d-5a3b-9baa-8115f059a317"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.68172,
+          "lng": -113.00445
+        },
+        "name": "Sidewinder",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fe739da3-f82f-58f8-9852-c7c5c20274bd"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68172,
+      "lng": -113.00445
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Eagle Wall",
+      "Eagle Wall - Left & Center"
+    ],
+    "uuid": "13e0d04f-c628-550c-827b-2de7975010e9"
+  },
+  "fetched_at": "2026-07-03T19:20:56.272861+00:00",
+  "parent_uuid": "fd25b180-b70e-5fc8-bd33-6bbc1a00e1a2"
+}

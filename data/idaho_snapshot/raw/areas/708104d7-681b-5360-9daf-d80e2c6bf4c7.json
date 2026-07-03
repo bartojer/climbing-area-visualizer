@@ -1,0 +1,59 @@
+{
+  "area": {
+    "area_name": "Paris Ice Caves",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.2319,
+          "lng": -111.56063
+        },
+        "name": "Ice Chimney",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "d6c1c978-d958-5abd-824e-08be763f3d51"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.2319,
+          "lng": -111.56063
+        },
+        "name": "Mossy Crimps",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "f2acbf16-6d91-53f0-acde-d59dc59ce1d7"
+      }
+    ],
+    "metadata": {
+      "lat": 42.2319,
+      "lng": -111.56063
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Paris Ice Caves"
+    ],
+    "uuid": "708104d7-681b-5360-9daf-d80e2c6bf4c7"
+  },
+  "fetched_at": "2026-07-03T19:19:53.723883+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Gothic Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.90502,
+          "lng": -111.54287
+        },
+        "name": "Bela Lugosi",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2d5b0ed6-ba2d-5ee1-9b34-33d2e34c093a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 43.90502,
+          "lng": -111.54287
+        },
+        "name": "Bauhaus",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b7c1e883-76a5-59cf-93d1-8106ec1c7f77"
+      }
+    ],
+    "metadata": {
+      "lat": 43.90502,
+      "lng": -111.54287
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Gothic Boulder"
+    ],
+    "uuid": "06444092-ded5-5226-aec5-e054f3958644"
+  },
+  "fetched_at": "2026-07-03T19:20:16.493041+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

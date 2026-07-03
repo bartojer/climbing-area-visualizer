@@ -1,0 +1,70 @@
+{
+  "node_id": "03d0b972-4436-55fd-9d43-49b702d1b782",
+  "source_area_uuid": "03d0b972-4436-55fd-9d43-49b702d1b782",
+  "parent_id": "90daed56-2f77-5441-ab9f-234bade219df",
+  "name": "02. The Head Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Teddy Bear Cove",
+    "02. The Head Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 18,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 18,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 21,
+  "candidate_count": 21,
+  "included_count": 21,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.72209,
+  "longitude": -113.06897,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.06897,
+    42.72209,
+    -113.06897,
+    42.72209
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-358e368458311867"
+}

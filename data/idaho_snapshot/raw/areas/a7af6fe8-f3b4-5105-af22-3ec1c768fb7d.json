@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Driftwood Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.90494,
+          "lng": -111.54466
+        },
+        "name": "The Tick",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9c299b3d-0e8c-5db7-b92e-d96564b53d49"
+      }
+    ],
+    "metadata": {
+      "lat": 43.90494,
+      "lng": -111.54466
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Driftwood Boulder"
+    ],
+    "uuid": "a7af6fe8-f3b4-5105-af22-3ec1c768fb7d"
+  },
+  "fetched_at": "2026-07-03T19:20:16.493041+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

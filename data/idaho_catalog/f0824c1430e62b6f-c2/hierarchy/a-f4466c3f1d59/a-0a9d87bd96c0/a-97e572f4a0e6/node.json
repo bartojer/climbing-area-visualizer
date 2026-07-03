@@ -1,0 +1,80 @@
+{
+  "node_id": "97e572f4-a0e6-55fa-aa4d-4aedf4dee8a6",
+  "source_area_uuid": "97e572f4-a0e6-55fa-aa4d-4aedf4dee8a6",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "Pocatello Area Bouldering",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Pocatello Area Bouldering"
+  ],
+  "child_ids": [
+    "af350baf-e4d4-5358-8976-b5e834602958",
+    "977b82ad-8d21-533e-badf-edc8e35e217b",
+    "3deaf8ef-0be5-5149-aa71-9ea766dd95e4",
+    "a84f32d7-581f-5707-aab6-9b668d7b71dd",
+    "a6cb674e-69e3-5fc2-83da-88a12bda8020",
+    "4f5a3076-706d-521b-83c3-58541dca297f",
+    "42e8f463-4dfc-51da-9161-42cacd85f3db",
+    "304799fa-d0aa-599f-9351-55c515bde6a9"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 234,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 234
+  },
+  "latitude": 42.82297851822917,
+  "longitude": -112.48876350874255,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.98937,
+    42.67485,
+    -112.36493,
+    42.8709
+  ],
+  "depth": 2,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

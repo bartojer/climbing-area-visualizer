@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Land of the Lost Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.68293,
+          "lng": -112.98533
+        },
+        "name": "Land of the Lost",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1b03124d-0118-5ae5-b6ce-d989faeb00e6"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68293,
+      "lng": -112.98533
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Land of the Lost Boulder"
+    ],
+    "uuid": "f938e3a1-0c5f-5367-8c70-7998e79f340f"
+  },
+  "fetched_at": "2026-07-03T19:20:52.587655+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

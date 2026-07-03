@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Happy Meal Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.86384,
+          "lng": -111.1503
+        },
+        "name": "Happy Meal",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2c34a935-a85c-55d7-9b05-08e467356673"
+      }
+    ],
+    "metadata": {
+      "lat": 43.86384,
+      "lng": -111.1503
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Badger Creek Boulders",
+      "Happy Meal Boulder"
+    ],
+    "uuid": "720d19d4-9ecc-5fdb-a3a6-e737068d0f41"
+  },
+  "fetched_at": "2026-07-03T19:20:20.969713+00:00",
+  "parent_uuid": "d5598407-4a9e-5e5c-b1fd-d3f7f0aea680"
+}

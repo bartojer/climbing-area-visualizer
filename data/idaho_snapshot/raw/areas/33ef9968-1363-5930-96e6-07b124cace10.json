@@ -1,0 +1,49 @@
+{
+  "area": {
+    "area_name": "Twin Falls and the Snake River Canyon",
+    "children": [
+      {
+        "area_name": "Tragic Alley",
+        "uuid": "bf475ee1-94c2-597f-8f8a-6f2acef95ecb"
+      },
+      {
+        "area_name": "Picnic Crag",
+        "uuid": "c4acec93-554f-5913-add1-30cf1e63b384"
+      },
+      {
+        "area_name": "Gawker Wall",
+        "uuid": "6a517104-97e6-57f2-a4fc-0fe39ed20091"
+      },
+      {
+        "area_name": "Bridgeview",
+        "uuid": "3105060f-3df1-513b-80b8-ed43cef3cf22"
+      },
+      {
+        "area_name": "Dierkes Lake Bouldering",
+        "uuid": "17c5670f-1249-5c73-8098-e4965c74a559"
+      },
+      {
+        "area_name": "Dierkes Lake",
+        "uuid": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea"
+      },
+      {
+        "area_name": "Auger Falls Park",
+        "uuid": "b744ebcb-cf71-5e46-8260-0782e39f6b96"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.6017782244898,
+      "lng": -114.42487383673469
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon"
+    ],
+    "uuid": "33ef9968-1363-5930-96e6-07b124cace10"
+  },
+  "fetched_at": "2026-07-03T19:19:51.736386+00:00",
+  "parent_uuid": "76021131-7623-5f5b-9efb-5dda911ccca8"
+}

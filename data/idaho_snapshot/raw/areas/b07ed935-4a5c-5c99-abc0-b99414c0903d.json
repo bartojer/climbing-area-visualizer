@@ -1,0 +1,100 @@
+{
+  "area": {
+    "area_name": "4. Bed Chamber",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 42.8285,
+          "lng": -112.40769
+        },
+        "name": "Midday Swerve",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "15d90a63-bba4-5e18-8204-14b364813139"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0-"
+        },
+        "metadata": {
+          "lat": 42.8285,
+          "lng": -112.40769
+        },
+        "name": "Secret Tickle Time",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1eb6a0ef-6c9f-51db-8ef5-c15ee277db65"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.8285,
+          "lng": -112.40769
+        },
+        "name": "Innocent Minds",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3ecec274-4cf8-573f-9668-1fbb2c0b30dc"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-2"
+        },
+        "metadata": {
+          "lat": 42.8285,
+          "lng": -112.40769
+        },
+        "name": "Back Scratch Fever",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8b6a2638-acf7-5c3d-82a5-be3ee0537e46"
+      }
+    ],
+    "metadata": {
+      "lat": 42.8285,
+      "lng": -112.40769
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Tumbleweeds, The",
+      "Main Corridor",
+      "4. Bed Chamber"
+    ],
+    "uuid": "b07ed935-4a5c-5c99-abc0-b99414c0903d"
+  },
+  "fetched_at": "2026-07-03T19:20:58.781400+00:00",
+  "parent_uuid": "86772cd4-58b8-5ce0-ae51-96fb734f8b16"
+}

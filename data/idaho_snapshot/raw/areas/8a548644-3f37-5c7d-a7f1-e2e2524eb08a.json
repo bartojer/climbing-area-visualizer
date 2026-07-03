@@ -1,0 +1,270 @@
+{
+  "area": {
+    "area_name": "Bond Boulders, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.6789,
+          "lng": -112.98672
+        },
+        "name": "Felix Lighter",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "02fd0b66-7638-5793-9fd4-ce960a4eec82"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 42.6789,
+          "lng": -112.98672
+        },
+        "name": "Goldfinger",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "16c15bb8-881e-5c8f-a275-a9084bce3e01"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.6789,
+          "lng": -112.98672
+        },
+        "name": "Try Another Day",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "16ec9ce5-4fa9-578e-9b28-e80fec73b98a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4-5"
+        },
+        "metadata": {
+          "lat": 42.6789,
+          "lng": -112.98672
+        },
+        "name": "James Penny",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1a1b5493-7391-59e3-a45a-461a35c37860"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.6789,
+          "lng": -112.98672
+        },
+        "name": "James Bond",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "24573ceb-6e4f-56ab-bb5d-819328260f69"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.6789,
+          "lng": -112.98672
+        },
+        "name": "Sweet Honey Rider",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "25506227-4e5d-5505-8cd6-9ea94958845b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7-8"
+        },
+        "metadata": {
+          "lat": 42.6789,
+          "lng": -112.98672
+        },
+        "name": "Felix Lighter (sit)",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "284cb386-60a6-50bf-83df-171ce61c20cd"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 42.6789,
+          "lng": -112.98672
+        },
+        "name": "Thunderball",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4c158917-2c01-58b7-b4ec-fae45825489f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-"
+        },
+        "metadata": {
+          "lat": 42.6789,
+          "lng": -112.98672
+        },
+        "name": "Moneypenny",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4e1410c4-1d12-5265-8de0-e607c8007066"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.6789,
+          "lng": -112.98672
+        },
+        "name": "Tomorrow Never Dies",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "55e59665-c083-56b9-9841-27558779a39e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6-7"
+        },
+        "metadata": {
+          "lat": 42.6789,
+          "lng": -112.98672
+        },
+        "name": "Skyfall",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d490a1cc-0a3d-572e-bd5e-33248a3782b0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 42.6789,
+          "lng": -112.98672
+        },
+        "name": "Blofeld",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f1c15498-74a5-56a5-ab13-2be0ace3876f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8-9"
+        },
+        "metadata": {
+          "lat": 42.6789,
+          "lng": -112.98672
+        },
+        "name": "Mission Improbable",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fd596c2c-b0f0-5c99-8c2c-badbc51aff28"
+      }
+    ],
+    "metadata": {
+      "lat": 42.6789,
+      "lng": -112.98672
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Bond Boulders, The"
+    ],
+    "uuid": "8a548644-3f37-5c7d-a7f1-e2e2524eb08a"
+  },
+  "fetched_at": "2026-07-03T19:20:53.633434+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

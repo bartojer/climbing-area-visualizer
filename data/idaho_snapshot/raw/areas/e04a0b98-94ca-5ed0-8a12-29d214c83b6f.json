@@ -1,0 +1,384 @@
+{
+  "area": {
+    "area_name": "Martini Sector",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Martini",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "00cbb70e-4fe5-5478-9511-038f274a57a7"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Son of Discovery",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0a38391a-09cc-5b07-a68e-f66749babd84"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Chapstick",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3144586b-1b0b-5e59-835f-aca76a619ae4"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Dinner Roll",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3898cc6f-06b4-5645-8179-1a44c96e9682"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Shaken Not Stirred",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3d7adb65-e3b2-5277-bf9b-9c5d82401d2b"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Yellow Man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4d1a76df-8040-55a5-8895-fc5e51df3380"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Bubble Boy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8300e71f-d952-55ca-8fd7-c00f3f9877db"
+      },
+      {
+        "grades": {
+          "french": "8a+",
+          "yds": "5.13c"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Fallout",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8ac5a9fa-4886-5c84-b947-57a1a269243f"
+      },
+      {
+        "grades": {
+          "french": "9a",
+          "yds": "5.14d"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Algorithm",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8cb71f2c-f4b6-561e-b5e8-461c55ae3acd"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Beafeater",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "994579da-7a2c-5009-aa34-8c945d4c1ec2"
+      },
+      {
+        "grades": {
+          "french": "8b",
+          "yds": "5.13d"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Vesper",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "aba6a6d7-e367-5c77-9d34-353c3c524f62"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Lemon Drop",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "acd2f620-88f9-550d-b469-ab1d56ec7353"
+      },
+      {
+        "grades": {
+          "french": "8b",
+          "yds": "5.13d"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Manhattan Project",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b32c4862-f1fa-5e43-8ffa-ab65d6eedc3d"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Hazmat",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b35bbea3-1b5f-5ffc-88fa-842b7c2c5e22"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Decon",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d62e9de4-2525-5aef-99ec-3e072d7b29d5"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Make it a Double",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e00c32bd-5b1f-5846-8425-9f0ce103cf80"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13a/b"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Pure Rock Fury",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eaf18182-a329-52d5-9edd-417741ac6b4d"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Rumchata",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f0b49b80-350e-59ad-b7f4-8eb1986d678d"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "EBR-1",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f45e6a70-13d0-5e1b-99c8-826df331c805"
+      }
+    ],
+    "metadata": {
+      "lat": 43.72721,
+      "lng": -113.08171
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Discovery Wall, The",
+      "Martini Sector"
+    ],
+    "uuid": "e04a0b98-94ca-5ed0-8a12-29d214c83b6f"
+  },
+  "fetched_at": "2026-07-03T19:20:23.037160+00:00",
+  "parent_uuid": "af76c2ce-3961-5581-b998-1bd01df6c5ea"
+}

@@ -1,0 +1,72 @@
+{
+  "node_id": "a76fc430-476a-5d92-8d02-f864627bf367",
+  "source_area_uuid": "a76fc430-476a-5d92-8d02-f864627bf367",
+  "parent_id": "17364357-af19-5c53-9397-9f4f8da25523",
+  "name": "Comp Rock - Dihedrals",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "East Sector",
+    "Comp Rock",
+    "Comp Rock - Dihedrals"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.13561,
+  "longitude": -113.66901,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.66901,
+    42.13561,
+    -113.66901,
+    42.13561
+  ],
+  "depth": 5,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-9007b66864e3cc17"
+}

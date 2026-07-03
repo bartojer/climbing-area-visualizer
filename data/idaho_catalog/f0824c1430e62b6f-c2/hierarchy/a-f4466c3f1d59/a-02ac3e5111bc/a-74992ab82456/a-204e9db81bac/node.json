@@ -1,0 +1,78 @@
+{
+  "node_id": "204e9db8-1bac-50d1-a0fa-1f105adc9eed",
+  "source_area_uuid": "204e9db8-1bac-50d1-a0fa-1f105adc9eed",
+  "parent_id": "74992ab8-2456-5299-9b77-355c41f08e90",
+  "name": "Cedar Creek",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Lost River Range",
+    "Cedar Creek"
+  ],
+  "child_ids": [
+    "6b306178-c25c-54e5-84a0-a836c0d3e096",
+    "4a4d28df-1b5a-56ee-9ad4-5076a07cfa08",
+    "9c27fd46-63a1-5cd9-9538-9b6d7d4e1c2c"
+  ],
+  "runtime_child_ids": [
+    "6b306178-c25c-54e5-84a0-a836c0d3e096",
+    "4a4d28df-1b5a-56ee-9ad4-5076a07cfa08",
+    "9c27fd46-63a1-5cd9-9538-9b6d7d4e1c2c"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 5,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 10,
+  "included_count": 10,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 44.12275333333333,
+  "longitude": -113.80846666666667,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.80916,
+    44.1227,
+    -113.80789,
+    44.12278
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 16,
+  "icon_id": "chart-0bd3323591f381df"
+}

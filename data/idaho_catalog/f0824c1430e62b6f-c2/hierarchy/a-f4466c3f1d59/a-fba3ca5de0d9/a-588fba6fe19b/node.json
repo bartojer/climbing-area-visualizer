@@ -1,0 +1,79 @@
+{
+  "node_id": "588fba6f-e19b-5192-a258-1d7b8c34795a",
+  "source_area_uuid": "588fba6f-e19b-5192-a258-1d7b8c34795a",
+  "parent_id": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad",
+  "name": "Hells Canyon",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Hells Canyon"
+  ],
+  "child_ids": [
+    "03baa950-5487-5729-8f2b-6ee217384a57",
+    "0ab558bb-b346-5f50-a0d3-2d4a23bb6099",
+    "05183d42-6b46-5822-b3bc-c27cbbb21564",
+    "4e95a548-814e-555e-9ad3-174b0f05da4d"
+  ],
+  "runtime_child_ids": [
+    "03baa950-5487-5729-8f2b-6ee217384a57",
+    "0ab558bb-b346-5f50-a0d3-2d4a23bb6099",
+    "05183d42-6b46-5822-b3bc-c27cbbb21564",
+    "873ab684-aa14-510c-b46a-5a5189eb9582"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 7,
+  "included_count": 7,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.1327,
+  "longitude": -116.73273,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.738,
+    45.1292,
+    -116.72292,
+    45.1411
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 13,
+  "icon_id": "chart-a66c1f458c39b7a2"
+}

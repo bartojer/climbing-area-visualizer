@@ -1,0 +1,155 @@
+{
+  "area": {
+    "area_name": "East Face/Chimney Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 48.6191,
+          "lng": -116.6967
+        },
+        "name": "Canary Legs",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "03db8f6e-53e7-59f8-b14a-2cdf22ddb608"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 48.6191,
+          "lng": -116.6967
+        },
+        "name": "Illusions",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2a3954a2-2ed5-5438-8f70-4bbd4280813d"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 48.6191,
+          "lng": -116.6967
+        },
+        "name": "Free Friends",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2f0beed0-1e94-5bf0-8e88-d18fd6dfffb9"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 48.6191,
+          "lng": -116.6967
+        },
+        "name": "East Face Direct",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "69448cf5-6900-54c6-9197-b0315381f096"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 48.6191,
+          "lng": -116.6967
+        },
+        "name": "Cooper-Hiser",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c1db932d-8a53-5582-81b8-4ae70e1a9f9f"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 48.6191,
+          "lng": -116.6967
+        },
+        "name": "Tsumani",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e941612a-8548-5bff-b9dd-33eb19db27a3"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 48.6191,
+          "lng": -116.6967
+        },
+        "name": "Eye of the Tiger",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f58624d1-684f-55b6-bf0d-7e0b45654203"
+      }
+    ],
+    "metadata": {
+      "lat": 48.6191,
+      "lng": -116.6967
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Chimney Rock",
+      "East Face/Chimney Rock"
+    ],
+    "uuid": "5e821d0d-f5c1-5f55-99bd-ad707c35ba9a"
+  },
+  "fetched_at": "2026-07-03T19:20:14.575392+00:00",
+  "parent_uuid": "1e77ee73-5196-5665-9dd6-fea631efdec2"
+}

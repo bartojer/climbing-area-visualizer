@@ -1,0 +1,232 @@
+{
+  "area": {
+    "area_name": "Egg Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.12447,
+          "lng": -113.67294
+        },
+        "name": "Hard Boiled",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1449c532-9a45-5da2-976f-719e090cbe58"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.12447,
+          "lng": -113.67294
+        },
+        "name": "Mahogany Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "159fb1cf-9a2f-5622-949f-c9030abdeffb"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.12447,
+          "lng": -113.67294
+        },
+        "name": "Hard Poached",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "352821a4-86fb-574d-98f8-f36021b129e9"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.12447,
+          "lng": -113.67294
+        },
+        "name": "Scrambled",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "37271266-f1e6-5606-b1c2-acbb8886a24e"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.12447,
+          "lng": -113.67294
+        },
+        "name": "Scrambled with Chorizo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3aaf111a-6e33-5cca-a9da-89a8aab58c00"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.12447,
+          "lng": -113.67294
+        },
+        "name": "Riblet",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5ee7d380-845c-572f-b3c4-90c9dc5d0bce"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.12447,
+          "lng": -113.67294
+        },
+        "name": "Cracked Chorizo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7d0292c8-7de7-5ab3-83fc-da1c494f766c"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.12447,
+          "lng": -113.67294
+        },
+        "name": "Holy Moly",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a6e264d5-8c51-5f6c-8801-b9a7b3acf2c1"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.12447,
+          "lng": -113.67294
+        },
+        "name": "Bacon Slab",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b1303356-2d54-5a19-b29a-a4eafdc940f5"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.12447,
+          "lng": -113.67294
+        },
+        "name": "Eggstra Special",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f3e4429a-d8e3-5dd3-9777-c6a63a320deb"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.12447,
+          "lng": -113.67294
+        },
+        "name": "Stage Left",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f7ffdc23-76b7-585f-bed2-9bf94c2fdd6f"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12447,
+      "lng": -113.67294
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "Egg Wall"
+    ],
+    "uuid": "e8cc4453-8ee8-542c-a782-cff9913c5319"
+  },
+  "fetched_at": "2026-07-03T19:20:49.539098+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

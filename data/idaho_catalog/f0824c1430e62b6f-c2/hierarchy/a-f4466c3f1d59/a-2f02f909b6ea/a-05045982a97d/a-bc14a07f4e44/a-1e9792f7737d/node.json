@@ -1,0 +1,71 @@
+{
+  "node_id": "1e9792f7-737d-529d-984a-2154000a80f8",
+  "source_area_uuid": "1e9792f7-737d-529d-984a-2154000a80f8",
+  "parent_id": "bc14a07f-4e44-5df3-b9f9-4d26446db141",
+  "name": "Rail Yard, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Laclede",
+    "East Pull Out",
+    "Rail Yard, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 2,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 2,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 7,
+  "candidate_count": 7,
+  "included_count": 7,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.15665,
+  "longitude": -116.79519,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.79519,
+    48.15665,
+    -116.79519,
+    48.15665
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-2443145270876a79"
+}

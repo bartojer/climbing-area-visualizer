@@ -1,0 +1,287 @@
+{
+  "area": {
+    "area_name": "Valley of the Trolls",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 43.58982,
+          "lng": -116.156
+        },
+        "name": "Unknown Problem",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2593194a-5244-56d7-9978-f990042c605d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-2"
+        },
+        "metadata": {
+          "lat": 43.58982,
+          "lng": -116.156
+        },
+        "name": "Green Mossy Skull",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "31ca2d6a-8f9f-5c37-b0d4-5b82520da5ab"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.58982,
+          "lng": -116.156
+        },
+        "name": "Weiner in the Window",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3a7e528f-d7f4-54ee-877b-185615fe8c72"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2+"
+        },
+        "metadata": {
+          "lat": 43.58982,
+          "lng": -116.156
+        },
+        "name": "Air It Out",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6ff1d881-4dac-52c9-851d-c97ebb15f45e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.58982,
+          "lng": -116.156
+        },
+        "name": "Erectile Dysfunction",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7156fa02-ba5f-58a1-9ed6-e2fcd882ed82"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.58982,
+          "lng": -116.156
+        },
+        "name": "Fistful of Inspiration",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "795762ec-83d8-5373-92e2-cf78897e555c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-"
+        },
+        "metadata": {
+          "lat": 43.58982,
+          "lng": -116.156
+        },
+        "name": "96\u00b0 F",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7b895020-20a5-5dc4-87a8-83ecc136d37f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.58982,
+          "lng": -116.156
+        },
+        "name": "Vegan Power",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8caa16a4-bbad-5267-b6f2-f3f5fe7f5b2b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.58982,
+          "lng": -116.156
+        },
+        "name": "Reach for it",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "965ae574-5e0b-5875-b4e6-f0f978496e15"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.58982,
+          "lng": -116.156
+        },
+        "name": "Warm-up",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9ae7aea3-c52c-5eec-8ba3-852ce9bb6a11"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.58982,
+          "lng": -116.156
+        },
+        "name": "Fully Functional",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "aa9a23f3-06bf-5633-8c37-84eb5d496c72"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-"
+        },
+        "metadata": {
+          "lat": 43.58982,
+          "lng": -116.156
+        },
+        "name": "High Moon",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cddd642b-3733-56e3-8b91-90dd531344bd"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.58982,
+          "lng": -116.156
+        },
+        "name": "Warm-up Problem",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d2e9b408-14ab-5a71-a195-0326ae1a285e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.58982,
+          "lng": -116.156
+        },
+        "name": "Rags Among Riches",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fcf4141b-c42e-54b2-a030-ed4ceecdaa79"
+      }
+    ],
+    "metadata": {
+      "lat": 43.58982,
+      "lng": -116.156
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Valley of the Trolls"
+    ],
+    "uuid": "838c25c2-0210-5246-a6fb-5faf6ea32f9d"
+  },
+  "fetched_at": "2026-07-03T19:19:49.892479+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

@@ -1,0 +1,79 @@
+{
+  "node_id": "f039be0b-9033-5b46-b8cf-89a0b2ef84c2",
+  "source_area_uuid": "f039be0b-9033-5b46-b8cf-89a0b2ef84c2",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "Heise Rock",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Heise Rock"
+  ],
+  "child_ids": [
+    "41239c9d-0bd4-5952-9ae6-f97a657a6dd6",
+    "c34fc436-005e-5df0-8393-59e016717a91",
+    "4d0811ce-9e42-55a4-b015-2e8b7aca9b8c",
+    "f33efed9-4cd1-56fe-a8a0-1d0dd9065777"
+  ],
+  "runtime_child_ids": [
+    "41239c9d-0bd4-5952-9ae6-f97a657a6dd6",
+    "c34fc436-005e-5df0-8393-59e016717a91",
+    "4d0811ce-9e42-55a4-b015-2e8b7aca9b8c",
+    "f33efed9-4cd1-56fe-a8a0-1d0dd9065777"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 2,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 14,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 23,
+  "included_count": 23,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.6361,
+  "longitude": -111.6744,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.6744,
+    43.6361,
+    -111.6744,
+    43.6361
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 16,
+  "icon_id": "chart-33de10d7c37abf78"
+}

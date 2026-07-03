@@ -1,0 +1,173 @@
+{
+  "area": {
+    "area_name": "RPM Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.276,
+          "lng": -111.9447
+        },
+        "name": "Sweating Bullets",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0d2e18ee-5eb9-5c52-bb7c-0812fe904757"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10c/d"
+        },
+        "metadata": {
+          "lat": 43.276,
+          "lng": -111.9447
+        },
+        "name": "My Name Is Mud",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0fb2ce64-5c9f-5748-96f7-89b92c159488"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 43.276,
+          "lng": -111.9447
+        },
+        "name": "Lateralis",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1a9a4dc4-7340-51ed-a30f-f165a6cb6a4c"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.276,
+          "lng": -111.9447
+        },
+        "name": "Freakie Stylie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1d560cfc-5fb7-50f5-87a8-13ae0251c342"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.276,
+          "lng": -111.9447
+        },
+        "name": "Reach for the Sky",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "31ea1b52-ef03-5ea3-bbd4-a119314bbd0c"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.276,
+          "lng": -111.9447
+        },
+        "name": "Angel of Death",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "58d92b50-c896-58c4-b2bf-07d95d10942a"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.276,
+          "lng": -111.9447
+        },
+        "name": "Still Life",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c90c6673-b146-527a-9c1b-09a36eaecc79"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.276,
+          "lng": -111.9447
+        },
+        "name": "Bombs Away",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e5659012-3634-599b-9c57-945f276c0e17"
+      }
+    ],
+    "metadata": {
+      "lat": 43.276,
+      "lng": -111.9447
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "RPM Wall"
+    ],
+    "uuid": "aad4ba07-7cbc-5988-9b1b-369b371828b9"
+  },
+  "fetched_at": "2026-07-03T19:19:53.395086+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

@@ -1,0 +1,30 @@
+{
+  "area": {
+    "area_name": "Drilling Fields",
+    "children": [
+      {
+        "area_name": "Drilling Fields, The",
+        "uuid": "f9a8fcd8-85f8-5614-8668-ff99c9e95161"
+      },
+      {
+        "area_name": "Drilling Fields - Lost World",
+        "uuid": "5a9edfee-24ee-50e9-90ee-a8c6890464db"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.082065,
+      "lng": -113.71791999999999
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Drilling Fields"
+    ],
+    "uuid": "d3183e5a-b6bc-5168-8b9b-512c68f16a6f"
+  },
+  "fetched_at": "2026-07-03T19:20:11.218448+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

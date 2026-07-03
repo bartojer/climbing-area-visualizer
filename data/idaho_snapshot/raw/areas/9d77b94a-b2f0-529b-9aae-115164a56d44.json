@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Duke Complex, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.13159,
+          "lng": -113.67195
+        },
+        "name": "Get 'er Done",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ae20fed0-bb2b-5bb4-aae5-f59fb9c1bf68"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.13159,
+          "lng": -113.67195
+        },
+        "name": "Let 'er Buck",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eaae5563-2454-563a-aab3-37ed60077279"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13159,
+      "lng": -113.67195
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "South Hills",
+      "Duke Complex, The"
+    ],
+    "uuid": "9d77b94a-b2f0-529b-9aae-115164a56d44"
+  },
+  "fetched_at": "2026-07-03T19:20:31.631304+00:00",
+  "parent_uuid": "be4169e8-2db5-5891-9c40-c0a04f8399d7"
+}

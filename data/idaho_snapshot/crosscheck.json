@@ -1,0 +1,15 @@
+{
+  "snapshot_capture_id": "f0824c1430e62b6f",
+  "normalized_climb_count": 3920,
+  "flat_idaho_climb_count": 3920,
+  "normalized_duplicate_ids": 0,
+  "flat_duplicate_ids": 0,
+  "missing_from_flat": 0,
+  "missing_from_normalized": 0,
+  "shared_field_mismatches": 0,
+  "catalog_build_id": "f0824c1430e62b6f-c2",
+  "catalog_candidate_route_count": 3920,
+  "catalog_zoom_conservation": true,
+  "passed": true,
+  "failures": {}
+}

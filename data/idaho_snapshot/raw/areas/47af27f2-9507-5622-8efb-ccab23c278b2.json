@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Bert and Ernie",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.45703,
+          "lng": -114.34704
+        },
+        "name": "Cherry Poppin",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1adaf583-29de-5db3-89da-055a488bef0d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.45703,
+          "lng": -114.34704
+        },
+        "name": "Cherry jam",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "23d9958f-bcc1-53a0-8524-1d50161c4415"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.45703,
+          "lng": -114.34704
+        },
+        "name": "Rubber Duckie",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "555f110f-bd11-5c13-9752-0b3b1e9ccb88"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.45703,
+          "lng": -114.34704
+        },
+        "name": "Peanut Butter and Jam",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6d4ea910-7299-57d6-b675-269d9f6e0ef8"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.45703,
+          "lng": -114.34704
+        },
+        "name": "Just friends",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7f81dd00-0026-51f3-9149-4f2885aa84c0"
+      }
+    ],
+    "metadata": {
+      "lat": 43.45703,
+      "lng": -114.34704
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Rock Creek (Croy) Bouldering",
+      "Bert and Ernie"
+    ],
+    "uuid": "47af27f2-9507-5622-8efb-ccab23c278b2"
+  },
+  "fetched_at": "2026-07-03T19:19:56.159405+00:00",
+  "parent_uuid": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3"
+}

@@ -1,0 +1,78 @@
+{
+  "node_id": "1e77ee73-5196-5665-9dd6-fea631efdec2",
+  "source_area_uuid": "1e77ee73-5196-5665-9dd6-fea631efdec2",
+  "parent_id": "2f02f909-b6ea-50fb-ac23-8155de306359",
+  "name": "Chimney Rock",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Chimney Rock"
+  ],
+  "child_ids": [
+    "3f9f82c9-6d8e-5c3c-b04f-744b854d7027",
+    "5e821d0d-f5c1-5f55-99bd-ad707c35ba9a",
+    "347a6f4b-226c-516a-a8b8-22f31e19815f"
+  ],
+  "runtime_child_ids": [
+    "3f9f82c9-6d8e-5c3c-b04f-744b854d7027",
+    "5e821d0d-f5c1-5f55-99bd-ad707c35ba9a"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 7
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 8
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 16,
+  "included_count": 15,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 48.61784,
+  "longitude": -116.69933333333334,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.70335,
+    48.61607,
+    -116.6967,
+    48.6191
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 16,
+  "icon_id": "chart-300ffdc46d0ea68d"
+}

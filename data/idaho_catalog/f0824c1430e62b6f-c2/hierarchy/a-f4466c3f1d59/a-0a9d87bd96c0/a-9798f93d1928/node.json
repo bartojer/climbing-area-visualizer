@@ -1,0 +1,75 @@
+{
+  "node_id": "9798f93d-1928-52cc-8cb6-8426f088411e",
+  "source_area_uuid": "9798f93d-1928-52cc-8cb6-8426f088411e",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "Bloomington Lake",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Bloomington Lake"
+  ],
+  "child_ids": [
+    "f21d377f-2903-54db-89f2-e0686602171f",
+    "71bf00d1-2c1e-55a5-b2ee-9ab5f79737eb",
+    "c59cf384-84dd-58f7-963e-4e0da9c4c3cb"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 8,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 8
+  },
+  "latitude": 42.14413666666667,
+  "longitude": -111.57517,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.57794,
+    42.14369,
+    -111.57336,
+    42.14449
+  ],
+  "depth": 2,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

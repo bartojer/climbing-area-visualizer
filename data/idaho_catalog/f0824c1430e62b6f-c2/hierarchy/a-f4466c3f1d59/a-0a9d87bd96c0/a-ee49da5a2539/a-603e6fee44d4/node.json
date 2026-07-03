@@ -1,0 +1,70 @@
+{
+  "node_id": "603e6fee-44d4-5fdc-b485-c6d9965440da",
+  "source_area_uuid": "603e6fee-44d4-5fdc-b485-c6d9965440da",
+  "parent_id": "ee49da5a-2539-54e5-b190-7ad5ece21316",
+  "name": "Boulder Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Boulder Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 11,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 11,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 14,
+  "candidate_count": 14,
+  "included_count": 14,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.67435,
+  "longitude": -113.01514,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.01514,
+    42.67435,
+    -113.01514,
+    42.67435
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-047b6a7b1f001420"
+}

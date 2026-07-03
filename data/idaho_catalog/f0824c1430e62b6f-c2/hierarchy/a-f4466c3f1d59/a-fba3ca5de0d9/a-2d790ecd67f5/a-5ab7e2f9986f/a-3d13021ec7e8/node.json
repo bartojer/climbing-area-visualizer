@@ -1,0 +1,75 @@
+{
+  "node_id": "3d13021e-c7e8-5521-a487-1155cbb8c4ac",
+  "source_area_uuid": "3d13021e-c7e8-5521-a487-1155cbb8c4ac",
+  "parent_id": "5ab7e2f9-986f-5787-b3a6-5c0a5b68e00b",
+  "name": "Conglomerate Boulder",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Swan Falls",
+    "Mogway Area",
+    "Conglomerate Boulder"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 1
+  },
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 43.2494,
+  "longitude": -116.3772,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.3772,
+    43.2494,
+    -116.3772,
+    43.2494
+  ],
+  "depth": 4,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

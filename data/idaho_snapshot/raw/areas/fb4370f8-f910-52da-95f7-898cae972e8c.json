@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "upper",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.17299,
+      "lng": -116.51154
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Projects, The",
+      "upper"
+    ],
+    "uuid": "fb4370f8-f910-52da-95f7-898cae972e8c"
+  },
+  "fetched_at": "2026-07-03T19:20:03.500063+00:00",
+  "parent_uuid": "3db46c22-91bb-501b-9293-601cfce4ef4f"
+}

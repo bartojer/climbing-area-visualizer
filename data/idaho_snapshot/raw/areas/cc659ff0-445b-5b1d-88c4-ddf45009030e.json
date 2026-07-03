@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Slick Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 44.95018,
+          "lng": -115.94934
+        },
+        "name": "Scenic Traction",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2136a8cc-0833-57e1-889f-bab323c95bd8"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 44.95018,
+          "lng": -115.94934
+        },
+        "name": "Regular Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2854d865-99b0-5bf4-bb9a-2126ba178ba5"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 44.95018,
+          "lng": -115.94934
+        },
+        "name": "Memorial Route (aka Caudill Queen King Route *original name*)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b5a60c04-a1c2-5e51-9b60-3189f80c8a21"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 44.95018,
+          "lng": -115.94934
+        },
+        "name": "Slippery Slope",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "eb1e6006-0fc0-58ea-bb89-f9fde35f47ea"
+      }
+    ],
+    "metadata": {
+      "lat": 44.95018,
+      "lng": -115.94934
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "McCall Area",
+      "Slick Rock"
+    ],
+    "uuid": "cc659ff0-445b-5b1d-88c4-ddf45009030e"
+  },
+  "fetched_at": "2026-07-03T19:20:03.182648+00:00",
+  "parent_uuid": "016bf552-895c-5457-baee-c47b6382ae93"
+}

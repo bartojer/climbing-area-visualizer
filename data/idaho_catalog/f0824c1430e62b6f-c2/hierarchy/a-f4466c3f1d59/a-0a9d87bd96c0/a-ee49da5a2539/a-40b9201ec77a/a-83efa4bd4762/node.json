@@ -1,0 +1,71 @@
+{
+  "node_id": "83efa4bd-4762-5043-8904-ea2d9b9b34b2",
+  "source_area_uuid": "83efa4bd-4762-5043-8904-ea2d9b9b34b2",
+  "parent_id": "40b9201e-c77a-5f36-8f31-31a644afd84e",
+  "name": "Rural Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "All American Area",
+    "Rural Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 3,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 19,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 3,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 19,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 24,
+  "candidate_count": 24,
+  "included_count": 24,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.67674,
+  "longitude": -113.00573,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.00573,
+    42.67674,
+    -113.00573,
+    42.67674
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-4a0dfcc68ad4d753"
+}

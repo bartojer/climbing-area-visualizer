@@ -1,0 +1,76 @@
+{
+  "node_id": "c06ecb79-fe57-5606-bd41-b82dd1dbc478",
+  "source_area_uuid": "c06ecb79-fe57-5606-bd41-b82dd1dbc478",
+  "parent_id": "74992ab8-2456-5299-9b77-355c41f08e90",
+  "name": "Morgan Creek",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Lost River Range",
+    "Morgan Creek"
+  ],
+  "child_ids": [
+    "085eec96-4f32-5fd7-a7d3-e65e910dc62d",
+    "d878e151-85af-52fa-b2ae-6c72379a95cc"
+  ],
+  "runtime_child_ids": [
+    "085eec96-4f32-5fd7-a7d3-e65e910dc62d",
+    "c4ed8b58-ff13-5775-93c1-2fadb4edd9ba"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 2,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 4,
+  "included_count": 4,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 44.648245,
+  "longitude": -114.20811,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.21525,
+    44.63846,
+    -114.20097,
+    44.65803
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 13,
+  "icon_id": "chart-ab071a74b30531c0"
+}

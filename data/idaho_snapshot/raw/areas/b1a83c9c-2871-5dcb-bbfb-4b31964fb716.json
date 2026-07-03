@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Wuh Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 45.383,
+          "lng": -116.45447
+        },
+        "name": "Gray Matter",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6a423e9b-4191-597b-a710-d0383ab5d5b8"
+      }
+    ],
+    "metadata": {
+      "lat": 45.383,
+      "lng": -116.45447
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Riggins Limestone",
+      "Projects, The",
+      "Wuh Wall"
+    ],
+    "uuid": "b1a83c9c-2871-5dcb-bbfb-4b31964fb716"
+  },
+  "fetched_at": "2026-07-03T19:20:24.239820+00:00",
+  "parent_uuid": "1513c56c-d3b1-5a01-87f9-34c9a545ee4a"
+}

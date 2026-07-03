@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Stripe Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08973,
+          "lng": -113.70937
+        },
+        "name": "Dike of Gastonia",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "76c6c09c-8c52-5bba-a4bc-3f7db57f5f3e"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.08973,
+          "lng": -113.70937
+        },
+        "name": "Poly-Stick-Em",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "812a9a31-58e0-54f1-bdaa-50f0c6b0fcd9"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08973,
+          "lng": -113.70937
+        },
+        "name": "Cruel Shoes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8ad8e83f-e7d8-5645-9501-4a5e77490111"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08973,
+      "lng": -113.70937
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Stripe Rock"
+    ],
+    "uuid": "936ff5ac-96f9-5007-bf81-cdbe42e6d187"
+  },
+  "fetched_at": "2026-07-03T19:20:07.473937+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

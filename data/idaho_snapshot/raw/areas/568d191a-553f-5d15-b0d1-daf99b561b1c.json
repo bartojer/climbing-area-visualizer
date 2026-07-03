@@ -1,0 +1,214 @@
+{
+  "area": {
+    "area_name": "East Side",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.82973,
+          "lng": -112.40827
+        },
+        "name": "Ivy League",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "17f83fe7-50e1-52f8-93a9-e4df6056fba2"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8-9"
+        },
+        "metadata": {
+          "lat": 42.82973,
+          "lng": -112.40827
+        },
+        "name": "Silverback Grip Pump",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1c56bcfe-a16b-51e1-ac44-4192f2205ac7"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.82973,
+          "lng": -112.40827
+        },
+        "name": "Elephant Ear",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "426e4ae8-1293-568b-a2ce-246eb0f4208e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.82973,
+          "lng": -112.40827
+        },
+        "name": "Flamingos Eat Hippo",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "47f63535-6ae3-5884-ac43-3048a1679684"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V9"
+        },
+        "metadata": {
+          "lat": 42.82973,
+          "lng": -112.40827
+        },
+        "name": "Fly Like A Pelican (Sting Like Your Mutha)",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4a31d85e-d4b3-5238-8945-50abdcc20ed7"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.82973,
+          "lng": -112.40827
+        },
+        "name": "Chicken Of The Sea",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b9e589b6-ce4f-5697-8d61-58c2d7bdf243"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.82973,
+          "lng": -112.40827
+        },
+        "name": "Animal Parts",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c1f8118c-b432-5000-b64f-03d36493d4ca"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.82973,
+          "lng": -112.40827
+        },
+        "name": "Monkey Circus Freak",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c440194a-ed1e-5184-ad1f-f8aedda22b04"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.82973,
+          "lng": -112.40827
+        },
+        "name": "Bullrider",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fa23b7ba-6729-5ada-aaaa-9476090b6d4e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.82973,
+          "lng": -112.40827
+        },
+        "name": "Moss Infection",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fbcc3569-68c8-5a99-8af8-3f3c4d77c212"
+      }
+    ],
+    "metadata": {
+      "lat": 42.82973,
+      "lng": -112.40827
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Tumbleweeds, The",
+      "North Area",
+      "East Side"
+    ],
+    "uuid": "568d191a-553f-5d15-b0d1-daf99b561b1c"
+  },
+  "fetched_at": "2026-07-03T19:20:58.781400+00:00",
+  "parent_uuid": "a25769e9-3d4d-5f78-8367-776dae32b752"
+}

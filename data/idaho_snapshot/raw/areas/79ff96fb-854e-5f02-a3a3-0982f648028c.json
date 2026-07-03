@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Elephant Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6-7"
+        },
+        "metadata": {
+          "lat": 42.06723,
+          "lng": -113.70931
+        },
+        "name": "American Standard",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "89459d51-16c3-565d-acfe-771018cb2bec"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06723,
+      "lng": -113.70931
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Elephant Rock"
+    ],
+    "uuid": "79ff96fb-854e-5f02-a3a3-0982f648028c"
+  },
+  "fetched_at": "2026-07-03T19:20:29.821230+00:00",
+  "parent_uuid": "987547f7-de1b-591f-99e9-37b4393b3eec"
+}

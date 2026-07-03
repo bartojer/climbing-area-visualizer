@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "Llama boulder, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.73513,
+          "lng": -116.13798
+        },
+        "name": "Mad City",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9528ca7e-9fce-5cdc-a3ca-d8478c8cb5b6"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6-"
+        },
+        "metadata": {
+          "lat": 43.73513,
+          "lng": -116.13798
+        },
+        "name": "Humble Sit",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b2d993d2-0047-5501-bb10-44170216017e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.73513,
+          "lng": -116.13798
+        },
+        "name": "Humble Stand",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f8165d4a-85d8-58ff-908a-aa7024e3dff7"
+      }
+    ],
+    "metadata": {
+      "lat": 43.73513,
+      "lng": -116.13798
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Bogus Boulders",
+      "Playground, The",
+      "Llama boulder, The"
+    ],
+    "uuid": "447b58e0-d992-51af-a449-132da9a7b4eb"
+  },
+  "fetched_at": "2026-07-03T19:20:24.870463+00:00",
+  "parent_uuid": "e8b28eda-0e30-5e27-bc40-960712c4fa33"
+}

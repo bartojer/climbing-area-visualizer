@@ -1,0 +1,71 @@
+{
+  "node_id": "0022e0b9-b1cd-5309-996d-009b1f888ade",
+  "source_area_uuid": "0022e0b9-b1cd-5309-996d-009b1f888ade",
+  "parent_id": "d0354d7c-706f-5def-89b0-a411d217be01",
+  "name": "Parking Lot Rock - East",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Parking Lot Rock",
+    "Parking Lot Rock - East"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 7,
+  "candidate_count": 7,
+  "included_count": 7,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.08342,
+  "longitude": -113.72222,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.72222,
+    42.08342,
+    -113.72222,
+    42.08342
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-50241152e74be526"
+}

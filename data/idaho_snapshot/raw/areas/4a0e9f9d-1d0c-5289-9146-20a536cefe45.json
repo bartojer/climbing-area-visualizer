@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Campsite Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 43.95365,
+          "lng": -113.44539
+        },
+        "name": "Taming Free Radicals",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "976f1918-e622-5c2d-aed2-82c4ab535c31"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 43.95365,
+          "lng": -113.44539
+        },
+        "name": "Blue Sky Thinking",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c56e6f25-5dd1-5445-b4db-758b838966a8"
+      }
+    ],
+    "metadata": {
+      "lat": 43.95365,
+      "lng": -113.44539
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Pass Creek Canyon",
+      "Campsite Wall"
+    ],
+    "uuid": "4a0e9f9d-1d0c-5289-9146-20a536cefe45"
+  },
+  "fetched_at": "2026-07-03T19:20:23.331217+00:00",
+  "parent_uuid": "06fb1d1f-3682-592c-afd2-4aaa0fec8135"
+}

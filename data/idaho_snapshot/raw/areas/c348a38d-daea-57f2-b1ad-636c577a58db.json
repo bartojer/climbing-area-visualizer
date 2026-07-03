@@ -1,0 +1,40 @@
+{
+  "area": {
+    "area_name": "Middle Fork of the Salmon",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 45.21975,
+          "lng": -114.68391
+        },
+        "name": "Cliffside Camp Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8537d5c3-ea5c-5a4e-9d4c-5dc7596ed486"
+      }
+    ],
+    "metadata": {
+      "lat": 45.21975,
+      "lng": -114.68391
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Middle Fork of the Salmon"
+    ],
+    "uuid": "c348a38d-daea-57f2-b1ad-636c577a58db"
+  },
+  "fetched_at": "2026-07-03T19:19:48.436022+00:00",
+  "parent_uuid": "02ac3e51-11bc-5ac4-a837-7c27e05506b4"
+}

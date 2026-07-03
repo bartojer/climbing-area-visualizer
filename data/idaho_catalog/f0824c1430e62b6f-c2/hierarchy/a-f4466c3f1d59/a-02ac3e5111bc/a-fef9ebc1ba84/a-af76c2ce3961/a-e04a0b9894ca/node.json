@@ -1,0 +1,71 @@
+{
+  "node_id": "e04a0b98-94ca-5ed0-8a12-29d214c83b6f",
+  "source_area_uuid": "e04a0b98-94ca-5ed0-8a12-29d214c83b6f",
+  "parent_id": "af76c2ce-3961-5581-b998-1bd01df6c5ea",
+  "name": "Martini Sector",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Fins, The",
+    "Discovery Wall, The",
+    "Martini Sector"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 12,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 12,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 19,
+  "candidate_count": 19,
+  "included_count": 19,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.72721,
+  "longitude": -113.08171,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.08171,
+    43.72721,
+    -113.08171,
+    43.72721
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-2c75ae8c9e704a9f"
+}

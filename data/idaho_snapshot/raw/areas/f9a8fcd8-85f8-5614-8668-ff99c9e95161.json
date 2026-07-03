@@ -1,0 +1,118 @@
+{
+  "area": {
+    "area_name": "Drilling Fields, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08183,
+          "lng": -113.71814
+        },
+        "name": "The Drilling Fields",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1c955253-8f4f-50fd-a975-6423f6044d0e"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08183,
+          "lng": -113.71814
+        },
+        "name": "Garden Gnome Direct",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "35d18f52-397b-5c33-a9d4-d1d2f20d9a2f"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08183,
+          "lng": -113.71814
+        },
+        "name": "Hired Gun",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "875fc7a9-8835-5eed-bd4b-5f32eb7c39a8"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08183,
+          "lng": -113.71814
+        },
+        "name": "Garden Gnome",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a3b2ec1c-2aae-5d8d-9274-554a1193dfaa"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08183,
+          "lng": -113.71814
+        },
+        "name": "Pigs on a Wing",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "db33dd12-e227-5a31-bb50-77015fabac19"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08183,
+      "lng": -113.71814
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Drilling Fields",
+      "Drilling Fields, The"
+    ],
+    "uuid": "f9a8fcd8-85f8-5614-8668-ff99c9e95161"
+  },
+  "fetched_at": "2026-07-03T19:20:29.252269+00:00",
+  "parent_uuid": "d3183e5a-b6bc-5168-8b9b-512c68f16a6f"
+}

@@ -1,0 +1,38 @@
+{
+  "area": {
+    "area_name": "Rabbit Rock",
+    "children": [
+      {
+        "area_name": "Rabbit's Tail",
+        "uuid": "8f56f165-a5cd-5e53-91b6-543f07b15de7"
+      },
+      {
+        "area_name": "Rabbit Rock -West",
+        "uuid": "16d46b87-d4d9-5f38-b14a-6d7c1a745b23"
+      },
+      {
+        "area_name": "Rabbit Rock - Southwest",
+        "uuid": "1072f03e-26d1-55ef-b0d9-f6e108d65989"
+      },
+      {
+        "area_name": "Rabbit Rock - Northeast",
+        "uuid": "03503a9e-a33b-573e-96a8-e83bb8ea91ae"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.0834025,
+      "lng": -113.7205
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Rabbit Rock"
+    ],
+    "uuid": "52463b99-18c4-5cdb-bcec-8fade08baf21"
+  },
+  "fetched_at": "2026-07-03T19:20:08.334006+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

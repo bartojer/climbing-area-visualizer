@@ -1,0 +1,118 @@
+{
+  "area": {
+    "area_name": "Upper Main",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 48.15814,
+          "lng": -116.79387
+        },
+        "name": "Santa's Stairmaster",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "132baea0-a6bc-5d15-b21e-6daacff6b6d7"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 48.15814,
+          "lng": -116.79387
+        },
+        "name": "Mono Blanco",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1baee38c-7866-5344-bf28-9d17be57ef53"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 48.15814,
+          "lng": -116.79387
+        },
+        "name": "Give a dog a mint",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "b9394b4a-810e-58fb-b2da-d1c9283d997c"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 48.15814,
+          "lng": -116.79387
+        },
+        "name": "Chicken McNubbins",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c190688b-c7dd-507f-a804-9d17bff8562d"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 48.15814,
+          "lng": -116.79387
+        },
+        "name": "Lichen Fools",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "e461415f-8151-5fc6-a846-1f020d767796"
+      }
+    ],
+    "metadata": {
+      "lat": 48.15814,
+      "lng": -116.79387
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Laclede",
+      "East Pull Out",
+      "Upper Main"
+    ],
+    "uuid": "d4a67048-ec90-5a94-9426-8dd74d4547f7"
+  },
+  "fetched_at": "2026-07-03T19:20:50.281399+00:00",
+  "parent_uuid": "bc14a07f-4e44-5df3-b9f9-4d26446db141"
+}

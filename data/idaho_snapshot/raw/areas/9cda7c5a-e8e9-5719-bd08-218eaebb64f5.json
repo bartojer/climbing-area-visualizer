@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Western Outlaws Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.67708,
+          "lng": -112.98799
+        },
+        "name": "The Wrangler",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2d481c64-7d43-5f78-90ab-36c0e987c823"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.67708,
+          "lng": -112.98799
+        },
+        "name": "Queen of the Rodeo",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e7fed644-93c6-5899-8901-345a426ab8c5"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67708,
+      "lng": -112.98799
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Western Outlaws Boulder"
+    ],
+    "uuid": "9cda7c5a-e8e9-5719-bd08-218eaebb64f5"
+  },
+  "fetched_at": "2026-07-03T19:20:51.569343+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

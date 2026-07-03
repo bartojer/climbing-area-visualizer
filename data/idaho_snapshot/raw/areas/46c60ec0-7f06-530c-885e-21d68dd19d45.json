@@ -1,0 +1,327 @@
+{
+  "area": {
+    "area_name": "Lower Breadloaves - Provo Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08624,
+          "lng": -113.72903
+        },
+        "name": "Triple Roofs",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0b6c8ac0-7c7d-59bf-9887-8918432eb29e"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08624,
+          "lng": -113.72903
+        },
+        "name": "Riding on an Incline",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0fd3b9c5-9ad7-597f-b948-5ae3a40836df"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08624,
+          "lng": -113.72903
+        },
+        "name": "Something Sporting",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "186e81e2-d842-5401-9590-44dbea3bef0a"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.08624,
+          "lng": -113.72903
+        },
+        "name": "Humble's Tumble",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1dbd6f02-47c3-5c7c-9f83-2c11a287b7b2"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08624,
+          "lng": -113.72903
+        },
+        "name": "Sabbatical",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "24d0528a-1f27-5ad5-b338-e8af89aa242b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08624,
+          "lng": -113.72903
+        },
+        "name": "Greater Eighter",
+        "type": {
+          "bouldering": false,
+          "mixed": false,
+          "sport": true,
+          "tr": false,
+          "trad": false
+        },
+        "uuid": "2bf368e7-a298-4ec1-aece-d1d039356e2c"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08624,
+          "lng": -113.72903
+        },
+        "name": "White Flake",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4931aac2-4132-560a-a452-b6c065a2aaa0"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08624,
+          "lng": -113.72903
+        },
+        "name": "Psycho Driller",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "62e67093-1495-5fee-b261-f1b7aaba1c65"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08624,
+          "lng": -113.72903
+        },
+        "name": "Greater Eighter",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "84b9d6e8-0f89-5ec5-b0b9-6c91098dee9d"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 42.08624,
+          "lng": -113.72903
+        },
+        "name": "Forgotten Trails",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "99c1d1b3-af65-57b4-9d1f-9304f4b04184"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.08624,
+          "lng": -113.72903
+        },
+        "name": "Easy Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b03195c6-fe3b-5749-8976-4f5330bd7cfa"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.08624,
+          "lng": -113.72903
+        },
+        "name": "over hanging offwidth",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b611408c-1b24-52a7-8d49-32ea862199c7"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08624,
+          "lng": -113.72903
+        },
+        "name": "Finer Niner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b85cb2de-082d-5db6-a4c4-954778ac2fc6"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.08624,
+          "lng": -113.72903
+        },
+        "name": "Provo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c0c4de8c-7084-56d6-b7bb-d36f24e30d46"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08624,
+          "lng": -113.72903
+        },
+        "name": "Nogales",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "dca81279-884a-5224-9329-41f4551af742"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08624,
+          "lng": -113.72903
+        },
+        "name": "Tennish Anyone?",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f20fc1ef-8056-5879-9dfd-c8b51f5d6e48"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08624,
+      "lng": -113.72903
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Breadloaves",
+      "Lower Breadloaves - Provo Wall"
+    ],
+    "uuid": "46c60ec0-7f06-530c-885e-21d68dd19d45"
+  },
+  "fetched_at": "2026-07-03T19:20:30.603431+00:00",
+  "parent_uuid": "d666a404-5c2b-5e93-b458-e8e3b80f63ed"
+}

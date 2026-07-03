@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "Jail House Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67282,
+          "lng": -113.00064
+        },
+        "name": "Jailbreak",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6c4ccff3-81cb-5c42-9fec-f10c540e1b0a"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67282,
+          "lng": -113.00064
+        },
+        "name": "Stonebreaker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c99b4fe6-827c-581a-b538-2e093ee5af0d"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67282,
+          "lng": -113.00064
+        },
+        "name": "Back On The Chain Gang",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d7f59518-bdac-5012-a097-9f114715e428"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67282,
+      "lng": -113.00064
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Owl Cove Area",
+      "Jail House Wall"
+    ],
+    "uuid": "0b5632f9-e68b-51fe-a483-97115afff61d"
+  },
+  "fetched_at": "2026-07-03T19:20:54.536184+00:00",
+  "parent_uuid": "6cdac8c3-d9cc-5613-898d-8b81f7e499ef"
+}

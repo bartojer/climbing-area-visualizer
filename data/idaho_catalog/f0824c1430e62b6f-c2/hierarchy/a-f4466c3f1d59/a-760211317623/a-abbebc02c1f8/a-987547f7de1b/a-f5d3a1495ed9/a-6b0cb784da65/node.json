@@ -1,0 +1,76 @@
+{
+  "node_id": "6b0cb784-da65-5066-b4a7-9694b69200f7",
+  "source_area_uuid": "6b0cb784-da65-5066-b4a7-9694b69200f7",
+  "parent_id": "f5d3a149-5ed9-54c5-b0f2-e24bd8046e18",
+  "name": "Giant Cube Boulder",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "City of Rocks Bouldering",
+    "Checkered Demon",
+    "Giant Cube Boulder"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 1
+  },
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 42.06528,
+  "longitude": -113.70985,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.70985,
+    42.06528,
+    -113.70985,
+    42.06528
+  ],
+  "depth": 5,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

@@ -1,0 +1,327 @@
+{
+  "area": {
+    "area_name": "West Buttress - South",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.12441,
+          "lng": -113.67193
+        },
+        "name": "Poking Holes in the Firmament",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "12b7ab9d-be35-57e8-90d6-3a582ee4d756"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.12441,
+          "lng": -113.67193
+        },
+        "name": "Ryobi",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "39643be2-bada-5164-accf-8bc4510275bc"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.12441,
+          "lng": -113.67193
+        },
+        "name": "Drew's Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4b55ac51-9308-56f5-ae12-334884ca72b1"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.12441,
+          "lng": -113.67193
+        },
+        "name": "Shock and Awe",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "536894fb-ccd9-5f8c-8d13-94857c49203f"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.12441,
+          "lng": -113.67193
+        },
+        "name": "Just Right",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5f6cb453-bfa9-5a1b-9059-52bc042b93de"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 42.12441,
+          "lng": -113.67193
+        },
+        "name": "Sqench",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "64cd2aee-9e6a-53d9-8d1c-76d1e4c1db5c"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.12441,
+          "lng": -113.67193
+        },
+        "name": "Claim Jumper",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "75abbd08-d3bb-56be-99fb-03484e7077fc"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.12441,
+          "lng": -113.67193
+        },
+        "name": "Tiers of Joy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7a3dc0c9-1f2b-574e-b7cf-146b56052cc8"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.12441,
+          "lng": -113.67193
+        },
+        "name": "Genevive",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8304d296-3605-5164-ac2a-1947c9eae916"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.12441,
+          "lng": -113.67193
+        },
+        "name": "Accidental Spice",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "913c375b-ae50-5cda-9878-7a15f4f6de81"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 42.12441,
+          "lng": -113.67193
+        },
+        "name": "Bug City",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "950f4ff5-8fa1-5561-9e8a-d6d336078b5f"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.12441,
+          "lng": -113.67193
+        },
+        "name": "Friction Pants",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a03917a2-c8bb-5476-9eba-aecf43800f99"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.12441,
+          "lng": -113.67193
+        },
+        "name": "Sexcellent",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a27dc83e-5152-5413-b279-aaf9e1b04579"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.12441,
+          "lng": -113.67193
+        },
+        "name": "Enemy Combatant",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "a5da4df7-7c81-5682-874c-d42879953118"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.12441,
+          "lng": -113.67193
+        },
+        "name": "Scorpio Rising",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d88c6be8-96b3-59c6-9ba8-a917eea8eb3c"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.12441,
+          "lng": -113.67193
+        },
+        "name": "Layback and Relax",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "d95af026-213b-5b2a-9018-5593c63d16c2"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12441,
+      "lng": -113.67193
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "West Buttress - South"
+    ],
+    "uuid": "ab5f679d-68fc-5fac-86d5-6ac102974b3c"
+  },
+  "fetched_at": "2026-07-03T19:20:44.086959+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

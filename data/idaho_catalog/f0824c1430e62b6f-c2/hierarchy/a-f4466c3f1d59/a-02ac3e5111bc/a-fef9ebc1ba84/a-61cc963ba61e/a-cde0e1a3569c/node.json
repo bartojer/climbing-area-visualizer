@@ -1,0 +1,71 @@
+{
+  "node_id": "cde0e1a3-569c-58c8-8570-1798ae12f173",
+  "source_area_uuid": "cde0e1a3-569c-58c8-8570-1798ae12f173",
+  "parent_id": "61cc963b-a61e-52d7-880c-7b28bf97241f",
+  "name": "01. Rolling Stone",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Fins, The",
+    "Mortal Earth",
+    "01. Rolling Stone"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 6,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.72111,
+  "longitude": -113.07679,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.07679,
+    43.72111,
+    -113.07679,
+    43.72111
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-9f31b10c9ea93bbf"
+}

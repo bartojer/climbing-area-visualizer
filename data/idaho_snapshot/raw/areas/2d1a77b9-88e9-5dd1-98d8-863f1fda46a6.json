@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Cryin Shame Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 42.47967,
+          "lng": -114.19215
+        },
+        "name": "Toprope",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "43362b09-486c-5b86-94a0-0de5e9bab6c0"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.47967,
+          "lng": -114.19215
+        },
+        "name": "Cryin Shame",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "510418ce-d584-578a-91c2-e2abeb39520c"
+      }
+    ],
+    "metadata": {
+      "lat": 42.47967,
+      "lng": -114.19215
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "Cryin Shame Boulder"
+    ],
+    "uuid": "2d1a77b9-88e9-5dd1-98d8-863f1fda46a6"
+  },
+  "fetched_at": "2026-07-03T19:20:49.539098+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

@@ -1,0 +1,74 @@
+{
+  "node_id": "1211ef2d-08a0-5d6d-b21c-b306f0ff3767",
+  "source_area_uuid": "1211ef2d-08a0-5d6d-b21c-b306f0ff3767",
+  "parent_id": "cceadd79-e0bd-5647-a0f3-ee4d086ecec0",
+  "name": "Point Camp Ground Boulder",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Redfish Lake Bouldering",
+    "Point Camp Ground Boulder"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 1,
+  "direct_exclusions": {
+    "bouldering": 1
+  },
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 44.14058,
+  "longitude": -114.92711,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.92711,
+    44.14058,
+    -114.92711,
+    44.14058
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 17,
+  "icon_id": "chart-37239a7f8eddf3d8"
+}

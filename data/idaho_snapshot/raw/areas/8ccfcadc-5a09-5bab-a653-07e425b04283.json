@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Patina Pin",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 44.71887,
+          "lng": -115.87712
+        },
+        "name": "Top Rope",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "38042a15-33b8-5c98-92b8-0ac84fabf28f"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 44.71887,
+          "lng": -115.87712
+        },
+        "name": "Mr. Jugs",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5c41b16b-21c4-55fe-a9e8-96d0c4904aac"
+      }
+    ],
+    "metadata": {
+      "lat": 44.71887,
+      "lng": -115.87712
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Pins And Needles (McCall Area)",
+      "Pins, The",
+      "Patina Pin"
+    ],
+    "uuid": "8ccfcadc-5a09-5bab-a653-07e425b04283"
+  },
+  "fetched_at": "2026-07-03T19:20:24.556993+00:00",
+  "parent_uuid": "220f5faa-a9af-5155-a5ca-cbc251506f3a"
+}

@@ -1,0 +1,77 @@
+{
+  "node_id": "ff20106e-0efa-5922-9dba-5a1d85725e96",
+  "source_area_uuid": "ff20106e-0efa-5922-9dba-5a1d85725e96",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "South Park",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "South Park"
+  ],
+  "child_ids": [
+    "0a49d51c-fbee-563f-9ac9-56c1706800d2",
+    "249dbb7c-0b97-5cb6-b17a-fd087d23f622"
+  ],
+  "runtime_child_ids": [
+    "0a49d51c-fbee-563f-9ac9-56c1706800d2",
+    "249dbb7c-0b97-5cb6-b17a-fd087d23f622"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 15,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 17,
+  "included_count": 16,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 43.596325,
+  "longitude": -111.63286,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.63301,
+    43.59625,
+    -111.63271,
+    43.5964
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 16,
+  "icon_id": "chart-0e19cfe3527f484b"
+}

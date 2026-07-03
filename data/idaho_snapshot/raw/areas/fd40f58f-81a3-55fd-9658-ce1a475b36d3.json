@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "West Sector / The Sanctuary",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.1354,
+      "lng": -113.67
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "West Sector / The Sanctuary"
+    ],
+    "uuid": "fd40f58f-81a3-55fd-9658-ce1a475b36d3"
+  },
+  "fetched_at": "2026-07-03T19:20:11.864219+00:00",
+  "parent_uuid": "fa4cb753-db92-5c55-a1c5-a6d400b57edd"
+}

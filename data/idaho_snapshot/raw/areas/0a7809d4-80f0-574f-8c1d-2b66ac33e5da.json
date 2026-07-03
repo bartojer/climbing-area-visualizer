@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Table Boulder, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.5929,
+          "lng": -116.1445
+        },
+        "name": "Heel Hook",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "45d4b911-623e-5060-8a83-6aeca8926d6b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2+"
+        },
+        "metadata": {
+          "lat": 43.5929,
+          "lng": -116.1445
+        },
+        "name": "Sweaty Peach",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9be2bf5c-6ef7-5fba-ae3e-934476eac94b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.5929,
+          "lng": -116.1445
+        },
+        "name": "Under The Table",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "efa6dad7-073c-5c0a-b398-a1284d6fcfe8"
+      }
+    ],
+    "metadata": {
+      "lat": 43.5929,
+      "lng": -116.1445
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Table Rock",
+      "Table Boulder, The"
+    ],
+    "uuid": "0a7809d4-80f0-574f-8c1d-2b66ac33e5da"
+  },
+  "fetched_at": "2026-07-03T19:20:00.328318+00:00",
+  "parent_uuid": "ede80cab-7601-5f2f-801b-6ab48c26d132"
+}

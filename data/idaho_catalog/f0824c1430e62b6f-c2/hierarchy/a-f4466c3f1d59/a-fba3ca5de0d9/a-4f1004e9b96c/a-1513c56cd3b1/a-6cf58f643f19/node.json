@@ -1,0 +1,71 @@
+{
+  "node_id": "6cf58f64-3f19-5c06-b4d4-274bf24b0feb",
+  "source_area_uuid": "6cf58f64-3f19-5c06-b4d4-274bf24b0feb",
+  "parent_id": "1513c56c-d3b1-5a01-87f9-34c9a545ee4a",
+  "name": "Scatology Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Riggins Limestone",
+    "Projects, The",
+    "Scatology Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 0,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.383,
+  "longitude": -116.45447,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.45447,
+    45.383,
+    -116.45447,
+    45.383
+  ],
+  "depth": 4,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

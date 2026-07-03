@@ -1,0 +1,346 @@
+{
+  "area": {
+    "area_name": "Owl Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "Jeff-Boy-R.D.",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "01848173-deeb-50b9-aece-cc82a7c07958"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "Hot Date",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3bc87078-c2e2-5f72-b4e8-459fe9684389"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "Holey Trojans",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "523a3bc9-a29b-5362-a9a8-a2797593bc8a"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "The Slob",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "57a2b747-36db-5b37-8c83-3d3423754c5d"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "Heavy Petting",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6e56a991-04fa-564c-88e4-5a36a57d6d6c"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "Face Shot",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "768353b6-1060-53ce-9c5f-1239eee71066"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "Wet Dreams",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7d39e953-cde4-518a-aad6-6e9bf6fc1d3f"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "5.8ish",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "866f31b3-4fa6-576a-9ecb-2c829ba09faf"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "Black Mamba",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "951ac723-8a30-5ac6-ae00-d26c59f708dc"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "Space Shot",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9748cee6-d7df-5f27-9a62-8afebcdd71f8"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "Space Violator",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b53564c3-42bc-5734-a067-5469e9856103"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "[Redacted]",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "be78d727-471c-5b9c-905c-9c02909f3da9"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "First Date",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e2c86113-c9d7-50b1-bba9-efe87cbd06a6"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "Date Bait",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e6ff084e-abf2-5210-9519-e43745485893"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "DV8",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e8631c39-f605-58a9-8d73-548f08662d4d"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "Tow Job",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "efda3e5e-7431-5735-b556-d074217d2c69"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.67332,
+          "lng": -113.0016
+        },
+        "name": "Get Laid",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f521dd67-1938-52df-b85e-620f0d069942"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67332,
+      "lng": -113.0016
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Owl Cove Area",
+      "Owl Wall"
+    ],
+    "uuid": "8d2ac696-127a-59cd-a9cd-fac782ae8970"
+  },
+  "fetched_at": "2026-07-03T19:20:54.536184+00:00",
+  "parent_uuid": "6cdac8c3-d9cc-5613-898d-8b81f7e499ef"
+}

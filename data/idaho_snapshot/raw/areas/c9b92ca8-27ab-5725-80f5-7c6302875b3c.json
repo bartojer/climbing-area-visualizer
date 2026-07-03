@@ -1,0 +1,57 @@
+{
+  "area": {
+    "area_name": "Box Canyon",
+    "children": [
+      {
+        "area_name": "Texas Barbecue",
+        "uuid": "dde0a20f-da26-5969-be8f-c2ca6685cf83"
+      },
+      {
+        "area_name": "Sun Slab",
+        "uuid": "362cb3f0-dc3f-5b58-96a3-0a7e7f1c0863"
+      },
+      {
+        "area_name": "Sky Buttress",
+        "uuid": "9ce9a6a2-9602-5862-aa3e-f12e4b3d0a9e"
+      },
+      {
+        "area_name": "Shade Wall",
+        "uuid": "9de771b5-b56e-5ee4-b45b-7b7a39b12bf4"
+      },
+      {
+        "area_name": "Narrows Right Side, The",
+        "uuid": "34e3a22f-e23b-582a-bc8b-a5b250e51b7d"
+      },
+      {
+        "area_name": "Narrows left side, The",
+        "uuid": "11d1c1ee-02f3-5262-b960-8ba78ef5fb38"
+      },
+      {
+        "area_name": "Lower Canyon Slabs",
+        "uuid": "470d0cd1-ca8f-5401-8894-c6db552d10f8"
+      },
+      {
+        "area_name": "James Bond Wall",
+        "uuid": "4b102cce-e246-5830-9760-70beec754d55"
+      },
+      {
+        "area_name": "Bardini Wall",
+        "uuid": "7240b540-5a6e-53bf-834f-3051462958d6"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.865764444444444,
+      "lng": -112.91776666666667
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Box Canyon"
+    ],
+    "uuid": "c9b92ca8-27ab-5725-80f5-7c6302875b3c"
+  },
+  "fetched_at": "2026-07-03T19:19:49.892479+00:00",
+  "parent_uuid": "02ac3e51-11bc-5ac4-a837-7c27e05506b4"
+}

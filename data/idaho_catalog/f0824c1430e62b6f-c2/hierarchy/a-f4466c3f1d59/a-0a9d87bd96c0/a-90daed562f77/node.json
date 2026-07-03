@@ -1,0 +1,85 @@
+{
+  "node_id": "90daed56-2f77-5441-ab9f-234bade219df",
+  "source_area_uuid": "90daed56-2f77-5441-ab9f-234bade219df",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "Teddy Bear Cove",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Teddy Bear Cove"
+  ],
+  "child_ids": [
+    "481f1d0f-4893-5686-9a2a-cccfd4dab62e",
+    "b443c533-a967-5c68-a259-78ded3aaa830",
+    "03d0b972-4436-55fd-9d43-49b702d1b782",
+    "754aae29-c71b-547b-8422-d5cd47342cec",
+    "bf42f162-57a7-5c8a-810e-2aadccaa39ea",
+    "701c97fa-9425-5dae-b393-3d0ed881ba85",
+    "8180562f-abee-596d-9d9d-cad7a5df8c2b"
+  ],
+  "runtime_child_ids": [
+    "481f1d0f-4893-5686-9a2a-cccfd4dab62e",
+    "b443c533-a967-5c68-a259-78ded3aaa830",
+    "03d0b972-4436-55fd-9d43-49b702d1b782",
+    "754aae29-c71b-547b-8422-d5cd47342cec",
+    "bf42f162-57a7-5c8a-810e-2aadccaa39ea",
+    "701c97fa-9425-5dae-b393-3d0ed881ba85",
+    "8180562f-abee-596d-9d9d-cad7a5df8c2b"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 25,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 137,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 165,
+  "included_count": 165,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.72030238095238,
+  "longitude": -113.06904761904762,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.07421,
+    42.71538,
+    -113.06523,
+    42.72254
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 14,
+  "icon_id": "chart-c7c39bb7d8ba1f9a"
+}

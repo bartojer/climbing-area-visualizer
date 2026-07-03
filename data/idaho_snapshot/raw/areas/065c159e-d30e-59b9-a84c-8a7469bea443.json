@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Bob's Nose",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.59342,
+          "lng": -116.14663
+        },
+        "name": "DiscomBOBulator",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "15dff560-3ba7-58c6-957f-c900ded2e097"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.59342,
+          "lng": -116.14663
+        },
+        "name": "Bob's Nose",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "635e1640-b2e0-5417-9dfa-cce5281eba4c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.59342,
+          "lng": -116.14663
+        },
+        "name": "Bob the Seal",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bc3f461f-38cb-59b0-916f-043dc2e53482"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.59342,
+          "lng": -116.14663
+        },
+        "name": "Bob Down Under",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dd71ce6d-c1ee-53d5-84f7-77292e07fdd1"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.59342,
+          "lng": -116.14663
+        },
+        "name": "Bob's Down Under Traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f681d444-2759-5f6f-b2c8-4cf0d1b93e30"
+      }
+    ],
+    "metadata": {
+      "lat": 43.59342,
+      "lng": -116.14663
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Table Rock",
+      "Bob's Nose"
+    ],
+    "uuid": "065c159e-d30e-59b9-a84c-8a7469bea443"
+  },
+  "fetched_at": "2026-07-03T19:20:00.913728+00:00",
+  "parent_uuid": "ede80cab-7601-5f2f-801b-6ab48c26d132"
+}

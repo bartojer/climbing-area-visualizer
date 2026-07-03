@@ -1,0 +1,38 @@
+{
+  "area": {
+    "area_name": "East Pull Out",
+    "children": [
+      {
+        "area_name": "Upper Main",
+        "uuid": "d4a67048-ec90-5a94-9426-8dd74d4547f7"
+      },
+      {
+        "area_name": "Red Wall",
+        "uuid": "e767aa80-6951-5fa5-aebb-fd2f08ecc6d1"
+      },
+      {
+        "area_name": "Rail Yard, The",
+        "uuid": "1e9792f7-737d-529d-984a-2154000a80f8"
+      },
+      {
+        "area_name": "Midwest, The",
+        "uuid": "c7ab5ada-438f-5415-84f7-1d7fe7890236"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 48.15734,
+      "lng": -116.79465
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Laclede",
+      "East Pull Out"
+    ],
+    "uuid": "bc14a07f-4e44-5df3-b9f9-4d26446db141"
+  },
+  "fetched_at": "2026-07-03T19:20:14.293155+00:00",
+  "parent_uuid": "05045982-a97d-5e4d-a227-507e9f26aed7"
+}

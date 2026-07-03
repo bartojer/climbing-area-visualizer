@@ -1,0 +1,175 @@
+{
+  "area": {
+    "area_name": "10. Dark Side of the Moon",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.72127,
+          "lng": -113.07766
+        },
+        "name": "Wish You Were Here",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1f4c14ff-c8b4-5806-9903-14f1be9c972e"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.72127,
+          "lng": -113.07766
+        },
+        "name": "Another One Bites the Dust",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2ee86175-96ad-5b1b-b9af-24fdf549887c"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 43.72127,
+          "lng": -113.07766
+        },
+        "name": "Cherts So Good",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "35c3539f-9b0b-5d92-80c2-4d116572c1a2"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.72127,
+          "lng": -113.07766
+        },
+        "name": "Crazy Diamond",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "39aa7539-edbb-53d6-a1ab-88c10c5e0ccf"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.72127,
+          "lng": -113.07766
+        },
+        "name": "Freebird",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "64b46c49-6683-54d3-95a2-4912f8cfb584"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 43.72127,
+          "lng": -113.07766
+        },
+        "name": "Dream Weaver",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "67ecd4c7-3a67-553b-99f1-c6dba7e064aa"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.72127,
+          "lng": -113.07766
+        },
+        "name": "Golden Years",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bf3b03f6-d43a-5d3f-ae13-20830f20b826"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.72127,
+          "lng": -113.07766
+        },
+        "name": "White Rabbit",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e70ce500-9d27-5ffc-9218-e508a5c3adc7"
+      }
+    ],
+    "metadata": {
+      "lat": 43.72127,
+      "lng": -113.07766
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Mortal Earth",
+      "10. Dark Side of the Moon"
+    ],
+    "uuid": "3771fc13-6296-537d-bba4-71b4ee304167"
+  },
+  "fetched_at": "2026-07-03T19:20:21.581670+00:00",
+  "parent_uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+}

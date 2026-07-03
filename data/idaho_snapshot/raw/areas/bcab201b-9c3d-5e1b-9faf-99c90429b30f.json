@@ -1,0 +1,327 @@
+{
+  "area": {
+    "area_name": "Ivy League Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.83763,
+          "lng": -112.41896
+        },
+        "name": "62A (Multi Face)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "14216da9-d54b-5eb8-bab2-0c02850c0059"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.83763,
+          "lng": -112.41896
+        },
+        "name": "65",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "16d4fdf2-4b0e-5082-8452-f6df6833053f"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.83763,
+          "lng": -112.41896
+        },
+        "name": "68",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "2ec102ad-7b6b-5723-a499-33ee6ee128d7"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.83763,
+          "lng": -112.41896
+        },
+        "name": "67",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "2ee76594-1b4e-5bfd-afcc-52d90a0399f7"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.83763,
+          "lng": -112.41896
+        },
+        "name": "73",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "44e2ac1d-f713-5291-a178-6959ff5367c0"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.83763,
+          "lng": -112.41896
+        },
+        "name": "68A",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "5819a407-cada-527f-acbb-d6ea3f84fa09"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.83763,
+          "lng": -112.41896
+        },
+        "name": "Route 66 (66)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "6f214ad1-1552-5b91-ac92-338760f5d983"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.83763,
+          "lng": -112.41896
+        },
+        "name": "72",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "6fd0cb7e-b5da-5c5c-9cf3-94420f537795"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.83763,
+          "lng": -112.41896
+        },
+        "name": "64",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "7469e677-8fcc-595b-990f-ca9bfab39634"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.83763,
+          "lng": -112.41896
+        },
+        "name": "70",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "76dcf96d-f271-5cda-954e-6e68cd6f7d81"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.83763,
+          "lng": -112.41896
+        },
+        "name": "69",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "82669efe-875d-5276-bec2-143663b10171"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.83763,
+          "lng": -112.41896
+        },
+        "name": "71 (White Line)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "a3204b3e-3029-5f8c-b047-581a35f5f6b9"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.83763,
+          "lng": -112.41896
+        },
+        "name": "65A (Leap of Faith)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "c71809fe-8881-5f1b-b6b6-d5977405dae2"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 42.83763,
+          "lng": -112.41896
+        },
+        "name": "74",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "cf2d37fc-8ffb-5b50-a32c-9369e58d5e5b"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.83763,
+          "lng": -112.41896
+        },
+        "name": "75",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "cf9415c9-5fbe-54c3-8d4e-1d934c73857e"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.83763,
+          "lng": -112.41896
+        },
+        "name": "63",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "e47d1468-213d-511b-8c94-257e212dd7e8"
+      }
+    ],
+    "metadata": {
+      "lat": 42.83763,
+      "lng": -112.41896
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Ross Park",
+      "Sunny Side",
+      "Ivy League Wall"
+    ],
+    "uuid": "bcab201b-9c3d-5e1b-9faf-99c90429b30f"
+  },
+  "fetched_at": "2026-07-03T19:20:51.569343+00:00",
+  "parent_uuid": "125b1b94-8367-5d5d-8c24-af7ead7ac83a"
+}

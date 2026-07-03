@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Lookout Dome",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 48.77317,
+          "lng": -116.74365
+        },
+        "name": "NW Dihedral",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1fd5d03c-2d5f-5ae4-9de8-8e5727a71ab0"
+      },
+      {
+        "grades": {
+          "french": "4a",
+          "yds": "5.4"
+        },
+        "metadata": {
+          "lat": 48.77317,
+          "lng": -116.74365
+        },
+        "name": "SE Slab",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c1524a06-9158-5776-ba1e-13f78acee838"
+      }
+    ],
+    "metadata": {
+      "lat": 48.77317,
+      "lng": -116.74365
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Selkirk Crest, The",
+      "Lookout Dome"
+    ],
+    "uuid": "41a11eea-e21e-5687-b6e8-f4d3d18121a2"
+  },
+  "fetched_at": "2026-07-03T19:20:12.174035+00:00",
+  "parent_uuid": "ad2a37f4-8c08-5e60-910d-bfbb1b703748"
+}

@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "Bar Stool",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.67638,
+          "lng": -112.98926
+        },
+        "name": "Gravity Storm",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "30307aff-43b8-5646-9594-84914ed91fc4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.67638,
+          "lng": -112.98926
+        },
+        "name": "Corner Pocket",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "510e6f0e-24d0-5a44-9a9f-85e0a40139b2"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.67638,
+          "lng": -112.98926
+        },
+        "name": "Beer Goggles",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "640791c8-e76b-5c63-acef-f2c556f6c24a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.67638,
+          "lng": -112.98926
+        },
+        "name": "On the Rocks",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fda8d740-13da-598d-ba93-906cb5e89534"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67638,
+      "lng": -112.98926
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Bar Stool"
+    ],
+    "uuid": "08544c12-78a8-5270-a6fb-7303ecfd7c85"
+  },
+  "fetched_at": "2026-07-03T19:20:53.633434+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

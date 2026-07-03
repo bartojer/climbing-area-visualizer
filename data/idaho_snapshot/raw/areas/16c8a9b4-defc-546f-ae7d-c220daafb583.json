@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Saddle's Horn, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 43.89506,
+          "lng": -112.95145
+        },
+        "name": "Howe The West Was Won",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "06adb81c-2254-5bf5-a484-0ab450b8ae52"
+      }
+    ],
+    "metadata": {
+      "lat": 43.89506,
+      "lng": -112.95145
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lemhi Range",
+      "Saddle's Horn, The"
+    ],
+    "uuid": "16c8a9b4-defc-546f-ae7d-c220daafb583"
+  },
+  "fetched_at": "2026-07-03T19:19:56.483489+00:00",
+  "parent_uuid": "adecc309-9c54-5f6e-95a5-3dc8bf795a41"
+}

@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "5 Long Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "All Jammed Up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "64952546-850d-5ca2-808e-24f8459983c1"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Danger Zone",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9e0011f2-4a07-5c2c-8d53-9cdacdadb2b8"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Firefall",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bec50536-0deb-55fb-afdc-dc3fc948c3d9"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Black Tide",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c8638178-b199-5d12-a28c-7589b8a71132"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67509,
+      "lng": -112.99827
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Main Wall",
+      "5 Long Wall"
+    ],
+    "uuid": "32f98e2d-83db-5828-bf81-1ce136b684a1"
+  },
+  "fetched_at": "2026-07-03T19:20:54.999936+00:00",
+  "parent_uuid": "7c378e70-5a23-541c-beca-8d6b7977e7aa"
+}

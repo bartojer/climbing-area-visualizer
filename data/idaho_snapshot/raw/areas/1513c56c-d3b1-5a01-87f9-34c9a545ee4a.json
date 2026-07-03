@@ -1,0 +1,46 @@
+{
+  "area": {
+    "area_name": "Projects, The",
+    "children": [
+      {
+        "area_name": "Wuh Wall",
+        "uuid": "b1a83c9c-2871-5dcb-bbfb-4b31964fb716"
+      },
+      {
+        "area_name": "Undertow Wall",
+        "uuid": "cc7816d5-2f7a-5f04-8aba-cf231e24281c"
+      },
+      {
+        "area_name": "Scatology Wall",
+        "uuid": "6cf58f64-3f19-5c06-b4d4-274bf24b0feb"
+      },
+      {
+        "area_name": "Head of Sasquatch Wall",
+        "uuid": "89780413-a345-5101-987c-116a7b2a1be3"
+      },
+      {
+        "area_name": "Funky Buddha Area",
+        "uuid": "3e3e0a10-b755-59ac-81ce-8d6313dce262"
+      },
+      {
+        "area_name": "Bitch Magnet Area",
+        "uuid": "3dc0ae50-fd76-54d8-9d9c-a5479c47f34e"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 45.383,
+      "lng": -116.45446833333334
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Riggins Limestone",
+      "Projects, The"
+    ],
+    "uuid": "1513c56c-d3b1-5a01-87f9-34c9a545ee4a"
+  },
+  "fetched_at": "2026-07-03T19:20:03.831573+00:00",
+  "parent_uuid": "4f1004e9-b96c-5f00-937a-57896aba7430"
+}

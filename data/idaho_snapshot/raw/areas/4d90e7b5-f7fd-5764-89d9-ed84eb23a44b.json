@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "central",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.17047,
+          "lng": -116.51075
+        },
+        "name": "Directly Less Than",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0f66643f-4507-5261-9871-8763cdaf85f9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-2"
+        },
+        "metadata": {
+          "lat": 42.17047,
+          "lng": -116.51075
+        },
+        "name": "Thats Pretty Tal",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "87e3f0d0-7c89-5c4c-8ca5-1a85a981cba5"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1+"
+        },
+        "metadata": {
+          "lat": 42.17047,
+          "lng": -116.51075
+        },
+        "name": "Nose Job",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ae3e5976-403a-5834-a0a1-c7a04dfd358a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.17047,
+          "lng": -116.51075
+        },
+        "name": "Less Than",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dd4db848-3356-59e4-bd3c-22b0afc841ad"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.17047,
+          "lng": -116.51075
+        },
+        "name": "9mm",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ee7da93c-4d42-5e6c-8917-792a91637da3"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.17047,
+          "lng": -116.51075
+        },
+        "name": "Deathhedral",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "efe433fd-42d3-50b3-883d-3d32b555aed4"
+      }
+    ],
+    "metadata": {
+      "lat": 42.17047,
+      "lng": -116.51075
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Projects, The",
+      "central"
+    ],
+    "uuid": "4d90e7b5-f7fd-5764-89d9-ed84eb23a44b"
+  },
+  "fetched_at": "2026-07-03T19:20:03.500063+00:00",
+  "parent_uuid": "3db46c22-91bb-501b-9293-601cfce4ef4f"
+}

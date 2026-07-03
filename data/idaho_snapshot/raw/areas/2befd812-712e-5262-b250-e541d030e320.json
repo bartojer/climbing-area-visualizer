@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Lion's Creek",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 48.75819,
+          "lng": -116.73153
+        },
+        "name": "The Lion King",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1ebc871d-8103-5ae8-8906-bead36925cd1"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 48.75819,
+          "lng": -116.73153
+        },
+        "name": "Urban Refugee",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "41163b09-34d4-5658-aa75-96dc54900a48"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 48.75819,
+          "lng": -116.73153
+        },
+        "name": "The Gateway",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "42d5e8f5-803e-5660-a817-f3e2f89ffe3e"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.75819,
+          "lng": -116.73153
+        },
+        "name": "White Slabbath",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4db290ea-81a2-5d6d-907a-ab4cc6edd36c"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 48.75819,
+          "lng": -116.73153
+        },
+        "name": "The Hansen Project",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "bfd33fda-9cb3-5c1e-a27a-0a70fb7f8bd7"
+      }
+    ],
+    "metadata": {
+      "lat": 48.75819,
+      "lng": -116.73153
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Selkirk Crest, The",
+      "Lion's Creek"
+    ],
+    "uuid": "2befd812-712e-5262-b250-e541d030e320"
+  },
+  "fetched_at": "2026-07-03T19:20:12.174035+00:00",
+  "parent_uuid": "ad2a37f4-8c08-5e60-910d-bfbb1b703748"
+}

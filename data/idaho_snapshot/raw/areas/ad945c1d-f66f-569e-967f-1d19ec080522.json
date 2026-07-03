@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "Mothership and Steak Boulders",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9034,
+          "lng": -111.5511
+        },
+        "name": "Chad's Traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0a4ed851-db40-505d-a761-dab8f4c9dde9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9034,
+          "lng": -111.5511
+        },
+        "name": "Driving Rocketships",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "18cbca29-ee46-5a49-9c65-db8127d82407"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 43.9034,
+          "lng": -111.5511
+        },
+        "name": "Crop Circles",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "37a0d105-8e5a-5499-97ca-7d7eecd04073"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9034,
+          "lng": -111.5511
+        },
+        "name": "Chad Sr.",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "74e6fe95-4781-5360-901b-0671938d28a2"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V10"
+        },
+        "metadata": {
+          "lat": 43.9034,
+          "lng": -111.5511
+        },
+        "name": "Control of Nature",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "90f6bdc9-4ecd-5635-b8bf-88a346d14d2c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9034,
+          "lng": -111.5511
+        },
+        "name": "Ufology",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d9c9ba93-5084-5b27-b25e-31f05ad92f19"
+      }
+    ],
+    "metadata": {
+      "lat": 43.9034,
+      "lng": -111.5511
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Mothership and Steak Boulders"
+    ],
+    "uuid": "ad945c1d-f66f-569e-967f-1d19ec080522"
+  },
+  "fetched_at": "2026-07-03T19:20:16.151251+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

@@ -1,0 +1,97 @@
+{
+  "area": {
+    "area_name": "Below the dam buttress",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 44.26751,
+          "lng": -114.73258
+        },
+        "name": "The green iguana",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2cdec7c0-0fb2-5868-a3ca-9cc185939ed4"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 44.26751,
+          "lng": -114.73258
+        },
+        "name": "Andre the giant",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3903727b-c21c-5b94-b1d8-9d9f1df74cc5"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 44.26751,
+          "lng": -114.73258
+        },
+        "name": "Attack of the spider monkey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "eef58636-cc3a-5600-aec3-32b9f058c420"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 44.26751,
+          "lng": -114.73258
+        },
+        "name": "Kiss of the spider woman",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f4ba303c-7a71-5530-8ee2-be3af09eea2c"
+      }
+    ],
+    "metadata": {
+      "lat": 44.26751,
+      "lng": -114.73258
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Below the dam buttress"
+    ],
+    "uuid": "63a240a7-50c7-55a9-bd12-3e79472039e7"
+  },
+  "fetched_at": "2026-07-03T19:19:49.430619+00:00",
+  "parent_uuid": "02ac3e51-11bc-5ac4-a837-7c27e05506b4"
+}

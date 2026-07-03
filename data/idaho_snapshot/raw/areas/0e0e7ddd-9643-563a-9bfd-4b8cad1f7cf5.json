@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Block, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 47.7029,
+          "lng": -116.9528
+        },
+        "name": "Distractions",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "4c04c67e-0fde-5ac3-bffe-f3aa82cb574e"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 47.7029,
+          "lng": -116.9528
+        },
+        "name": "Rock Whoopie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "7af01e9d-b543-52bf-a416-e67abf28af49"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 47.7029,
+          "lng": -116.9528
+        },
+        "name": "Disco",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "8763e47d-1d68-5c4f-ac60-a6be93aa2cd8"
+      }
+    ],
+    "metadata": {
+      "lat": 47.7029,
+      "lng": -116.9528
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park",
+      "Block, The"
+    ],
+    "uuid": "0e0e7ddd-9643-563a-9bfd-4b8cad1f7cf5"
+  },
+  "fetched_at": "2026-07-03T19:20:13.392235+00:00",
+  "parent_uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+}

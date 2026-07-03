@@ -1,0 +1,70 @@
+{
+  "node_id": "0ab558bb-b346-5f50-a0d3-2d4a23bb6099",
+  "source_area_uuid": "0ab558bb-b346-5f50-a0d3-2d4a23bb6099",
+  "parent_id": "588fba6f-e19b-5192-a258-1d7b8c34795a",
+  "name": "South Face of the Flatiron, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Hells Canyon",
+    "South Face of the Flatiron, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 4,
+  "candidate_count": 4,
+  "included_count": 4,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.1313,
+  "longitude": -116.732,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.732,
+    45.1313,
+    -116.732,
+    45.1313
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-3b37229ff323a70c"
+}

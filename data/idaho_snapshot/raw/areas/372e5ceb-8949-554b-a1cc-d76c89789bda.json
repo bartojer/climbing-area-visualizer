@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "El Capitan",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.94141,
+          "lng": -114.93488
+        },
+        "name": "Ping Ridge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0ad9e752-17e0-50a1-a45f-324550d8884d"
+      }
+    ],
+    "metadata": {
+      "lat": 43.94141,
+      "lng": -114.93488
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Sawtooth Range, The",
+      "El Capitan"
+    ],
+    "uuid": "372e5ceb-8949-554b-a1cc-d76c89789bda"
+  },
+  "fetched_at": "2026-07-03T19:19:59.113862+00:00",
+  "parent_uuid": "8266fe69-367d-5b54-85ff-1179675b468e"
+}

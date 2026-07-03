@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Point Camp Ground Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 44.14058,
+          "lng": -114.92711
+        },
+        "name": "Local's Lieback",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "b3942ca9-e1f9-5314-bc57-9c9153c32734"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 44.14058,
+          "lng": -114.92711
+        },
+        "name": "Unnamed",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ba01c456-e642-518d-a114-1a4eba3f336d"
+      }
+    ],
+    "metadata": {
+      "lat": 44.14058,
+      "lng": -114.92711
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Redfish Lake Bouldering",
+      "Point Camp Ground Boulder"
+    ],
+    "uuid": "1211ef2d-08a0-5d6d-b21c-b306f0ff3767"
+  },
+  "fetched_at": "2026-07-03T19:19:56.483489+00:00",
+  "parent_uuid": "cceadd79-e0bd-5647-a0f3-ee4d086ecec0"
+}

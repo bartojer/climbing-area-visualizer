@@ -1,0 +1,30 @@
+{
+  "area": {
+    "area_name": "06. Power Line Crag",
+    "children": [
+      {
+        "area_name": "02. Left Section",
+        "uuid": "9cdea0b3-a73f-5303-b03a-18eb7db84e1e"
+      },
+      {
+        "area_name": "01. Right Section",
+        "uuid": "9b5ba12a-c94f-5e71-98ee-87817919296c"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.717695,
+      "lng": -113.06886
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "06. Power Line Crag"
+    ],
+    "uuid": "bf42f162-57a7-5c8a-810e-2aadccaa39ea"
+  },
+  "fetched_at": "2026-07-03T19:20:17.947229+00:00",
+  "parent_uuid": "90daed56-2f77-5441-ab9f-234bade219df"
+}

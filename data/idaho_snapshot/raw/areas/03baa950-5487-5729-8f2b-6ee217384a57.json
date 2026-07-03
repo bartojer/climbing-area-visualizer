@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "War and Peace Cave",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 45.1292,
+          "lng": -116.738
+        },
+        "name": "War and Peace",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "91975aae-209c-5d16-8678-1ea55adfe4e0"
+      }
+    ],
+    "metadata": {
+      "lat": 45.1292,
+      "lng": -116.738
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Hells Canyon",
+      "War and Peace Cave"
+    ],
+    "uuid": "03baa950-5487-5729-8f2b-6ee217384a57"
+  },
+  "fetched_at": "2026-07-03T19:20:04.124893+00:00",
+  "parent_uuid": "588fba6f-e19b-5192-a258-1d7b8c34795a"
+}

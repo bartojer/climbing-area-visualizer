@@ -1,0 +1,70 @@
+{
+  "node_id": "bef28241-7c92-5577-9850-e58dce868956",
+  "source_area_uuid": "bef28241-7c92-5577-9850-e58dce868956",
+  "parent_id": "1626afb3-800a-58e7-a542-0812588298c8",
+  "name": "Rearing stallion peak",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Pioneer Range",
+    "Rearing stallion peak"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.78182,
+  "longitude": -114.12954,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.12954,
+    43.78182,
+    -114.12954,
+    43.78182
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-e79f75ea5d394832"
+}

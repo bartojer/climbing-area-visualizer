@@ -1,0 +1,155 @@
+{
+  "area": {
+    "area_name": "Fringe, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.53729,
+          "lng": -116.0879
+        },
+        "name": "3 Guys 3 Cracks  2",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4b45aabb-13a8-5090-812e-f0491bc5fee1"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.53729,
+          "lng": -116.0879
+        },
+        "name": "3 Guys 3 Cracks  1",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5874f89b-7566-566d-bd92-4c1655d14f2f"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.53729,
+          "lng": -116.0879
+        },
+        "name": "Poodle Boy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5a9fbb1d-2a4a-5f81-b0fe-5fb86ef876af"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.53729,
+          "lng": -116.0879
+        },
+        "name": "Jim Fall Memorial",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "97109fde-8ae5-596a-8e6c-a62d45854a93"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.53729,
+          "lng": -116.0879
+        },
+        "name": "The Remnant",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "974203ee-5020-524e-9e33-18edb35e9ed4"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 43.53729,
+          "lng": -116.0879
+        },
+        "name": "Cochise Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "adb47be3-02a5-5183-8035-d1cc52eead7c"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.53729,
+          "lng": -116.0879
+        },
+        "name": "3 Guys 3 Cracks  3",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c0229c77-8531-5030-bd44-e27242cdd73b"
+      }
+    ],
+    "metadata": {
+      "lat": 43.53729,
+      "lng": -116.0879
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Black Cliffs",
+      "Fringe, The"
+    ],
+    "uuid": "e11c68fc-8b13-53d2-b906-f5011eb27a8d"
+  },
+  "fetched_at": "2026-07-03T19:20:05.251157+00:00",
+  "parent_uuid": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c"
+}

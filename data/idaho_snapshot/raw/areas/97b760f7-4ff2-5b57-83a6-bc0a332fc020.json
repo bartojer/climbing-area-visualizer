@@ -1,0 +1,364 @@
+{
+  "area": {
+    "area_name": "Eastside",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Hell in a handbasket",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "096980b1-59f8-503a-8fa0-bf3b09f341dd"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Devil's Advocate",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "17bd75fb-32d4-5e19-81bd-2d9461e71618"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Hell or High Water",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "46546bfc-7b9d-5ca8-9185-af12bfa29063"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Road to Hell",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4ba1dca9-370e-533a-a7b0-cfedf7acb2fb"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Devil's Brew",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "586126a0-20fe-58ad-a2d1-1f80efbf9726"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Smear Campaign",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6789cb22-4706-5c1b-a9bb-a26dbcab7e74"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Good Intentions",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6bb75929-1841-5d5b-b7ab-16d4c443a2dc"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Hellion",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "731a2a3c-6c9f-56f6-a35d-123d72849388"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Sneaky Little Devil",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "92b3749a-e0b6-58a0-9d39-6365520c28d9"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Devil's Hopscotch",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "965b0441-bd65-540d-9067-b2562d722acd"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Seventh Circle of Hell",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "97b02dbe-2367-5513-add5-1a342eb6fd4d"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Four Horsemen",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a9f7ed3b-5556-59d0-a343-18442cbafbf2"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Blast Zone",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ace8327c-529c-5e69-b3bb-fe90a39dbae8"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Give 'em Hell",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "be2cf03a-1098-535e-9d63-b7784e783fc4"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Hell's Bells",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dd32356b-aba0-5c95-ac7d-a21a10566870"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Devil in Disguise",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ddcd806a-937d-520d-88f0-68a828ffcf75"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Hell Hath no Fury",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e677fa61-9fff-5def-8a57-7690a8dd5c7b"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 46.3428,
+          "lng": -117.03729
+        },
+        "name": "Devil's Hands",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f9c362c6-0399-531f-b600-17a36e8ac697"
+      }
+    ],
+    "metadata": {
+      "lat": 46.3428,
+      "lng": -117.03729
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Hells Gate",
+      "Eastside"
+    ],
+    "uuid": "97b760f7-4ff2-5b57-83a6-bc0a332fc020"
+  },
+  "fetched_at": "2026-07-03T19:20:14.293155+00:00",
+  "parent_uuid": "9dd4583d-1bd9-572f-8ece-b46ef26b17d7"
+}

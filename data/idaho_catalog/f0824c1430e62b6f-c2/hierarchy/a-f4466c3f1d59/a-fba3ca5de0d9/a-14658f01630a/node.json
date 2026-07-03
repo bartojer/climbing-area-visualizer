@@ -1,0 +1,71 @@
+{
+  "node_id": "14658f01-630a-5d5d-9bf3-dd0ddabd5a75",
+  "source_area_uuid": "14658f01-630a-5d5d-9bf3-dd0ddabd5a75",
+  "parent_id": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad",
+  "name": "Crooked River",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Crooked River"
+  ],
+  "child_ids": [
+    "94763f91-9ef9-5ea0-9aa0-82135620a5e6"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 7,
+  "included_count": 7,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.95057,
+  "longitude": -115.59596,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -115.59596,
+    43.95057,
+    -115.59596,
+    43.95057
+  ],
+  "depth": 2,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": "chart-a3404b5066bffc5a"
+}

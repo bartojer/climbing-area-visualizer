@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "Bath Rock - Southwest",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.07493,
+          "lng": -113.72219
+        },
+        "name": "Prey for Me",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "14c9dec2-f1e5-573f-aa00-9a0ae9342af2"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.07493,
+          "lng": -113.72219
+        },
+        "name": "Calamari",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "40e2d6d8-fc7e-5e9f-b1e2-c02063a0a802"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 42.07493,
+          "lng": -113.72219
+        },
+        "name": "White Hueco's",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "688c7af7-e63d-56e9-a6f4-8af3fc410652"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.07493,
+          "lng": -113.72219
+        },
+        "name": "Immortal Porpoises",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "77e7711d-f6fb-5050-bc77-35439090897d"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07493,
+      "lng": -113.72219
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Bath Rock",
+      "Bath Rock - Southwest"
+    ],
+    "uuid": "f328e0fb-af8e-504b-a18a-a7ba5b0736dc"
+  },
+  "fetched_at": "2026-07-03T19:20:30.937073+00:00",
+  "parent_uuid": "01dd8e0f-2fb2-5c5f-9917-7c996dc01b1d"
+}

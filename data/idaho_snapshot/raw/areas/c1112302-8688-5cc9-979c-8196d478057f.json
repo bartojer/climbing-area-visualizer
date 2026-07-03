@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Bambi's Mom Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6-7"
+        },
+        "metadata": {
+          "lat": 45.31071,
+          "lng": -113.90627
+        },
+        "name": "Dad bod",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0753f1a7-6d73-541a-874d-c672f76d0f76"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 45.31071,
+          "lng": -113.90627
+        },
+        "name": "Lazy Bum",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "542a26b3-7ed1-5c5b-9486-47c9983f039a"
+      }
+    ],
+    "metadata": {
+      "lat": 45.31071,
+      "lng": -113.90627
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Salmon Idaho Bouldering",
+      "Bambi's Mom Boulder"
+    ],
+    "uuid": "c1112302-8688-5cc9-979c-8196d478057f"
+  },
+  "fetched_at": "2026-07-03T19:20:00.031679+00:00",
+  "parent_uuid": "1ac30e92-c6eb-577d-aea3-56bc61879d8a"
+}

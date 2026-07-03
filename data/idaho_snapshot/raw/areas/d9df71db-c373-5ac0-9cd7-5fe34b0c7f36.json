@@ -1,0 +1,139 @@
+{
+  "area": {
+    "area_name": "Nordic Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Ulfberht",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "342b46c9-1952-531d-82f7-1703e7df4bbb"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Sk\u00e5l",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3864bf68-1ca8-59ce-b836-0b9d4641799d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Kamaloso",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "82591f9e-84e6-5625-8e6d-eea398cc943a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Odin's Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "908e71f5-40b9-5beb-ae9a-e87acd3d023d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Odin's Arete Direct",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e4822991-029a-540d-b7a1-b69be86cddad"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Valhalla",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f3b9d4de-8701-5ee6-b5c0-2e587f1702e5"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68163,
+      "lng": -112.98597
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Garden of the Gods",
+      "Ancient Cluster",
+      "Nordic Boulder"
+    ],
+    "uuid": "d9df71db-c373-5ac0-9cd7-5fe34b0c7f36"
+  },
+  "fetched_at": "2026-07-03T19:20:59.796893+00:00",
+  "parent_uuid": "be9afceb-0dbb-56bd-a98c-4651305bb9e2"
+}

@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Gunk Bluff",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.86348,
+          "lng": -111.15146
+        },
+        "name": "Looking Glass",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0c506104-579f-55dd-8cb7-576c54a9234e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1+"
+        },
+        "metadata": {
+          "lat": 43.86348,
+          "lng": -111.15146
+        },
+        "name": "Flat Earthers",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9024ddec-14b9-5d39-b3b9-828580474821"
+      }
+    ],
+    "metadata": {
+      "lat": 43.86348,
+      "lng": -111.15146
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Badger Creek Boulders",
+      "Gunk Bluff"
+    ],
+    "uuid": "011c57ba-c1f4-5b9d-a72d-53ff094535d1"
+  },
+  "fetched_at": "2026-07-03T19:20:20.969713+00:00",
+  "parent_uuid": "d5598407-4a9e-5e5c-b1fd-d3f7f0aea680"
+}

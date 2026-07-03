@@ -1,0 +1,439 @@
+{
+  "area": {
+    "area_name": "Midget Widget",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Little Widgets",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1896e977-5b62-5931-8090-473baa378ef6"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Desert Rats Be Damned",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "27fd66c5-f79a-5409-9fda-efcd8adc2fca"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Three Piece Chicken Widget Meal",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "37ae807d-4fb4-5ee0-9ead-04c6b1ab1aba"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Get Jiggy Widget",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "42538043-7bc4-535d-b8ce-c4e955c83731"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Little Widget Big Widget",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "438d7e68-d26a-53cc-9ebd-9d989bfec1a0"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Widget of Oz",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4ecfc14d-64b6-5f98-b636-2a3d4527fb29"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Got Widgets?",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4f474877-c4bb-5314-9a07-e7d61065faa3"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Widgets are for Kids",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "578e0e12-638a-5916-87c6-5240397a5d63"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Sport Project 3",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5b398766-2708-5646-b0d7-fc51494862e3"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Bitchin' Widget",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "657821f8-d98f-5f42-a2e4-82bd70d84814"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Why\u2019s everything a widget?",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "66732c8f-2e99-519f-8f8d-5f9984d6091f"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Sport Project 2",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6ee403b0-6157-58ca-990e-88c2021d282d"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Middle Widget",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "88c56579-95f7-57c1-b743-99024b9e9c99"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8-"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Finger widget",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "922939f3-e789-5f1d-b84c-046ac2979147"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Damn the Man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9bbfd4ec-0b3e-5540-89a5-56c47cc29c9e"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Wicked Widget of the West",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a09abf03-9d98-5308-b719-ab1230500c61"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Heavy Metal Widget",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c4a8895d-498f-5509-9290-8bd755677ff2"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Sport Project 1",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c5c8a4cd-a816-5d6f-a632-23f363fbb0e5"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Crack-a-Lackin'",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e2990f0b-cdf1-5e1b-b584-833fc08e1400"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "T-Rad",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e6b203e3-89f7-5339-b96b-7b995f1028b0"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Midgets midget",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ece1df52-1d92-5dd2-a277-9a5e260780d7"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.53249,
+          "lng": -111.70104
+        },
+        "name": "Trad Project",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "fee8f8b6-1b76-5bfa-b298-26aa3c58cb3c"
+      }
+    ],
+    "metadata": {
+      "lat": 43.53249,
+      "lng": -111.70104
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Midget Widget"
+    ],
+    "uuid": "977ce419-34d8-52a0-b5c5-a5e2b30353c2"
+  },
+  "fetched_at": "2026-07-03T19:19:54.128761+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

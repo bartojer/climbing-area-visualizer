@@ -1,0 +1,70 @@
+{
+  "node_id": "bf475ee1-94c2-597f-8f8a-6f2acef95ecb",
+  "source_area_uuid": "bf475ee1-94c2-597f-8f8a-6f2acef95ecb",
+  "parent_id": "33ef9968-1363-5930-96e6-07b124cace10",
+  "name": "Tragic Alley",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Twin Falls and the Snake River Canyon",
+    "Tragic Alley"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 8,
+  "candidate_count": 8,
+  "included_count": 8,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.60216,
+  "longitude": -114.42856,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.42856,
+    42.60216,
+    -114.42856,
+    42.60216
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 17,
+  "icon_id": "chart-6a10c10c87185a8d"
+}

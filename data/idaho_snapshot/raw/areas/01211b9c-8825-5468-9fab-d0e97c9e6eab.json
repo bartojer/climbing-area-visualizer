@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Badger Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.86342,
+          "lng": -111.15099
+        },
+        "name": "Badger",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "24726924-381b-50f2-b21f-967887eaa1d2"
+      }
+    ],
+    "metadata": {
+      "lat": 43.86342,
+      "lng": -111.15099
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Badger Creek Boulders",
+      "Badger Boulder"
+    ],
+    "uuid": "01211b9c-8825-5468-9fab-d0e97c9e6eab"
+  },
+  "fetched_at": "2026-07-03T19:20:21.286764+00:00",
+  "parent_uuid": "d5598407-4a9e-5e5c-b1fd-d3f7f0aea680"
+}

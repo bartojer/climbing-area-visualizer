@@ -1,0 +1,40 @@
+{
+  "area": {
+    "area_name": "South Idaho",
+    "children": [
+      {
+        "area_name": "Twin Falls and the Snake River Canyon",
+        "uuid": "33ef9968-1363-5930-96e6-07b124cace10"
+      },
+      {
+        "area_name": "Connor Columns",
+        "uuid": "abc312e1-a83c-55ed-9903-26850c546e2f"
+      },
+      {
+        "area_name": "Shoshone Lava Tubes",
+        "uuid": "309f11b3-a3b4-5f83-9d1d-74e4f9d650e9"
+      },
+      {
+        "area_name": "City of Rocks",
+        "uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+      },
+      {
+        "area_name": "Castle Rocks",
+        "uuid": "fa4cb753-db92-5c55-a1c5-a6d400b57edd"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.46228264579045,
+      "lng": -113.92395464163978
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho"
+    ],
+    "uuid": "76021131-7623-5f5b-9efb-5dda911ccca8"
+  },
+  "fetched_at": "2026-07-03T19:19:48.051911+00:00",
+  "parent_uuid": "f4466c3f-1d59-56da-9fa9-8ef51d12d53e"
+}

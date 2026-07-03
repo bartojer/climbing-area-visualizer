@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "Indian Rocks State Park",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.8709,
+      "lng": -112.4476
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Indian Rocks State Park"
+    ],
+    "uuid": "a84f32d7-581f-5707-aab6-9b668d7b71dd"
+  },
+  "fetched_at": "2026-07-03T19:20:18.705095+00:00",
+  "parent_uuid": "97e572f4-a0e6-55fa-aa4d-4aedf4dee8a6"
+}

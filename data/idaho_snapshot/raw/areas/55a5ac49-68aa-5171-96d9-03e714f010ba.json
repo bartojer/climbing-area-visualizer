@@ -1,0 +1,251 @@
+{
+  "area": {
+    "area_name": "13. Wonderwall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.72236,
+          "lng": -113.07814
+        },
+        "name": "Emotional Rescue",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0040a6ad-a099-5ffa-bcfc-36965ec14da7"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.72236,
+          "lng": -113.07814
+        },
+        "name": "Rubber Soul",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "08d6b1e8-4f4c-584d-b4ec-ff18cce38471"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 43.72236,
+          "lng": -113.07814
+        },
+        "name": "Be Here Now",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "37761baa-6c1e-56a4-a2bf-192b959e6f30"
+      },
+      {
+        "grades": {
+          "french": "3",
+          "yds": "5.2"
+        },
+        "metadata": {
+          "lat": 43.72236,
+          "lng": -113.07814
+        },
+        "name": "Penny Lane",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4a004ce1-ee03-5c0d-b109-d7e5c555ea28"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.72236,
+          "lng": -113.07814
+        },
+        "name": "Stone Free",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4c33b6d4-1b41-53b0-818c-2319de5b9215"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.72236,
+          "lng": -113.07814
+        },
+        "name": "Hey You",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "52575b2a-4b74-5e96-888c-a101459fba38"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.72236,
+          "lng": -113.07814
+        },
+        "name": "Ticket to Ride",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5fce48ac-3208-529f-9ff8-6a9ccc2b6384"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12+"
+        },
+        "metadata": {
+          "lat": 43.72236,
+          "lng": -113.07814
+        },
+        "name": "AC/DC",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8a03aad5-0271-590c-9b56-cbd69e90fd5b"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.72236,
+          "lng": -113.07814
+        },
+        "name": "Come Together",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8fc47c41-e91d-56f7-ab19-9ffce0ca8292"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.72236,
+          "lng": -113.07814
+        },
+        "name": "Come As You Are",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b097cc04-07b4-5ec0-ad07-474db88bce8d"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 43.72236,
+          "lng": -113.07814
+        },
+        "name": "Take a Walk on the Wild Side",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d98f6a55-f562-5b79-84a1-4cc84d333be6"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.72236,
+          "lng": -113.07814
+        },
+        "name": "Just What I Needed",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f5badffc-a6ca-50ea-bc24-806bd61f00ba"
+      }
+    ],
+    "metadata": {
+      "lat": 43.72236,
+      "lng": -113.07814
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Mortal Earth",
+      "13. Wonderwall"
+    ],
+    "uuid": "55a5ac49-68aa-5171-96d9-03e714f010ba"
+  },
+  "fetched_at": "2026-07-03T19:20:21.581670+00:00",
+  "parent_uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+}

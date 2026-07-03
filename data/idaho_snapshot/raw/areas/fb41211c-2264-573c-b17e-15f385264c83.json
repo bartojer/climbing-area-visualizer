@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Reynolds Creek Route Climbing",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.31371,
+          "lng": -116.69726
+        },
+        "name": "Determinism",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "74d322ff-cf3a-5c01-8b1c-4997dc559f08"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.31371,
+          "lng": -116.69726
+        },
+        "name": "Martian Monster",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "bef0d43d-6e57-5e72-9e6b-e5b22552b117"
+      }
+    ],
+    "metadata": {
+      "lat": 43.31371,
+      "lng": -116.69726
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Reynolds Creek",
+      "Reynolds Creek Route Climbing"
+    ],
+    "uuid": "fb41211c-2264-573c-b17e-15f385264c83"
+  },
+  "fetched_at": "2026-07-03T19:20:02.885964+00:00",
+  "parent_uuid": "64354393-7ae4-55da-becb-e4e5b4174030"
+}

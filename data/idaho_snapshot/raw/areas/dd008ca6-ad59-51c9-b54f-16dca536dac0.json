@@ -1,0 +1,195 @@
+{
+  "area": {
+    "area_name": "Comp Wall, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.13546,
+          "lng": -113.66962
+        },
+        "name": "No Competition",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "055bf449-f213-5869-96b6-b672e6b1ab5b"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.13546,
+          "lng": -113.66962
+        },
+        "name": "Shop and Compare",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "12dc503c-5054-50f5-957e-7144dd69f2c2"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.13546,
+          "lng": -113.66962
+        },
+        "name": "Red Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "52068fb4-4298-50a6-b59c-3fbb6f985181"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.13546,
+          "lng": -113.66962
+        },
+        "name": "Companeros",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "817c94e8-11f0-5d09-8350-1280b8c18bf6"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.13546,
+          "lng": -113.66962
+        },
+        "name": "La Vida",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "977d5200-b19c-5ea9-99ad-c476141010dd"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.13546,
+          "lng": -113.66962
+        },
+        "name": "Straight outta Compton",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a0415b73-f04e-5f3a-9491-2d8512384051"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.13546,
+          "lng": -113.66962
+        },
+        "name": "Women's Semi-Qualifier",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b1b9c4d4-5295-51dc-97ff-0aadab4b695b"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.13546,
+          "lng": -113.66962
+        },
+        "name": "Splitter",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d4a18a73-2b6f-56d6-aade-a3a040c17105"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.13546,
+          "lng": -113.66962
+        },
+        "name": "Question of Balance",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f8b6b6f8-39ab-5a4b-89db-ef63e5bbd650"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13546,
+      "lng": -113.66962
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "Comp Rock",
+      "Comp Wall, The"
+    ],
+    "uuid": "dd008ca6-ad59-51c9-b54f-16dca536dac0"
+  },
+  "fetched_at": "2026-07-03T19:20:58.084137+00:00",
+  "parent_uuid": "17364357-af19-5c53-9397-9f4f8da25523"
+}

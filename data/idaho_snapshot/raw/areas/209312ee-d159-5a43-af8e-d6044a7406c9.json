@@ -1,0 +1,43 @@
+{
+  "area": {
+    "area_name": "Songbird Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.08601,
+          "lng": -113.72887
+        },
+        "name": "Songbird",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "baa89e19-2935-537a-8ad8-74cf21e2e191"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08601,
+      "lng": -113.72887
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Owl Rock Bouldering",
+      "Songbird Boulder"
+    ],
+    "uuid": "209312ee-d159-5a43-af8e-d6044a7406c9"
+  },
+  "fetched_at": "2026-07-03T19:20:56.851278+00:00",
+  "parent_uuid": "117b2d2f-7e70-5b86-866f-70220ad7be81"
+}

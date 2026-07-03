@@ -1,0 +1,156 @@
+{
+  "area": {
+    "area_name": "Johnny Cash",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.1272,
+          "lng": -113.6762
+        },
+        "name": "Ring of Fire",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "00900e8b-ba22-5729-8b2f-16ca053c1628"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.1272,
+          "lng": -113.6762
+        },
+        "name": "Pepper Sprout",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1cd7f854-6da5-543b-9804-7790903591e9"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.1272,
+          "lng": -113.6762
+        },
+        "name": "Walk the Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "692f385c-b3bc-55cb-a885-afb33cf9500c"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.1272,
+          "lng": -113.6762
+        },
+        "name": "Cash Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "85a2d1ae-51df-5710-9443-2ea8ba87ddfc"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.1272,
+          "lng": -113.6762
+        },
+        "name": "Man in Black",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9b4142e7-bbf7-534a-859a-076043772ff6"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.1272,
+          "lng": -113.6762
+        },
+        "name": "Country Trash",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9d4b316c-09e9-5474-8b88-e9d477207e64"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.1272,
+          "lng": -113.6762
+        },
+        "name": "Five Feet High and Rising",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "af520c62-e452-581e-bebf-7dec9096f24e"
+      }
+    ],
+    "metadata": {
+      "lat": 42.1272,
+      "lng": -113.6762
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "Johnny Cash"
+    ],
+    "uuid": "d96a64cf-0835-5c37-b32d-b5603a85b328"
+  },
+  "fetched_at": "2026-07-03T19:20:49.539098+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

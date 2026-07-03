@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Carl Sagan Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 44.63846,
+          "lng": -114.20097
+        },
+        "name": "Baker's Magical Adventure",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eed98f5d-0333-5567-a60e-ec1cba66342a"
+      }
+    ],
+    "metadata": {
+      "lat": 44.63846,
+      "lng": -114.20097
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Morgan Creek",
+      "Carl Sagan Wall"
+    ],
+    "uuid": "085eec96-4f32-5fd7-a7d3-e65e910dc62d"
+  },
+  "fetched_at": "2026-07-03T19:20:23.606753+00:00",
+  "parent_uuid": "c06ecb79-fe57-5606-bd41-b82dd1dbc478"
+}

@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "South Side",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.57291,
+          "lng": -112.31056
+        },
+        "name": "East Ridge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "11636df1-ec35-570e-b0c9-4d6fc842a804"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.57291,
+          "lng": -112.31056
+        },
+        "name": "Aiguille route",
+        "type": {
+          "bouldering": null,
+          "mixed": true,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "19f2cf34-36a6-55c0-a846-7e9565bb3c9e"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 42.57291,
+          "lng": -112.31056
+        },
+        "name": "Alpine Simulator",
+        "type": {
+          "bouldering": null,
+          "mixed": true,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4dfee9fa-632b-51fd-8ec4-0e5b68d3efc4"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.57291,
+          "lng": -112.31056
+        },
+        "name": "Fear machine",
+        "type": {
+          "bouldering": null,
+          "mixed": true,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b4984bfc-c888-5701-84da-2ada72337a0b"
+      }
+    ],
+    "metadata": {
+      "lat": 42.57291,
+      "lng": -112.31056
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Garden Creek Gap",
+      "South Side"
+    ],
+    "uuid": "ac537316-6887-5417-b7cb-ddfab952a497"
+  },
+  "fetched_at": "2026-07-03T19:20:20.645263+00:00",
+  "parent_uuid": "d2c35978-ea3c-580b-b371-f10ab493e741"
+}

@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "Roadside Crag",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.80739,
+      "lng": -114.25852
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Trail Creek - Sun Valley, Idaho",
+      "Roadside Crag"
+    ],
+    "uuid": "241b81c8-7166-54c5-a9c0-d1c3b1218c19"
+  },
+  "fetched_at": "2026-07-03T19:19:58.216386+00:00",
+  "parent_uuid": "24461060-662e-5615-8e14-dbc0132a0f8d"
+}

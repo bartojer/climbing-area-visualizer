@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Indian Chief Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 42.04135,
+          "lng": -113.71739
+        },
+        "name": "Fire Pit Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "385fb64c-6796-5566-945f-5c3f38d51fad"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.04135,
+          "lng": -113.71739
+        },
+        "name": "Moderate Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5fdcee97-e6cc-5558-a218-25ca002ea917"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.04135,
+          "lng": -113.71739
+        },
+        "name": "Flake Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "957f22b9-061c-528a-8de9-0467fa112875"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.04135,
+          "lng": -113.71739
+        },
+        "name": "Wide Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e8a02f88-7264-50a3-8a89-fd38560d7aed"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.04135,
+          "lng": -113.71739
+        },
+        "name": "Moderate",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f977fc27-93f3-5d99-886d-e4351ccd4778"
+      }
+    ],
+    "metadata": {
+      "lat": 42.04135,
+      "lng": -113.71739
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Indian Chief Rock"
+    ],
+    "uuid": "00b09453-ea3f-5541-99fc-7c965ca6b27d"
+  },
+  "fetched_at": "2026-07-03T19:20:09.366866+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

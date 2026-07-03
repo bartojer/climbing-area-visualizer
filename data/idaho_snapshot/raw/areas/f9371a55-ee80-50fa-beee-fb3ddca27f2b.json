@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Baron Spire aka Old Smoothie",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 44.08542,
+          "lng": -115.04384
+        },
+        "name": "SE Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "578431d2-f961-5dff-b9eb-6384d4d14a7c"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 44.08542,
+          "lng": -115.04384
+        },
+        "name": "Deliverance",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5cb4664f-7c5b-5489-8662-2c336706d23d"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 44.08542,
+          "lng": -115.04384
+        },
+        "name": "Baron Falls Tower",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "bf734fe7-53cd-58e2-b055-87d00c231ad1"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 44.08542,
+          "lng": -115.04384
+        },
+        "name": "Lawdogs' Lament",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d5fcb547-edec-53f3-b86a-7ebedb64e1f5"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 44.08542,
+          "lng": -115.04384
+        },
+        "name": "Tall Boys and Breakfast Burritos",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f0d11bcd-2144-5117-949a-581fe8666c52"
+      }
+    ],
+    "metadata": {
+      "lat": 44.08542,
+      "lng": -115.04384
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Sawtooth Range, The",
+      "Baron Spire aka Old Smoothie"
+    ],
+    "uuid": "f9371a55-ee80-50fa-beee-fb3ddca27f2b"
+  },
+  "fetched_at": "2026-07-03T19:19:58.523679+00:00",
+  "parent_uuid": "8266fe69-367d-5b54-85ff-1179675b468e"
+}

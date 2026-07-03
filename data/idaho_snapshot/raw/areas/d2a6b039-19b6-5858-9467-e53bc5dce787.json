@@ -1,0 +1,612 @@
+{
+  "area": {
+    "area_name": "Alcove, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Last Gasp",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "00d68f2f-9b5e-533e-9bb5-6b2f062aeea4"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Glomathon",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0e8298dd-a425-5128-a5d9-d1bb693b798c"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Diarreah Cha Cha Cha",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "105cfdb1-d78c-58e3-88f2-de67253fd769"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Ziplock",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "163da91b-f121-501b-9f45-aa2c07d0b3ed"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Get a Life",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "228ccb91-0d10-5b57-95e6-62049d952a0d"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Bunny Bionic",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2f6fef62-76dc-5913-a6cf-63da48a8a99e"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12c/d"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Evil C",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3956529d-97be-5a8e-9641-7c1fb648211e"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Magma",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3e7bfa22-2031-5370-867b-e2a2dcef1430"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Burlygirl",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "48ab94a8-df67-5ee4-9a56-132641d31eb7"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Gag Reflex",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4c3b75c1-c516-54b1-b499-6a8555060f99"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Black Elvis",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4e30a4b2-7bfc-5266-b54a-146dc25b6e02"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Thighmaster",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7358e426-e545-5ad6-86fa-5d79b37526fb"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Where God Changed His Oil",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7968e2e2-b289-52a4-889e-23b84d1dc11b"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Evil D",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "825de499-f044-501a-bc35-551f275a35cb"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Burlymon",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "846cb75b-5de0-5f5e-9b41-f6c70bde3f64"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Fifteen Minutes of Fame",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "87121722-3d7a-582b-a194-53356b0bc054"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Beavis",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8aaf68b6-1bae-5d8e-96fe-baf406ec1038"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Citation",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9e9fa670-9af6-5a8e-8db7-dd0764c1c063"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Pink Slip",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a2368a83-cfe6-596e-8415-adf4e079aaf9"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "She-Devil",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c0e166c5-a79d-55ce-9e7f-2e5016f7ecde"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Black Thing",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c3fc59e8-b021-5023-aa4c-35bb124cf1cb"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Loser",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c76869b9-e252-5b77-b780-dc46664a42ab"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Slacker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c8cd2b0e-acb7-560a-b5c0-fffc65cc3a2c"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Snackpack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ccad3ac7-90b8-544b-a0f3-3fb5ce687daf"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12c/d"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Power Lunch",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cdcf13ca-1a90-5811-ac13-177af91ae366"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Butthead",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d8d58351-6eb2-57ad-b9db-5dc8aa97666a"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Sanitary Landfill",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dc8cb65c-09dd-518c-917c-fc1280b3ca2a"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Warm n' Fuzzy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f3bd07dd-cc0b-598d-bf29-0d8757b04c67"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12+"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Soloflex",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f49aae68-1ee0-5869-9670-27eb46d216f4"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Shotgun Wedding",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f4aa27a9-ef7a-5bc7-8c23-9402b36befc5"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 42.59742,
+          "lng": -114.39049
+        },
+        "name": "Bedazzled",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fed84ca9-6c92-5abc-b9a6-b2219f8621c3"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59742,
+      "lng": -114.39049
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake",
+      "Alcove, The"
+    ],
+    "uuid": "d2a6b039-19b6-5858-9467-e53bc5dce787"
+  },
+  "fetched_at": "2026-07-03T19:20:26.948638+00:00",
+  "parent_uuid": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea"
+}

@@ -1,0 +1,53 @@
+{
+  "area": {
+    "area_name": "Badger Creek Boulders",
+    "children": [
+      {
+        "area_name": "Tower, The",
+        "uuid": "d9483fab-1e6d-545f-b63e-348097a9dcfa"
+      },
+      {
+        "area_name": "Happy Meal Boulder",
+        "uuid": "720d19d4-9ecc-5fdb-a3a6-e737068d0f41"
+      },
+      {
+        "area_name": "Gunk Bluff",
+        "uuid": "011c57ba-c1f4-5b9d-a72d-53ff094535d1"
+      },
+      {
+        "area_name": "Free Bluff",
+        "uuid": "9e82e415-2170-53e4-899b-f2e5c95ef5ee"
+      },
+      {
+        "area_name": "Curator, The",
+        "uuid": "2aadfcbc-d18e-5316-b4e7-da0c1adf3560"
+      },
+      {
+        "area_name": "Cube, The",
+        "uuid": "b38dd5b4-87cd-5c6d-a83c-765b5165af51"
+      },
+      {
+        "area_name": "Cave, The",
+        "uuid": "baf7ae53-a6cd-56f5-95b5-f16ceac168ee"
+      },
+      {
+        "area_name": "Badger Boulder",
+        "uuid": "01211b9c-8825-5468-9fab-d0e97c9e6eab"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.863543750000005,
+      "lng": -111.15113125
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Badger Creek Boulders"
+    ],
+    "uuid": "d5598407-4a9e-5e5c-b1fd-d3f7f0aea680"
+  },
+  "fetched_at": "2026-07-03T19:19:55.082007+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

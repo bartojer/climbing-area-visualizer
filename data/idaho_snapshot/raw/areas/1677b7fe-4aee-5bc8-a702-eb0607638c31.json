@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Tusk, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 44.06749,
+          "lng": -114.972
+        },
+        "name": "Ivory Coast",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "94414737-9e6c-50a7-81aa-236d371969e9"
+      }
+    ],
+    "metadata": {
+      "lat": 44.06749,
+      "lng": -114.972
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Sawtooth Range, The",
+      "Tusk, The"
+    ],
+    "uuid": "1677b7fe-4aee-5bc8-a702-eb0607638c31"
+  },
+  "fetched_at": "2026-07-03T19:19:58.794724+00:00",
+  "parent_uuid": "8266fe69-367d-5b54-85ff-1179675b468e"
+}

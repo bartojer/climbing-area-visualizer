@@ -1,0 +1,74 @@
+{
+  "node_id": "b73ed703-0bb9-515a-a573-b83fe496501c",
+  "source_area_uuid": "b73ed703-0bb9-515a-a573-b83fe496501c",
+  "parent_id": "3db46c22-91bb-501b-9293-601cfce4ef4f",
+  "name": "Lower Central",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Projects, The",
+    "Lower Central"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 12,
+  "candidate_count": 12,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 12
+  },
+  "exclusions": {
+    "bouldering": 12
+  },
+  "latitude": 42.16915,
+  "longitude": -116.50871,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.50871,
+    42.16915,
+    -116.50871,
+    42.16915
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

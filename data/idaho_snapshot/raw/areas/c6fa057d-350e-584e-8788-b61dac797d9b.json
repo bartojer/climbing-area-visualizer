@@ -1,0 +1,29 @@
+{
+  "area": {
+    "area_name": "Daveggio Knob",
+    "children": [
+      {
+        "area_name": "Cut Fin Boulder",
+        "uuid": "aa821b7d-9c64-548c-a0c2-7a5856a2bab2"
+      },
+      {
+        "area_name": "2 Rocks",
+        "uuid": "c0aed16d-7605-59d0-90f8-22ece1399cb5"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 47.197194999999994,
+      "lng": -116.02211
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Daveggio Knob"
+    ],
+    "uuid": "c6fa057d-350e-584e-8788-b61dac797d9b"
+  },
+  "fetched_at": "2026-07-03T19:19:53.072066+00:00",
+  "parent_uuid": "2f02f909-b6ea-50fb-ac23-8155de306359"
+}

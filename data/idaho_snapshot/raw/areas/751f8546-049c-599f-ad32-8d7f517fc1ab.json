@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Yellow Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.0486,
+          "lng": -113.7265
+        },
+        "name": "Patina Turner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0ee395f9-7159-57e5-a1d6-571e5b086897"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.0486,
+          "lng": -113.7265
+        },
+        "name": "Yellow Wall",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1f8c05c5-628d-502e-b942-fe8f849ec6dc"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.0486,
+          "lng": -113.7265
+        },
+        "name": "Camp Cupcake",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a991f565-9f3d-5709-b90d-64d3a7ae353d"
+      }
+    ],
+    "metadata": {
+      "lat": 42.0486,
+      "lng": -113.7265
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Yellow Wall"
+    ],
+    "uuid": "751f8546-049c-599f-ad32-8d7f517fc1ab"
+  },
+  "fetched_at": "2026-07-03T19:20:06.887517+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

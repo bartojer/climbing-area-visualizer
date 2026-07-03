@@ -1,0 +1,71 @@
+{
+  "node_id": "673cffdf-bbf3-5f43-8879-ddf4406bd912",
+  "source_area_uuid": "673cffdf-bbf3-5f43-8879-ddf4406bd912",
+  "parent_id": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa",
+  "name": "Poultry Pillar - West",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "Castle Rocks",
+    "Poultry Pillar - West"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.12418,
+  "longitude": -113.6714,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.6714,
+    42.12418,
+    -113.6714,
+    42.12418
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-360c4d7471e55a0f"
+}

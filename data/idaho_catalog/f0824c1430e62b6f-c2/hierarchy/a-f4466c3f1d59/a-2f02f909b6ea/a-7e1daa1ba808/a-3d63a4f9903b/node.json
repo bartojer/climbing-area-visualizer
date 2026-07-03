@@ -1,0 +1,70 @@
+{
+  "node_id": "3d63a4f9-903b-5170-879d-ff95f3799494",
+  "source_area_uuid": "3d63a4f9-903b-5170-879d-ff95f3799494",
+  "parent_id": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b",
+  "name": "Rocky Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Q'Emilin Park",
+    "Rocky Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 7,
+  "candidate_count": 7,
+  "included_count": 7,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 47.7029,
+  "longitude": -116.9528,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.9528,
+    47.7029,
+    -116.9528,
+    47.7029
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-6e98d802da235c49"
+}

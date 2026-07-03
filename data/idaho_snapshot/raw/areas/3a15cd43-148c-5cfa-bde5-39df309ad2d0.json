@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "O-Town Spire West",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.12634,
+          "lng": -113.67154
+        },
+        "name": "Sloppy Seconds",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8a1e7874-a49b-59f2-b71a-828194cf0e35"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12634,
+      "lng": -113.67154
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "O-Town Spire West"
+    ],
+    "uuid": "3a15cd43-148c-5cfa-bde5-39df309ad2d0"
+  },
+  "fetched_at": "2026-07-03T19:20:48.895854+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

@@ -1,0 +1,25 @@
+{
+  "area": {
+    "area_name": "Crooked River",
+    "children": [
+      {
+        "area_name": "Crooked Rock",
+        "uuid": "94763f91-9ef9-5ea0-9aa0-82135620a5e6"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.95057,
+      "lng": -115.59596
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Crooked River"
+    ],
+    "uuid": "14658f01-630a-5d5d-9bf3-dd0ddabd5a75"
+  },
+  "fetched_at": "2026-07-03T19:19:51.394259+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

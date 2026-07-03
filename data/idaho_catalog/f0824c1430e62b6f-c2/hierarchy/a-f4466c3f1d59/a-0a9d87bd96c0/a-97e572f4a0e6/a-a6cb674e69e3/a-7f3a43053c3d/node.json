@@ -1,0 +1,75 @@
+{
+  "node_id": "7f3a4305-3c3d-5779-962e-79fbda61844f",
+  "source_area_uuid": "7f3a4305-3c3d-5779-962e-79fbda61844f",
+  "parent_id": "a6cb674e-69e3-5fc2-83da-88a12bda8020",
+  "name": "Parking Lot Boulders",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Pocatello Area Bouldering",
+    "Massacre Rocks State Park",
+    "Parking Lot Boulders"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 11,
+  "candidate_count": 11,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 11
+  },
+  "exclusions": {
+    "bouldering": 11
+  },
+  "latitude": 42.67798,
+  "longitude": -112.9869,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.9869,
+    42.67798,
+    -112.9869,
+    42.67798
+  ],
+  "depth": 4,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

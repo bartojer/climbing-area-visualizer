@@ -1,0 +1,70 @@
+{
+  "node_id": "203327a6-9afc-5098-a1b4-194a57ac274a",
+  "source_area_uuid": "203327a6-9afc-5098-a1b4-194a57ac274a",
+  "parent_id": "fef9ebc1-ba84-53b0-b5ac-b9919207aeb6",
+  "name": "56 Wall, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Fins, The",
+    "56 Wall, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.72956,
+  "longitude": -113.08335,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.08335,
+    43.72956,
+    -113.08335,
+    43.72956
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-826cada040c6a288"
+}

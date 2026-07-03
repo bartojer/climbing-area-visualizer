@@ -1,0 +1,70 @@
+{
+  "node_id": "7bc92530-1c53-56c7-a01f-5bbf20ac9b7b",
+  "source_area_uuid": "7bc92530-1c53-56c7-a01f-5bbf20ac9b7b",
+  "parent_id": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c",
+  "name": "Rodeo Flips Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Black Cliffs",
+    "Rodeo Flips Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 2,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.5391,
+  "longitude": -116.0972,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.0972,
+    43.5391,
+    -116.0972,
+    43.5391
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-352802a0fe10905f"
+}

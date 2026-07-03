@@ -1,0 +1,71 @@
+{
+  "node_id": "572b3fcf-fec5-5fa1-b967-26c69f8de058",
+  "source_area_uuid": "572b3fcf-fec5-5fa1-b967-26c69f8de058",
+  "parent_id": "be4169e8-2db5-5891-9c40-c0a04f8399d7",
+  "name": "Flaring Chosswidth Tower - CLOSED TO CLIMBING!!",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "South Hills",
+    "Flaring Chosswidth Tower - CLOSED TO CLIMBING!!"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.13363,
+  "longitude": -113.67626,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.67626,
+    42.13363,
+    -113.67626,
+    42.13363
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 15,
+  "max_zoom": 17,
+  "icon_id": "chart-711bcfc7ef02494c"
+}

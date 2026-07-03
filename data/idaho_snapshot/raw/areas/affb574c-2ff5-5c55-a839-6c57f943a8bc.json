@@ -1,0 +1,155 @@
+{
+  "area": {
+    "area_name": "Peaches Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 43.2616,
+          "lng": -116.709
+        },
+        "name": "Peaches",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "645128c0-42c6-5344-8ef3-53298caeccdf"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4-5"
+        },
+        "metadata": {
+          "lat": 43.2616,
+          "lng": -116.709
+        },
+        "name": "Peachonator",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7f1ae64f-0c47-5cb3-ac7a-316859d343c8"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.2616,
+          "lng": -116.709
+        },
+        "name": "Warm Up",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a722eada-ccb1-5967-84a9-734ec2fce63d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 43.2616,
+          "lng": -116.709
+        },
+        "name": "It's a Peach",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "baded7cd-69af-546e-a4ae-aabe583b4596"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.2616,
+          "lng": -116.709
+        },
+        "name": "Shelf",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e348f98c-9774-51ed-ac5e-431dac65f5b8"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 43.2616,
+          "lng": -116.709
+        },
+        "name": "Mastermind",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ea243581-473c-5bb7-a33a-02de3f6b530c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.2616,
+          "lng": -116.709
+        },
+        "name": "Mastermind the Easy Way",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f477ce01-bcae-5fab-be50-78f68bdfe343"
+      }
+    ],
+    "metadata": {
+      "lat": 43.2616,
+      "lng": -116.709
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Reynolds Creek",
+      "Peaches Boulder"
+    ],
+    "uuid": "affb574c-2ff5-5c55-a839-6c57f943a8bc"
+  },
+  "fetched_at": "2026-07-03T19:20:02.885964+00:00",
+  "parent_uuid": "64354393-7ae4-55da-becb-e4e5b4174030"
+}

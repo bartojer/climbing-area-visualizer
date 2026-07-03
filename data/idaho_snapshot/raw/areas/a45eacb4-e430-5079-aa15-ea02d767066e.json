@@ -1,0 +1,62 @@
+{
+  "area": {
+    "area_name": "NW Face",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.1359,
+          "lng": -113.6689
+        },
+        "name": "Exstacy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6218077a-2b18-5339-a504-88b0630c4771"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.1359,
+          "lng": -113.6689
+        },
+        "name": "Baby-Free",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "79bbe1e2-2727-546c-be93-653768bc53e9"
+      }
+    ],
+    "metadata": {
+      "lat": 42.1359,
+      "lng": -113.6689
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "Comp Rock",
+      "NW Face"
+    ],
+    "uuid": "a45eacb4-e430-5079-aa15-ea02d767066e"
+  },
+  "fetched_at": "2026-07-03T19:20:58.084137+00:00",
+  "parent_uuid": "17364357-af19-5c53-9397-9f4f8da25523"
+}

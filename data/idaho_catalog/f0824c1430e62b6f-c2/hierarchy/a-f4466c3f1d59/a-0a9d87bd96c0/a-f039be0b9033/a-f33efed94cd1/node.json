@@ -1,0 +1,70 @@
+{
+  "node_id": "f33efed9-4cd1-56fe-a8a0-1d0dd9065777",
+  "source_area_uuid": "f33efed9-4cd1-56fe-a8a0-1d0dd9065777",
+  "parent_id": "f039be0b-9033-5b46-b8cf-89a0b2ef84c2",
+  "name": "East Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Heise Rock",
+    "East Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 6,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.6361,
+  "longitude": -111.6744,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.6744,
+    43.6361,
+    -111.6744,
+    43.6361
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-ddf1803fce605592"
+}

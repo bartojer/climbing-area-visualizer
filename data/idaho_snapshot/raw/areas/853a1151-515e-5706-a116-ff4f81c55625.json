@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Lower Ledge",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.61569,
+          "lng": -111.53955
+        },
+        "name": "Naiad",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "010892a3-7495-5f5a-9c6b-0bf61662947e"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 43.61569,
+          "lng": -111.53955
+        },
+        "name": "Esoteric",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "22963286-1b62-5162-8b8f-2cbee77cb71f"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 43.61569,
+          "lng": -111.53955
+        },
+        "name": "Proboscis",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "da2dc3f6-79f5-5449-9d04-ea93cb4529af"
+      }
+    ],
+    "metadata": {
+      "lat": 43.61569,
+      "lng": -111.53955
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Arcane",
+      "Lower Ledge"
+    ],
+    "uuid": "853a1151-515e-5706-a116-ff4f81c55625"
+  },
+  "fetched_at": "2026-07-03T19:20:21.286764+00:00",
+  "parent_uuid": "e0e049b8-e56d-563d-8f92-5bcb071616b0"
+}

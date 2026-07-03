@@ -1,0 +1,74 @@
+{
+  "node_id": "4d90e7b5-f7fd-5764-89d9-ed84eb23a44b",
+  "source_area_uuid": "4d90e7b5-f7fd-5764-89d9-ed84eb23a44b",
+  "parent_id": "3db46c22-91bb-501b-9293-601cfce4ef4f",
+  "name": "central",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Projects, The",
+    "central"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 6
+  },
+  "exclusions": {
+    "bouldering": 6
+  },
+  "latitude": 42.17047,
+  "longitude": -116.51075,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.51075,
+    42.17047,
+    -116.51075,
+    42.17047
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

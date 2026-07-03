@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "Red Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 48.15665,
+          "lng": -116.79519
+        },
+        "name": "Who Stole the Holds Off of the World's Hardest 5.2?",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "0856d875-8fb4-5f2a-a397-0973065de1d6"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 48.15665,
+          "lng": -116.79519
+        },
+        "name": "Pumped Stumps",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c0a9f180-f518-5d12-9b70-5579161d318a"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 48.15665,
+          "lng": -116.79519
+        },
+        "name": "Poop on Toast",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "ffc6318e-fd5c-561a-b157-69eacbce3cbc"
+      }
+    ],
+    "metadata": {
+      "lat": 48.15665,
+      "lng": -116.79519
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Laclede",
+      "East Pull Out",
+      "Red Wall"
+    ],
+    "uuid": "e767aa80-6951-5fa5-aebb-fd2f08ecc6d1"
+  },
+  "fetched_at": "2026-07-03T19:20:50.281399+00:00",
+  "parent_uuid": "bc14a07f-4e44-5df3-b9f9-4d26446db141"
+}

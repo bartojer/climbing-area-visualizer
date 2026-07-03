@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Hobbit Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3-"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "It's Not Easy Being a Hobbit",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "63fa641b-6de7-5056-a9e7-a648c4d042c8"
+      }
+    ],
+    "metadata": {
+      "lat": 43.9084,
+      "lng": -111.5371
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Hobbit Rock"
+    ],
+    "uuid": "e5cd306a-2d0c-5844-864a-073d09a14c94"
+  },
+  "fetched_at": "2026-07-03T19:20:16.493041+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

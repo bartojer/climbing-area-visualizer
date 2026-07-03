@@ -1,0 +1,383 @@
+{
+  "area": {
+    "area_name": "Redhill Trail Bouldering",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Teddy Picker",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0575e784-c85a-5f35-baf4-0c40d51d6cef"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Mountaineer's Boulder",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1a72d93b-8c01-5a6a-8cc7-4ac35e620069"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Diamonds Are Forever",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "24aa5a0d-af9f-5cd1-be86-506cd031d2fa"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Slice of Life",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "264d2a8e-28d9-5359-96cd-873d3cabd8fe"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Stairmaster",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "522ac74a-8a76-5e26-ae61-157a132e3e4d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Fins and Tails",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "59b16a80-76a9-5258-99db-19cca6192027"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Money Plays",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5ba3d28d-0095-5e44-8244-f5d7ea0b2e0c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Green Green Under Green",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7bb44644-2aac-5383-87ab-7bbe397838c8"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Heelhooks and Hookers",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7f0ea55f-9dca-56ea-b26c-90ae05543c39"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0-"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Stolen Chimnmini",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7f61fcbe-7195-523d-814c-5294f377ee2f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Rebirth",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "82e30fc4-aa16-5c2d-8ce0-171378e864d7"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Rubix L",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9985f6ac-779b-51a4-9558-8873f2d0181b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Squeeze Less",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a4dfc81c-7cc5-51fe-8596-5fa3a9addc47"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Squeeze",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ab990b54-1b76-51e2-ace7-8dddbc561021"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Twist Of Cain",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bfc4b5af-d228-5d19-9cce-3f2999c66f7c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Rubix R",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c49cba49-614b-5f4e-be1f-e728b07cc816"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Double Decker",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cbe5a62e-648f-5071-bd3a-335c56d975c5"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Plexiglass",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cc2120ca-1af8-584a-ab0f-c64bdb0e8f50"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1+"
+        },
+        "metadata": {
+          "lat": 42.85618,
+          "lng": -112.42518
+        },
+        "name": "Brianstorm",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d3be9d06-eca2-5337-b5bf-f3b9bbd19104"
+      }
+    ],
+    "metadata": {
+      "lat": 42.85618,
+      "lng": -112.42518
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Redhill Trail Bouldering"
+    ],
+    "uuid": "3deaf8ef-0be5-5149-aa71-9ea766dd95e4"
+  },
+  "fetched_at": "2026-07-03T19:20:18.705095+00:00",
+  "parent_uuid": "97e572f4-a0e6-55fa-aa4d-4aedf4dee8a6"
+}

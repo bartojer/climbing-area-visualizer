@@ -1,0 +1,326 @@
+{
+  "area": {
+    "area_name": "Lower Ledge Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 47.70236,
+          "lng": -116.95628
+        },
+        "name": "The Dance",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1278f382-0902-5f7b-aaaf-6fa3d160f73d"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 47.70236,
+          "lng": -116.95628
+        },
+        "name": "Wilma",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "148f59e7-688a-5c87-b679-e1a8ea59e28a"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 47.70236,
+          "lng": -116.95628
+        },
+        "name": "Freely Given",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "2973b363-d1da-5b5d-abe8-5de3cb0cd8f7"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 47.70236,
+          "lng": -116.95628
+        },
+        "name": "Distractions",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "41193986-d3b4-52cb-a618-79ac9ca9447a"
+      },
+      {
+        "grades": {
+          "french": "4a",
+          "yds": "5.4"
+        },
+        "metadata": {
+          "lat": 47.70236,
+          "lng": -116.95628
+        },
+        "name": "Tree Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "416d3584-6c46-506b-a2e7-014716e51c47"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 47.70236,
+          "lng": -116.95628
+        },
+        "name": "Darcy's Law aka Rock of Ages",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "422d875c-5d4b-5d93-aa28-b69b7361ab8d"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 47.70236,
+          "lng": -116.95628
+        },
+        "name": "Nubbins",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "4a064e70-3ed2-55ed-b2ef-59be2a4412c6"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 47.70236,
+          "lng": -116.95628
+        },
+        "name": "Caveman",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "51a0fa26-b1df-566b-ac12-9441a11bd991"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 47.70236,
+          "lng": -116.95628
+        },
+        "name": "Folk Dance",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "5a759c62-8a6c-5830-83c4-bf8c941ed401"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 47.70236,
+          "lng": -116.95628
+        },
+        "name": "Rock Whoopi",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "5d9ab3d4-4629-523d-8f96-d43d00fcfdd5"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 47.70236,
+          "lng": -116.95628
+        },
+        "name": "Open Book Direct",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "70aa1748-0f85-535e-9a92-215df614f2d5"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 47.70236,
+          "lng": -116.95628
+        },
+        "name": "Shark's Tooth",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "98d9ad9a-20d6-57b2-bc28-6dad888f20e3"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 47.70236,
+          "lng": -116.95628
+        },
+        "name": "McJugs",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a12e1fdf-eb75-5937-bd88-94ae7a24e337"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 47.70236,
+          "lng": -116.95628
+        },
+        "name": "McMantle",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ae14a537-b14c-5b66-acb6-5c8eca56b53f"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 47.70236,
+          "lng": -116.95628
+        },
+        "name": "The Great Controversy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ae6f1574-fa9e-5a41-be47-58665a8f4aa3"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 47.70236,
+          "lng": -116.95628
+        },
+        "name": "Cavity Nester",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "ec336797-9333-5074-8700-4740c0a71d44"
+      }
+    ],
+    "metadata": {
+      "lat": 47.70236,
+      "lng": -116.95628
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park",
+      "Lower Ledge Area"
+    ],
+    "uuid": "810ecee0-29bc-5ea6-b3de-d94a71885952"
+  },
+  "fetched_at": "2026-07-03T19:20:13.073205+00:00",
+  "parent_uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+}

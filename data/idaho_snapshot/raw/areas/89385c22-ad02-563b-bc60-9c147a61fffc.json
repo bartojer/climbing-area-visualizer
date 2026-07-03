@@ -1,0 +1,81 @@
+{
+  "area": {
+    "area_name": "West Side",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.1362,
+          "lng": -113.6683
+        },
+        "name": "Comb-Over",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "18f53d2b-b21d-5889-a0d1-a7481e3f429c"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.1362,
+          "lng": -113.6683
+        },
+        "name": "Big Brown Eyes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ccc1e518-fb03-5950-b40a-f1b7a890b5c6"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.1362,
+          "lng": -113.6683
+        },
+        "name": "Monkey Funk",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fb82287e-92e7-5720-b7f6-6757c79483f4"
+      }
+    ],
+    "metadata": {
+      "lat": 42.1362,
+      "lng": -113.6683
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "Sweet 17",
+      "West Side"
+    ],
+    "uuid": "89385c22-ad02-563b-bc60-9c147a61fffc"
+  },
+  "fetched_at": "2026-07-03T19:20:57.761962+00:00",
+  "parent_uuid": "02af286a-7e6f-55e6-a4fd-4b875721150b"
+}

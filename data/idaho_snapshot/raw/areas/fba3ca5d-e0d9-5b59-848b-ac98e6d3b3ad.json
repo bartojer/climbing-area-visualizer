@@ -1,0 +1,120 @@
+{
+  "area": {
+    "area_name": "West Idaho",
+    "children": [
+      {
+        "area_name": "Weiser Boulders",
+        "uuid": "5aa260af-33d9-5c67-8f24-9d003d3da4d3"
+      },
+      {
+        "area_name": "Valley of the Trolls",
+        "uuid": "838c25c2-0210-5246-a6fb-5faf6ea32f9d"
+      },
+      {
+        "area_name": "Salmon River Road",
+        "uuid": "99a7a5c0-58aa-54e4-9e16-32caae7f9a52"
+      },
+      {
+        "area_name": "Rattlesnake Station",
+        "uuid": "1ededcf8-18ea-5469-b35b-482bd892eb22"
+      },
+      {
+        "area_name": "Table Rock",
+        "uuid": "ede80cab-7601-5f2f-801b-6ab48c26d132"
+      },
+      {
+        "area_name": "Swan Falls",
+        "uuid": "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8"
+      },
+      {
+        "area_name": "South Fork of the Clearwater",
+        "uuid": "f956d297-58e8-5dcd-86e2-1c544d110fad"
+      },
+      {
+        "area_name": "Salmon River - South Fork",
+        "uuid": "f059f5cd-48a3-5d98-a89b-e8f30158927a"
+      },
+      {
+        "area_name": "Rocky Canyon",
+        "uuid": "6665047a-3ed6-58fc-9176-5988f33ac730"
+      },
+      {
+        "area_name": "Reynolds Creek",
+        "uuid": "64354393-7ae4-55da-becb-e4e5b4174030"
+      },
+      {
+        "area_name": "Mores Mountain",
+        "uuid": "7b3f8a11-d169-5cfe-acf8-877c731ab11a"
+      },
+      {
+        "area_name": "McCall Area",
+        "uuid": "016bf552-895c-5457-baee-c47b6382ae93"
+      },
+      {
+        "area_name": "Projects, The",
+        "uuid": "3db46c22-91bb-501b-9293-601cfce4ef4f"
+      },
+      {
+        "area_name": "Riggins Limestone",
+        "uuid": "4f1004e9-b96c-5f00-937a-57896aba7430"
+      },
+      {
+        "area_name": "Pins And Needles (McCall Area)",
+        "uuid": "3057c7b0-1efe-5f0c-a2fb-44322d73a358"
+      },
+      {
+        "area_name": "Mack/Numnut Peak",
+        "uuid": "3aa36f2e-47bb-596b-a4d7-ff988a0b1431"
+      },
+      {
+        "area_name": "John Day Basin",
+        "uuid": "94e48663-2a9b-5605-8a6d-6141576f3161"
+      },
+      {
+        "area_name": "Atomic Boulders",
+        "uuid": "489248fe-5339-54db-afa2-321a39afee9d"
+      },
+      {
+        "area_name": "Highway 21 Boise",
+        "uuid": "734efc68-d82f-56d5-ba2f-1dc146ebd80d"
+      },
+      {
+        "area_name": "Hells Canyon",
+        "uuid": "588fba6f-e19b-5192-a258-1d7b8c34795a"
+      },
+      {
+        "area_name": "Crooked River",
+        "uuid": "14658f01-630a-5d5d-9bf3-dd0ddabd5a75"
+      },
+      {
+        "area_name": "Bogus Boulders",
+        "uuid": "ec2fe27f-3c61-557c-bb29-9d7b0e7ed570"
+      },
+      {
+        "area_name": "Black Cliffs",
+        "uuid": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c"
+      },
+      {
+        "area_name": "High Valley",
+        "uuid": "e9d7fffc-7f59-5100-a81c-7b4f67c3a214"
+      },
+      {
+        "area_name": "Arrow Rock Boulder",
+        "uuid": "43889996-a475-5129-a7d0-0ad1e470c9de"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.10583403492063,
+      "lng": -116.1328855245584
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho"
+    ],
+    "uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+  },
+  "fetched_at": "2026-07-03T19:19:48.051911+00:00",
+  "parent_uuid": "f4466c3f-1d59-56da-9fa9-8ef51d12d53e"
+}

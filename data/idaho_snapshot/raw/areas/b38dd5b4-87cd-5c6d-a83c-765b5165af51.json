@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Cube, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.86354,
+          "lng": -111.15112
+        },
+        "name": "Chairs",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "253ee301-0443-5731-bd25-1a20df1806a0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.86354,
+          "lng": -111.15112
+        },
+        "name": "Tiger King",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "58225426-12d0-525f-a136-0a5624b9d2b5"
+      }
+    ],
+    "metadata": {
+      "lat": 43.86354,
+      "lng": -111.15112
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Badger Creek Boulders",
+      "Cube, The"
+    ],
+    "uuid": "b38dd5b4-87cd-5c6d-a83c-765b5165af51"
+  },
+  "fetched_at": "2026-07-03T19:20:21.286764+00:00",
+  "parent_uuid": "d5598407-4a9e-5e5c-b1fd-d3f7f0aea680"
+}

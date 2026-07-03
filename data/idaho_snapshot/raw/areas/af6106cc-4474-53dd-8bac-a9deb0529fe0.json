@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Sandcastle, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.13317,
+          "lng": -113.67132
+        },
+        "name": "A Sand Castle",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5bd7f157-b387-5e65-a8ec-d87e8bd49cf5"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13317,
+      "lng": -113.67132
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "South Hills",
+      "Sandcastle, The"
+    ],
+    "uuid": "af6106cc-4474-53dd-8bac-a9deb0529fe0"
+  },
+  "fetched_at": "2026-07-03T19:20:31.259019+00:00",
+  "parent_uuid": "be4169e8-2db5-5891-9c40-c0a04f8399d7"
+}

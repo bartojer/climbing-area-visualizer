@@ -1,0 +1,157 @@
+{
+  "area": {
+    "area_name": "1. No Trespassing",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.82895,
+          "lng": -112.40807
+        },
+        "name": "Trespassing Gets You Killed",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "21f22652-1949-5567-b549-d6f1b257db33"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.82895,
+          "lng": -112.40807
+        },
+        "name": "Sendasaurus Rex",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "22843bff-00e5-5993-bfd7-3f72bcd07896"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.82895,
+          "lng": -112.40807
+        },
+        "name": "Property Line",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "73e98909-1425-5417-b7d5-00bdc1c919f0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.82895,
+          "lng": -112.40807
+        },
+        "name": "Albatross Traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7f6fcff4-5482-5c33-ab79-061b46d55647"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3-4"
+        },
+        "metadata": {
+          "lat": 42.82895,
+          "lng": -112.40807
+        },
+        "name": "No Treaspassing",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b16b66b4-51d8-553d-a6fd-46c596ac1f8b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.82895,
+          "lng": -112.40807
+        },
+        "name": "Rip Curl",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f36810d7-7218-5d41-a4ff-6576576de169"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.82895,
+          "lng": -112.40807
+        },
+        "name": "Private Property",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fe2b3497-ab02-5299-915b-95b253082dfc"
+      }
+    ],
+    "metadata": {
+      "lat": 42.82895,
+      "lng": -112.40807
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Tumbleweeds, The",
+      "Main Corridor",
+      "1. No Trespassing"
+    ],
+    "uuid": "bfb2d2f4-206a-5cfb-bec5-250550b2e43a"
+  },
+  "fetched_at": "2026-07-03T19:20:59.063649+00:00",
+  "parent_uuid": "86772cd4-58b8-5ce0-ae51-96fb734f8b16"
+}

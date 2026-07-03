@@ -1,0 +1,212 @@
+{
+  "area": {
+    "area_name": "Scary Canyon",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.53171,
+          "lng": -116.07494
+        },
+        "name": "Simple Physics",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "43cc3e42-87c4-5b46-96bc-0f19e9061e8d"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.53171,
+          "lng": -116.07494
+        },
+        "name": "Beefcurtain",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "443d1ff5-617e-5bf3-b44c-eab36816ec8b"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 43.53171,
+          "lng": -116.07494
+        },
+        "name": "Chronic Load",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4c7c0dcc-3099-54e9-82d9-29d83e8102c6"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.53171,
+          "lng": -116.07494
+        },
+        "name": "Full Bred",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5689754e-3342-5cbd-aa4b-6c8893e6e3d5"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.53171,
+          "lng": -116.07494
+        },
+        "name": "Boise Gunfighter",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "76aea1c6-eef9-5947-89d2-5ed4a870e727"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.53171,
+          "lng": -116.07494
+        },
+        "name": "Doctor Hemlock",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "774f3644-ac2b-5669-8c79-489081af53e2"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 43.53171,
+          "lng": -116.07494
+        },
+        "name": "Men Who Pause",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8e9556f5-5336-50bc-b761-5ab86dc2bdd0"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.53171,
+          "lng": -116.07494
+        },
+        "name": "Public Service",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9651eca5-5b6d-5d41-ad3f-6b10c08e79ed"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.53171,
+          "lng": -116.07494
+        },
+        "name": "Allison Wonderland",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ab247126-89e5-5436-a2e1-b1593b56d3ae"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.53171,
+          "lng": -116.07494
+        },
+        "name": "Onion Boy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c4da9793-2cfd-54d7-bdcf-710e63809e04"
+      }
+    ],
+    "metadata": {
+      "lat": 43.53171,
+      "lng": -116.07494
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Black Cliffs",
+      "Scary Canyon"
+    ],
+    "uuid": "36efbabd-69cb-5346-bc35-9158b7d79286"
+  },
+  "fetched_at": "2026-07-03T19:20:04.890048+00:00",
+  "parent_uuid": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c"
+}

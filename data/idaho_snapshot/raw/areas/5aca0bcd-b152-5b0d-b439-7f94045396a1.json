@@ -1,0 +1,364 @@
+{
+  "area": {
+    "area_name": "Quarry, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4-5"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "Seven Deadly Sins",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1efdcc07-8062-5937-8f5d-923377ff1c1f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "Heebie Jeebies",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2a43edee-a165-54fd-9f5d-147faedc2796"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "Cool Ranch",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2d5d3ff3-e9d6-56eb-aa9f-ea27af694116"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "Sidewinder",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3bca8121-012a-5330-a284-f24c7da3284b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "The Floor is Liquid Nitrogen",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "47964b2f-0363-5d96-ae91-dd16529b5a30"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "E.P.H.",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6a5d004b-2e8b-52f9-9617-e17f3d5e814a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "Bazooka Joe",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "74251b27-9c6a-5218-9be7-6fc1de64ade8"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "Hot Lava",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7796222f-b661-5a51-81df-09a9662c45be"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "Jack in the Crack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "805ec7b2-d9bf-502e-9be7-8d324996bb3b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "Vendetta",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8576e76e-a6dc-50ad-ad7b-9a5283dc4682"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "The Thing That Only Eats Hippies",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8ce285a2-a427-58b4-9e72-6bbe25e85258"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "Campfire Headphase",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9d24e1ad-731f-53dd-9930-55655e1d282f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3-4"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "Lumber Jack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a85b308e-2af1-5789-96e7-77664a00e52d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "Lumber Jill",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ada94f57-6b31-5bfb-be0e-1f3c9170eb94"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "Biggy Slabs",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c72022c9-0676-5304-83b7-0d634df40013"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "Long Black Cadillac",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ca0ccd07-ccdf-5f8a-bb99-eb62965ba6da"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "Sipping on Sunshine",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d91cacd7-b5cc-504c-850b-cc0373be961c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9064,
+          "lng": -111.5408
+        },
+        "name": "Not Cho Cheese",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dc4930c0-7e98-53b6-8126-0f08c5f5d7ac"
+      }
+    ],
+    "metadata": {
+      "lat": 43.9064,
+      "lng": -111.5408
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Quarry, The"
+    ],
+    "uuid": "5aca0bcd-b152-5b0d-b439-7f94045396a1"
+  },
+  "fetched_at": "2026-07-03T19:20:16.151251+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

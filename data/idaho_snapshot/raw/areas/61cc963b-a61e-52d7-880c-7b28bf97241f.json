@@ -1,0 +1,82 @@
+{
+  "area": {
+    "area_name": "Mortal Earth",
+    "children": [
+      {
+        "area_name": "14. X-Crack Crag",
+        "uuid": "b48985ab-64c9-5da6-b25f-602a852a5faa"
+      },
+      {
+        "area_name": "13. Wonderwall",
+        "uuid": "55a5ac49-68aa-5171-96d9-03e714f010ba"
+      },
+      {
+        "area_name": "12. Cannonball Wall",
+        "uuid": "160fc1c9-8a58-5334-9f45-0e3ebf63d0f4"
+      },
+      {
+        "area_name": "10. Dark Side of the Moon",
+        "uuid": "3771fc13-6296-537d-bba4-71b4ee304167"
+      },
+      {
+        "area_name": "09. Sea of Joy",
+        "uuid": "06b8ed2a-d0a8-5b6d-b215-a3652839568f"
+      },
+      {
+        "area_name": "11. Stone Temple",
+        "uuid": "ba511b94-44d1-5efa-bfc2-ecffef0d4c7a"
+      },
+      {
+        "area_name": "08. American Beauty",
+        "uuid": "4db69816-915d-5663-9466-5430e72b7606"
+      },
+      {
+        "area_name": "07. The Watchtower",
+        "uuid": "6009ec85-0182-5d70-909c-6e5d3c177102"
+      },
+      {
+        "area_name": "06. Rock of Ages",
+        "uuid": "0d6827d1-cee5-5fe3-a026-5c0c1234327b"
+      },
+      {
+        "area_name": "05. Psychedelic Rock",
+        "uuid": "3ca33dd7-97a6-5e50-8e27-2429c030d720"
+      },
+      {
+        "area_name": "04. Burning Spear",
+        "uuid": "d2afe53b-fb85-5185-a2a8-84896019688c"
+      },
+      {
+        "area_name": "03. Alt Rock",
+        "uuid": "cae1fe30-6b06-53e2-a6cb-8dab8b8cee5a"
+      },
+      {
+        "area_name": "02. Classic Rock",
+        "uuid": "3a33d020-061f-5559-bf44-abc7d03b59f9"
+      },
+      {
+        "area_name": "01. Rolling Stone",
+        "uuid": "cde0e1a3-569c-58c8-8570-1798ae12f173"
+      },
+      {
+        "area_name": "00. Gateway Rock",
+        "uuid": "97ad354a-f9b8-541a-ad69-6576eab94dc9"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.72102666666665,
+      "lng": -113.07710999999999
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Mortal Earth"
+    ],
+    "uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+  },
+  "fetched_at": "2026-07-03T19:19:57.165351+00:00",
+  "parent_uuid": "fef9ebc1-ba84-53b0-b5ac-b9919207aeb6"
+}

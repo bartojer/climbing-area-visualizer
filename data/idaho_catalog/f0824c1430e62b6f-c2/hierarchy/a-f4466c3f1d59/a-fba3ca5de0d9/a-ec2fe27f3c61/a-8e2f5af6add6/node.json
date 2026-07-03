@@ -1,0 +1,74 @@
+{
+  "node_id": "8e2f5af6-add6-546f-b489-aa26512b2299",
+  "source_area_uuid": "8e2f5af6-add6-546f-b489-aa26512b2299",
+  "parent_id": "ec2fe27f-3c61-557c-bb29-9d7b0e7ed570",
+  "name": "Balance Boulder and Shamalama",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Bogus Boulders",
+    "Balance Boulder and Shamalama"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 4,
+  "candidate_count": 4,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 4
+  },
+  "exclusions": {
+    "bouldering": 4
+  },
+  "latitude": 43.77007,
+  "longitude": -116.10716,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.10716,
+    43.77007,
+    -116.10716,
+    43.77007
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

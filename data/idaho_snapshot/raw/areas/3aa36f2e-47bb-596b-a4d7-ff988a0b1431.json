@@ -1,0 +1,40 @@
+{
+  "area": {
+    "area_name": "Mack/Numnut Peak",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "1+",
+          "yds": "Easy 5th"
+        },
+        "metadata": {
+          "lat": 43.62422,
+          "lng": -115.95676
+        },
+        "name": "Till Dawn Ridge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "02cddcd3-f786-5ba3-98a9-b8dd8d91c8f2"
+      }
+    ],
+    "metadata": {
+      "lat": 43.62422,
+      "lng": -115.95676
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Mack/Numnut Peak"
+    ],
+    "uuid": "3aa36f2e-47bb-596b-a4d7-ff988a0b1431"
+  },
+  "fetched_at": "2026-07-03T19:19:51.058094+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

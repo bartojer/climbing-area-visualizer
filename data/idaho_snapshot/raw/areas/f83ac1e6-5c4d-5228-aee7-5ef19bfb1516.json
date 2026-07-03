@@ -1,0 +1,365 @@
+{
+  "area": {
+    "area_name": "6 Controversy Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Delux Aggrevation",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0831c0c6-4d80-5017-9b86-94dd09bb3e94"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Chasing Wild Geese",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3279543e-9199-57a9-9936-07681f79b7bb"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "The Slots",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4130dd8f-6389-5564-aaac-4eee9d833ba3"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "AM/FM",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "514fb209-54c2-5a6a-b8c4-30ef2565af92"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Chorus Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "59d2afcc-2afb-5ebe-bbf4-a6feccfb37d5"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Robbin' The Cradle",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5b64b3f9-ded0-5e68-a0e7-e98cda762b8f"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "The Weenie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "65e739c5-94ca-5044-b5a6-9dcff07b590b"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Stand By For Technical Difficulties",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "715570a6-9991-5570-85ea-1917e50e7c30"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "A Surprise For Mom",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "76ed9a90-0c46-59f2-98f5-68db369b6354"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Cooked Goose",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8768cbe8-2154-5d9b-8b88-17a12de31892"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "In Your Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8f95361f-e342-58e5-b64f-9d30a7336713"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Swing Dancing",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "96b003ee-bc92-5e6b-a0d0-ecc1607d9704"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "The Slot Machine",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a0781ea9-83b3-59ac-a004-b08805e8b2bb"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "The Pillar",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b70080ec-3554-5112-b1e4-28d5aa2a2853"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "The Stranger",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bdfaa6c9-b7ea-5578-b8f9-03d13948e6e3"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Airwaves",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c0da2c60-8855-5147-bd86-2043ce8e1592"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Public Enema #1",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c393017b-f940-5456-9bb7-4d049a7b1c5e"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Ambushed",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dd2e0ae9-ec2e-5958-9c8f-748f841456b7"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67509,
+      "lng": -112.99827
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Main Wall",
+      "6 Controversy Wall"
+    ],
+    "uuid": "f83ac1e6-5c4d-5228-aee7-5ef19bfb1516"
+  },
+  "fetched_at": "2026-07-03T19:20:54.999936+00:00",
+  "parent_uuid": "7c378e70-5a23-541c-beca-8d6b7977e7aa"
+}

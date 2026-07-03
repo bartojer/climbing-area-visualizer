@@ -1,0 +1,72 @@
+{
+  "node_id": "41de6421-3304-5593-be8f-580cf11fb0cc",
+  "source_area_uuid": "41de6421-3304-5593-be8f-580cf11fb0cc",
+  "parent_id": "05545efe-f26a-561c-9a78-e7cee62e121d",
+  "name": "Fat Albert Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "South Fork of the Clearwater",
+    "Lightning Dome",
+    "Lightning Dome - Left Side",
+    "Fat Albert Area"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.82145,
+  "longitude": -115.85363,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -115.85363,
+    45.82145,
+    -115.85363,
+    45.82145
+  ],
+  "depth": 5,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-e79f75ea5d394832"
+}

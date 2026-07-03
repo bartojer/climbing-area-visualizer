@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Boulders, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3+"
+        },
+        "metadata": {
+          "lat": 43.5931,
+          "lng": -116.14427
+        },
+        "name": "Sit Down and smoke me",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4a17498b-2776-5270-9c49-b63d993fc72b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.5931,
+          "lng": -116.14427
+        },
+        "name": "Behind the Bush",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "98112228-a5ed-54a1-9425-3d78be30b7b0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3-4"
+        },
+        "metadata": {
+          "lat": 43.5931,
+          "lng": -116.14427
+        },
+        "name": "Emphysema",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "acf9af6d-f397-5cee-88c9-33c6a2c0fbb9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0+"
+        },
+        "metadata": {
+          "lat": 43.5931,
+          "lng": -116.14427
+        },
+        "name": "Smoke me Traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fc8813c0-3c69-5b66-882a-4ebc4d460038"
+      }
+    ],
+    "metadata": {
+      "lat": 43.5931,
+      "lng": -116.14427
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Table Rock",
+      "Boulders, The"
+    ],
+    "uuid": "bda9de5e-dff6-5a86-a3c6-b7bc3fe77de0"
+  },
+  "fetched_at": "2026-07-03T19:20:00.647152+00:00",
+  "parent_uuid": "ede80cab-7601-5f2f-801b-6ab48c26d132"
+}

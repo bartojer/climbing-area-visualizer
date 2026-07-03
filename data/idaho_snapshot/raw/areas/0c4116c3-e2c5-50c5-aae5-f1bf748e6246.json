@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Balcony, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.59407,
+          "lng": -116.14715
+        },
+        "name": "Slip Fault",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "979b3fd8-f343-5b5a-a1ea-a818bc529dc3"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.59407,
+          "lng": -116.14715
+        },
+        "name": "Back Drop",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d2575ea3-7ba3-5fcd-a52a-81273ca644ae"
+      }
+    ],
+    "metadata": {
+      "lat": 43.59407,
+      "lng": -116.14715
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Table Rock",
+      "Balcony, The"
+    ],
+    "uuid": "0c4116c3-e2c5-50c5-aae5-f1bf748e6246"
+  },
+  "fetched_at": "2026-07-03T19:20:00.913728+00:00",
+  "parent_uuid": "ede80cab-7601-5f2f-801b-6ab48c26d132"
+}

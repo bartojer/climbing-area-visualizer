@@ -1,0 +1,74 @@
+{
+  "node_id": "56719860-0815-54ed-bddb-c6ceccad8b84",
+  "source_area_uuid": "56719860-0815-54ed-bddb-c6ceccad8b84",
+  "parent_id": "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8",
+  "name": "Promised Land",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Swan Falls",
+    "Promised Land"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 1
+  },
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 43.25635,
+  "longitude": -116.38691,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.38691,
+    43.25635,
+    -116.38691,
+    43.25635
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

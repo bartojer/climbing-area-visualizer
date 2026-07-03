@@ -1,0 +1,70 @@
+{
+  "node_id": "cc659ff0-445b-5b1d-88c4-ddf45009030e",
+  "source_area_uuid": "cc659ff0-445b-5b1d-88c4-ddf45009030e",
+  "parent_id": "016bf552-895c-5457-baee-c47b6382ae93",
+  "name": "Slick Rock",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "McCall Area",
+    "Slick Rock"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 4,
+  "candidate_count": 4,
+  "included_count": 4,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 44.95018,
+  "longitude": -115.94934,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -115.94934,
+    44.95018,
+    -115.94934,
+    44.95018
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 17,
+  "icon_id": "chart-8769cb94e7d3c242"
+}

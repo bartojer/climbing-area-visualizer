@@ -1,0 +1,74 @@
+{
+  "node_id": "c6fa057d-350e-584e-8788-b61dac797d9b",
+  "source_area_uuid": "c6fa057d-350e-584e-8788-b61dac797d9b",
+  "parent_id": "2f02f909-b6ea-50fb-ac23-8155de306359",
+  "name": "Daveggio Knob",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Daveggio Knob"
+  ],
+  "child_ids": [
+    "aa821b7d-9c64-548c-a0c2-7a5856a2bab2",
+    "c0aed16d-7605-59d0-90f8-22ece1399cb5"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 4,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 4
+  },
+  "latitude": 47.197194999999994,
+  "longitude": -116.02211,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.02214,
+    47.19716,
+    -116.02208,
+    47.19723
+  ],
+  "depth": 2,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

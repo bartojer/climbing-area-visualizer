@@ -1,0 +1,71 @@
+{
+  "node_id": "64d200bb-d3cf-56ab-ad9d-2a8969dc528d",
+  "source_area_uuid": "64d200bb-d3cf-56ab-ad9d-2a8969dc528d",
+  "parent_id": "8180562f-abee-596d-9d9d-cad7a5df8c2b",
+  "name": "1. The Pit",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Teddy Bear Cove",
+    "01. The Pit and Juniper Wall",
+    "1. The Pit"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 15,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 15,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 16,
+  "candidate_count": 16,
+  "included_count": 16,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.72251,
+  "longitude": -113.0703,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.0703,
+    42.72251,
+    -113.0703,
+    42.72251
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-774ccd8a1045d12a"
+}

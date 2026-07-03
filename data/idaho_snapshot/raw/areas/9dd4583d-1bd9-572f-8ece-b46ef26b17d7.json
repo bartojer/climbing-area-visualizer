@@ -1,0 +1,33 @@
+{
+  "area": {
+    "area_name": "Hells Gate",
+    "children": [
+      {
+        "area_name": "Westside",
+        "uuid": "a0c79ed6-219b-5236-bee7-def75becd0ed"
+      },
+      {
+        "area_name": "Upper Westside",
+        "uuid": "06c18bda-2e41-582c-ae0d-0be61a846492"
+      },
+      {
+        "area_name": "Eastside",
+        "uuid": "97b760f7-4ff2-5b57-83a6-bc0a332fc020"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 46.34308333333333,
+      "lng": -117.03881666666666
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Hells Gate"
+    ],
+    "uuid": "9dd4583d-1bd9-572f-8ece-b46ef26b17d7"
+  },
+  "fetched_at": "2026-07-03T19:19:53.072066+00:00",
+  "parent_uuid": "2f02f909-b6ea-50fb-ac23-8155de306359"
+}

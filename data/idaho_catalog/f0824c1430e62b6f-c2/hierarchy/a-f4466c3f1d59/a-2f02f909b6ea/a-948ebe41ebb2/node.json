@@ -1,0 +1,76 @@
+{
+  "node_id": "948ebe41-ebb2-591c-af7c-9714e770e94f",
+  "source_area_uuid": "948ebe41-ebb2-591c-af7c-9714e770e94f",
+  "parent_id": "2f02f909-b6ea-50fb-ac23-8155de306359",
+  "name": "Lion's Head",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Lion's Head"
+  ],
+  "child_ids": [
+    "a2cc67d3-bdae-58e5-a21f-94b25f235e82",
+    "d1f99479-5e53-5cc1-9c51-8bbc42609143",
+    "4728bba1-b34f-59c9-8d2e-dff06ae43dd8"
+  ],
+  "runtime_child_ids": [
+    "a2cc67d3-bdae-58e5-a21f-94b25f235e82",
+    "4728bba1-b34f-59c9-8d2e-dff06ae43dd8"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 4,
+  "included_count": 4,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.78618666666667,
+  "longitude": -116.71958666666667,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.72045,
+    48.78559,
+    -116.71792,
+    48.78687
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 16,
+  "icon_id": "chart-7e489ac3c9130eb1"
+}

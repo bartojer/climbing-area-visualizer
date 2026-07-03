@@ -1,0 +1,155 @@
+{
+  "area": {
+    "area_name": "Electric Avenue",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.06787,
+          "lng": -113.70513
+        },
+        "name": "Fido",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "04de19d6-7f08-5923-b110-f5594ab0e774"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.06787,
+          "lng": -113.70513
+        },
+        "name": "Spot",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2597058d-3bf7-52e3-bd3b-acf430d0c876"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.06787,
+          "lng": -113.70513
+        },
+        "name": "Dogleg",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4224a29b-cbad-55be-8c1d-b22038d18142"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 42.06787,
+          "lng": -113.70513
+        },
+        "name": "Young Frankenstein",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "952707f1-1e64-5d38-a9c8-0a99aca00f20"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.06787,
+          "lng": -113.70513
+        },
+        "name": "Electric Avenue",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "96d4be23-01d2-56b8-98c2-2c952e0c7ea6"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 42.06787,
+          "lng": -113.70513
+        },
+        "name": "Frau Bluka",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d8d07022-5261-5fd2-9396-e043ffa3983e"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.06787,
+          "lng": -113.70513
+        },
+        "name": "Same Place Different Girlfriend",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e6b559f8-12e0-507a-993c-306065dfe9e2"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06787,
+      "lng": -113.70513
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Electric Avenue"
+    ],
+    "uuid": "52332e88-5404-551b-a964-a7bacff431f8"
+  },
+  "fetched_at": "2026-07-03T19:20:10.076844+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

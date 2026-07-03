@@ -1,0 +1,155 @@
+{
+  "area": {
+    "area_name": "Crooked Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.95057,
+          "lng": -115.59596
+        },
+        "name": "Weekapaug Groove",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "107ad399-e141-51c7-ba77-5cbac6453478"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.95057,
+          "lng": -115.59596
+        },
+        "name": "Sleeping Monkey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "394fa93b-9298-5e56-9752-d68ed225ef79"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.95057,
+          "lng": -115.59596
+        },
+        "name": "Runaway Jim",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4b63618b-5762-549f-9303-5b0f06562c55"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.95057,
+          "lng": -115.59596
+        },
+        "name": "Lawnboy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5adfa681-581a-5c45-b199-02a709607c32"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.95057,
+          "lng": -115.59596
+        },
+        "name": "Dog who stole things",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ab613cd4-ad9d-582b-9053-aad454ecf675"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.95057,
+          "lng": -115.59596
+        },
+        "name": "Rift",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b0e490e3-a9f3-5002-a5da-4a8dd3adab3a"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 43.95057,
+          "lng": -115.59596
+        },
+        "name": "Axilla",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e71d51ae-9c6e-5299-acd9-7f4885c623e7"
+      }
+    ],
+    "metadata": {
+      "lat": 43.95057,
+      "lng": -115.59596
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Crooked River",
+      "Crooked Rock"
+    ],
+    "uuid": "94763f91-9ef9-5ea0-9aa0-82135620a5e6"
+  },
+  "fetched_at": "2026-07-03T19:20:04.124893+00:00",
+  "parent_uuid": "14658f01-630a-5d5d-9bf3-dd0ddabd5a75"
+}

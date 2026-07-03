@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Chamber, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9032,
+          "lng": -111.5521
+        },
+        "name": "Chamber of Secrets",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f64fedfb-a830-5ad7-a582-419be94ba750"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 43.9032,
+          "lng": -111.5521
+        },
+        "name": "The Chambermaid",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "feb4eb9e-476f-5de7-a9cf-445de9810e36"
+      }
+    ],
+    "metadata": {
+      "lat": 43.9032,
+      "lng": -111.5521
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Chamber, The"
+    ],
+    "uuid": "ac4e7034-25bf-52b2-a0fe-a87501c1df19"
+  },
+  "fetched_at": "2026-07-03T19:20:16.834514+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

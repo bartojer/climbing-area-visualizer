@@ -1,0 +1,70 @@
+{
+  "node_id": "7aaab5ef-5363-5182-a192-872a07af160f",
+  "source_area_uuid": "7aaab5ef-5363-5182-a192-872a07af160f",
+  "parent_id": "24461060-662e-5615-8e14-dbc0132a0f8d",
+  "name": "Muscle Beach",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Trail Creek - Sun Valley, Idaho",
+    "Muscle Beach"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 0,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.80754,
+  "longitude": -114.25781,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.25781,
+    43.80754,
+    -114.25781,
+    43.80754
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

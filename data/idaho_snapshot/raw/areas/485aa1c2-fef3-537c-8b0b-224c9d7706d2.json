@@ -1,0 +1,118 @@
+{
+  "area": {
+    "area_name": "North Twin Sister",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.04346,
+          "lng": -113.72077
+        },
+        "name": "Straight Edge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "201190ee-4b8d-5834-9769-80e9cd096727"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.04346,
+          "lng": -113.72077
+        },
+        "name": "Safecracker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "24865572-d5b5-506e-a611-ee5da11902fd"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.04346,
+          "lng": -113.72077
+        },
+        "name": "Northeast Shoulder",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "807d80d0-2512-50cb-983e-0a0897cedcfd"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.04346,
+          "lng": -113.72077
+        },
+        "name": "The Lowe Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ddc52aab-9555-5ef6-85b0-5ab889b642b5"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.04346,
+          "lng": -113.72077
+        },
+        "name": "The Balcony Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e6a4a949-720f-56ad-a913-638338147d4b"
+      }
+    ],
+    "metadata": {
+      "lat": 42.04346,
+      "lng": -113.72077
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Twin Sisters",
+      "North Twin Sister"
+    ],
+    "uuid": "485aa1c2-fef3-537c-8b0b-224c9d7706d2"
+  },
+  "fetched_at": "2026-07-03T19:20:27.434653+00:00",
+  "parent_uuid": "20494d0b-12d3-5059-b97d-694d9756e9ac"
+}

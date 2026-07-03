@@ -1,0 +1,74 @@
+{
+  "node_id": "ec2fe27f-3c61-557c-bb29-9d7b0e7ed570",
+  "source_area_uuid": "ec2fe27f-3c61-557c-bb29-9d7b0e7ed570",
+  "parent_id": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad",
+  "name": "Bogus Boulders",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Bogus Boulders"
+  ],
+  "child_ids": [
+    "8e2f5af6-add6-546f-b489-aa26512b2299",
+    "e8b28eda-0e30-5e27-bc40-960712c4fa33"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 12,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 12
+  },
+  "latitude": 43.75224,
+  "longitude": -116.12243,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.13827,
+    43.73379,
+    -116.10716,
+    43.77007
+  ],
+  "depth": 2,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

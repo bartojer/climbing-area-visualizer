@@ -1,0 +1,47 @@
+{
+  "area": {
+    "area_name": "Main Corridor",
+    "children": [
+      {
+        "area_name": "6. Far South",
+        "uuid": "81c3ddf5-7209-5ed7-adc2-3ebddcbc8693"
+      },
+      {
+        "area_name": "5. South",
+        "uuid": "62e3551c-bcb2-5d34-a198-5378410f1729"
+      },
+      {
+        "area_name": "4. Bed Chamber",
+        "uuid": "b07ed935-4a5c-5c99-abc0-b99414c0903d"
+      },
+      {
+        "area_name": "3. Tropical",
+        "uuid": "8f47409b-72d2-5657-92a0-6c96dab4f5c3"
+      },
+      {
+        "area_name": "2. Main Section",
+        "uuid": "cf118280-ec53-57c9-a903-2d7063c0399e"
+      },
+      {
+        "area_name": "1. No Trespassing",
+        "uuid": "bfb2d2f4-206a-5cfb-bec5-250550b2e43a"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.82858666666667,
+      "lng": -112.40774499999999
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Tumbleweeds, The",
+      "Main Corridor"
+    ],
+    "uuid": "86772cd4-58b8-5ce0-ae51-96fb734f8b16"
+  },
+  "fetched_at": "2026-07-03T19:20:53.995721+00:00",
+  "parent_uuid": "4f5a3076-706d-521b-83c3-58541dca297f"
+}

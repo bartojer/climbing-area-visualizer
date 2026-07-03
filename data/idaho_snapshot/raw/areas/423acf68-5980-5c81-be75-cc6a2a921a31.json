@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "Portal, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.96066,
+          "lng": -113.4457
+        },
+        "name": "Jigawatt",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "704ef129-baba-59bd-84e3-8d44da660271"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 43.96066,
+          "lng": -113.4457
+        },
+        "name": "Hornet",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "880958cc-904c-5edb-a066-42723e861311"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 43.96066,
+          "lng": -113.4457
+        },
+        "name": "Troll Bride",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "916ab5ea-5b84-5589-a05d-09dcf23b31b0"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.96066,
+          "lng": -113.4457
+        },
+        "name": "Deja Vu",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fb233884-513d-5d92-bb84-3ff5726d065f"
+      }
+    ],
+    "metadata": {
+      "lat": 43.96066,
+      "lng": -113.4457
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Pass Creek Canyon",
+      "Portal, The"
+    ],
+    "uuid": "423acf68-5980-5c81-be75-cc6a2a921a31"
+  },
+  "fetched_at": "2026-07-03T19:20:23.331217+00:00",
+  "parent_uuid": "06fb1d1f-3682-592c-afd2-4aaa0fec8135"
+}

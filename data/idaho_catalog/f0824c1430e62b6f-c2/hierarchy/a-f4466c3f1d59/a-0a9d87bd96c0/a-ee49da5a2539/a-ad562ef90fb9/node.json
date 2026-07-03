@@ -1,0 +1,70 @@
+{
+  "node_id": "ad562ef9-0fb9-57f4-9f53-a9c930f4f19e",
+  "source_area_uuid": "ad562ef9-0fb9-57f4-9f53-a9c930f4f19e",
+  "parent_id": "ee49da5a-2539-54e5-b190-7ad5ece21316",
+  "name": "Gang Fight Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Gang Fight Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 15,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 15,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 18,
+  "candidate_count": 18,
+  "included_count": 18,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.67583,
+  "longitude": -113.01773,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.01773,
+    42.67583,
+    -113.01773,
+    42.67583
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-e72af83fbca5c33c"
+}

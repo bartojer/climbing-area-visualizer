@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "Slabbage Patch",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 42.07858,
+          "lng": -113.71532
+        },
+        "name": "How I Spent My Summer Vacation",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "00956590-380c-56ac-8537-4c2cbae9f8cf"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.07858,
+          "lng": -113.71532
+        },
+        "name": "The Slabbage Patch",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "45f33740-20ac-54b1-8910-f545f26a8838"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.07858,
+          "lng": -113.71532
+        },
+        "name": "Such a Slabbage",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7e0638e8-b466-5186-8550-34cdb53075f8"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.07858,
+          "lng": -113.71532
+        },
+        "name": "Deez Guys",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "965ef2c0-aa83-5f8b-8a68-18b7298608a3"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 42.07858,
+          "lng": -113.71532
+        },
+        "name": "Thugs In The Gym",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d5c5a5b5-16bd-597f-8941-3b658d94a717"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.07858,
+          "lng": -113.71532
+        },
+        "name": "I Can't Believe It",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e5324d2c-68c3-5fde-ba52-bda93c741a50"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07858,
+      "lng": -113.71532
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Slabbage Patch"
+    ],
+    "uuid": "940217b7-afae-5967-b046-6cdcb7372548"
+  },
+  "fetched_at": "2026-07-03T19:20:07.473937+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

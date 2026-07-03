@@ -1,0 +1,75 @@
+{
+  "node_id": "6ce9e7f5-d945-5406-8f18-d340094b5d48",
+  "source_area_uuid": "6ce9e7f5-d945-5406-8f18-d340094b5d48",
+  "parent_id": "a6cb674e-69e3-5fc2-83da-88a12bda8020",
+  "name": "Pinocchio",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Pocatello Area Bouldering",
+    "Massacre Rocks State Park",
+    "Pinocchio"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 8,
+  "candidate_count": 8,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 8
+  },
+  "exclusions": {
+    "bouldering": 8
+  },
+  "latitude": 42.67844,
+  "longitude": -112.98704,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.98704,
+    42.67844,
+    -112.98704,
+    42.67844
+  ],
+  "depth": 4,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

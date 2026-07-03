@@ -1,0 +1,40 @@
+{
+  "area": {
+    "area_name": "Arrow Rock Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.59937,
+          "lng": -115.92521
+        },
+        "name": "Butterfly Effect",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "93a12075-d4b0-59b8-9eae-32c311511796"
+      }
+    ],
+    "metadata": {
+      "lat": 43.59937,
+      "lng": -115.92521
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Arrow Rock Boulder"
+    ],
+    "uuid": "43889996-a475-5129-a7d0-0ad1e470c9de"
+  },
+  "fetched_at": "2026-07-03T19:19:51.736386+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

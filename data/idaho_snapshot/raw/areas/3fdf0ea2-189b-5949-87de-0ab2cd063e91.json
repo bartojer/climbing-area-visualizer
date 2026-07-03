@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Upper Rock Creek Drainage",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.7521,
+          "lng": -112.1831
+        },
+        "name": "South Ridge Berk/Taylor",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7f4ad54a-5220-5606-ad2d-68661cab3ed4"
+      }
+    ],
+    "metadata": {
+      "lat": 42.7521,
+      "lng": -112.1831
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Portnuef Range",
+      "Upper Rock Creek Drainage"
+    ],
+    "uuid": "3fdf0ea2-189b-5949-87de-0ab2cd063e91"
+  },
+  "fetched_at": "2026-07-03T19:20:18.315341+00:00",
+  "parent_uuid": "6877c85e-9c9c-5e78-b3ec-97c68c8f8de5"
+}

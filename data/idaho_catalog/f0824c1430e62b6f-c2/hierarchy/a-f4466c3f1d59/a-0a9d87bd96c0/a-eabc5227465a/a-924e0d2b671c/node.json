@@ -1,0 +1,70 @@
+{
+  "node_id": "924e0d2b-671c-5209-9109-e754cc2be100",
+  "source_area_uuid": "924e0d2b-671c-5209-9109-e754cc2be100",
+  "parent_id": "eabc5227-465a-5c94-8c8b-3aabd90517d1",
+  "name": "Weeping Cave",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Palisades Creek",
+    "Weeping Cave"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 11,
+  "candidate_count": 11,
+  "included_count": 11,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.39052,
+  "longitude": -111.21981,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.21981,
+    43.39052,
+    -111.21981,
+    43.39052
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-e9195742321c1a4b"
+}

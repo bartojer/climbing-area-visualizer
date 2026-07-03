@@ -1,0 +1,71 @@
+{
+  "node_id": "f83ac1e6-5c4d-5228-aee7-5ef19bfb1516",
+  "source_area_uuid": "f83ac1e6-5c4d-5228-aee7-5ef19bfb1516",
+  "parent_id": "7c378e70-5a23-541c-beca-8d6b7977e7aa",
+  "name": "6 Controversy Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Main Wall",
+    "6 Controversy Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 12,
+      "Trad": 5
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 12,
+      "Trad": 5
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 18,
+  "candidate_count": 18,
+  "included_count": 18,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.67509,
+  "longitude": -112.99827,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.99827,
+    42.67509,
+    -112.99827,
+    42.67509
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-afc4d28ed49be134"
+}

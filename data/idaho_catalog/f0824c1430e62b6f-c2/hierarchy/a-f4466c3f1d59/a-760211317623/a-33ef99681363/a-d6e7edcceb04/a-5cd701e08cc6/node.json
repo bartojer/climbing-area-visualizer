@@ -1,0 +1,71 @@
+{
+  "node_id": "5cd701e0-8cc6-5598-ace0-01ec1951f50a",
+  "source_area_uuid": "5cd701e0-8cc6-5598-ace0-01ec1951f50a",
+  "parent_id": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea",
+  "name": "Hidden Cliff",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Twin Falls and the Snake River Canyon",
+    "Dierkes Lake",
+    "Hidden Cliff"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 6,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.59729,
+  "longitude": -114.38546,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.38546,
+    42.59729,
+    -114.38546,
+    42.59729
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-ced9d0db5124398b"
+}

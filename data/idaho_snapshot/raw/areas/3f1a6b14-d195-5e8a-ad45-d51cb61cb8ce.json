@@ -1,0 +1,174 @@
+{
+  "area": {
+    "area_name": "Transformer Corridor",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.078,
+          "lng": -113.71315
+        },
+        "name": "Short Circuit",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0922096b-296b-574f-b538-3064512fae9c"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.078,
+          "lng": -113.71315
+        },
+        "name": "Heat Wave",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "212d0f82-e0c8-5cdf-9464-636d68966173"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.078,
+          "lng": -113.71315
+        },
+        "name": "Chomping at the Bit",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "21fb3762-0ae9-5a85-8186-6ebf36fbacbb"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.078,
+          "lng": -113.71315
+        },
+        "name": "Just a Pretty Day",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "42bf37e1-0b45-5693-a878-eaada4ca7052"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.078,
+          "lng": -113.71315
+        },
+        "name": "Dynamo Hum",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b8586be4-0a45-5c19-b9d3-51641633f934"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.078,
+          "lng": -113.71315
+        },
+        "name": "Vibrator",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "dd1b56c4-c616-528a-b0bb-7a2a5e35f92a"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.078,
+          "lng": -113.71315
+        },
+        "name": "Mystery Bolter",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "de202b34-7b39-5e74-8879-3f9cb3c05dc3"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.078,
+          "lng": -113.71315
+        },
+        "name": "Live Wire",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ec54dfdb-b17d-5b60-8bf0-590ae437b27e"
+      }
+    ],
+    "metadata": {
+      "lat": 42.078,
+      "lng": -113.71315
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Transformer Corridor"
+    ],
+    "uuid": "3f1a6b14-d195-5e8a-ad45-d51cb61cb8ce"
+  },
+  "fetched_at": "2026-07-03T19:20:07.200048+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

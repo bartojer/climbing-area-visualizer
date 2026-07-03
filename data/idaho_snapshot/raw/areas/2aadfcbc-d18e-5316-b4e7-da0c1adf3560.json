@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Curator, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-2"
+        },
+        "metadata": {
+          "lat": 43.8634,
+          "lng": -111.15159
+        },
+        "name": "Mesa",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d35a1af0-835e-513f-b550-e34046b6e84e"
+      }
+    ],
+    "metadata": {
+      "lat": 43.8634,
+      "lng": -111.15159
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Badger Creek Boulders",
+      "Curator, The"
+    ],
+    "uuid": "2aadfcbc-d18e-5316-b4e7-da0c1adf3560"
+  },
+  "fetched_at": "2026-07-03T19:20:20.969713+00:00",
+  "parent_uuid": "d5598407-4a9e-5e5c-b1fd-d3f7f0aea680"
+}

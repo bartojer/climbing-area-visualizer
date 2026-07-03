@@ -1,0 +1,213 @@
+{
+  "area": {
+    "area_name": "Roman Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10c/d"
+        },
+        "metadata": {
+          "lat": 42.59245,
+          "lng": -114.39193
+        },
+        "name": "Julius Squeezer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "211aa388-b392-582d-8ad5-265f17333cb5"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.59245,
+          "lng": -114.39193
+        },
+        "name": "Roman Ruin",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "29b794e4-a0be-5a16-bcf1-4aacec2c5815"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.59245,
+          "lng": -114.39193
+        },
+        "name": "Remus",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4e95d832-32d3-5d80-b0e6-f3b89f13b185"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 42.59245,
+          "lng": -114.39193
+        },
+        "name": "Gladiator",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5221310d-8465-5528-bef0-febb63eb1020"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.59245,
+          "lng": -114.39193
+        },
+        "name": "Romulus",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "529d83f7-5246-58e4-a25f-b8b45b2ea988"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.59245,
+          "lng": -114.39193
+        },
+        "name": "Trajan's Column",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8abd779d-e315-51d1-9412-1bf48394bc2c"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.59245,
+          "lng": -114.39193
+        },
+        "name": "Centurion",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "972dc611-21a5-5ad8-abd8-a4e850825384"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.59245,
+          "lng": -114.39193
+        },
+        "name": "Wasn't Built In a Day",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a3f75abe-24e2-5603-95b4-dbd9634eb60e"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.59245,
+          "lng": -114.39193
+        },
+        "name": "Spanish Steps",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a69b7deb-b421-5ac0-9b4b-5e4e362411aa"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.59245,
+          "lng": -114.39193
+        },
+        "name": "Crimpus Maximus",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "aee71ad8-9e8b-5362-aab0-145612c5413d"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59245,
+      "lng": -114.39193
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake",
+      "Roman Wall"
+    ],
+    "uuid": "9224896c-ae34-50f3-8f60-ecbde5bb7263"
+  },
+  "fetched_at": "2026-07-03T19:20:26.458398+00:00",
+  "parent_uuid": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea"
+}

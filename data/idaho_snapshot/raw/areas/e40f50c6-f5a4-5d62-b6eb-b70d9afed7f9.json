@@ -1,0 +1,365 @@
+{
+  "area": {
+    "area_name": "Terrapin",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Sky Ladder",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "14915222-412b-57e0-accf-2c1c5f206ee9"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Access Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "189e1fb8-3e69-5457-90be-89c49d24f573"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Virgin",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1f835aba-29d4-5633-aa38-8770bf797293"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Sandy Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "33b3547b-4b90-5eea-8908-253d4ae10601"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Borrowed Shoe",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3f7fd028-41e5-5598-af76-b65ea7c55866"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Top Rope",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "45093ada-f96e-5b7e-915b-036a81826079"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Route 16- Klosoff Guide",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4a97a97b-0cc4-508c-a841-0b7ddef11ff8"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Ripples",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6210e3cb-535b-54ed-9088-1a51a9e16eac"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Touch of Gray",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "71fb6842-ced7-59e9-bc41-a37cbd4969b0"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Harvest Winds",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8c5174aa-a3d3-5ce5-b610-6d9a2394376f"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Dancin' in the Streets",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "987aa499-678c-5a8f-89eb-b10fa5e88f3f"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Bee Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "9c1b1794-b52c-549b-a4b7-759fc861765b"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Shakedown Street",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a52be17a-359b-523e-aafe-c3f2b891cb27"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Fade Away",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a7e6fd53-23d2-5ab8-882d-d8013e4d12c0"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8-"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Franklin's Tower",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e0fa1ac5-a43d-51df-8a1d-15aa9ea6a47b"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Fall Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ef07887f-d199-5579-b23e-29720109bfb8"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Route 17- Klosoff Guide",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f8458b6a-6ca6-55f8-8fa4-93bafd91d48a"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 44.73299,
+          "lng": -115.86198
+        },
+        "name": "Lickety Split",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fe485cd6-6e52-526d-a2ca-79fc65481bc1"
+      }
+    ],
+    "metadata": {
+      "lat": 44.73299,
+      "lng": -115.86198
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Pins And Needles (McCall Area)",
+      "Pins, The",
+      "Terrapin"
+    ],
+    "uuid": "e40f50c6-f5a4-5d62-b6eb-b70d9afed7f9"
+  },
+  "fetched_at": "2026-07-03T19:20:24.556993+00:00",
+  "parent_uuid": "220f5faa-a9af-5155-a5ca-cbc251506f3a"
+}

@@ -1,0 +1,71 @@
+{
+  "node_id": "ab5f679d-68fc-5fac-86d5-6ac102974b3c",
+  "source_area_uuid": "ab5f679d-68fc-5fac-86d5-6ac102974b3c",
+  "parent_id": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa",
+  "name": "West Buttress - South",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "Castle Rocks",
+    "West Buttress - South"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 2,
+      "Sport": 5,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 2,
+      "Sport": 5,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 16,
+  "candidate_count": 16,
+  "included_count": 16,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.12441,
+  "longitude": -113.67193,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.67193,
+    42.12441,
+    -113.67193,
+    42.12441
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-bf0ca63d4d5e9013"
+}

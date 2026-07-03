@@ -1,0 +1,384 @@
+{
+  "area": {
+    "area_name": "05. Psychedelic Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Us and Them",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "001fcff5-865b-51e9-a4a0-091b9c854347"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Time",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "16a1d42f-5456-5098-85f1-5ad09bd47c6d"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Total Eclipse",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "224e6ed4-8342-57ad-a269-7c1b841dc075"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Don't Bring Me Down",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2a783d47-0e1a-5d82-a3c5-c9c61695861d"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Thriller",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "36120212-d6d5-52c7-918f-fd6420d98288"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Money",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "42b4c86b-dc21-5c02-adb6-88704f4e5e66"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Empty Spaces",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "452abe35-a8e2-520e-96b5-12c78bf2b223"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Another Brick in the Wall",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "47e2917d-fb81-5397-a7a6-960d13cee24c"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Highway to Hell",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "61d30eb3-3a22-58e2-99b4-df480d46e2a0"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "The Flaming (c)Lips",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6ea19cc7-7af1-5384-8806-97d32598caf0"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Stairway to Heaven",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "814356f3-1320-5ce3-a0e2-684fdefe733b"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Comfortably Numb",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a25ff2f6-32e9-5e3d-b194-a9759d33cf35"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Barracuda",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b2c8c9d4-5096-5570-9e2e-1abfda0b15f3"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Jumping Jack Flash",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bb624a53-d781-5f5f-8dd7-8f45a94118a7"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Run Like Hell",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ea5ed5b5-7957-5cee-8d3e-79e4d29eabb9"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Cajun Hot Stick",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eb1ce759-fb33-54e1-b48a-c36dd2eac8b9"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Matchhead",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ef96a631-d889-503d-bb50-3e40506fec41"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Turn to Stone",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f284ad9e-f090-50c3-96d0-35c6de071f6e"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.7201,
+          "lng": -113.07682
+        },
+        "name": "Let it Burn",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fc1984f2-2def-5c98-a54a-9abaf90ec921"
+      }
+    ],
+    "metadata": {
+      "lat": 43.7201,
+      "lng": -113.07682
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Mortal Earth",
+      "05. Psychedelic Rock"
+    ],
+    "uuid": "3ca33dd7-97a6-5e50-8e27-2429c030d720"
+  },
+  "fetched_at": "2026-07-03T19:20:22.157646+00:00",
+  "parent_uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+}

@@ -1,0 +1,76 @@
+{
+  "node_id": "220f5faa-a9af-5155-a5ca-cbc251506f3a",
+  "source_area_uuid": "220f5faa-a9af-5155-a5ca-cbc251506f3a",
+  "parent_id": "3057c7b0-1efe-5f0c-a2fb-44322d73a358",
+  "name": "Pins, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Pins And Needles (McCall Area)",
+    "Pins, The"
+  ],
+  "child_ids": [
+    "e40f50c6-f5a4-5d62-b6eb-b70d9afed7f9",
+    "8ccfcadc-5a09-5bab-a653-07e425b04283"
+  ],
+  "runtime_child_ids": [
+    "e40f50c6-f5a4-5d62-b6eb-b70d9afed7f9",
+    "8ccfcadc-5a09-5bab-a653-07e425b04283"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 11,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 5,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 20,
+  "included_count": 20,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 44.725930000000005,
+  "longitude": -115.86955,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -115.87712,
+    44.71887,
+    -115.86198,
+    44.73299
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 12,
+  "max_zoom": 13,
+  "icon_id": "chart-49222224a6974f19"
+}

@@ -1,0 +1,74 @@
+{
+  "node_id": "0a7809d4-80f0-574f-8c1d-2b66ac33e5da",
+  "source_area_uuid": "0a7809d4-80f0-574f-8c1d-2b66ac33e5da",
+  "parent_id": "ede80cab-7601-5f2f-801b-6ab48c26d132",
+  "name": "Table Boulder, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Table Rock",
+    "Table Boulder, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 3
+  },
+  "exclusions": {
+    "bouldering": 3
+  },
+  "latitude": 43.5929,
+  "longitude": -116.1445,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.1445,
+    43.5929,
+    -116.1445,
+    43.5929
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

@@ -1,0 +1,70 @@
+{
+  "node_id": "09a9456e-b3be-544d-a643-adaa6affb000",
+  "source_area_uuid": "09a9456e-b3be-544d-a643-adaa6affb000",
+  "parent_id": "f956d297-58e8-5dcd-86e2-1c544d110fad",
+  "name": "Roadside Slabs",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "South Fork of the Clearwater",
+    "Roadside Slabs"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 0,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.82036,
+  "longitude": -115.85298,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -115.85298,
+    45.82036,
+    -115.85298,
+    45.82036
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

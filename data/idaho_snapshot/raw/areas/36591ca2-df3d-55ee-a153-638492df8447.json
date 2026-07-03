@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "Angry Youth Crag",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.80575,
+      "lng": -114.25545
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Trail Creek - Sun Valley, Idaho",
+      "Angry Youth Crag"
+    ],
+    "uuid": "36591ca2-df3d-55ee-a153-638492df8447"
+  },
+  "fetched_at": "2026-07-03T19:19:58.216386+00:00",
+  "parent_uuid": "24461060-662e-5615-8e14-dbc0132a0f8d"
+}

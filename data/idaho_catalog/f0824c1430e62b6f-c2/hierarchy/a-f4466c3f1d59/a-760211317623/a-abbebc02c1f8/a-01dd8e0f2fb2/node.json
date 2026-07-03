@@ -1,0 +1,80 @@
+{
+  "node_id": "01dd8e0f-2fb2-5c5f-9917-7c996dc01b1d",
+  "source_area_uuid": "01dd8e0f-2fb2-5c5f-9917-7c996dc01b1d",
+  "parent_id": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2",
+  "name": "Bath Rock",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Bath Rock"
+  ],
+  "child_ids": [
+    "591c1322-2b40-58a0-b7bb-6376e1a70ad9",
+    "f328e0fb-af8e-504b-a18a-a7ba5b0736dc",
+    "2fb03539-0c12-500f-9308-b6589486a1f2",
+    "fb389eae-56c0-5979-92d6-35b76fb6a32d"
+  ],
+  "runtime_child_ids": [
+    "591c1322-2b40-58a0-b7bb-6376e1a70ad9",
+    "f328e0fb-af8e-504b-a18a-a7ba5b0736dc",
+    "2fb03539-0c12-500f-9308-b6589486a1f2",
+    "fb389eae-56c0-5979-92d6-35b76fb6a32d"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 11
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 13,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 28,
+  "included_count": 28,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.07535,
+  "longitude": -113.72210749999999,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.7227,
+    42.07486,
+    -113.72163,
+    42.07583
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 16,
+  "icon_id": "chart-79dacf73ad70b7a7"
+}

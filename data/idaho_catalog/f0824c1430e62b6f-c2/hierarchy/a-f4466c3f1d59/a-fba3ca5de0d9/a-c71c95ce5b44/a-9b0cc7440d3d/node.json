@@ -1,0 +1,74 @@
+{
+  "node_id": "9b0cc744-0d3d-5ddc-a2e9-9b25f236992f",
+  "source_area_uuid": "9b0cc744-0d3d-5ddc-a2e9-9b25f236992f",
+  "parent_id": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c",
+  "name": "Bouldering Cave",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Black Cliffs",
+    "Bouldering Cave"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 1
+  },
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 43.52992,
+  "longitude": -116.07412,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.07412,
+    43.52992,
+    -116.07412,
+    43.52992
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

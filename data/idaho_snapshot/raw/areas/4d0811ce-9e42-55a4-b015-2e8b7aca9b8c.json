@@ -1,0 +1,212 @@
+{
+  "area": {
+    "area_name": "Northeast Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Trad",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "03dfdfe3-9dbb-513d-8097-00a472d4ff5a"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Equilibrium",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "27f1ee4a-b9d7-5f66-9b34-590938390c31"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Todd's Mole Hill",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "31cc1ffa-9b91-518b-8c78-0340a333af7c"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Unknown",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "42764953-c133-5bf7-92c1-80fffc090816"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Wicked Game",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4a158977-f77d-5f17-9d20-b40966f1b35a"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Dark Justice",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6712a57a-2e5a-5c80-9ff1-54718795faee"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "The Bitter End",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "83275ef4-dfe4-5581-b457-14a03ef6868b"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Buffy the Tendon Slayer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a23b0f88-e54b-5adf-bdfc-591468c5bfb5"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Clip Me Deadly",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a832b1b9-105a-51a2-9cec-3592951ccfb0"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "The Good Reverend Christopher Martin",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b321adbf-f711-5595-b644-421fbda38217"
+      }
+    ],
+    "metadata": {
+      "lat": 43.6361,
+      "lng": -111.6744
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Heise Rock",
+      "Northeast Wall"
+    ],
+    "uuid": "4d0811ce-9e42-55a4-b015-2e8b7aca9b8c"
+  },
+  "fetched_at": "2026-07-03T19:20:20.358990+00:00",
+  "parent_uuid": "f039be0b-9033-5b46-b8cf-89a0b2ef84c2"
+}

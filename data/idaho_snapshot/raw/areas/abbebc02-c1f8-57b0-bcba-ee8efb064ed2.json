@@ -1,0 +1,313 @@
+{
+  "area": {
+    "area_name": "City of Rocks",
+    "children": [
+      {
+        "area_name": "Eagle Rock",
+        "uuid": "fc6d0d0b-f4b9-5de5-a63d-73877de332df"
+      },
+      {
+        "area_name": "Yellow Wall",
+        "uuid": "751f8546-049c-599f-ad32-8d7f517fc1ab"
+      },
+      {
+        "area_name": "White Wall",
+        "uuid": "44c39fe7-2b35-5041-8e28-ccddbf59bf85"
+      },
+      {
+        "area_name": "White Lightning",
+        "uuid": "f3364e4e-3023-5438-85d4-004764459092"
+      },
+      {
+        "area_name": "Wart, The",
+        "uuid": "4147d707-398c-5cb1-8305-ca92857e4584"
+      },
+      {
+        "area_name": "Transformer Corridor",
+        "uuid": "3f1a6b14-d195-5e8a-ad45-d51cb61cb8ce"
+      },
+      {
+        "area_name": "Toad Rock",
+        "uuid": "6a8df2ba-fe13-5a4a-b27f-da3fc9958188"
+      },
+      {
+        "area_name": "Tahitian Rocks",
+        "uuid": "46a7c6ca-fd3e-524c-b50e-455c39b60600"
+      },
+      {
+        "area_name": "Suncup Slab",
+        "uuid": "89ea3bce-33eb-5064-8abd-22264441ec5a"
+      },
+      {
+        "area_name": "Stripe Rock",
+        "uuid": "936ff5ac-96f9-5007-bf81-cdbe42e6d187"
+      },
+      {
+        "area_name": "Steinfell's Dome",
+        "uuid": "9042f50f-ada7-51b2-b7c0-3e6861332a63"
+      },
+      {
+        "area_name": "Slabbage Patch",
+        "uuid": "940217b7-afae-5967-b046-6cdcb7372548"
+      },
+      {
+        "area_name": "Skinner's Roof",
+        "uuid": "3a402de6-df4b-53f2-8430-7d2c1a611dfe"
+      },
+      {
+        "area_name": "Site 18",
+        "uuid": "e1b37023-6bb6-5f42-aff6-8209e682e5bf"
+      },
+      {
+        "area_name": "Shangri La",
+        "uuid": "0e244bfc-e937-542d-b9d0-25d759fd2a23"
+      },
+      {
+        "area_name": "Private Idaho",
+        "uuid": "38f50b62-141a-5a90-965e-529dd9ebdca4"
+      },
+      {
+        "area_name": "Practice Rock",
+        "uuid": "fb387c83-df77-5eb3-9cab-946534c75ae1"
+      },
+      {
+        "area_name": "Window Rock",
+        "uuid": "ab78d129-309c-5f6d-8085-f9f23df201ae"
+      },
+      {
+        "area_name": "Peter Pan Boulder",
+        "uuid": "1335aaf4-15d4-5fa2-bc6f-7c40c65f3d84"
+      },
+      {
+        "area_name": "Twin Sisters",
+        "uuid": "20494d0b-12d3-5059-b97d-694d9756e9ac"
+      },
+      {
+        "area_name": "Office, The",
+        "uuid": "559dbf84-076d-59b7-9dd9-d866bbaeadf7"
+      },
+      {
+        "area_name": "Odyssey",
+        "uuid": "6665bf8f-14d7-56b1-b7fa-1233aff9828d"
+      },
+      {
+        "area_name": "No Start Wall",
+        "uuid": "f2be56e5-b935-54f7-be0b-dc63f57909ff"
+      },
+      {
+        "area_name": "Nematode, The",
+        "uuid": "123c065f-45e0-5889-a733-f2589b21228a"
+      },
+      {
+        "area_name": "Rabbit Rock",
+        "uuid": "52463b99-18c4-5cdb-bcec-8fade08baf21"
+      },
+      {
+        "area_name": "Nausea Wall",
+        "uuid": "39f49c03-1dcb-5d86-b714-67d716cb6ead"
+      },
+      {
+        "area_name": "Nameless Tower",
+        "uuid": "dcafdfce-4cbd-5bde-8f76-4230a8508897"
+      },
+      {
+        "area_name": "Parking Lot Rock",
+        "uuid": "d0354d7c-706f-5def-89b0-a411d217be01"
+      },
+      {
+        "area_name": "Owl Rock",
+        "uuid": "b7a25f73-b500-5b7d-abb0-54cb669c9f6f"
+      },
+      {
+        "area_name": "Mushroom Rock",
+        "uuid": "ee615814-5fd4-5bc9-8c55-ab05b32f766a"
+      },
+      {
+        "area_name": "Morning Glory Spire",
+        "uuid": "6d02cf81-75b9-516c-9b3b-25661668e126"
+      },
+      {
+        "area_name": "Meadow Muffin - Cyclops",
+        "uuid": "9b9d6124-fce2-5c61-93bf-efb9450b16d3"
+      },
+      {
+        "area_name": "Mall, The",
+        "uuid": "b49b1048-840f-5634-b45a-1dcde0397b29"
+      },
+      {
+        "area_name": "Lost Arrow Spire",
+        "uuid": "bd526cff-c905-5998-a9eb-bb8369e4776e"
+      },
+      {
+        "area_name": "Lookout Rock",
+        "uuid": "a30cb2e3-cd5f-5bc3-9a52-dbabe3add7d2"
+      },
+      {
+        "area_name": "Lion's Head",
+        "uuid": "085d0260-c0ac-52ee-bf1f-35d0f4a12173"
+      },
+      {
+        "area_name": "Lady Jessica's Rock",
+        "uuid": "6f627494-a45b-586a-ad9b-f14c1a4f853a"
+      },
+      {
+        "area_name": "Inner Circle",
+        "uuid": "a0768336-83b1-5531-86e5-716d3044b3c5"
+      },
+      {
+        "area_name": "Indian Chief Rock",
+        "uuid": "00b09453-ea3f-5541-99fc-7c965ca6b27d"
+      },
+      {
+        "area_name": "Hummingbird Corridor",
+        "uuid": "4bb89808-4582-515f-84f5-45e57a77e8a1"
+      },
+      {
+        "area_name": "Heartbreaker",
+        "uuid": "f3f0f577-007a-5681-bd7a-376d57cdc4eb"
+      },
+      {
+        "area_name": "Great Wall",
+        "uuid": "1e69dbd5-dc71-521a-8b50-c76e7be18149"
+      },
+      {
+        "area_name": "Go West",
+        "uuid": "1c71392d-5109-569c-84d3-080c16a8c9e9"
+      },
+      {
+        "area_name": "Geowatt",
+        "uuid": "faa185f4-e13b-5d30-89af-dc0e7746976f"
+      },
+      {
+        "area_name": "Gallstone, The",
+        "uuid": "31343e12-3c8f-501f-87ae-4bc23b6ac6ee"
+      },
+      {
+        "area_name": "Flaming Rock",
+        "uuid": "d8b6e4fc-931b-5973-b2cb-751f888f2657"
+      },
+      {
+        "area_name": "Finger Rock",
+        "uuid": "4912d11c-b3b4-59e8-8ea6-72ca11bfc3e4"
+      },
+      {
+        "area_name": "King on the Throne",
+        "uuid": "6418f078-2f13-5a29-97eb-07e1ff3d6df3"
+      },
+      {
+        "area_name": "Filing Cabinet, The",
+        "uuid": "e3e05e15-6aaf-51fd-aac0-4951811bcf98"
+      },
+      {
+        "area_name": "Fiesta Spire",
+        "uuid": "1a77f476-d849-50fb-8e1b-1515081b5cf0"
+      },
+      {
+        "area_name": "Electric Avenue",
+        "uuid": "52332e88-5404-551b-a964-a7bacff431f8"
+      },
+      {
+        "area_name": "Dungeon, The",
+        "uuid": "b3b117f1-8b72-5d90-94e7-85099650beba"
+      },
+      {
+        "area_name": "Crystal Cow",
+        "uuid": "13c83595-d3fb-577f-bd8b-1e0ddb6ccf1f"
+      },
+      {
+        "area_name": "Creekside",
+        "uuid": "e41fabea-2d0f-53f1-996a-5541b15f5e1e"
+      },
+      {
+        "area_name": "Clamshell, The",
+        "uuid": "364138e6-ab56-5993-ad58-743ffe6a6e76"
+      },
+      {
+        "area_name": "Checkered Demon",
+        "uuid": "bf7c69d5-ba9c-5729-b11c-90464a39ab27"
+      },
+      {
+        "area_name": "Cannibal Corridor",
+        "uuid": "0327dfdd-3de3-5e07-bf42-096b2b49e3c1"
+      },
+      {
+        "area_name": "Buzzard Perch",
+        "uuid": "09deb561-e9bd-50d3-9fe8-8564a2d87136"
+      },
+      {
+        "area_name": "Bumblie Rock",
+        "uuid": "de3b06b4-04d4-5997-98f8-5b9eb75fa3c4"
+      },
+      {
+        "area_name": "Bucketland",
+        "uuid": "add77176-ff75-5788-9d47-89e445fcd4ba"
+      },
+      {
+        "area_name": "Boxtop, The",
+        "uuid": "700b43d5-b512-52a1-8bc0-4454daa6bc7d"
+      },
+      {
+        "area_name": "BLM Rock - West Corridor",
+        "uuid": "07309f08-27f2-5aee-850e-87e016d53190"
+      },
+      {
+        "area_name": "BFD Rock",
+        "uuid": "efb5183a-5a07-5e06-8fea-1c190e96dddb"
+      },
+      {
+        "area_name": "Elephant Rock",
+        "uuid": "76d5c5ba-8b18-5226-85cc-ec15ed04cb89"
+      },
+      {
+        "area_name": "Drilling Fields",
+        "uuid": "d3183e5a-b6bc-5168-8b9b-512c68f16a6f"
+      },
+      {
+        "area_name": "Beef Jello",
+        "uuid": "223621d0-4ab2-595b-af3b-47832604ea53"
+      },
+      {
+        "area_name": "Bad Seed - Eviction",
+        "uuid": "515b7ecf-6cf1-5ceb-bae8-5502b7a73a3e"
+      },
+      {
+        "area_name": "City of Rocks Bouldering",
+        "uuid": "987547f7-de1b-591f-99e9-37b4393b3eec"
+      },
+      {
+        "area_name": "Building Blocks",
+        "uuid": "5cadf096-bc1b-5718-9ad2-33d2e79839d9"
+      },
+      {
+        "area_name": "Breadloaves",
+        "uuid": "d666a404-5c2b-5e93-b458-e8e3b80f63ed"
+      },
+      {
+        "area_name": "Bath Rock",
+        "uuid": "01dd8e0f-2fb2-5c5f-9917-7c996dc01b1d"
+      },
+      {
+        "area_name": "Animal Cracker Rock",
+        "uuid": "a975632a-58d7-540d-984d-74f01bd016bd"
+      },
+      {
+        "area_name": "Anteater Rock",
+        "uuid": "9eaf6699-196a-584d-82d7-b273c524bbe6"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.07740348173516,
+      "lng": -113.71446225782776
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks"
+    ],
+    "uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+  },
+  "fetched_at": "2026-07-03T19:19:52.453383+00:00",
+  "parent_uuid": "76021131-7623-5f5b-9efb-5dda911ccca8"
+}

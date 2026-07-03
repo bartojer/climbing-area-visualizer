@@ -1,0 +1,75 @@
+{
+  "node_id": "9d5e6763-a9f9-5917-9ca4-84a4b9d91f9e",
+  "source_area_uuid": "9d5e6763-a9f9-5917-9ca4-84a4b9d91f9e",
+  "parent_id": "17c5670f-1249-5c73-8098-e4965c74a559",
+  "name": "Alcove Left/South",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Twin Falls and the Snake River Canyon",
+    "Dierkes Lake Bouldering",
+    "Alcove Left/South"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 6
+  },
+  "exclusions": {
+    "bouldering": 6
+  },
+  "latitude": 42.59688,
+  "longitude": -114.39109,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.39109,
+    42.59688,
+    -114.39109,
+    42.59688
+  ],
+  "depth": 4,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

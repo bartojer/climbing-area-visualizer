@@ -1,0 +1,250 @@
+{
+  "area": {
+    "area_name": "Myrtle  2 aka \"Turtle Arches\"",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 48.71382,
+          "lng": -116.64845
+        },
+        "name": "Have a Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "00321f37-8725-5fb8-b689-10a3ddc711ee"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 48.71382,
+          "lng": -116.64845
+        },
+        "name": "The Harem Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "11b78a10-e0ec-5592-a674-17b544699ede"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 48.71382,
+          "lng": -116.64845
+        },
+        "name": "FJL aka \"Standard Route\"",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "34c0fe41-6c7f-5125-a7f6-fffa586a0a59"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 48.71382,
+          "lng": -116.64845
+        },
+        "name": "Alpine Dance Lessons",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5af84979-d812-50a6-8732-8899f146f671"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 48.71382,
+          "lng": -116.64845
+        },
+        "name": "Heather's Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "740aa344-71c6-55d1-8d7a-5c1e0a6b5dd5"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 48.71382,
+          "lng": -116.64845
+        },
+        "name": "Crack-n-up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "75292fce-9c83-5079-8432-064701abd3f7"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 48.71382,
+          "lng": -116.64845
+        },
+        "name": "Dreams of Wild Corgis",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7e511baa-da7d-5877-92f9-39c0cc33dbc6"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 48.71382,
+          "lng": -116.64845
+        },
+        "name": "Sweeney's Edge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8dc94a3c-38af-5fd7-802a-edb4f74518a2"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 48.71382,
+          "lng": -116.64845
+        },
+        "name": "Underware Overhang",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "948e7df0-1f9b-5fa0-8df0-3a44123a2b36"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 48.71382,
+          "lng": -116.64845
+        },
+        "name": "The Arcing Arrow",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c00179f6-d8c7-5aae-a12f-73b0ea9d6dbc"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 48.71382,
+          "lng": -116.64845
+        },
+        "name": "Arch Enemy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c75f17f3-9e08-5ab9-93ab-51019d0948c9"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 48.71382,
+          "lng": -116.64845
+        },
+        "name": "In Over My Head",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d0f44a66-4141-5639-965c-874c8cf48b03"
+      }
+    ],
+    "metadata": {
+      "lat": 48.71382,
+      "lng": -116.64845
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Boundary County Climbing Areas",
+      "Myrtle  2 aka \"Turtle Arches\""
+    ],
+    "uuid": "64aa555a-369a-512d-8e02-902e4c1bd40d"
+  },
+  "fetched_at": "2026-07-03T19:20:15.741060+00:00",
+  "parent_uuid": "e514badf-df8f-53a6-bfb3-917122c37528"
+}

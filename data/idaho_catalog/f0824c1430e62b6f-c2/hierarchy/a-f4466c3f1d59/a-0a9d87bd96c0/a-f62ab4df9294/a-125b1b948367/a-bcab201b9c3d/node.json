@@ -1,0 +1,71 @@
+{
+  "node_id": "bcab201b-9c3d-5e1b-9faf-99c90429b30f",
+  "source_area_uuid": "bcab201b-9c3d-5e1b-9faf-99c90429b30f",
+  "parent_id": "125b1b94-8367-5d5d-8c24-af7ead7ac83a",
+  "name": "Ivy League Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Ross Park",
+    "Sunny Side",
+    "Ivy League Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 6,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 10,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 6,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 10,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 16,
+  "candidate_count": 16,
+  "included_count": 16,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.83763,
+  "longitude": -112.41896,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.41896,
+    42.83763,
+    -112.41896,
+    42.83763
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-efb754908522113e"
+}

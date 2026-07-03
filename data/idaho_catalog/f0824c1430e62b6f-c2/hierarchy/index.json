@@ -1,0 +1,3041 @@
+{
+  "root_node_id": "f4466c3f-1d59-56da-9fa9-8ef51d12d53e",
+  "nodes": {
+    "0022e0b9-b1cd-5309-996d-009b1f888ade": {
+      "name": "Parking Lot Rock - East",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d0354d7c706f/a-0022e0b9b1cd"
+    },
+    "00b09453-ea3f-5541-99fc-7c965ca6b27d": {
+      "name": "Indian Chief Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-00b09453ea3f"
+    },
+    "0105d7d3-fd3b-5021-918f-be7dfc4d69fa": {
+      "name": "Tidal Wave - CLOSED TO CLIMBING!!",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-0105d7d3fd3b"
+    },
+    "011c57ba-c1f4-5b9d-a72d-53ff094535d1": {
+      "name": "Gunk Bluff",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-d55984074a9e/a-011c57bac1f4"
+    },
+    "01211b9c-8825-5468-9fab-d0e97c9e6eab": {
+      "name": "Badger Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-d55984074a9e/a-01211b9c8825"
+    },
+    "01372cf3-e980-56b0-9cf5-e1f2580489ad": {
+      "name": "Ririe Reservoir",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-01372cf3e980"
+    },
+    "016bf552-895c-5457-baee-c47b6382ae93": {
+      "name": "McCall Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-016bf552895c"
+    },
+    "01dd8e0f-2fb2-5c5f-9917-7c996dc01b1d": {
+      "name": "Bath Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-01dd8e0f2fb2"
+    },
+    "01ff6f47-6747-5532-9e2d-308dd1e31447": {
+      "name": "03. The Snarl",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-701c97fa9425/a-01ff6f476747"
+    },
+    "02ac3e51-11bc-5ac4-a837-7c27e05506b4": {
+      "name": "Central Idaho",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc"
+    },
+    "02af286a-7e6f-55e6-a4fd-4b875721150b": {
+      "name": "Sweet 17",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-02af286a7e6f"
+    },
+    "02f26826-d561-51b8-a8f4-d025179da73c": {
+      "name": "Fortress, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ede80cab7601/a-02f26826d561"
+    },
+    "031e8c58-3e58-576d-b48b-5714c05bfbf4": {
+      "name": "Gunsight Peak",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-ad2a37f48c08/a-031e8c583e58"
+    },
+    "0327dfdd-3de3-5e07-bf42-096b2b49e3c1": {
+      "name": "Cannibal Corridor",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-0327dfdd3de3"
+    },
+    "03503a9e-a33b-573e-96a8-e83bb8ea91ae": {
+      "name": "Rabbit Rock - Northeast",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-52463b9918c4/a-03503a9ea33b"
+    },
+    "03a1a10c-cd47-50de-a6eb-877dfcf7905f": {
+      "name": "Declo Boulder",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-f5d3a1495ed9/a-03a1a10ccd47"
+    },
+    "03baa950-5487-5729-8f2b-6ee217384a57": {
+      "name": "War and Peace Cave",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-588fba6fe19b/a-03baa9505487"
+    },
+    "03d0b972-4436-55fd-9d43-49b702d1b782": {
+      "name": "02. The Head Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-03d0b9724436"
+    },
+    "04075f03-de07-51a1-bb40-7ef8194fd003": {
+      "name": "1 Left Wing Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-7c378e705a23/a-04075f03de07"
+    },
+    "0477da80-0425-5d40-bb4a-97b9f3c0a8bb": {
+      "name": "Apollo",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2/a-b2d6cbaac844/a-0477da800425"
+    },
+    "0487be35-e81d-5baa-8e10-726d321f3874": {
+      "name": "Solstice",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-0487be35e81d"
+    },
+    "04b1f311-2851-531c-9c79-f01fe4e1dd98": {
+      "name": "Tiny Town",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-04b1f3112851"
+    },
+    "05045982-a97d-5e4d-a227-507e9f26aed7": {
+      "name": "Laclede",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-05045982a97d"
+    },
+    "05183d42-6b46-5822-b3bc-c27cbbb21564": {
+      "name": "Dry Gulch",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-588fba6fe19b/a-05183d426b46"
+    },
+    "05545efe-f26a-561c-9a78-e7cee62e121d": {
+      "name": "Lightning Dome - Left Side",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-5e8ef5d23eca/a-05545efef26a"
+    },
+    "06444092-ded5-5226-aec5-e054f3958644": {
+      "name": "Gothic Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-06444092ded5"
+    },
+    "065c159e-d30e-59b9-a84c-8a7469bea443": {
+      "name": "Bob's Nose",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ede80cab7601/a-065c159ed30e"
+    },
+    "06b8ed2a-d0a8-5b6d-b215-a3652839568f": {
+      "name": "09. Sea of Joy",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-61cc963ba61e/a-06b8ed2ad0a8"
+    },
+    "06c18bda-2e41-582c-ae0d-0be61a846492": {
+      "name": "Upper Westside",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-9dd4583d1bd9/a-06c18bda2e41"
+    },
+    "06eb5e93-f9be-5a4b-a76b-4caba652d4bf": {
+      "name": "Pincer, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-7b3f8a11d169/a-06eb5e93f9be"
+    },
+    "06fb1d1f-3682-592c-afd2-4aaa0fec8135": {
+      "name": "Pass Creek Canyon",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-06fb1d1f3682"
+    },
+    "070f06c3-fd26-52a7-8471-3afbc54959d0": {
+      "name": "Marmot Boulder",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-070f06c3fd26"
+    },
+    "07309f08-27f2-5aee-850e-87e016d53190": {
+      "name": "BLM Rock - West Corridor",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-07309f0827f2"
+    },
+    "07a23c39-bb94-500a-ac41-2b57e6acb650": {
+      "name": "Lower Tier of the Asylum Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-6cdac8c3d9cc/a-07a23c39bb94"
+    },
+    "08544c12-78a8-5270-a6fb-7303ecfd7c85": {
+      "name": "Bar Stool",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-08544c1278a8"
+    },
+    "085573af-7db1-52be-8993-afb74d68474f": {
+      "name": "Cirque Lake Peak (Central Tower)",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-8266fe69367d/a-085573af7db1"
+    },
+    "085d0260-c0ac-52ee-bf1f-35d0f4a12173": {
+      "name": "Lion's Head",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-085d0260c0ac"
+    },
+    "085eec96-4f32-5fd7-a7d3-e65e910dc62d": {
+      "name": "Carl Sagan Wall",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-c06ecb79fe57/a-085eec964f32"
+    },
+    "09a9456e-b3be-544d-a643-adaa6affb000": {
+      "name": "Roadside Slabs",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-09a9456eb3be"
+    },
+    "09deb561-e9bd-50d3-9fe8-8564a2d87136": {
+      "name": "Buzzard Perch",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-09deb561e9bd"
+    },
+    "0a45994b-69e8-5ad0-8739-33476f30b2c4": {
+      "name": "02. Barrier Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-754aae29c71b/a-0a45994b69e8"
+    },
+    "0a49d51c-fbee-563f-9ac9-56c1706800d2": {
+      "name": "Main Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ff20106e0efa/a-0a49d51cfbee"
+    },
+    "0a7809d4-80f0-574f-8c1d-2b66ac33e5da": {
+      "name": "Table Boulder, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ede80cab7601/a-0a7809d480f0"
+    },
+    "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c": {
+      "name": "East Idaho",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0"
+    },
+    "0ab558bb-b346-5f50-a0d3-2d4a23bb6099": {
+      "name": "South Face of the Flatiron, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-588fba6fe19b/a-0ab558bbb346"
+    },
+    "0b071f07-4ccf-53a4-b53a-1a9f9313c888": {
+      "name": "Payette Lake Boulder Circuit",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-016bf552895c/a-0b071f074ccf"
+    },
+    "0b5632f9-e68b-51fe-a483-97115afff61d": {
+      "name": "Jail House Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-6cdac8c3d9cc/a-0b5632f9e68b"
+    },
+    "0b75bf78-3766-55e9-b0df-5869f087276e": {
+      "name": "Garden Wall",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808/a-0b75bf783766"
+    },
+    "0b79214f-32b6-5df4-8fe5-cd20bfb4b87e": {
+      "name": "Asylum Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-6cdac8c3d9cc/a-0b79214f32b6"
+    },
+    "0c4116c3-e2c5-50c5-aae5-f1bf748e6246": {
+      "name": "Balcony, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ede80cab7601/a-0c4116c3e2c5"
+    },
+    "0d6827d1-cee5-5fe3-a026-5c0c1234327b": {
+      "name": "06. Rock of Ages",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-61cc963ba61e/a-0d6827d1cee5"
+    },
+    "0dad1b67-0297-5c55-89e2-4a1212260d77": {
+      "name": "Kittle Rocks",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-0dad1b670297"
+    },
+    "0dd69fa1-81db-58bc-80e7-b72df24fd379": {
+      "name": "Aromatherapy Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-0dd69fa181db"
+    },
+    "0ddeb273-10dd-53b0-8916-a7b0ad29f54c": {
+      "name": "Purcy's Pillar",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-be4169e82db5/a-0ddeb27310dd"
+    },
+    "0e0e7ddd-9643-563a-9bfd-4b8cad1f7cf5": {
+      "name": "Block, The",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808/a-0e0e7ddd9643"
+    },
+    "0e244bfc-e937-542d-b9d0-25d759fd2a23": {
+      "name": "Shangri La",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-0e244bfce937"
+    },
+    "0e3d716c-4f6c-5b86-ba3e-13328f1fbff8": {
+      "name": "Jackpot Area",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-17c5670f1249/a-0e3d716c4f6c"
+    },
+    "0e5912a5-2ced-59fa-b89b-46b91b0d9d8c": {
+      "name": "Chick Rock (BDB cluster)",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-0e5912a52ced"
+    },
+    "0eb2935c-6456-5c96-ac08-c44bd9a9f1b6": {
+      "name": "Moscow Mountain",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-0eb2935c6456"
+    },
+    "0f15c897-dd9e-54b5-8b4a-60f9d69105bb": {
+      "name": "North Side",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-d2c35978ea3c/a-0f15c897dd9e"
+    },
+    "0f60694a-9d50-5fce-89b3-c789671154a0": {
+      "name": "Scree Boulders (Main Area, Midnight Boulder)",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-016bf552895c/a-3ff7e3be4269/a-0f60694a9d50"
+    },
+    "0f716076-9cc5-5761-846d-f1eae7a72c7f": {
+      "name": "Pines, The",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-eabc5227465a/a-0f7160769cc5"
+    },
+    "0f76da40-5b85-5aa3-8115-3accf28ca4fa": {
+      "name": "Prow, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-d6e7edcceb04/a-0f76da405b85"
+    },
+    "1072f03e-26d1-55ef-b0d9-f6e108d65989": {
+      "name": "Rabbit Rock - Southwest",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-52463b9918c4/a-1072f03e26d1"
+    },
+    "117b2d2f-7e70-5b86-866f-70220ad7be81": {
+      "name": "Owl Rock Bouldering",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-117b2d2f7e70"
+    },
+    "11b14911-0d5f-5484-bfea-d8e8549317f1": {
+      "name": "Post Wall",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808/a-11b149110d5f"
+    },
+    "11c8619e-99c3-566b-a70b-7a9b6ee4c20c": {
+      "name": "Aspen Boulder and outlying areas, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-016bf552895c/a-11c8619e99c3"
+    },
+    "11d1c1ee-02f3-5262-b960-8ba78ef5fb38": {
+      "name": "Narrows left side, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-c9b92ca827ab/a-11d1c1ee02f3"
+    },
+    "11f19dd9-c5bc-59c7-8ed7-d3750e6895aa": {
+      "name": "Lower Tier",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-7498becc451e/a-11f19dd9c5bc"
+    },
+    "1211ef2d-08a0-5d6d-b21c-b306f0ff3767": {
+      "name": "Point Camp Ground Boulder",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-cceadd79e0bd/a-1211ef2d08a0"
+    },
+    "123c065f-45e0-5889-a733-f2589b21228a": {
+      "name": "Nematode, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-123c065f45e0"
+    },
+    "123e93a8-20d7-50b9-8c04-bf9173aef66a": {
+      "name": "Funny Business Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-ef18e865f8b2/a-123e93a820d7"
+    },
+    "125b1b94-8367-5d5d-8c24-af7ead7ac83a": {
+      "name": "Sunny Side",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-f62ab4df9294/a-125b1b948367"
+    },
+    "1335aaf4-15d4-5fa2-bc6f-7c40c65f3d84": {
+      "name": "Peter Pan Boulder",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-1335aaf415d4"
+    },
+    "137c4cf4-8c50-56c4-bc77-fe68ce81d092": {
+      "name": "Lightning Bolt Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-ef18e865f8b2/a-137c4cf48c50"
+    },
+    "13c83595-d3fb-577f-bd8b-1e0ddb6ccf1f": {
+      "name": "Crystal Cow",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-13c83595d3fb"
+    },
+    "13cb5e19-4928-53e3-b18b-2b5a39971f84": {
+      "name": "Mid Cliffs",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-c71c95ce5b44/a-13cb5e194928"
+    },
+    "13e0d04f-c628-550c-827b-2de7975010e9": {
+      "name": "Eagle Wall - Left & Center",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-fd25b180b70e/a-13e0d04fc628"
+    },
+    "14658f01-630a-5d5d-9bf3-dd0ddabd5a75": {
+      "name": "Crooked River",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-14658f01630a"
+    },
+    "1480a8b0-7c90-5cb3-b5aa-fdf3d365f82b": {
+      "name": "Spoon Boulder, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-1480a8b07c90"
+    },
+    "1513c56c-d3b1-5a01-87f9-34c9a545ee4a": {
+      "name": "Projects, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-4f1004e9b96c/a-1513c56cd3b1"
+    },
+    "159f7324-29a0-594f-a2f1-fdb4dccfa473": {
+      "name": "Highway Face",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-c71c95ce5b44/a-159f732429a0"
+    },
+    "15d84bdb-ea1d-5cab-b96c-251fde63cf20": {
+      "name": "Saddle Horn",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-15d84bdbea1d"
+    },
+    "15e10939-dcff-5eeb-a02e-5fb53e0724e7": {
+      "name": "Arena, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ede80cab7601/a-15e10939dcff"
+    },
+    "15f5fe54-47a7-5827-a1d6-fa80e42066b7": {
+      "name": "Blue Ribbon",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-ff974629f3eb/a-15f5fe5447a7"
+    },
+    "160fc1c9-8a58-5334-9f45-0e3ebf63d0f4": {
+      "name": "12. Cannonball Wall",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-61cc963ba61e/a-160fc1c98a58"
+    },
+    "1626afb3-800a-58e7-a542-0812588298c8": {
+      "name": "Pioneer Range",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-1626afb3800a"
+    },
+    "1677b7fe-4aee-5bc8-a702-eb0607638c31": {
+      "name": "Tusk, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-8266fe69367d/a-1677b7fe4aee"
+    },
+    "169e4e54-525e-52e6-a353-c04110875bfb": {
+      "name": "Granite Point",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-169e4e54525e"
+    },
+    "16c8a9b4-defc-546f-ae7d-c220daafb583": {
+      "name": "Saddle's Horn, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-adecc3099c54/a-16c8a9b4defc"
+    },
+    "16d46b87-d4d9-5f38-b14a-6d7c1a745b23": {
+      "name": "Rabbit Rock -West",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-52463b9918c4/a-16d46b87d4d9"
+    },
+    "16f53e9c-f7bc-5a40-92e2-6d975649e417": {
+      "name": "Lightning Dome - Right Side",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-5e8ef5d23eca/a-16f53e9cf7bc"
+    },
+    "17364357-af19-5c53-9397-9f4f8da25523": {
+      "name": "Comp Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-17364357af19"
+    },
+    "17c5670f-1249-5c73-8098-e4965c74a559": {
+      "name": "Dierkes Lake Bouldering",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-17c5670f1249"
+    },
+    "1824d2f2-5a74-5dbb-bed0-b39f1f2fd076": {
+      "name": "Martial Arts Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-1824d2f25a74"
+    },
+    "18d8686e-5cac-525f-99e2-e917e113997d": {
+      "name": "Lakeside Boulders (The Rim Boulder)",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-016bf552895c/a-3ff7e3be4269/a-18d8686e5cac"
+    },
+    "18f1c3ff-3f6d-5e93-9c27-4a6e2de4e406": {
+      "name": "Bee Block",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-6665047a3ed6/a-18f1c3ff3f6d"
+    },
+    "19d17911-c460-5f37-9639-5f83c23def9b": {
+      "name": "Site C",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-4114cad660cb/a-19d17911c460"
+    },
+    "1a77f476-d849-50fb-8e1b-1515081b5cf0": {
+      "name": "Fiesta Spire",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-1a77f476d849"
+    },
+    "1ac30e92-c6eb-577d-aea3-56bc61879d8a": {
+      "name": "Salmon Idaho Bouldering",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-1ac30e92c6eb"
+    },
+    "1b33d38d-e1b8-5672-bdae-cb6f7e47b24c": {
+      "name": "Conchord Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-1b33d38de1b8"
+    },
+    "1c71392d-5109-569c-84d3-080c16a8c9e9": {
+      "name": "Go West",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-1c71392d5109"
+    },
+    "1e69dbd5-dc71-521a-8b50-c76e7be18149": {
+      "name": "Great Wall",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-1e69dbd5dc71"
+    },
+    "1e77ee73-5196-5665-9dd6-fea631efdec2": {
+      "name": "Chimney Rock",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-1e77ee735196"
+    },
+    "1e9792f7-737d-529d-984a-2154000a80f8": {
+      "name": "Rail Yard, The",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-05045982a97d/a-bc14a07f4e44/a-1e9792f7737d"
+    },
+    "1e9ee297-79d2-5f2a-abc5-036ad8ceeb71": {
+      "name": "Pe\u00f1a Boulder",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-1ac30e92c6eb/a-1e9ee29779d2"
+    },
+    "1ededcf8-18ea-5469-b35b-482bd892eb22": {
+      "name": "Rattlesnake Station",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-1ededcf818ea"
+    },
+    "1f50c541-1bef-5ee9-ac88-ca9a640ecc62": {
+      "name": "Summer Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-1f50c5411bef"
+    },
+    "1f99c861-e505-5005-9725-7b0016f75c3d": {
+      "name": "Moss Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-b744ebcbcf71/a-1f99c861e505"
+    },
+    "1faa8fa8-5cb8-5b85-af0c-e94f8abbd27d": {
+      "name": "Short Subject",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-d6e7edcceb04/a-1faa8fa85cb8"
+    },
+    "203327a6-9afc-5098-a1b4-194a57ac274a": {
+      "name": "56 Wall, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-203327a69afc"
+    },
+    "20494d0b-12d3-5059-b97d-694d9756e9ac": {
+      "name": "Twin Sisters",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-20494d0b12d3"
+    },
+    "204e9db8-1bac-50d1-a0fa-1f105adc9eed": {
+      "name": "Cedar Creek",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-204e9db81bac"
+    },
+    "2057c73e-a76c-598e-ada2-9923f70d6e3c": {
+      "name": "Zoo York Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-42e8f4634dfc/a-36be57fb7219/a-2057c73ea76c"
+    },
+    "209312ee-d159-5a43-af8e-d6044a7406c9": {
+      "name": "Songbird Boulder",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-117b2d2f7e70/a-209312eed159"
+    },
+    "20b18bd4-7853-541e-81fd-1c8e283bef41": {
+      "name": "Trojan",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2/a-cea3240ca4d6/a-20b18bd47853"
+    },
+    "220f5faa-a9af-5155-a5ca-cbc251506f3a": {
+      "name": "Pins, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-3057c7b01efe/a-220f5faaa9af"
+    },
+    "223621d0-4ab2-595b-af3b-47832604ea53": {
+      "name": "Beef Jello",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-223621d04ab2"
+    },
+    "225c6104-eead-50f0-a9df-4f02b6c595dc": {
+      "name": "Right Flank, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-7498becc451e/a-225c6104eead"
+    },
+    "228dddd2-4006-576d-9cff-6e9dcf1592a4": {
+      "name": "Mothership Sector",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-af76c2ce3961/a-228dddd24006"
+    },
+    "2295b4fa-b59b-59c2-a777-f446adbd3c1c": {
+      "name": "Jet A Sector",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-af76c2ce3961/a-2295b4fab59b"
+    },
+    "22adad73-d8e9-5e9c-9444-fb1f5e4584b2": {
+      "name": "Fence Line",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-22adad73d8e9"
+    },
+    "241b81c8-7166-54c5-a9c0-d1c3b1218c19": {
+      "name": "Roadside Crag",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-24461060662e/a-241b81c87166"
+    },
+    "24461060-662e-5615-8e14-dbc0132a0f8d": {
+      "name": "Trail Creek - Sun Valley, Idaho",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-24461060662e"
+    },
+    "24684859-515a-5ad1-a95e-22075daaf860": {
+      "name": "Snowman Boulder",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-4114cad660cb/a-f910754c7168/a-24684859515a"
+    },
+    "249dbb7c-0b97-5cb6-b17a-fd087d23f622": {
+      "name": "In the trees",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ff20106e0efa/a-249dbb7c0b97"
+    },
+    "24a374f0-a704-5cc2-a997-031dfed6604f": {
+      "name": "Roadside Rock",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-7b3f8a11d169/a-24a374f0a704"
+    },
+    "25c822ae-00b4-583a-81d7-b5ccea87b2cb": {
+      "name": "Beef Butte",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-25c822ae00b4"
+    },
+    "29992abb-9342-51f4-b924-677add314aab": {
+      "name": "Grandjean",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-8266fe69367d/a-29992abb9342"
+    },
+    "29a68900-0f5e-5f4c-9e42-897010be9848": {
+      "name": "King on the Throne - East",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-6418f0782f13/a-29a689000f5e"
+    },
+    "2a2f5071-6492-5663-bb2e-d157dca2112e": {
+      "name": "Inbred Boulder",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-2d790ecd67f5/a-2a2f50716492"
+    },
+    "2a3028cf-cfaa-523b-979e-924d0bd5fbf7": {
+      "name": "Hindu",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2/a-be9afceb0dbb/a-2a3028cfcfaa"
+    },
+    "2a3d0fa9-0e43-52eb-9440-7069f449ed50": {
+      "name": "Little Quarry, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ede80cab7601/a-2a3d0fa90e43"
+    },
+    "2a62cd35-96e8-57be-b0c1-e47b5e1eab1e": {
+      "name": "dam buttress, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-2a62cd3596e8"
+    },
+    "2aadfcbc-d18e-5316-b4e7-da0c1adf3560": {
+      "name": "Curator, The",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-d55984074a9e/a-2aadfcbcd18e"
+    },
+    "2acb35fd-8774-5e95-b1ee-da8e260483f8": {
+      "name": "Quator Lake",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-61e8c36e57e7/a-2acb35fd8774"
+    },
+    "2ad1e3fa-177e-58d0-84b2-fe900a7b47f0": {
+      "name": "Island Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-2ad1e3fa177e"
+    },
+    "2b6b0a05-bdaf-589c-86b3-1921c67102d5": {
+      "name": "Mt. Ne'er-do-well",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-8266fe69367d/a-2b6b0a05bdaf"
+    },
+    "2befd812-712e-5262-b250-e541d030e320": {
+      "name": "Lion's Creek",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-ad2a37f48c08/a-2befd812712e"
+    },
+    "2c010a15-2c21-5c38-86cb-0602949bf3cc": {
+      "name": "Gold Finger Rock",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-3057c7b01efe/a-c761c6ed7ff4/a-2c010a152c21"
+    },
+    "2c9463c4-e26a-5741-9e05-b66ce40273a0": {
+      "name": "Megablock, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-b744ebcbcf71/a-2c9463c4e26a"
+    },
+    "2ca45daa-bf1a-5c24-8087-4ca55ccfa863": {
+      "name": "Bitterroot Mountains",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-2ca45daabf1a"
+    },
+    "2d1a77b9-88e9-5dd1-98d8-863f1fda46a6": {
+      "name": "Cryin Shame Boulder",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-2d1a77b988e9"
+    },
+    "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8": {
+      "name": "Swan Falls",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-2d790ecd67f5"
+    },
+    "2e4a7d5c-4338-5056-9eeb-4201387a0e23": {
+      "name": "Bastille Wall",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-2e4a7d5c4338"
+    },
+    "2e802f03-1c12-587e-9256-9878b50f753d": {
+      "name": "Wall of Zen",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-2e802f031c12"
+    },
+    "2f02f909-b6ea-50fb-ac23-8155de306359": {
+      "name": "North Idaho",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea"
+    },
+    "2f29efba-2638-5f85-b086-34d1896eba4b": {
+      "name": "Parking Lot Rock - Northeast",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d0354d7c706f/a-2f29efba2638"
+    },
+    "2fb03539-0c12-500f-9308-b6589486a1f2": {
+      "name": "Bath Rock - East",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-01dd8e0f2fb2/a-2fb035390c12"
+    },
+    "30352d85-4061-5011-b936-154eaff83715": {
+      "name": "Down Under Corridor Area",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-17c5670f1249/a-30352d854061"
+    },
+    "304799fa-d0aa-599f-9351-55c515bde6a9": {
+      "name": "Gas station wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-304799fad0aa"
+    },
+    "3057c7b0-1efe-5f0c-a2fb-44322d73a358": {
+      "name": "Pins And Needles (McCall Area)",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-3057c7b01efe"
+    },
+    "306fa72e-b285-5b0f-819e-e468031bc696": {
+      "name": "Main Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-643543937ae4/a-306fa72eb285"
+    },
+    "309f11b3-a3b4-5f83-9d1d-74e4f9d650e9": {
+      "name": "Shoshone Lava Tubes",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-309f11b3a3b4"
+    },
+    "30f50b12-4af9-591f-a2e5-8d42252e1dce": {
+      "name": "Lilly's Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-30f50b124af9"
+    },
+    "30fdfcf9-26f3-55eb-bae3-66cd9dbabb0f": {
+      "name": "Liberator of Baghdad Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-30fdfcf926f3"
+    },
+    "3105060f-3df1-513b-80b8-ed43cef3cf22": {
+      "name": "Bridgeview",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-3105060f3df1"
+    },
+    "31343e12-3c8f-501f-87ae-4bc23b6ac6ee": {
+      "name": "Gallstone, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-31343e123c8f"
+    },
+    "31a1598e-c7f2-53dd-8c80-edb759921342": {
+      "name": "Damn Boulders",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808/a-31a1598ec7f2"
+    },
+    "32f98e2d-83db-5828-bf81-1ce136b684a1": {
+      "name": "5 Long Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-7c378e705a23/a-32f98e2d83db"
+    },
+    "33ef9968-1363-5930-96e6-07b124cace10": {
+      "name": "Twin Falls and the Snake River Canyon",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363"
+    },
+    "34306b1a-0019-524f-b971-d3ff62d204df": {
+      "name": "Upper Broadloaves - North",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d666a4045c2b/a-34306b1a0019"
+    },
+    "344f5fd7-00f6-58d2-8b60-388739b2db06": {
+      "name": "Brad's Pit",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ec2fe27f3c61/a-e8b28eda0e30/a-344f5fd700f6"
+    },
+    "347a6f4b-226c-516a-a8b8-22f31e19815f": {
+      "name": "Chimney Rock Area Bouldering",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-1e77ee735196/a-347a6f4b226c"
+    },
+    "34e3a22f-e23b-582a-bc8b-a5b250e51b7d": {
+      "name": "Narrows Right Side, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-c9b92ca827ab/a-34e3a22fe23b"
+    },
+    "350f7fd7-6a64-55ae-94b7-36908ccc9f11": {
+      "name": "Pythagorean Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-350f7fd76a64"
+    },
+    "351951d2-b8e7-50d4-88cf-abf54b2a9203": {
+      "name": "Bad Ass Boulder Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-2d790ecd67f5/a-351951d2b8e7"
+    },
+    "362cb3f0-dc3f-5b58-96a3-0a7e7f1c0863": {
+      "name": "Sun Slab",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-c9b92ca827ab/a-362cb3f0dc3f"
+    },
+    "364138e6-ab56-5993-ad58-743ffe6a6e76": {
+      "name": "Clamshell, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-364138e6ab56"
+    },
+    "36591ca2-df3d-55ee-a153-638492df8447": {
+      "name": "Angry Youth Crag",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-24461060662e/a-36591ca2df3d"
+    },
+    "36be57fb-7219-5717-a053-6a44c083ddc3": {
+      "name": "Aquatic Complex/Zoo",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-42e8f4634dfc/a-36be57fb7219"
+    },
+    "36d3d2e1-a013-54d9-8cdd-fbc2e9618ac9": {
+      "name": "UFO Boulder",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-4114cad660cb/a-36d3d2e1a013"
+    },
+    "36efbabd-69cb-5346-bc35-9158b7d79286": {
+      "name": "Scary Canyon",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-c71c95ce5b44/a-36efbabd69cb"
+    },
+    "36f6bf2c-3a47-53af-b94f-889badba5c84": {
+      "name": "Alpha Wall",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808/a-36f6bf2c3a47"
+    },
+    "372e3949-5eca-5915-879f-0ed25f9e764b": {
+      "name": "Troll Hole (Gray Slab)",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-06fb1d1f3682/a-372e39495eca"
+    },
+    "372e5ceb-8949-554b-a1cc-d76c89789bda": {
+      "name": "El Capitan",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-8266fe69367d/a-372e5ceb8949"
+    },
+    "3771fc13-6296-537d-bba4-71b4ee304167": {
+      "name": "10. Dark Side of the Moon",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-61cc963ba61e/a-3771fc136296"
+    },
+    "37b9829a-aa9e-5b36-aae5-5161038bb0f0": {
+      "name": "Playground, The",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-37b9829aaa9e"
+    },
+    "3801837e-aaba-5b2d-9bf7-9394cdd43c1a": {
+      "name": "Madre",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-3801837eaaba"
+    },
+    "389ae101-9dd8-5844-b2c4-11d4545223c1": {
+      "name": "Death Fall Wall",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808/a-389ae1019dd8"
+    },
+    "389dcf99-bd04-5298-ab6b-8a026c9d52a0": {
+      "name": "Hornet Boulder",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-a55b47ad8d37/a-389dcf99bd04"
+    },
+    "38b46b0c-fdf4-5e0c-bf49-7a03ae0f4604": {
+      "name": "Huddleson Bluff",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-38b46b0cfdf4"
+    },
+    "38f50b62-141a-5a90-965e-529dd9ebdca4": {
+      "name": "Private Idaho",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-38f50b62141a"
+    },
+    "3903bd66-fb2d-556e-8fa6-addea851bb64": {
+      "name": "Darby Canyon",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-3903bd66fb2d"
+    },
+    "3959ccdc-5ddc-507b-8e2a-ee0128a383d0": {
+      "name": "Serpent Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-3959ccdc5ddc"
+    },
+    "39f49c03-1dcb-5d86-b714-67d716cb6ead": {
+      "name": "Nausea Wall",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-39f49c031dcb"
+    },
+    "3a15cd43-148c-5cfa-bde5-39df309ad2d0": {
+      "name": "O-Town Spire West",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-3a15cd43148c"
+    },
+    "3a33d020-061f-5559-bf44-abc7d03b59f9": {
+      "name": "02. Classic Rock",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-61cc963ba61e/a-3a33d020061f"
+    },
+    "3a402de6-df4b-53f2-8430-7d2c1a611dfe": {
+      "name": "Skinner's Roof",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-3a402de6df4b"
+    },
+    "3a7e3872-d7f2-5060-a8b5-74908498b732": {
+      "name": "Left Side, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-7498becc451e/a-3a7e3872d7f2"
+    },
+    "3aa36f2e-47bb-596b-a4d7-ff988a0b1431": {
+      "name": "Mack/Numnut Peak",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-3aa36f2e47bb"
+    },
+    "3b46621d-1297-51dd-b1c0-8368a0a3aeef": {
+      "name": "Gemini",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2/a-be9afceb0dbb/a-3b46621d1297"
+    },
+    "3b911420-bda5-5af2-be4b-3297b23cad4d": {
+      "name": "Upper Breadloaves - East",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d666a4045c2b/a-3b911420bda5"
+    },
+    "3c184035-e748-500d-880b-62bb2f222b89": {
+      "name": "West Side - Excalibur Area",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-3c184035e748"
+    },
+    "3c989c72-2331-53f3-9553-a23486ae0792": {
+      "name": "Prognosis Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-3c989c722331"
+    },
+    "3ca33dd7-97a6-5e50-8e27-2429c030d720": {
+      "name": "05. Psychedelic Rock",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-61cc963ba61e/a-3ca33dd797a6"
+    },
+    "3cebb5a0-b3ba-5e98-9d33-b7cb90b0d9aa": {
+      "name": "Savage Wall",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-06fb1d1f3682/a-3cebb5a0b3ba"
+    },
+    "3d13021e-c7e8-5521-a487-1155cbb8c4ac": {
+      "name": "Conglomerate Boulder",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-2d790ecd67f5/a-5ab7e2f9986f/a-3d13021ec7e8"
+    },
+    "3d63a4f9-903b-5170-879d-ff95f3799494": {
+      "name": "Rocky Wall",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808/a-3d63a4f9903b"
+    },
+    "3db46c22-91bb-501b-9293-601cfce4ef4f": {
+      "name": "Projects, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-3db46c2291bb"
+    },
+    "3dc0ae50-fd76-54d8-9d9c-a5479c47f34e": {
+      "name": "Bitch Magnet Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-4f1004e9b96c/a-1513c56cd3b1/a-3dc0ae50fd76"
+    },
+    "3deaf8ef-0be5-5149-aa71-9ea766dd95e4": {
+      "name": "Redhill Trail Bouldering",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-3deaf8ef0be5"
+    },
+    "3e3e0a10-b755-59ac-81ce-8d6313dce262": {
+      "name": "Funky Buddha Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-4f1004e9b96c/a-1513c56cd3b1/a-3e3e0a10b755"
+    },
+    "3f1a6b14-d195-5e8a-ad45-d51cb61cb8ce": {
+      "name": "Transformer Corridor",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-3f1a6b14d195"
+    },
+    "3f492a11-c624-5d91-89b4-4335988cc34f": {
+      "name": "Three Pool Boulders",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-a55b47ad8d37/a-3f492a11c624"
+    },
+    "3f6919a4-82c0-588d-ac50-01fe837ab692": {
+      "name": "Bell Mountain",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-adecc3099c54/a-3f6919a482c0"
+    },
+    "3f9f82c9-6d8e-5c3c-b04f-744b854d7027": {
+      "name": "West Face/Chimney Rock",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-1e77ee735196/a-3f9f82c96d8e"
+    },
+    "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa": {
+      "name": "Castle Rocks",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d"
+    },
+    "3fdf0ea2-189b-5949-87de-0ab2cd063e91": {
+      "name": "Upper Rock Creek Drainage",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-6877c85e9c9c/a-3fdf0ea2189b"
+    },
+    "3ff7e3be-4269-568f-bf10-8d2f8a474185": {
+      "name": "Jug Handle Bouldering",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-016bf552895c/a-3ff7e3be4269"
+    },
+    "404b01d4-5c7b-56bd-8b08-aa47fa563fe9": {
+      "name": "01. The Sandbox",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-754aae29c71b/a-404b01d45c7b"
+    },
+    "405ddea2-4889-518a-be7b-87881ecdcf0f": {
+      "name": "Heretic Boulder, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-ff974629f3eb/a-405ddea24889"
+    },
+    "40b9201e-c77a-5f36-8f31-31a644afd84e": {
+      "name": "All American Area",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-40b9201ec77a"
+    },
+    "4114cad6-60cb-5d15-936d-0798a862a6ce": {
+      "name": "Campground 5-19 Circuit",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-4114cad660cb"
+    },
+    "41239c9d-0bd4-5952-9ae6-f97a657a6dd6": {
+      "name": "West Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-f039be0b9033/a-41239c9d0bd4"
+    },
+    "4147d707-398c-5cb1-8305-ca92857e4584": {
+      "name": "Wart, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-4147d707398c"
+    },
+    "4167021b-2b1d-5416-b7f9-5e09e5bef5b3": {
+      "name": "T & L Area",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-40b9201ec77a/a-4167021b2b1d"
+    },
+    "41a11eea-e21e-5687-b6e8-f4d3d18121a2": {
+      "name": "Lookout Dome",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-ad2a37f48c08/a-41a11eeae21e"
+    },
+    "41de6421-3304-5593-be8f-580cf11fb0cc": {
+      "name": "Fat Albert Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-5e8ef5d23eca/a-05545efef26a/a-41de64213304"
+    },
+    "421abf7d-53d0-5edf-b543-8de91200562e": {
+      "name": "Backside Band",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-4114cad660cb/a-421abf7d53d0"
+    },
+    "423acf68-5980-5c81-be75-cc6a2a921a31": {
+      "name": "Portal, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-06fb1d1f3682/a-423acf685980"
+    },
+    "42e8f463-4dfc-51da-9161-42cacd85f3db": {
+      "name": "Ross Park Bouldering",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-42e8f4634dfc"
+    },
+    "43889996-a475-5129-a7d0-0ad1e470c9de": {
+      "name": "Arrow Rock Boulder",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-43889996a475"
+    },
+    "44311394-491e-5cff-af5c-b9d59d0df67f": {
+      "name": "Blarney Stone - CLOSED TO CLIMBING!!, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-be4169e82db5/a-44311394491e"
+    },
+    "446f6644-5279-5d46-959a-4848cb565da4": {
+      "name": "Populace Wall",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-c71c95ce5b44/a-446f66445279"
+    },
+    "447b58e0-d992-51af-a449-132da9a7b4eb": {
+      "name": "Llama boulder, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ec2fe27f3c61/a-e8b28eda0e30/a-447b58e0d992"
+    },
+    "44c39fe7-2b35-5041-8e28-ccddbf59bf85": {
+      "name": "White Wall",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-44c39fe72b35"
+    },
+    "462eb107-f96e-55f4-9818-c22ea1e0f814": {
+      "name": "Skunk Cave",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-d6e7edcceb04/a-462eb107f96e"
+    },
+    "466cdd81-34d0-52e9-8080-2af1d9a8e847": {
+      "name": "Worm Boulder",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-4114cad660cb/a-466cdd8134d0"
+    },
+    "46a7c6ca-fd3e-524c-b50e-455c39b60600": {
+      "name": "Tahitian Rocks",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-46a7c6cafd3e"
+    },
+    "46c60ec0-7f06-530c-885e-21d68dd19d45": {
+      "name": "Lower Breadloaves - Provo Wall",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d666a4045c2b/a-46c60ec07f06"
+    },
+    "470d0cd1-ca8f-5401-8894-c6db552d10f8": {
+      "name": "Lower Canyon Slabs",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-c9b92ca827ab/a-470d0cd1ca8f"
+    },
+    "4728bba1-b34f-59c9-8d2e-dff06ae43dd8": {
+      "name": "North Face",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-948ebe41ebb2/a-4728bba1b34f"
+    },
+    "47af27f2-9507-5622-8efb-ccab23c278b2": {
+      "name": "Bert and Ernie",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-e1853f9ab4a5/a-47af27f29507"
+    },
+    "47bab989-d2ee-5faa-afa4-4664adf4f24c": {
+      "name": "Main Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-f62ab4df9294/a-125b1b948367/a-47bab989d2ee"
+    },
+    "481f1d0f-4893-5686-9a2a-cccfd4dab62e": {
+      "name": "04. Send Town",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-481f1d0f4893"
+    },
+    "482179da-e948-58ff-b0b4-acd15a57c413": {
+      "name": "Grand View Canyon",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-482179dae948"
+    },
+    "485aa1c2-fef3-537c-8b0b-224c9d7706d2": {
+      "name": "North Twin Sister",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-20494d0b12d3/a-485aa1c2fef3"
+    },
+    "486a5e91-f1e7-54a8-9b8b-1347e5c87677": {
+      "name": "Right Side, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-734efc68d82f/a-486a5e91f1e7"
+    },
+    "489248fe-5339-54db-afa2-321a39afee9d": {
+      "name": "Atomic Boulders",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-489248fe5339"
+    },
+    "4912d11c-b3b4-59e8-8ea6-72ca11bfc3e4": {
+      "name": "Finger Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-4912d11cb3b4"
+    },
+    "4931a931-9a9e-5cc5-a3fd-5f41bba09913": {
+      "name": "Press boulder",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-e1853f9ab4a5/a-4931a9319a9e"
+    },
+    "494ad58c-1e6c-51a0-ab9d-84d3bc9f54f2": {
+      "name": "Chuck Norris",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-a55b47ad8d37/a-494ad58c1e6c"
+    },
+    "496f27e2-fd83-5810-962b-d13a9d031a8e": {
+      "name": "Nemesis Cliff (AKA Granite Point)",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-0eb2935c6456/a-496f27e2fd83"
+    },
+    "4a0e9f9d-1d0c-5289-9146-20a536cefe45": {
+      "name": "Campsite Wall",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-06fb1d1f3682/a-4a0e9f9d1d0c"
+    },
+    "4a4d28df-1b5a-56ee-9ad4-5076a07cfa08": {
+      "name": "Main Wall",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-204e9db81bac/a-4a4d28df1b5a"
+    },
+    "4a8c8430-8f3a-518c-a846-323a4eda30d9": {
+      "name": "West Car Body Canyon",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-c71c95ce5b44/a-4a8c84308f3a"
+    },
+    "4adc957a-1f48-5ce7-a8fd-b8c0808aba86": {
+      "name": "Castle Rock - South Face",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-4adc957a1f48"
+    },
+    "4ae91ef1-14d4-5c59-a9bd-4507a35b9072": {
+      "name": "Dog Wall",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ede80cab7601/a-4ae91ef114d4"
+    },
+    "4b102cce-e246-5830-9760-70beec754d55": {
+      "name": "James Bond Wall",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-c9b92ca827ab/a-4b102ccee246"
+    },
+    "4b2f8063-e8bb-55b5-a3a5-ea35822979cc": {
+      "name": "Brad Pit Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-4b2f8063e8bb"
+    },
+    "4bb89808-4582-515f-84f5-45e57a77e8a1": {
+      "name": "Hummingbird Corridor",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-4bb898084582"
+    },
+    "4bbf05df-0a67-5e80-8cea-b7f30119ecbd": {
+      "name": "Elephant Rock - East",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-76d5c5ba8b18/a-4bbf05df0a67"
+    },
+    "4be2144f-247b-525e-b865-3710a1f62b1d": {
+      "name": "2nd Pullout Boulder",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-05045982a97d/a-4be2144f247b"
+    },
+    "4c12fc9b-95f6-5e99-9e43-af61c74626c1": {
+      "name": "Shady Side",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-f62ab4df9294/a-4c12fc9b95f6"
+    },
+    "4ceeb3ef-be75-5de9-bf23-b48d8af6b40e": {
+      "name": "Eagle Rock Grove",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-4ceeb3efbe75"
+    },
+    "4d0811ce-9e42-55a4-b015-2e8b7aca9b8c": {
+      "name": "Northeast Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-f039be0b9033/a-4d0811ce9e42"
+    },
+    "4d0911dc-f0bb-5b43-8819-ea02c5cf0a4f": {
+      "name": "Eagle Grove",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-a55b47ad8d37/a-4d0911dcf0bb"
+    },
+    "4d12bbf6-9f20-574d-bd12-9fb55cf40eb8": {
+      "name": "Hostess Gully - West Corridor",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-4d12bbf69f20"
+    },
+    "4d49c65f-1fb8-54b7-8286-7d400eb46fd8": {
+      "name": "Solar Inversion Wall",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-4d49c65f1fb8"
+    },
+    "4d65bba2-5a84-5b3e-9753-800a963e5342": {
+      "name": "Upper Comp Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-17364357af19/a-4d65bba25a84"
+    },
+    "4d84ace0-0d37-553c-b28e-7ffb11665462": {
+      "name": "2. Juniper Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-8180562fabee/a-4d84ace00d37"
+    },
+    "4d90e7b5-f7fd-5764-89d9-ed84eb23a44b": {
+      "name": "central",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-3db46c2291bb/a-4d90e7b5f7fd"
+    },
+    "4d91ca09-da4f-54c7-bb80-2e08b6a3b54d": {
+      "name": "Big Dam Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-4d91ca09da4f"
+    },
+    "4db69816-915d-5663-9466-5430e72b7606": {
+      "name": "08. American Beauty",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-61cc963ba61e/a-4db69816915d"
+    },
+    "4de6aee5-04bf-5395-9e6f-fd24bf3b3603": {
+      "name": "Farewell Lake Fork Wall",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-016bf552895c/a-4de6aee504bf"
+    },
+    "4e79b82b-23f7-5824-a77c-cdda4cb712e7": {
+      "name": "Taco Cave",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-a55b47ad8d37/a-4e79b82b23f7"
+    },
+    "4e95a548-814e-555e-9ad3-174b0f05da4d": {
+      "name": "Big Dry Gulch",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-588fba6fe19b/a-4e95a548814e"
+    },
+    "4ecffed8-2273-5724-9319-2369c79d73f2": {
+      "name": "Window Rock - West",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-ab78d129309c/a-4ecffed82273"
+    },
+    "4f1004e9-b96c-5f00-937a-57896aba7430": {
+      "name": "Riggins Limestone",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-4f1004e9b96c"
+    },
+    "4f5a3076-706d-521b-83c3-58541dca297f": {
+      "name": "Tumbleweeds, The",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-4f5a3076706d"
+    },
+    "515b7ecf-6cf1-5ceb-bae8-5502b7a73a3e": {
+      "name": "Bad Seed - Eviction",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-515b7ecf6cf1"
+    },
+    "52332e88-5404-551b-a964-a7bacff431f8": {
+      "name": "Electric Avenue",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-52332e885404"
+    },
+    "52463b99-18c4-5cdb-bcec-8fade08baf21": {
+      "name": "Rabbit Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-52463b9918c4"
+    },
+    "53a51618-f378-5391-909b-267421f64227": {
+      "name": "Stonehenge -CLOSED TO CLIMBING!!",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-be4169e82db5/a-53a51618f378"
+    },
+    "53fd2fe5-58ef-520b-be78-13176cc9e095": {
+      "name": "North-East Face, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ede80cab7601/a-53fd2fe558ef"
+    },
+    "54114020-62fa-5664-b6af-33ee79773cfd": {
+      "name": "Scenic by Way",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-5411402062fa"
+    },
+    "55361d37-7364-5234-86b4-8bd4aa65bd32": {
+      "name": "Upper Ledge",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-e0e049b8e56d/a-55361d377364"
+    },
+    "559dbf84-076d-59b7-9dd9-d866bbaeadf7": {
+      "name": "Office, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-559dbf84076d"
+    },
+    "55a5ac49-68aa-5171-96d9-03e714f010ba": {
+      "name": "13. Wonderwall",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-61cc963ba61e/a-55a5ac4968aa"
+    },
+    "55d27e6a-d7c5-5f6a-85ef-71e29234cb3f": {
+      "name": "Taj  Mahal, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-2d790ecd67f5/a-55d27e6ad7c5"
+    },
+    "55d9fd1a-024c-574b-93a2-b1492688ee1b": {
+      "name": "Willy Wonka\u2019s Dynamic Fist",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-e1853f9ab4a5/a-55d9fd1a024c"
+    },
+    "56719860-0815-54ed-bddb-c6ceccad8b84": {
+      "name": "Promised Land",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-2d790ecd67f5/a-567198600815"
+    },
+    "568d191a-553f-5d15-b0d1-daf99b561b1c": {
+      "name": "East Side",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-4f5a3076706d/a-a25769e93d4d/a-568d191a553f"
+    },
+    "570efdb4-b94f-5c59-8827-65daba3dc012": {
+      "name": "Green Acres",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-c71c95ce5b44/a-570efdb4b94f"
+    },
+    "572b3fcf-fec5-5fa1-b967-26c69f8de058": {
+      "name": "Flaring Chosswidth Tower - CLOSED TO CLIMBING!!",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-be4169e82db5/a-572b3fcffec5"
+    },
+    "5876e532-748e-539a-b8b4-d4bb16b78933": {
+      "name": "Trail Boulder",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ede80cab7601/a-5876e532748e"
+    },
+    "588fba6f-e19b-5192-a258-1d7b8c34795a": {
+      "name": "Hells Canyon",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-588fba6fe19b"
+    },
+    "5911a724-75b3-5a1c-a09f-f97a94ea1fdf": {
+      "name": "Twinkle Toes Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-6665047a3ed6/a-5911a72475b3"
+    },
+    "591c1322-2b40-58a0-b7bb-6376e1a70ad9": {
+      "name": "Bath Rock - West",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-01dd8e0f2fb2/a-591c13222b40"
+    },
+    "59bb5ffe-660d-5024-8352-28ea11adfbd2": {
+      "name": "Middle Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-f62ab4df9294/a-125b1b948367/a-59bb5ffe660d"
+    },
+    "59fbc5c9-b387-5257-b2c8-4597416a77fb": {
+      "name": "Chipmunk Perch",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-8266fe69367d/a-59fbc5c9b387"
+    },
+    "5a9edfee-24ee-50e9-90ee-a8c6890464db": {
+      "name": "Drilling Fields - Lost World",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d3183e5ab6bc/a-5a9edfee24ee"
+    },
+    "5aa260af-33d9-5c67-8f24-9d003d3da4d3": {
+      "name": "Weiser Boulders",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-5aa260af33d9"
+    },
+    "5ab7e2f9-986f-5787-b3a6-5c0a5b68e00b": {
+      "name": "Mogway Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-2d790ecd67f5/a-5ab7e2f9986f"
+    },
+    "5aca0bcd-b152-5b0d-b439-7f94045396a1": {
+      "name": "Quarry, The",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-5aca0bcdb152"
+    },
+    "5b3d141a-b7eb-5b79-ad69-3507b983b0a1": {
+      "name": "Banner shield",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-5b3d141ab7eb"
+    },
+    "5b788696-ff9d-5318-bb7a-fdb3b02be3cf": {
+      "name": "Left of the Alcove",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-d6e7edcceb04/a-5b788696ff9d"
+    },
+    "5c06e295-c18a-58d5-91eb-357154e2bf3e": {
+      "name": "\"Big\" Cave, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-309f11b3a3b4/a-5c06e295c18a"
+    },
+    "5c1d44ec-881f-5460-82de-31d384dc6c00": {
+      "name": "Outer Rim",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-5c1d44ec881f"
+    },
+    "5c1dfe2d-e732-5779-b0c2-373fa58161b3": {
+      "name": "Horstmann Peak",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-8266fe69367d/a-5c1dfe2de732"
+    },
+    "5cadf096-bc1b-5718-9ad2-33d2e79839d9": {
+      "name": "Building Blocks",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-5cadf096bc1b"
+    },
+    "5cd701e0-8cc6-5598-ace0-01ec1951f50a": {
+      "name": "Hidden Cliff",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-d6e7edcceb04/a-5cd701e08cc6"
+    },
+    "5cfed002-4427-5be2-a1f1-8e7b1023ef11": {
+      "name": "Mount Heyburn",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-8266fe69367d/a-5cfed0024427"
+    },
+    "5d0f0910-de49-58fd-b288-601102627f0b": {
+      "name": "Ron Swanson Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-5d0f0910de49"
+    },
+    "5ddfb06c-156a-5208-9486-ed7e6549ee00": {
+      "name": "Catacombs and the Crypt (BDB cluster)",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-5ddfb06c156a"
+    },
+    "5e448721-79f4-5e6a-87b1-68644e029e33": {
+      "name": "The. Old sawmill slabs",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-5e44872179f4"
+    },
+    "5e596ec5-f5b6-5104-afa0-71d0732ffe65": {
+      "name": "No Send No Pee Boulder",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-4114cad660cb/a-f910754c7168/a-5e596ec5f5b6"
+    },
+    "5e821d0d-f5c1-5f55-99bd-ad707c35ba9a": {
+      "name": "East Face/Chimney Rock",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-1e77ee735196/a-5e821d0df5c1"
+    },
+    "5e8ef5d2-3eca-5d87-a0aa-a689179cbf1d": {
+      "name": "Lightning Dome",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-5e8ef5d23eca"
+    },
+    "5fa2b5e6-168a-5d4f-bcfa-de14602b244d": {
+      "name": "West Pull Out",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-05045982a97d/a-5fa2b5e6168a"
+    },
+    "5fcc6898-0fcb-56fe-90dc-3e353d03e586": {
+      "name": "Game Show Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-5fcc68980fcb"
+    },
+    "6009ec85-0182-5d70-909c-6e5d3c177102": {
+      "name": "07. The Watchtower",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-61cc963ba61e/a-6009ec850182"
+    },
+    "603e6fee-44d4-5fdc-b485-c6d9965440da": {
+      "name": "Boulder Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-603e6fee44d4"
+    },
+    "61cc963b-a61e-52d7-880c-7b28bf97241f": {
+      "name": "Mortal Earth",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-61cc963ba61e"
+    },
+    "61d44286-1fd3-5d92-81dc-c0c4678075d3": {
+      "name": "Red Light District",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-61d442861fd3"
+    },
+    "61e8c36e-57e7-5cf7-a129-f6af07afbb4d": {
+      "name": "Yellow Pine to Big Creek",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-61e8c36e57e7"
+    },
+    "6273ba51-3e05-5bd9-a459-4b012dc84bbf": {
+      "name": "East Gully",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-d2c35978ea3c/a-0f15c897dd9e/a-6273ba513e05"
+    },
+    "62e3551c-bcb2-5d34-a198-5378410f1729": {
+      "name": "5. South",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-4f5a3076706d/a-86772cd458b8/a-62e3551cbcb2"
+    },
+    "6346cd21-dc9b-574d-8d31-bb9a6a0dd2d0": {
+      "name": "Super Hits - Bloody Fingers",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d666a4045c2b/a-6346cd21dc9b"
+    },
+    "6349be71-e26c-533c-aec4-4a5c3c40f19d": {
+      "name": "Main Wall, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-7498becc451e/a-6349be71e26c"
+    },
+    "63a240a7-50c7-55a9-bd12-3e79472039e7": {
+      "name": "Below the dam buttress",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-63a240a750c7"
+    },
+    "6418f078-2f13-5a29-97eb-07e1ff3d6df3": {
+      "name": "King on the Throne",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-6418f0782f13"
+    },
+    "642d7588-9701-5004-850b-73e4625296a0": {
+      "name": "Blob, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-642d75889701"
+    },
+    "64354393-7ae4-55da-becb-e4e5b4174030": {
+      "name": "Reynolds Creek",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-643543937ae4"
+    },
+    "64aa555a-369a-512d-8e02-902e4c1bd40d": {
+      "name": "Myrtle  2 aka \"Turtle Arches\"",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-e514badfdf8f/a-64aa555a369a"
+    },
+    "64d200bb-d3cf-56ab-ad9d-2a8969dc528d": {
+      "name": "1. The Pit",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-8180562fabee/a-64d200bbd3cf"
+    },
+    "65fe9549-b9fe-5484-8e8a-e83ed225ea68": {
+      "name": "3 Air Thee Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-7c378e705a23/a-65fe9549b9fe"
+    },
+    "66191725-d2e2-5c59-a45b-f110f640f91c": {
+      "name": "Super Slab",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-8266fe69367d/a-66191725d2e2"
+    },
+    "664da9e4-7d7f-53bf-9a77-6d8e3fc9485a": {
+      "name": "Creekside Boulders",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-e9d7fffc7f59/a-d93d32ab72f5/a-664da9e47d7f"
+    },
+    "6665047a-3ed6-58fc-9176-5988f33ac730": {
+      "name": "Rocky Canyon",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-6665047a3ed6"
+    },
+    "6665bf8f-14d7-56b1-b7fa-1233aff9828d": {
+      "name": "Odyssey",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-6665bf8f14d7"
+    },
+    "673cffdf-bbf3-5f43-8879-ddf4406bd912": {
+      "name": "Poultry Pillar - West",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-673cffdfbbf3"
+    },
+    "684b1445-ad7b-50a0-9696-10c7fd4741a0": {
+      "name": "02. The Snort",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-701c97fa9425/a-684b1445ad7b"
+    },
+    "6877c85e-9c9c-5e78-b3ec-97c68c8f8de5": {
+      "name": "Portnuef Range",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-6877c85e9c9c"
+    },
+    "68d4a30d-1580-51c7-a6d6-42551e2c86d3": {
+      "name": "True Grit",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-be4169e82db5/a-68d4a30d1580"
+    },
+    "6933b77c-ecf2-59fe-add6-52c8179074bb": {
+      "name": "Warrior Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-6933b77cecf2"
+    },
+    "6a517104-97e6-57f2-a4fc-0fe39ed20091": {
+      "name": "Gawker Wall",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-6a51710497e6"
+    },
+    "6a8df2ba-fe13-5a4a-b27f-da3fc9958188": {
+      "name": "Toad Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-6a8df2bafe13"
+    },
+    "6ae12bf0-a965-5edb-b111-d73570a5e57c": {
+      "name": "Head Wall, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-6ae12bf0a965"
+    },
+    "6af95c98-4d90-501b-8cc6-8df4eba3a94c": {
+      "name": "Prometheus",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2/a-b2d6cbaac844/a-6af95c984d90"
+    },
+    "6afe1169-f0ea-5bcd-889f-4847bc47d064": {
+      "name": "North Towers, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-6afe1169f0ea"
+    },
+    "6b0cb784-da65-5066-b4a7-9694b69200f7": {
+      "name": "Giant Cube Boulder",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-f5d3a1495ed9/a-6b0cb784da65"
+    },
+    "6b306178-c25c-54e5-84a0-a836c0d3e096": {
+      "name": "Via Ferrata Wall",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-204e9db81bac/a-6b306178c25c"
+    },
+    "6cac2868-b2e6-5444-b6ac-3d4e50e24986": {
+      "name": "Rolling Stone Wall",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-6cac2868b2e6"
+    },
+    "6cdac8c3-d9cc-5613-898d-8b81f7e499ef": {
+      "name": "Owl Cove Area",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-6cdac8c3d9cc"
+    },
+    "6ce9e7f5-d945-5406-8f18-d340094b5d48": {
+      "name": "Pinocchio",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-6ce9e7f5d945"
+    },
+    "6cf58f64-3f19-5c06-b4d4-274bf24b0feb": {
+      "name": "Scatology Wall",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-4f1004e9b96c/a-1513c56cd3b1/a-6cf58f643f19"
+    },
+    "6d02cf81-75b9-516c-9b3b-25661668e126": {
+      "name": "Morning Glory Spire",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-6d02cf8175b9"
+    },
+    "6d0a734d-6d40-58e2-ac7d-6acaee1a0257": {
+      "name": "Power Box Boulders",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-6d0a734d6d40"
+    },
+    "6d182aab-9013-5e77-817b-b3484de0d839": {
+      "name": "Goomba Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-6d182aab9013"
+    },
+    "6d328814-79dc-5cec-9078-7782495078a6": {
+      "name": "Stairs Right/South",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-17c5670f1249/a-6d32881479dc"
+    },
+    "6f627494-a45b-586a-ad9b-f14c1a4f853a": {
+      "name": "Lady Jessica's Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-6f627494a45b"
+    },
+    "700b43d5-b512-52a1-8bc0-4454daa6bc7d": {
+      "name": "Boxtop, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-700b43d5b512"
+    },
+    "701c97fa-9425-5dae-b393-3d0ed881ba85": {
+      "name": "05. The Nose",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-701c97fa9425"
+    },
+    "702a100e-802c-5843-83fa-8f6f1b78be4a": {
+      "name": "Three Spires",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-702a100e802c"
+    },
+    "708104d7-681b-5360-9daf-d80e2c6bf4c7": {
+      "name": "Paris Ice Caves",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-708104d7681b"
+    },
+    "70853e7c-9ae0-5b39-88f9-d58c4ee76e00": {
+      "name": "Reach Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-70853e7c9ae0"
+    },
+    "71bf00d1-2c1e-55a5-b2ee-9ab5f79737eb": {
+      "name": "Bloom Boulders",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-9798f93d1928/a-71bf00d12c1e"
+    },
+    "71dfef2e-a77e-5cb9-b84a-6a1a347b4dcd": {
+      "name": "Egyptian",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2/a-be9afceb0dbb/a-71dfef2ea77e"
+    },
+    "71f5b784-b55a-56fe-a780-d4e5812fce54": {
+      "name": "Hairpin Boulders",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-2d790ecd67f5/a-71f5b784b55a"
+    },
+    "720d19d4-9ecc-5fdb-a3a6-e737068d0f41": {
+      "name": "Happy Meal Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-d55984074a9e/a-720d19d49ecc"
+    },
+    "7240b540-5a6e-53bf-834f-3051462958d6": {
+      "name": "Bardini Wall",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-c9b92ca827ab/a-7240b5405a6e"
+    },
+    "732da75b-1d8a-5e6f-a269-06a79e5dcb37": {
+      "name": "Billy Goat Buttress",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-732da75b1d8a"
+    },
+    "734efc68-d82f-56d5-ba2f-1dc146ebd80d": {
+      "name": "Highway 21 Boise",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-734efc68d82f"
+    },
+    "741268e0-09cc-5a73-b56c-4d371f7ed55b": {
+      "name": "Bracksiek's Pillar",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-be4169e82db5/a-741268e009cc"
+    },
+    "744d6197-20e5-5753-bc50-e8def2970f58": {
+      "name": "Mount Breitenbach - North Face",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-744d619720e5"
+    },
+    "748f1b34-6c45-5a5f-acac-94357e34f645": {
+      "name": "Big Nose",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-e1853f9ab4a5/a-748f1b346c45"
+    },
+    "7498becc-451e-5984-b08b-2d04a9d5f36f": {
+      "name": "Bear Creek Wall",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-7498becc451e"
+    },
+    "74992ab8-2456-5299-9b77-355c41f08e90": {
+      "name": "Lost River Range",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456"
+    },
+    "751f8546-049c-599f-ad32-8d7f517fc1ab": {
+      "name": "Yellow Wall",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-751f8546049c"
+    },
+    "754aae29-c71b-547b-8422-d5cd47342cec": {
+      "name": "07. The Sandbox Area",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-754aae29c71b"
+    },
+    "7555e190-a0dd-5cde-92ef-5c49bf383019": {
+      "name": "Electric Cross Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ede80cab7601/a-7555e190a0dd"
+    },
+    "75a613f1-00e3-5265-8a36-3f3f1a57ae08": {
+      "name": "Surgeon Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-75a613f100e3"
+    },
+    "76021131-7623-5f5b-9efb-5dda911ccca8": {
+      "name": "South Idaho",
+      "relative_path": "a-f4466c3f1d59/a-760211317623"
+    },
+    "769aac49-45b8-591b-869e-70ad0b474ead": {
+      "name": "East Face of Gunsight Peak",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-ad2a37f48c08/a-031e8c583e58/a-769aac4945b8"
+    },
+    "76d5c5ba-8b18-5226-85cc-ec15ed04cb89": {
+      "name": "Elephant Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-76d5c5ba8b18"
+    },
+    "77071360-c990-5166-87f6-d7b844923da5": {
+      "name": "All American Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-40b9201ec77a/a-77071360c990"
+    },
+    "78e5f77d-0fa7-5ed9-99a1-9581bfe114b7": {
+      "name": "King on the Throne - West",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-6418f0782f13/a-78e5f77d0fa7"
+    },
+    "796e173b-466e-574f-8d88-a01461904d60": {
+      "name": "Upper Fifth Canyon",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808/a-796e173b466e"
+    },
+    "7994c496-ce77-526d-b952-3ab187ef0e33": {
+      "name": "Jammin Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-7994c496ce77"
+    },
+    "79b04311-2adb-5ce1-8b17-22e366cef64b": {
+      "name": "Teton Dam (Lower Teton River Canyon)",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb"
+    },
+    "79d6de1b-5659-521d-aebc-9047c2cdeaa0": {
+      "name": "Midnight Fright Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-5e8ef5d23eca/a-05545efef26a/a-79d6de1b5659"
+    },
+    "79ff96fb-854e-5f02-a3a3-0982f648028c": {
+      "name": "Elephant Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-79ff96fb854e"
+    },
+    "7aaab5ef-5363-5182-a192-872a07af160f": {
+      "name": "Muscle Beach",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-24461060662e/a-7aaab5ef5363"
+    },
+    "7b3f8a11-d169-5cfe-acf8-877c731ab11a": {
+      "name": "Mores Mountain",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-7b3f8a11d169"
+    },
+    "7bc92530-1c53-56c7-a01f-5bbf20ac9b7b": {
+      "name": "Rodeo Flips Wall",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-c71c95ce5b44/a-7bc925301c53"
+    },
+    "7c378e70-5a23-541c-beca-8d6b7977e7aa": {
+      "name": "Main Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-7c378e705a23"
+    },
+    "7e173fc3-4056-5ca2-a7ce-74398439c9b0": {
+      "name": "Elephant Rock - North",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-76d5c5ba8b18/a-7e173fc34056"
+    },
+    "7e1daa1b-a808-51b0-aa7f-12b53cfd267b": {
+      "name": "Q'Emilin Park",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808"
+    },
+    "7e505490-9c4d-5738-b0ff-6d7001b7567d": {
+      "name": "Bedrock",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-e1853f9ab4a5/a-7e5054909c4d"
+    },
+    "7ec15896-99a0-5bf4-8d03-0f4a582921e5": {
+      "name": "Grand Mogul",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-8266fe69367d/a-7ec1589699a0"
+    },
+    "7f37ab18-906a-5952-b260-4ee0eab3b3f7": {
+      "name": "Cling/Clang Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-6cdac8c3d9cc/a-7f37ab18906a"
+    },
+    "7f3a4305-3c3d-5779-962e-79fbda61844f": {
+      "name": "Parking Lot Boulders",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-7f3a43053c3d"
+    },
+    "7fd3aa1b-5f50-561d-a980-63eea0e80900": {
+      "name": "Taco, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-7fd3aa1b5f50"
+    },
+    "810ecee0-29bc-5ea6-b3de-d94a71885952": {
+      "name": "Lower Ledge Area",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808/a-810ecee029bc"
+    },
+    "814a7ced-6c5a-5d4a-adac-af91f6b7583c": {
+      "name": "01. The Snout",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-701c97fa9425/a-814a7ced6c5a"
+    },
+    "8180562f-abee-596d-9d9d-cad7a5df8c2b": {
+      "name": "01. The Pit and Juniper Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-8180562fabee"
+    },
+    "81c3ddf5-7209-5ed7-adc2-3ebddcbc8693": {
+      "name": "6. Far South",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-4f5a3076706d/a-86772cd458b8/a-81c3ddf57209"
+    },
+    "8266fe69-367d-5b54-85ff-1179675b468e": {
+      "name": "Sawtooth Range, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-8266fe69367d"
+    },
+    "8271fcf6-2176-5c41-92be-a7435b892570": {
+      "name": "Palisades Quarry Ridge",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-8271fcf62176"
+    },
+    "838c25c2-0210-5246-a6fb-5faf6ea32f9d": {
+      "name": "Valley of the Trolls",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-838c25c20210"
+    },
+    "83af738a-46a0-5fa7-b45a-934840fb947e": {
+      "name": "Saddle Mountain",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-adecc3099c54/a-83af738a46a0"
+    },
+    "83efa4bd-4762-5043-8904-ea2d9b9b34b2": {
+      "name": "Rural Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-40b9201ec77a/a-83efa4bd4762"
+    },
+    "853a1151-515e-5706-a116-ff4f81c55625": {
+      "name": "Lower Ledge",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-e0e049b8e56d/a-853a1151515e"
+    },
+    "85b706a0-d3cf-501c-91c9-e6476835040e": {
+      "name": "Shark's Fin Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-85b706a0d3cf"
+    },
+    "85c861e8-0e7b-5509-a284-c31186a731f3": {
+      "name": "Short Cliffs",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-c71c95ce5b44/a-85c861e80e7b"
+    },
+    "86772cd4-58b8-5ce0-ae51-96fb734f8b16": {
+      "name": "Main Corridor",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-4f5a3076706d/a-86772cd458b8"
+    },
+    "86f60d04-5764-5d82-bc26-b2c2c33ea2a0": {
+      "name": "Le Petite Covette",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-86f60d045764"
+    },
+    "871f3980-017a-56d9-98fa-b98a61645fb0": {
+      "name": "Chamber of Secrets - CLOSED TO CLIMBING!!",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-be4169e82db5/a-871f3980017a"
+    },
+    "873ab684-aa14-510c-b46a-5a5189eb9582": {
+      "name": "11 Wall, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-588fba6fe19b/a-4e95a548814e/a-873ab684aa14"
+    },
+    "89135988-df5f-584a-bb09-74b24cebe5a4": {
+      "name": "Lenville Road Boulders",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-89135988df5f"
+    },
+    "89385c22-ad02-563b-bc60-9c147a61fffc": {
+      "name": "West Side",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-02af286a7e6f/a-89385c22ad02"
+    },
+    "8946bba7-609c-57f6-92d2-a5e08aa94a6d": {
+      "name": "\"Little\" Cave, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-309f11b3a3b4/a-8946bba7609c"
+    },
+    "89780413-a345-5101-987c-116a7b2a1be3": {
+      "name": "Head of Sasquatch Wall",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-4f1004e9b96c/a-1513c56cd3b1/a-89780413a345"
+    },
+    "89ea3bce-33eb-5064-8abd-22264441ec5a": {
+      "name": "Suncup Slab",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-89ea3bce33eb"
+    },
+    "89f3c83b-f157-5c06-92c2-362e1f91efcc": {
+      "name": "Amphitheater, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-4f1004e9b96c/a-89f3c83bf157"
+    },
+    "8a548644-3f37-5c7d-a7f1-e2e2524eb08a": {
+      "name": "Bond Boulders, The",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-8a5486443f37"
+    },
+    "8b0942b7-1e10-5a82-aa24-ec827db988a5": {
+      "name": "Roundabout Boulder",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-cceadd79e0bd/a-8b0942b71e10"
+    },
+    "8b853134-54eb-50f8-8d29-cd187ed581aa": {
+      "name": "Ball Creek Wall",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-e514badfdf8f/a-8b85313454eb"
+    },
+    "8b8def78-88ec-5d85-87eb-38ba4dc77730": {
+      "name": "Squish Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-a3eb93caa520/a-8b8def7888ec"
+    },
+    "8ccfcadc-5a09-5bab-a653-07e425b04283": {
+      "name": "Patina Pin",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-3057c7b01efe/a-220f5faaa9af/a-8ccfcadc5a09"
+    },
+    "8d2ac696-127a-59cd-a9cd-fac782ae8970": {
+      "name": "Owl Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-6cdac8c3d9cc/a-8d2ac696127a"
+    },
+    "8e2f5af6-add6-546f-b489-aa26512b2299": {
+      "name": "Balance Boulder and Shamalama",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ec2fe27f3c61/a-8e2f5af6add6"
+    },
+    "8e476770-24cb-54ec-acbf-66c0c239e2fc": {
+      "name": "Building Blocks - West",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-5cadf096bc1b/a-8e47677024cb"
+    },
+    "8e90f9df-9e30-5aaa-b21d-0b8f6cc66cff": {
+      "name": "Desperate Wall (Blackfoot River Canyon)",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-8e90f9df9e30"
+    },
+    "8edc3c75-27e3-5f3b-aac9-fb57a83ab547": {
+      "name": "Eagle Wall - Right",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-fd25b180b70e/a-8edc3c7527e3"
+    },
+    "8eeccf4e-c140-5515-a8f9-568bca89cccf": {
+      "name": "Lower Decadent - Asian Wall",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d666a4045c2b/a-8eeccf4ec140"
+    },
+    "8f47409b-72d2-5657-92a0-6c96dab4f5c3": {
+      "name": "3. Tropical",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-4f5a3076706d/a-86772cd458b8/a-8f47409b72d2"
+    },
+    "8f56f165-a5cd-5e53-91b6-543f07b15de7": {
+      "name": "Rabbit's Tail",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-52463b9918c4/a-8f56f165a5cd"
+    },
+    "8fed3dd8-be4d-572e-8390-d64ee5aa74d0": {
+      "name": "Crumbly Boulder (Site 17)",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-4114cad660cb/a-8fed3dd8be4d"
+    },
+    "9042f50f-ada7-51b2-b7c0-3e6861332a63": {
+      "name": "Steinfell's Dome",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-9042f50fada7"
+    },
+    "90daed56-2f77-5441-ab9f-234bade219df": {
+      "name": "Teddy Bear Cove",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77"
+    },
+    "91061b53-5d90-5135-a683-2f3faa39a052": {
+      "name": "Elephant's Perch, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-8266fe69367d/a-91061b535d90"
+    },
+    "91540e09-bc5b-5473-a5a8-b75d69c82394": {
+      "name": "Jug Wall - CLOSED TO CLIMBING!!",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-be4169e82db5/a-91540e09bc5b"
+    },
+    "9173a743-4143-5687-96e9-e80018d1f906": {
+      "name": "Grotto, The",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808/a-9173a7434143"
+    },
+    "9206b0fb-f478-5aaf-be6e-fd876f5f8f70": {
+      "name": "Betty Boop Boulder",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-e1853f9ab4a5/a-9206b0fbf478"
+    },
+    "9224896c-ae34-50f3-8f60-ecbde5bb7263": {
+      "name": "Roman Wall",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-d6e7edcceb04/a-9224896cae34"
+    },
+    "924e0d2b-671c-5209-9109-e754cc2be100": {
+      "name": "Weeping Cave",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-eabc5227465a/a-924e0d2b671c"
+    },
+    "92f8d6de-b6d1-53a3-8d5e-d786e6626933": {
+      "name": "Volcom Boulder",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-e1853f9ab4a5/a-92f8d6deb6d1"
+    },
+    "936ff5ac-96f9-5007-bf81-cdbe42e6d187": {
+      "name": "Stripe Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-936ff5ac96f9"
+    },
+    "93ba1ced-2d78-561e-ab8d-2fc55e723e62": {
+      "name": "Naples Crag",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-e514badfdf8f/a-93ba1ced2d78"
+    },
+    "940217b7-afae-5967-b046-6cdcb7372548": {
+      "name": "Slabbage Patch",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-940217b7afae"
+    },
+    "94763f91-9ef9-5ea0-9aa0-82135620a5e6": {
+      "name": "Crooked Rock",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-14658f01630a/a-94763f919ef9"
+    },
+    "948ebe41-ebb2-591c-af7c-9714e770e94f": {
+      "name": "Lion's Head",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-948ebe41ebb2"
+    },
+    "94e48663-2a9b-5605-8a6d-6141576f3161": {
+      "name": "John Day Basin",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-94e486632a9b"
+    },
+    "95f7f2ee-ee16-524c-a12c-665e74044348": {
+      "name": "Poultry Pillar - Wedding Wall",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-95f7f2eeee16"
+    },
+    "977b82ad-8d21-533e-badf-edc8e35e217b": {
+      "name": "South Fork Canyon",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-977b82ad8d21"
+    },
+    "977ce419-34d8-52a0-b5c5-a5e2b30353c2": {
+      "name": "Midget Widget",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-977ce41934d8"
+    },
+    "9798f93d-1928-52cc-8cb6-8426f088411e": {
+      "name": "Bloomington Lake",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-9798f93d1928"
+    },
+    "97ad354a-f9b8-541a-ad69-6576eab94dc9": {
+      "name": "00. Gateway Rock",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-61cc963ba61e/a-97ad354af9b8"
+    },
+    "97b760f7-4ff2-5b57-83a6-bc0a332fc020": {
+      "name": "Eastside",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-9dd4583d1bd9/a-97b760f74ff2"
+    },
+    "97e572f4-a0e6-55fa-aa4d-4aedf4dee8a6": {
+      "name": "Pocatello Area Bouldering",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6"
+    },
+    "98541330-f2bd-5d53-a7e7-5c3e8225ceeb": {
+      "name": "Heffalump",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-98541330f2bd"
+    },
+    "987547f7-de1b-591f-99e9-37b4393b3eec": {
+      "name": "City of Rocks Bouldering",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b"
+    },
+    "989b5857-09a3-519b-bbd5-64758b40f3d9": {
+      "name": "Hell",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-989b585709a3"
+    },
+    "99041b3f-ac27-5da2-88ce-756dc126c5a7": {
+      "name": "French Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-86f60d045764/a-99041b3fac27"
+    },
+    "99a7a5c0-58aa-54e4-9e16-32caae7f9a52": {
+      "name": "Salmon River Road",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-99a7a5c058aa"
+    },
+    "9b0cc744-0d3d-5ddc-a2e9-9b25f236992f": {
+      "name": "Bouldering Cave",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-c71c95ce5b44/a-9b0cc7440d3d"
+    },
+    "9b31511d-a688-5259-8717-1ad494118efe": {
+      "name": "towers at 202, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-9b31511da688"
+    },
+    "9b5ba12a-c94f-5e71-98ee-87817919296c": {
+      "name": "01. Right Section",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-bf42f16257a7/a-9b5ba12ac94f"
+    },
+    "9b9d6124-fce2-5c61-93bf-efb9450b16d3": {
+      "name": "Meadow Muffin - Cyclops",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-9b9d6124fce2"
+    },
+    "9be340bb-b546-5f9e-b848-b3735f4ea1f4": {
+      "name": "Green Wall, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-a55b47ad8d37/a-9be340bbb546"
+    },
+    "9c27fd46-63a1-5cd9-9538-9b6d7d4e1c2c": {
+      "name": "GFC Wall",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-204e9db81bac/a-9c27fd4663a1"
+    },
+    "9c800aab-d854-55a4-aae3-a4cba9199d2b": {
+      "name": "Nest Boulder, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-117b2d2f7e70/a-9c800aabd854"
+    },
+    "9c869c27-b91f-584c-a429-bf330ea47058": {
+      "name": "Owl Rock - West",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-b7a25f73b500/a-9c869c27b91f"
+    },
+    "9cda7c5a-e8e9-5719-bd08-218eaebb64f5": {
+      "name": "Western Outlaws Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-9cda7c5ae8e9"
+    },
+    "9cdea0b3-a73f-5303-b03a-18eb7db84e1e": {
+      "name": "02. Left Section",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-bf42f16257a7/a-9cdea0b3a73f"
+    },
+    "9ce9a6a2-9602-5862-aa3e-f12e4b3d0a9e": {
+      "name": "Sky Buttress",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-c9b92ca827ab/a-9ce9a6a29602"
+    },
+    "9d5e6763-a9f9-5917-9ca4-84a4b9d91f9e": {
+      "name": "Alcove Left/South",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-17c5670f1249/a-9d5e6763a9f9"
+    },
+    "9d77b94a-b2f0-529b-9aae-115164a56d44": {
+      "name": "Duke Complex, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-be4169e82db5/a-9d77b94ab2f0"
+    },
+    "9da20414-1b39-5f23-aace-97869237c68a": {
+      "name": "Hades",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2/a-cea3240ca4d6/a-9da204141b39"
+    },
+    "9dd4583d-1bd9-572f-8ece-b46ef26b17d7": {
+      "name": "Hells Gate",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-9dd4583d1bd9"
+    },
+    "9dde01bf-f3b9-5704-9b25-aab44d065f65": {
+      "name": "Dark Side, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-c71c95ce5b44/a-9dde01bff3b9"
+    },
+    "9de771b5-b56e-5ee4-b45b-7b7a39b12bf4": {
+      "name": "Shade Wall",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-c9b92ca827ab/a-9de771b5b56e"
+    },
+    "9e82e415-2170-53e4-899b-f2e5c95ef5ee": {
+      "name": "Free Bluff",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-d55984074a9e/a-9e82e4152170"
+    },
+    "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611": {
+      "name": "East Sector",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80"
+    },
+    "9eaf6699-196a-584d-82d7-b273c524bbe6": {
+      "name": "Anteater Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-9eaf6699196a"
+    },
+    "a0768336-83b1-5531-86e5-716d3044b3c5": {
+      "name": "Inner Circle",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-a076833683b1"
+    },
+    "a0c79ed6-219b-5236-bee7-def75becd0ed": {
+      "name": "Westside",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-9dd4583d1bd9/a-a0c79ed6219b"
+    },
+    "a11fb246-efc3-55b0-b115-723252e67e76": {
+      "name": "Pontuffe Boulder",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-a55b47ad8d37/a-a11fb246efc3"
+    },
+    "a1289ff3-caee-58cc-a50e-2f5f074195d9": {
+      "name": "Face Canyon",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-c71c95ce5b44/a-a1289ff3caee"
+    },
+    "a13fad41-9e02-5471-bbeb-98501ff9bd53": {
+      "name": "03. Africa Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-754aae29c71b/a-a13fad419e02"
+    },
+    "a25769e9-3d4d-5f78-8367-776dae32b752": {
+      "name": "North Area",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-4f5a3076706d/a-a25769e93d4d"
+    },
+    "a278ffca-bf12-53e5-82fa-43051be4adcc": {
+      "name": "Ramshorn Canyon",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-a278ffcabf12"
+    },
+    "a2cc67d3-bdae-58e5-a21f-94b25f235e82": {
+      "name": "West Face",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-948ebe41ebb2/a-a2cc67d3bdae"
+    },
+    "a30cb2e3-cd5f-5bc3-9a52-dbabe3add7d2": {
+      "name": "Lookout Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-a30cb2e3cd5f"
+    },
+    "a3599981-af73-5c5d-b3b9-433008f0ca3a": {
+      "name": "Crack House, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-a3599981af73"
+    },
+    "a3eb1886-377d-5871-9689-fc61de31deb3": {
+      "name": "Road Warrior Wall",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-a3eb1886377d"
+    },
+    "a3eb93ca-a520-5278-8e1d-c8cb48a9bbde": {
+      "name": "Johnson Creek Trail",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-a3eb93caa520"
+    },
+    "a45eacb4-e430-5079-aa15-ea02d767066e": {
+      "name": "NW Face",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-17364357af19/a-a45eacb4e430"
+    },
+    "a4a428d7-62f0-57d5-a8a3-567382a66410": {
+      "name": "Icarus",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2/a-b2d6cbaac844/a-a4a428d762f0"
+    },
+    "a4cadba0-09fd-544f-a350-3d0dafe27f42": {
+      "name": "Kid Boulder Area",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-17c5670f1249/a-a4cadba009fd"
+    },
+    "a50e848b-6296-5df9-8cb0-7a2b13ec4a3f": {
+      "name": "East Car Body Canyon",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-c71c95ce5b44/a-a50e848b6296"
+    },
+    "a510d9cd-ab5f-5212-8ef2-3aa45911469f": {
+      "name": "Scree Boulders (Main Area, The Hideout Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-016bf552895c/a-3ff7e3be4269/a-a510d9cdab5f"
+    },
+    "a55b47ad-8d37-5aba-a8c1-c9a74482c738": {
+      "name": "Castle Rocks Bouldering",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-a55b47ad8d37"
+    },
+    "a6813b74-2eff-58a2-9fbd-8dc5e399ce72": {
+      "name": "Mt. Borah",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-a6813b742eff"
+    },
+    "a6cb674e-69e3-5fc2-83da-88a12bda8020": {
+      "name": "Massacre Rocks State Park",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3"
+    },
+    "a72b6365-b91f-58fb-9b6f-46f80d4ec2fa": {
+      "name": "Mondo",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-2d790ecd67f5/a-a72b6365b91f"
+    },
+    "a76fc430-476a-5d92-8d02-f864627bf367": {
+      "name": "Comp Rock - Dihedrals",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-17364357af19/a-a76fc430476a"
+    },
+    "a7af6fe8-f3b4-5105-af22-3ec1c768fb7d": {
+      "name": "Driftwood Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-a7af6fe8f3b4"
+    },
+    "a81e8d0e-2ddd-5028-9f6e-1dbcbab31fbf": {
+      "name": "Laclede Ice East",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-05045982a97d/a-a81e8d0e2ddd"
+    },
+    "a84f32d7-581f-5707-aab6-9b668d7b71dd": {
+      "name": "Indian Rocks State Park",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a84f32d7581f"
+    },
+    "a975632a-58d7-540d-984d-74f01bd016bd": {
+      "name": "Animal Cracker Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-a975632a58d7"
+    },
+    "aa821b7d-9c64-548c-a0c2-7a5856a2bab2": {
+      "name": "Cut Fin Boulder",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-c6fa057d350e/a-aa821b7d9c64"
+    },
+    "aad4ba07-7cbc-5988-9b1b-369b371828b9": {
+      "name": "RPM Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-aad4ba077cbc"
+    },
+    "ab1520c0-94f5-5a58-8b5e-b0d5393027cb": {
+      "name": "Laclede Ice West",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-05045982a97d/a-ab1520c094f5"
+    },
+    "ab5f679d-68fc-5fac-86d5-6ac102974b3c": {
+      "name": "West Buttress - South",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-ab5f679d68fc"
+    },
+    "ab78d129-309c-5f6d-8085-f9f23df201ae": {
+      "name": "Window Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-ab78d129309c"
+    },
+    "abbebc02-c1f8-57b0-bcba-ee8efb064ed2": {
+      "name": "City of Rocks",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8"
+    },
+    "abc312e1-a83c-55ed-9903-26850c546e2f": {
+      "name": "Connor Columns",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abc312e1a83c"
+    },
+    "ac4e7034-25bf-52b2-a0fe-a87501c1df19": {
+      "name": "Chamber, The",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-ac4e703425bf"
+    },
+    "ac537316-6887-5417-b7cb-ddfab952a497": {
+      "name": "South Side",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-d2c35978ea3c/a-ac5373166887"
+    },
+    "ad2a37f4-8c08-5e60-910d-bfbb1b703748": {
+      "name": "Selkirk Crest, The",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-ad2a37f48c08"
+    },
+    "ad562ef9-0fb9-57f4-9f53-a9c930f4f19e": {
+      "name": "Gang Fight Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-ad562ef90fb9"
+    },
+    "ad61fc14-29a6-547d-a04c-f865a697a6e5": {
+      "name": "Rawl Wall",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-5e8ef5d23eca/a-05545efef26a/a-ad61fc1429a6"
+    },
+    "ad945c1d-f66f-569e-967f-1d19ec080522": {
+      "name": "Mothership and Steak Boulders",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-ad945c1df66f"
+    },
+    "adbd939b-526c-52e2-8915-6ca32074e746": {
+      "name": "King Animal Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-adbd939b526c"
+    },
+    "add77176-ff75-5788-9d47-89e445fcd4ba": {
+      "name": "Bucketland",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-add77176ff75"
+    },
+    "adecc309-9c54-5f6e-95a5-3dc8bf795a41": {
+      "name": "Lemhi Range",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-adecc3099c54"
+    },
+    "ae67b236-74f6-5bc0-8f2c-72702f3e4a37": {
+      "name": "Paramount Rock",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ae67b23674f6"
+    },
+    "aee62530-f4ff-509a-abe2-79a6b82da276": {
+      "name": "Red Arete",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-24461060662e/a-aee62530f4ff"
+    },
+    "aef47858-accf-538c-9826-0c99a590ae92": {
+      "name": "Four Brothers Boulder",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-1ac30e92c6eb/a-aef47858accf"
+    },
+    "af3146af-f074-5628-b3fb-0defed5ba18d": {
+      "name": "Fin, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-af3146aff074"
+    },
+    "af350baf-e4d4-5358-8976-b5e834602958": {
+      "name": "WaveWall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-af350bafe4d4"
+    },
+    "af6106cc-4474-53dd-8bac-a9deb0529fe0": {
+      "name": "Sandcastle, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-be4169e82db5/a-af6106cc4474"
+    },
+    "af76c2ce-3961-5581-b998-1bd01df6c5ea": {
+      "name": "Discovery Wall, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-af76c2ce3961"
+    },
+    "affb574c-2ff5-5c55-a839-6c57f943a8bc": {
+      "name": "Peaches Boulder",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-643543937ae4/a-affb574c2ff5"
+    },
+    "b02c8369-9661-5b2e-a9fc-3c3c7283f69b": {
+      "name": "Challis Pallis",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-b02c83699661"
+    },
+    "b07ed935-4a5c-5c99-abc0-b99414c0903d": {
+      "name": "4. Bed Chamber",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-4f5a3076706d/a-86772cd458b8/a-b07ed9354a5c"
+    },
+    "b10c6680-9249-56dd-aa61-e334b76f8e64": {
+      "name": "Rattlesnake Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-b10c66809249"
+    },
+    "b15e326d-0ba6-5d45-a9e5-cd5d84c65d8e": {
+      "name": "King Wall, The",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-b15e326d0ba6"
+    },
+    "b1a83c9c-2871-5dcb-bbfb-4b31964fb716": {
+      "name": "Wuh Wall",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-4f1004e9b96c/a-1513c56cd3b1/a-b1a83c9c2871"
+    },
+    "b1fcd577-636d-5f29-a399-3a189ecb0183": {
+      "name": "Shock and Awe Shelter Area",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-a55b47ad8d37/a-b1fcd577636d"
+    },
+    "b23d502d-d257-55d3-a20f-1906749dc257": {
+      "name": "Gothmog",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-e1853f9ab4a5/a-b23d502dd257"
+    },
+    "b2d6cbaa-c844-500f-af10-3d97dcbbffe2": {
+      "name": "Olympic Cluster",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2/a-b2d6cbaac844"
+    },
+    "b2fc1a4f-2ee7-5e09-90b0-c1d53700d24e": {
+      "name": "Tree Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-b2fc1a4f2ee7"
+    },
+    "b38dd5b4-87cd-5c6d-a83c-765b5165af51": {
+      "name": "Cube, The",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-d55984074a9e/a-b38dd5b487cd"
+    },
+    "b3b117f1-8b72-5d90-94e7-85099650beba": {
+      "name": "Dungeon, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-b3b117f18b72"
+    },
+    "b443c533-a967-5c68-a259-78ded3aaa830": {
+      "name": "03. JR\u2019s Place",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-b443c533a967"
+    },
+    "b48985ab-64c9-5da6-b25f-602a852a5faa": {
+      "name": "14. X-Crack Crag",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-61cc963ba61e/a-b48985ab64c9"
+    },
+    "b49b1048-840f-5634-b45a-1dcde0397b29": {
+      "name": "Mall, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-b49b1048840f"
+    },
+    "b49b41a4-0363-5231-a126-246fd889b4eb": {
+      "name": "3 Bar Boulder",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-1ac30e92c6eb/a-b49b41a40363"
+    },
+    "b62a5d7a-a603-5e95-98d4-854e4f202dbe": {
+      "name": "Fern, The",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808/a-b62a5d7aa603"
+    },
+    "b6d0554c-b94b-5cad-871b-07dc81737dd4": {
+      "name": "Demon Daze Boulder",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-f5d3a1495ed9/a-b6d0554cb94b"
+    },
+    "b6de5fe2-94ba-5d86-97d5-339d934106eb": {
+      "name": "Yellow Cake",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-b6de5fe294ba"
+    },
+    "b7129142-464f-5225-9586-44e0b48cc1dd": {
+      "name": "Sailor Wall",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-b7129142464f"
+    },
+    "b727e8db-b163-54d9-8608-ceefe85c9e93": {
+      "name": "Carmen View Boulder",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-1ac30e92c6eb/a-b727e8dbb163"
+    },
+    "b73ed703-0bb9-515a-a573-b83fe496501c": {
+      "name": "Lower Central",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-3db46c2291bb/a-b73ed7030bb9"
+    },
+    "b744ebcb-cf71-5e46-8260-0782e39f6b96": {
+      "name": "Auger Falls Park",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-b744ebcbcf71"
+    },
+    "b753c004-31b8-5d73-850d-3454e71c52b4": {
+      "name": "Disney Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-ef18e865f8b2/a-b753c00431b8"
+    },
+    "b7a25f73-b500-5b7d-abb0-54cb669c9f6f": {
+      "name": "Owl Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-b7a25f73b500"
+    },
+    "b7aa9411-50dc-5634-ae97-708b5e2f7efe": {
+      "name": "Devil's Bedstead",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-1626afb3800a/a-b7aa941150dc"
+    },
+    "b7e72f7f-fd1e-5bce-bea4-51bf30590360": {
+      "name": "Third Dimension",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-1ac30e92c6eb/a-b7e72f7ffd1e"
+    },
+    "b8712a36-e46b-5cd9-914b-bdf9d4d50aea": {
+      "name": "Upper Ledges",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-5e8ef5d23eca/a-05545efef26a/a-b8712a36e46b"
+    },
+    "b9333516-dd9e-5fbd-95b1-31d38a31f81a": {
+      "name": "Warm up Boulder",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-a55b47ad8d37/a-b9333516dd9e"
+    },
+    "ba196826-0a39-521e-8e7b-094f64c84ca9": {
+      "name": "Stairs Left/North",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-17c5670f1249/a-ba1968260a39"
+    },
+    "ba511b94-44d1-5efa-bfc2-ecffef0d4c7a": {
+      "name": "11. Stone Temple",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-61cc963ba61e/a-ba511b9444d1"
+    },
+    "baf7ae53-a6cd-56f5-95b5-f16ceac168ee": {
+      "name": "Cave, The",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-d55984074a9e/a-baf7ae53a6cd"
+    },
+    "bb2a0d17-e9fa-5519-b40d-09a70f2f954a": {
+      "name": "Mt Idaho",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-bb2a0d17e9fa"
+    },
+    "bb43101f-5cff-5f2b-8abd-fdfd75629b92": {
+      "name": "Castle Rock - East Face",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-bb43101f5cff"
+    },
+    "bb71818d-40f3-5370-afd7-b9101b6e5d4a": {
+      "name": "New Fringe, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-c71c95ce5b44/a-bb71818d40f3"
+    },
+    "bbcdd207-5897-5940-8747-2334e20eda48": {
+      "name": "Hole 8",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-bbcdd2075897"
+    },
+    "bc14a07f-4e44-5df3-b9f9-4d26446db141": {
+      "name": "East Pull Out",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-05045982a97d/a-bc14a07f4e44"
+    },
+    "bc70514b-4c2a-5c43-8caf-923c2df7d22f": {
+      "name": "Sourcerer's Stone - CLOSED TO CLIMBING!!",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-be4169e82db5/a-bc70514b4c2a"
+    },
+    "bcab201b-9c3d-5e1b-9faf-99c90429b30f": {
+      "name": "Ivy League Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-f62ab4df9294/a-125b1b948367/a-bcab201b9c3d"
+    },
+    "bd351cce-8768-50e8-98f1-8f0b53d41e52": {
+      "name": "Triangle Boulder",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-e1853f9ab4a5/a-bd351cce8768"
+    },
+    "bd526cff-c905-5998-a9eb-bb8369e4776e": {
+      "name": "Lost Arrow Spire",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-bd526cffc905"
+    },
+    "bd5dd66f-a695-5ec9-bcac-9257d7d72048": {
+      "name": "Tall Cliffs",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-c71c95ce5b44/a-bd5dd66fa695"
+    },
+    "bda9de5e-dff6-5a86-a3c6-b7bc3fe77de0": {
+      "name": "Boulders, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ede80cab7601/a-bda9de5edff6"
+    },
+    "bdc0f859-f6fc-50d9-a959-9b8394c11ed3": {
+      "name": "Pullout Boulders",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-2d790ecd67f5/a-bdc0f859f6fc"
+    },
+    "be1b6270-51b6-519f-a6fc-5d244937dfc1": {
+      "name": "2 Dog Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-7c378e705a23/a-be1b627051b6"
+    },
+    "be4169e8-2db5-5891-9c40-c0a04f8399d7": {
+      "name": "South Hills",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-be4169e82db5"
+    },
+    "be9afceb-0dbb-56bd-a98c-4651305bb9e2": {
+      "name": "Ancient Cluster",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2/a-be9afceb0dbb"
+    },
+    "bef28241-7c92-5577-9850-e58dce868956": {
+      "name": "Rearing stallion peak",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-1626afb3800a/a-bef282417c92"
+    },
+    "bf42f162-57a7-5c8a-810e-2aadccaa39ea": {
+      "name": "06. Power Line Crag",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-90daed562f77/a-bf42f16257a7"
+    },
+    "bf475ee1-94c2-597f-8f8a-6f2acef95ecb": {
+      "name": "Tragic Alley",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-bf475ee194c2"
+    },
+    "bf7c69d5-ba9c-5729-b11c-90464a39ab27": {
+      "name": "Checkered Demon",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-bf7c69d5ba9c"
+    },
+    "bfb2d2f4-206a-5cfb-bec5-250550b2e43a": {
+      "name": "1. No Trespassing",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-4f5a3076706d/a-86772cd458b8/a-bfb2d2f4206a"
+    },
+    "bfc2be16-53c6-5a51-9646-42560baa6260": {
+      "name": "Caton Creek Roadside Ice",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f059f5cd48a3/a-bfc2be1653c6"
+    },
+    "c06ecb79-fe57-5606-bd41-b82dd1dbc478": {
+      "name": "Morgan Creek",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-c06ecb79fe57"
+    },
+    "c0aed16d-7605-59d0-90f8-22ece1399cb5": {
+      "name": "2 Rocks",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-c6fa057d350e/a-c0aed16d7605"
+    },
+    "c1112302-8688-5cc9-979c-8196d478057f": {
+      "name": "Bambi's Mom Boulder",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-1ac30e92c6eb/a-c11123028688"
+    },
+    "c1d94d8b-67eb-539c-be97-be7ca0bf5fd6": {
+      "name": "Window Rock - East",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-ab78d129309c/a-c1d94d8b67eb"
+    },
+    "c2d882c0-b368-5bd4-a0fa-c743119c56d0": {
+      "name": "Warbonnet Peak",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-8266fe69367d/a-c2d882c0b368"
+    },
+    "c318ce7b-d353-513c-960c-466c832131a5": {
+      "name": "Phalanx",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2/a-cea3240ca4d6/a-c318ce7bd353"
+    },
+    "c33cc929-882f-507f-8a95-74d604d9c598": {
+      "name": "Aztec",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2/a-be9afceb0dbb/a-c33cc929882f"
+    },
+    "c348a38d-daea-57f2-b1ad-636c577a58db": {
+      "name": "Middle Fork of the Salmon",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-c348a38ddaea"
+    },
+    "c34fc436-005e-5df0-8393-59e016717a91": {
+      "name": "South Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-f039be0b9033/a-c34fc436005e"
+    },
+    "c397109e-52de-58df-aada-a433e1754481": {
+      "name": "North Face Gunsight Peak",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-ad2a37f48c08/a-031e8c583e58/a-c397109e52de"
+    },
+    "c3ce3100-4239-5735-9ad4-47fc7799f57d": {
+      "name": "Riggins",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-c3ce31004239"
+    },
+    "c4acec93-554f-5913-add1-30cf1e63b384": {
+      "name": "Picnic Crag",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-c4acec93554f"
+    },
+    "c4ed8b58-ff13-5775-93c1-2fadb4edd9ba": {
+      "name": "Branz Wall",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-c06ecb79fe57/a-d878e15185af/a-c4ed8b58ff13"
+    },
+    "c558f775-90e9-590c-a6c2-d41168048ff5": {
+      "name": "Spice of Life",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808/a-c558f77590e9"
+    },
+    "c59cf384-84dd-58f7-963e-4e0da9c4c3cb": {
+      "name": "Amphitheater Boulders",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-9798f93d1928/a-c59cf38484dd"
+    },
+    "c6fa057d-350e-584e-8788-b61dac797d9b": {
+      "name": "Daveggio Knob",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-c6fa057d350e"
+    },
+    "c71c95ce-5b44-56d2-b8b4-737c8dbf127c": {
+      "name": "Black Cliffs",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-c71c95ce5b44"
+    },
+    "c721512b-b630-581e-937e-97393ee1461f": {
+      "name": "7 Bop and Beta Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-7c378e705a23/a-c721512bb630"
+    },
+    "c761c6ed-7ff4-5a63-bd1a-c8a41fd882df": {
+      "name": "Needles",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-3057c7b01efe/a-c761c6ed7ff4"
+    },
+    "c7ab5ada-438f-5415-84f7-1d7fe7890236": {
+      "name": "Midwest, The",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-05045982a97d/a-bc14a07f4e44/a-c7ab5ada438f"
+    },
+    "c7c95ce2-d47d-5d72-a550-b4d74b626c66": {
+      "name": "Black Pine Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-5e8ef5d23eca/a-05545efef26a/a-c7c95ce2d47d"
+    },
+    "c9a7431a-06af-50c4-91dd-39b35f088f50": {
+      "name": "Bee's Knees",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ec2fe27f3c61/a-e8b28eda0e30/a-c9a7431a06af"
+    },
+    "c9b92ca8-27ab-5725-80f5-7c6302875b3c": {
+      "name": "Box Canyon",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-c9b92ca827ab"
+    },
+    "c9c9a958-a499-5e76-b6eb-5900c835495a": {
+      "name": "Anteater - East",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-9eaf6699196a/a-c9c9a958a499"
+    },
+    "c9ed6365-fb3c-5577-8d7a-6b3e3be91dae": {
+      "name": "Greenroom Area",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-17c5670f1249/a-c9ed6365fb3c"
+    },
+    "ca3f2207-4116-58a6-9f46-f5f951ff4e48": {
+      "name": "Little Italy",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-d6e7edcceb04/a-ca3f22074116"
+    },
+    "ca5a274e-8877-56aa-b0b9-699db7db6f53": {
+      "name": "Lower Fifth Canyon",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808/a-ca5a274e8877"
+    },
+    "ca6f289f-fde3-5cf5-848c-005b22c98fa8": {
+      "name": "8 The Wild Life Preserve",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-7c378e705a23/a-ca6f289ffde3"
+    },
+    "cae1fe30-6b06-53e2-a6cb-8dab8b8cee5a": {
+      "name": "03. Alt Rock",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-61cc963ba61e/a-cae1fe306b06"
+    },
+    "cb7363d6-d76b-565f-8680-1ff5f2e7ce39": {
+      "name": "Long Mountain (Selkirk Mountains)",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-cb7363d6d76b"
+    },
+    "cc522bd7-029b-59a8-9375-8994027d3a4e": {
+      "name": "Brush Lake crags",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-e514badfdf8f/a-cc522bd7029b"
+    },
+    "cc659ff0-445b-5b1d-88c4-ddf45009030e": {
+      "name": "Slick Rock",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-016bf552895c/a-cc659ff0445b"
+    },
+    "cc6ffa6f-94b2-58b4-9709-bfffafb6d351": {
+      "name": "Anteater - West",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-9eaf6699196a/a-cc6ffa6f94b2"
+    },
+    "cc7816d5-2f7a-5f04-8aba-cf231e24281c": {
+      "name": "Undertow Wall",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-4f1004e9b96c/a-1513c56cd3b1/a-cc7816d52f7a"
+    },
+    "cceadd79-e0bd-5647-a0f3-ee4d086ecec0": {
+      "name": "Redfish Lake Bouldering",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-cceadd79e0bd"
+    },
+    "cdabe84d-80ea-567b-a638-dad10f68bfc5": {
+      "name": "Cheese Wedge (BDB Cluster)",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-cdabe84d80ea"
+    },
+    "cdb5464d-6178-50f2-acc6-05705b29fd45": {
+      "name": "West crag",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-e1853f9ab4a5/a-cdb5464d6178"
+    },
+    "cde0e1a3-569c-58c8-8570-1798ae12f173": {
+      "name": "01. Rolling Stone",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-61cc963ba61e/a-cde0e1a3569c"
+    },
+    "cea3240c-a4d6-5ff9-8514-99a707512987": {
+      "name": "Underworld Cluster",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2/a-cea3240ca4d6"
+    },
+    "cedab042-a5e0-50c4-a5a9-30c146c8f75c": {
+      "name": "Love Connection",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-cedab042a5e0"
+    },
+    "cf025c8b-694d-5454-9f7c-046e8e5cf3ab": {
+      "name": "Parking Lot Rock - West",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d0354d7c706f/a-cf025c8b694d"
+    },
+    "cf118280-ec53-57c9-a903-2d7063c0399e": {
+      "name": "2. Main Section",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-4f5a3076706d/a-86772cd458b8/a-cf118280ec53"
+    },
+    "cf81f305-1f77-5794-aabb-6587e541997e": {
+      "name": "Floating Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-cf81f3051f77"
+    },
+    "cff1f0a7-0b42-5eda-aa93-7224fbcba14d": {
+      "name": "Global Tetrahedron",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-a55b47ad8d37/a-cff1f0a70b42"
+    },
+    "d0354d7c-706f-5def-89b0-a411d217be01": {
+      "name": "Parking Lot Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d0354d7c706f"
+    },
+    "d0c8de47-9f5b-5474-9d5b-993e6fac54bb": {
+      "name": "Sawtooth, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-d0c8de479f5b"
+    },
+    "d0ef304d-0888-5574-8b9d-c95d36549b8f": {
+      "name": "Harrison Peak",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-ad2a37f48c08/a-d0ef304d0888"
+    },
+    "d15e1237-7caf-5bf7-8c9a-d88c0ed45d3b": {
+      "name": "Castle Rock - North Spur",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-d15e12377caf"
+    },
+    "d1f99479-5e53-5cc1-9c51-8bbc42609143": {
+      "name": "South Face",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-948ebe41ebb2/a-d1f994795e53"
+    },
+    "d2a6b039-19b6-5858-9467-e53bc5dce787": {
+      "name": "Alcove, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-d6e7edcceb04/a-d2a6b03919b6"
+    },
+    "d2afe53b-fb85-5185-a2a8-84896019688c": {
+      "name": "04. Burning Spear",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-61cc963ba61e/a-d2afe53bfb85"
+    },
+    "d2c35978-ea3c-580b-b371-f10ab493e741": {
+      "name": "Garden Creek Gap",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-d2c35978ea3c"
+    },
+    "d3183e5a-b6bc-5168-8b9b-512c68f16a6f": {
+      "name": "Drilling Fields",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d3183e5ab6bc"
+    },
+    "d45cfbe1-9a2b-599b-91d7-c1bd42c75466": {
+      "name": "Silver Dollar Peak",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-ad2a37f48c08/a-d45cfbe19a2b"
+    },
+    "d4a67048-ec90-5a94-9426-8dd74d4547f7": {
+      "name": "Upper Main",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-05045982a97d/a-bc14a07f4e44/a-d4a67048ec90"
+    },
+    "d5598407-4a9e-5e5c-b1fd-d3f7f0aea680": {
+      "name": "Badger Creek Boulders",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-d55984074a9e"
+    },
+    "d585ce8f-98ea-5042-8e2e-fd424077409f": {
+      "name": "Fig Leaf",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2/a-b2d6cbaac844/a-d585ce8f98ea"
+    },
+    "d5db8e8a-f3b4-5ef9-b609-a302e9dc9629": {
+      "name": "Walrus",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-d5db8e8af3b4"
+    },
+    "d6399a9f-c758-5955-9ef4-c812787eca83": {
+      "name": "South of the Border Area",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-40b9201ec77a/a-d6399a9fc758"
+    },
+    "d666a404-5c2b-5e93-b458-e8e3b80f63ed": {
+      "name": "Breadloaves",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d666a4045c2b"
+    },
+    "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea": {
+      "name": "Dierkes Lake",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-d6e7edcceb04"
+    },
+    "d76d98ac-1081-588e-b959-1e564f7e37e7": {
+      "name": "Orgasmo Boulder",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-2d790ecd67f5/a-d76d98ac1081"
+    },
+    "d7ae7c22-2f4d-5c7e-bdda-c01ef19eef69": {
+      "name": "Outlaw Wall",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808/a-d7ae7c222f4d"
+    },
+    "d7cd19c0-4330-59ac-a3ff-213215333379": {
+      "name": "Garden Boulder",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808/a-d7cd19c04330"
+    },
+    "d7de0571-c395-54bc-9a17-6e39a611a9e4": {
+      "name": "Harkness Canyon",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-6877c85e9c9c/a-d7de0571c395"
+    },
+    "d878e151-85af-52fa-b2ae-6c72379a95cc": {
+      "name": "4 Mile Area",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-c06ecb79fe57/a-d878e15185af"
+    },
+    "d897b8bf-b46e-527c-8778-172d49f38c3e": {
+      "name": "Bloody Fingers Corridor",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d666a4045c2b/a-d897b8bfb46e"
+    },
+    "d8b6e4fc-931b-5973-b2cb-751f888f2657": {
+      "name": "Flaming Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d8b6e4fc931b"
+    },
+    "d8c9d2a5-871d-50c8-9187-5735603f0b9c": {
+      "name": "Comp Rock - East Face",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-17364357af19/a-d8c9d2a5871d"
+    },
+    "d93d32ab-72f5-5588-9267-3014213d7777": {
+      "name": "FR 643 Boulders",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-e9d7fffc7f59/a-d93d32ab72f5"
+    },
+    "d9483fab-1e6d-545f-b63e-348097a9dcfa": {
+      "name": "Tower, The",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-d55984074a9e/a-d9483fab1e6d"
+    },
+    "d96a64cf-0835-5c37-b32d-b5603a85b328": {
+      "name": "Johnny Cash",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-d96a64cf0835"
+    },
+    "d98fcb60-c47c-53ff-8ed9-882a2e77de93": {
+      "name": "Finger of Fate",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-8266fe69367d/a-d98fcb60c47c"
+    },
+    "d9c9e7e5-027b-5f3a-beb8-43c492b4f3b8": {
+      "name": "Mount Regan",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-8266fe69367d/a-d9c9e7e5027b"
+    },
+    "d9df71db-c373-5ac0-9cd7-5fe34b0c7f36": {
+      "name": "Nordic Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2/a-be9afceb0dbb/a-d9df71dbc373"
+    },
+    "dc001d06-ac9a-5d6a-ade6-56e41ed4b1fe": {
+      "name": "Honing Stone, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-dc001d06ac9a"
+    },
+    "dc9c2f1a-4cee-5bb9-96b3-50cba738c700": {
+      "name": "Big Times Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ede80cab7601/a-dc9c2f1a4cee"
+    },
+    "dcafdfce-4cbd-5bde-8f76-4230a8508897": {
+      "name": "Nameless Tower",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-dcafdfce4cbd"
+    },
+    "dd008ca6-ad59-51c9-b54f-16dca536dac0": {
+      "name": "Comp Wall, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-17364357af19/a-dd008ca6ad59"
+    },
+    "dd6c40dd-2650-5c97-8f68-2b32b0829a43": {
+      "name": "Parasite Wall",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-5e8ef5d23eca/a-05545efef26a/a-dd6c40dd2650"
+    },
+    "dda5828a-061a-59cf-8016-325c2533f777": {
+      "name": "Creekside Bottom",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-e9d7fffc7f59/a-d93d32ab72f5/a-664da9e47d7f/a-dda5828a061a"
+    },
+    "dde0a20f-da26-5969-be8f-c2ca6685cf83": {
+      "name": "Texas Barbecue",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-c9b92ca827ab/a-dde0a20fda26"
+    },
+    "de3b06b4-04d4-5997-98f8-5b9eb75fa3c4": {
+      "name": "Bumblie Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-de3b06b404d4"
+    },
+    "dea86ff8-60e2-5126-b294-acab312f80b3": {
+      "name": "Garden of the Gods",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2"
+    },
+    "deb0255f-5183-5124-a059-42d79d934772": {
+      "name": "Cement Pipe Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-deb0255f5183"
+    },
+    "e04a0b98-94ca-5ed0-8a12-29d214c83b6f": {
+      "name": "Martini Sector",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84/a-af76c2ce3961/a-e04a0b9894ca"
+    },
+    "e0737e7a-fa07-5cfd-926c-17d08fcf85f9": {
+      "name": "Decadent Wall",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d666a4045c2b/a-e0737e7afa07"
+    },
+    "e0bfb138-31ac-5f98-9c29-d8e17853cebf": {
+      "name": "Knob Hill",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-e1853f9ab4a5/a-e0bfb13831ac"
+    },
+    "e0c3da94-a62a-5df9-9643-f7bde80b1785": {
+      "name": "Pantheon",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-dea86ff860e2/a-e0c3da94a62a"
+    },
+    "e0e049b8-e56d-563d-8f92-5bcb071616b0": {
+      "name": "Arcane",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-e0e049b8e56d"
+    },
+    "e11c68fc-8b13-53d2-b906-f5011eb27a8d": {
+      "name": "Fringe, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-c71c95ce5b44/a-e11c68fc8b13"
+    },
+    "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3": {
+      "name": "Rock Creek (Croy) Bouldering",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-e1853f9ab4a5"
+    },
+    "e1b37023-6bb6-5f42-aff6-8209e682e5bf": {
+      "name": "Site 18",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-e1b370236bb6"
+    },
+    "e1f5c165-3236-516f-a7a6-6d6c1cbdf2d8": {
+      "name": "Black Slabbath Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-2d790ecd67f5/a-e1f5c1653236"
+    },
+    "e27d9d4a-4379-5baf-a8e2-5cafd3be6caa": {
+      "name": "Echo Point",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-e27d9d4a4379"
+    },
+    "e38163f9-1fe6-538d-bb1a-45347594128a": {
+      "name": "Roll the Dice",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-e38163f91fe6"
+    },
+    "e3c8a6fb-213d-5503-9f86-b3efbd2b756b": {
+      "name": "Spice Girls Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-2d790ecd67f5/a-e3c8a6fb213d"
+    },
+    "e3e05e15-6aaf-51fd-aac0-4951811bcf98": {
+      "name": "Filing Cabinet, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-e3e05e156aaf"
+    },
+    "e3fd5f96-5278-5cf1-bd6b-e41c3bbf5145": {
+      "name": "Thinking Spot, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-016bf552895c/a-e3fd5f965278"
+    },
+    "e40f50c6-f5a4-5d62-b6eb-b70d9afed7f9": {
+      "name": "Terrapin",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-3057c7b01efe/a-220f5faaa9af/a-e40f50c6f5a4"
+    },
+    "e41fabea-2d0f-53f1-996a-5541b15f5e1e": {
+      "name": "Creekside",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-e41fabea2d0f"
+    },
+    "e514badf-df8f-53a6-bfb3-917122c37528": {
+      "name": "Boundary County Climbing Areas",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-e514badfdf8f"
+    },
+    "e5342b20-3769-5762-a759-066822b5181f": {
+      "name": "Hobbit Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-86f60d045764/a-e5342b203769"
+    },
+    "e5cd306a-2d0c-5844-864a-073d09a14c94": {
+      "name": "Hobbit Rock",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-e5cd306a2d0c"
+    },
+    "e767aa80-6951-5fa5-aebb-fd2f08ecc6d1": {
+      "name": "Red Wall",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-05045982a97d/a-bc14a07f4e44/a-e767aa806951"
+    },
+    "e7f5faca-b518-523f-b3da-fac219460f7c": {
+      "name": "Dinosaur Egg",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-e7f5facab518"
+    },
+    "e8202e3b-bdff-560b-86ae-6432561b0d06": {
+      "name": "North",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-4f5a3076706d/a-a25769e93d4d/a-e8202e3bbdff"
+    },
+    "e8b28eda-0e30-5e27-bc40-960712c4fa33": {
+      "name": "Playground, The",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ec2fe27f3c61/a-e8b28eda0e30"
+    },
+    "e8cc4453-8ee8-542c-a782-cff9913c5319": {
+      "name": "Egg Wall",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-e8cc44538ee8"
+    },
+    "e947a469-964d-572a-a7d4-0d318d06a3c3": {
+      "name": "Yankee Fork Crag",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-e947a469964d"
+    },
+    "e981d050-dad0-5940-a47e-a2a7b618f09d": {
+      "name": "Toro",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-2d790ecd67f5/a-e981d050dad0"
+    },
+    "e9d7fffc-7f59-5100-a81c-7b4f67c3a214": {
+      "name": "High Valley",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-e9d7fffc7f59"
+    },
+    "e9e29bc0-41ad-5b32-a795-626f6f21f75c": {
+      "name": "Cookie Jar Boulder",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-1ac30e92c6eb/a-e9e29bc041ad"
+    },
+    "ea7b1d3f-afe5-5fea-bde5-271b1f281dc1": {
+      "name": "Pointless Crag",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ea7b1d3fafe5"
+    },
+    "eabc5227-465a-5c94-8c8b-3aabd90517d1": {
+      "name": "Palisades Creek",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-eabc5227465a"
+    },
+    "eb1011fc-fc19-51ad-bfdc-6e7491c5bd1a": {
+      "name": "Crank Cave",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-eb1011fcfc19"
+    },
+    "eb364e60-392d-509c-a415-deca5d068144": {
+      "name": "East Side",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-9e95fbb2aa80/a-02af286a7e6f/a-eb364e60392d"
+    },
+    "eb8d85ea-6e94-5e83-9d52-f0f056e33ba8": {
+      "name": "Blasted Wall",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ede80cab7601/a-eb8d85ea6e94"
+    },
+    "ebd6ff33-8507-5a91-b11f-5d8ec53806e3": {
+      "name": "Propeller Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ede80cab7601/a-ebd6ff338507"
+    },
+    "ec252cfa-01c5-5ec3-a162-a33437f54a8b": {
+      "name": "Ghetto Boulder",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-ff974629f3eb/a-ec252cfa01c5"
+    },
+    "ec2fe27f-3c61-557c-bb29-9d7b0e7ed570": {
+      "name": "Bogus Boulders",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ec2fe27f3c61"
+    },
+    "ed83cdd2-3b64-54d5-9cf2-468f792a434b": {
+      "name": "Billiard Hall",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-e1853f9ab4a5/a-ed83cdd23b64"
+    },
+    "ed89af25-af3e-541e-b01c-7aabd868f6b7": {
+      "name": "Golden Wall",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8/a-ed89af25af3e"
+    },
+    "ede80cab-7601-5f2f-801b-6ab48c26d132": {
+      "name": "Table Rock",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-ede80cab7601"
+    },
+    "ee32ff41-ee25-5751-a7ef-0d5cda63a0c3": {
+      "name": "Kid Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-3fdd7cbd008d/a-ee32ff41ee25"
+    },
+    "ee49da5a-2539-54e5-b190-7ad5ece21316": {
+      "name": "Massacre Rocks",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539"
+    },
+    "ee615814-5fd4-5bc9-8c55-ab05b32f766a": {
+      "name": "Mushroom Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-ee6158145fd4"
+    },
+    "ee9838ac-69ff-5aeb-819a-f9542e6ae32f": {
+      "name": "Roadside Boulders.",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-e9d7fffc7f59/a-d93d32ab72f5/a-ee9838ac69ff"
+    },
+    "eea2239a-c8b3-57a9-94db-2f322fffebc1": {
+      "name": "Shredded Chedda Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-eea2239ac8b3"
+    },
+    "ef18e865-f8b2-5e85-a63a-3a1b6ac7d160": {
+      "name": "Funny Business Area",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-ef18e865f8b2"
+    },
+    "ef2362af-af40-5df7-b166-52a554b6a839": {
+      "name": "Upper Breadloaves - West",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d666a4045c2b/a-ef2362afaf40"
+    },
+    "efa1f318-dff1-5aa5-8364-3461555264d6": {
+      "name": "East crag",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-e1853f9ab4a5/a-efa1f318dff1"
+    },
+    "efb5183a-5a07-5e06-8fea-1c190e96dddb": {
+      "name": "BFD Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-efb5183a5a07"
+    },
+    "f039be0b-9033-5b46-b8cf-89a0b2ef84c2": {
+      "name": "Heise Rock",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-f039be0b9033"
+    },
+    "f059f5cd-48a3-5d98-a89b-e8f30158927a": {
+      "name": "Salmon River - South Fork",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f059f5cd48a3"
+    },
+    "f18e1adb-c96a-50ec-8bee-7e01bef23ccd": {
+      "name": "4 All Star Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-7c378e705a23/a-f18e1adbc96a"
+    },
+    "f1fafff0-7875-5db5-819d-28f9fd41d37b": {
+      "name": "Copper Falls",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-f1fafff07875"
+    },
+    "f21d377f-2903-54db-89f2-e0686602171f": {
+      "name": "Lakeside Boulders",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-9798f93d1928/a-f21d377f2903"
+    },
+    "f2be56e5-b935-54f7-be0b-dc63f57909ff": {
+      "name": "No Start Wall",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-f2be56e5b935"
+    },
+    "f328e0fb-af8e-504b-a18a-a7ba5b0736dc": {
+      "name": "Bath Rock - Southwest",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-01dd8e0f2fb2/a-f328e0fbaf8e"
+    },
+    "f32fc9c1-95e7-54b1-9e7c-9b946debf42f": {
+      "name": "Split Boulder Area",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-2d790ecd67f5/a-f32fc9c195e7"
+    },
+    "f3364e4e-3023-5438-85d4-004764459092": {
+      "name": "White Lightning",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-f3364e4e3023"
+    },
+    "f33efed9-4cd1-56fe-a8a0-1d0dd9065777": {
+      "name": "East Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-f039be0b9033/a-f33efed94cd1"
+    },
+    "f3f0f577-007a-5681-bd7a-376d57cdc4eb": {
+      "name": "Heartbreaker",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-f3f0f577007a"
+    },
+    "f4466c3f-1d59-56da-9fa9-8ef51d12d53e": {
+      "name": "Idaho",
+      "relative_path": "a-f4466c3f1d59"
+    },
+    "f56d1efa-df41-563b-9d2e-ca8208847e25": {
+      "name": "Baby Problems",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-016bf552895c/a-f56d1efadf41"
+    },
+    "f5d3a149-5ed9-54c5-b0f2-e24bd8046e18": {
+      "name": "Checkered Demon",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-f5d3a1495ed9"
+    },
+    "f62ab4df-9294-5902-bb83-8ea6a4426af8": {
+      "name": "Ross Park",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-f62ab4df9294"
+    },
+    "f65cca65-2597-54d4-b902-d89488434c2d": {
+      "name": "Rubble Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-6cdac8c3d9cc/a-f65cca652597"
+    },
+    "f6c27ebe-f94d-5e22-8a92-4259ad6a4146": {
+      "name": "Manning Crevice Bridge Area",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-c3ce31004239/a-f6c27ebef94d"
+    },
+    "f6e9da14-a801-5aa4-a155-b97a9035b66a": {
+      "name": "North Shore",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-d6e7edcceb04/a-f6e9da14a801"
+    },
+    "f75fb731-e4c8-5636-ad80-d30c3d371325": {
+      "name": "Grave Peak",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-2ca45daabf1a/a-f75fb731e4c8"
+    },
+    "f78ed223-5e0e-5fde-b4dc-58d748a64c3b": {
+      "name": "Runt Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-86f60d045764/a-f78ed2235e0e"
+    },
+    "f83ac1e6-5c4d-5228-aee7-5ef19bfb1516": {
+      "name": "6 Controversy Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-7c378e705a23/a-f83ac1e65c4d"
+    },
+    "f910754c-7168-5cf7-bde3-61aba2ec3665": {
+      "name": "Campground 18",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-4114cad660cb/a-f910754c7168"
+    },
+    "f9371a55-ee80-50fa-beee-fb3ddca27f2b": {
+      "name": "Baron Spire aka Old Smoothie",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-8266fe69367d/a-f9371a55ee80"
+    },
+    "f938e3a1-0c5f-5367-8c70-7998e79f340f": {
+      "name": "Land of the Lost Boulder",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-a6cb674e69e3/a-f938e3a10c5f"
+    },
+    "f956d297-58e8-5dcd-86e2-1c544d110fad": {
+      "name": "South Fork of the Clearwater",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-f956d29758e8"
+    },
+    "f9a8fcd8-85f8-5614-8668-ff99c9e95161": {
+      "name": "Drilling Fields, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-d3183e5ab6bc/a-f9a8fcd885f8"
+    },
+    "fa4cb753-db92-5c55-a1c5-a6d400b57edd": {
+      "name": "Castle Rocks",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92"
+    },
+    "faa185f4-e13b-5d30-89af-dc0e7746976f": {
+      "name": "Geowatt",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-faa185f4e13b"
+    },
+    "fad88c4e-091e-54de-a696-17879ae23a8c": {
+      "name": "Diamond Peak",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-adecc3099c54/a-fad88c4e091e"
+    },
+    "fb19781c-2702-5d22-bfdf-44634d0ca80d": {
+      "name": "West Side",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-97e572f4a0e6/a-4f5a3076706d/a-a25769e93d4d/a-fb19781c2702"
+    },
+    "fb387c83-df77-5eb3-9cab-946534c75ae1": {
+      "name": "Practice Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-fb387c83df77"
+    },
+    "fb389eae-56c0-5979-92d6-35b76fb6a32d": {
+      "name": "Bath Rock - South",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-01dd8e0f2fb2/a-fb389eae56c0"
+    },
+    "fb41211c-2264-573c-b17e-15f385264c83": {
+      "name": "Reynolds Creek Route Climbing",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-643543937ae4/a-fb41211c2264"
+    },
+    "fb4370f8-f910-52da-95f7-898cae972e8c": {
+      "name": "upper",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9/a-3db46c2291bb/a-fb4370f8f910"
+    },
+    "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad": {
+      "name": "West Idaho",
+      "relative_path": "a-f4466c3f1d59/a-fba3ca5de0d9"
+    },
+    "fbb9c3b5-1f9a-5864-957e-46aeef6d8f71": {
+      "name": "Sacajawea Peak (North Face Routes)",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-74992ab82456/a-fbb9c3b51f9a"
+    },
+    "fc6d0d0b-f4b9-5de5-a63d-73877de332df": {
+      "name": "Eagle Rock",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-fc6d0d0bf4b9"
+    },
+    "fd25b180-b70e-5fc8-bd33-6bbc1a00e1a2": {
+      "name": "Eagle Wall",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ee49da5a2539/a-fd25b180b70e"
+    },
+    "fd40f58f-81a3-55fd-9658-ce1a475b36d3": {
+      "name": "West Sector / The Sanctuary",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-fa4cb753db92/a-fd40f58f81a3"
+    },
+    "fdada0d1-1bf3-557d-9d7d-d22de968426e": {
+      "name": "Building Blocks - East",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-5cadf096bc1b/a-fdada0d11bf3"
+    },
+    "fdd9fd5b-88f5-5f69-8883-5cae97b60650": {
+      "name": "Slabtastic (BDB cluster)",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-79b043112adb/a-fdd9fd5b88f5"
+    },
+    "fecb5d00-f064-525d-b1de-1677b9fece29": {
+      "name": "Tall Cliffs",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-33ef99681363/a-d6e7edcceb04/a-fecb5d00f064"
+    },
+    "fef9ebc1-ba84-53b0-b5ac-b9919207aeb6": {
+      "name": "Fins, The",
+      "relative_path": "a-f4466c3f1d59/a-02ac3e5111bc/a-fef9ebc1ba84"
+    },
+    "ff20106e-0efa-5922-9dba-5a1d85725e96": {
+      "name": "South Park",
+      "relative_path": "a-f4466c3f1d59/a-0a9d87bd96c0/a-ff20106e0efa"
+    },
+    "ff974629-f3eb-5cc4-b7c5-b7cdb919e9f8": {
+      "name": "Dungeon, The",
+      "relative_path": "a-f4466c3f1d59/a-760211317623/a-abbebc02c1f8/a-987547f7de1b/a-ff974629f3eb"
+    },
+    "fffbea8c-4153-51fc-978a-ed41f51aed29": {
+      "name": "Outback Wall",
+      "relative_path": "a-f4466c3f1d59/a-2f02f909b6ea/a-7e1daa1ba808/a-fffbea8c4153"
+    }
+  }
+}

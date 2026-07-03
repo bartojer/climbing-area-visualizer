@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Dungeon, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.06768,
+          "lng": -113.70523
+        },
+        "name": "Last Request",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2d70dcdb-2679-525f-9d07-18b1859e03b9"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13b"
+        },
+        "metadata": {
+          "lat": 42.06768,
+          "lng": -113.70523
+        },
+        "name": "The Heretic",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "301d5882-472a-59a0-ac6f-571774c9eb86"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.06768,
+          "lng": -113.70523
+        },
+        "name": "Ball and Chain",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "94ed33e1-f8cc-5ed1-8630-c1b1f237dad7"
+      },
+      {
+        "grades": {
+          "french": "8b",
+          "yds": "5.13d"
+        },
+        "metadata": {
+          "lat": 42.06768,
+          "lng": -113.70523
+        },
+        "name": "The Strappado",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c58074dd-9fee-5b20-b73f-c19402d41d2c"
+      },
+      {
+        "grades": {
+          "french": "8a+",
+          "yds": "5.13c"
+        },
+        "metadata": {
+          "lat": 42.06768,
+          "lng": -113.70523
+        },
+        "name": "Life Sentence",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d78fe43a-bb5e-5ef2-8b11-4dcb4836998b"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06768,
+      "lng": -113.70523
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Dungeon, The"
+    ],
+    "uuid": "b3b117f1-8b72-5d90-94e7-85099650beba"
+  },
+  "fetched_at": "2026-07-03T19:20:10.076844+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

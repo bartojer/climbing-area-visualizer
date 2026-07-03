@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Short Subject",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 42.59644,
+          "lng": -114.38767
+        },
+        "name": "North Shore (Transformer)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "13b1753e-fb26-530e-ab92-a36e2a7d6f7e"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.59644,
+          "lng": -114.38767
+        },
+        "name": "North Shore (Short Subject)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7b5ec871-a8e6-5d74-a536-b8250861bc3a"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59644,
+      "lng": -114.38767
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake",
+      "Short Subject"
+    ],
+    "uuid": "1faa8fa8-5cb8-5b85-af0c-e94f8abbd27d"
+  },
+  "fetched_at": "2026-07-03T19:20:26.458398+00:00",
+  "parent_uuid": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea"
+}

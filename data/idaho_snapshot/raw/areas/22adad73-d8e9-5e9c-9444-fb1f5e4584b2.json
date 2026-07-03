@@ -1,0 +1,327 @@
+{
+  "area": {
+    "area_name": "Fence Line",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.13611,
+          "lng": -113.66496
+        },
+        "name": "Don't Fence Me In",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0fdbefc6-0f42-5bda-9910-503bf5336ada"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13611,
+          "lng": -113.66496
+        },
+        "name": "Odoriferous Harmony",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1791af82-01d6-5931-aeb0-be12639d8dd2"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13611,
+          "lng": -113.66496
+        },
+        "name": "Cr\u00e8me br\u00fbl\u00e9e",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1be69e8b-9fb9-5efb-a15b-4b9d8a48b701"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13611,
+          "lng": -113.66496
+        },
+        "name": "Pockets Full of Sand",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "21f3a0e1-d8d0-5e1e-a0ed-87a0565fab82"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.13611,
+          "lng": -113.66496
+        },
+        "name": "Poetry in Slow Motion",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2855622d-2b82-5efe-95f0-a681fb09dd89"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 42.13611,
+          "lng": -113.66496
+        },
+        "name": "Bella",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2be329f5-74e4-5f78-95d2-de24d95143eb"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.13611,
+          "lng": -113.66496
+        },
+        "name": "Really Fun",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6874eb22-0941-5e13-b919-38313ad4df99"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.13611,
+          "lng": -113.66496
+        },
+        "name": "Riding Fenceline",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6956d5e9-d7f7-532a-a584-490ed28a0c29"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.13611,
+          "lng": -113.66496
+        },
+        "name": "Poptart",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "778a6a0f-0253-5c96-aae4-69ea633601b6"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13611,
+          "lng": -113.66496
+        },
+        "name": "While You're Here",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "855ed1a6-0149-5cbc-99da-7a9b38bf02e1"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13611,
+          "lng": -113.66496
+        },
+        "name": "Patina Pie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9563ebaf-c6da-5d3b-9aaa-2e9ec107b874"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.13611,
+          "lng": -113.66496
+        },
+        "name": "Really Sweet",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b688d035-1877-58b6-94ef-80508f7a48c4"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.13611,
+          "lng": -113.66496
+        },
+        "name": "Free Range",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cc705d4e-9b87-5f75-bb0c-d3f63594e02b"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.13611,
+          "lng": -113.66496
+        },
+        "name": "Borderline",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d99df467-f093-542b-9650-c448e6c99eb9"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.13611,
+          "lng": -113.66496
+        },
+        "name": "Tiramisu",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "eddac499-291b-5f88-a744-97fd332eb9ac"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13611,
+          "lng": -113.66496
+        },
+        "name": "South of the Border",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f45ddc24-ec1a-5547-abcc-d54d566a6cbf"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13611,
+      "lng": -113.66496
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "Fence Line"
+    ],
+    "uuid": "22adad73-d8e9-5e9c-9444-fb1f5e4584b2"
+  },
+  "fetched_at": "2026-07-03T19:20:33.353673+00:00",
+  "parent_uuid": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611"
+}

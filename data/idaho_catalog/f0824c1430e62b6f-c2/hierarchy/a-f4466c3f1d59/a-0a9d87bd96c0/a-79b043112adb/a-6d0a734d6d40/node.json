@@ -1,0 +1,74 @@
+{
+  "node_id": "6d0a734d-6d40-58e2-ac7d-6acaee1a0257",
+  "source_area_uuid": "6d0a734d-6d40-58e2-ac7d-6acaee1a0257",
+  "parent_id": "79b04311-2adb-5ce1-8b17-22e366cef64b",
+  "name": "Power Box Boulders",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Teton Dam (Lower Teton River Canyon)",
+    "Power Box Boulders"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 7,
+  "candidate_count": 7,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 7
+  },
+  "exclusions": {
+    "bouldering": 7
+  },
+  "latitude": 43.9074,
+  "longitude": -111.5413,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.5413,
+    43.9074,
+    -111.5413,
+    43.9074
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

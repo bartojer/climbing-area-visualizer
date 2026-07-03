@@ -1,0 +1,327 @@
+{
+  "area": {
+    "area_name": "1. The Pit",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.72251,
+          "lng": -113.0703
+        },
+        "name": "JJ Route 2",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "091f3056-8ee0-5f22-a6d9-7e64def7456a"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 42.72251,
+          "lng": -113.0703
+        },
+        "name": "Social Distancing",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "160de6ac-d770-53bc-9af8-197ef96b9d98"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.72251,
+          "lng": -113.0703
+        },
+        "name": "In Your Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2b6209af-49ca-5bdc-8c9d-17197d105811"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.72251,
+          "lng": -113.0703
+        },
+        "name": "One Trick Pony",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2fd78f27-95c4-5c30-a070-2eb26e44a7e3"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.72251,
+          "lng": -113.0703
+        },
+        "name": "Heartbreaker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "34ec55dc-32e0-5d81-9b94-c0525de96048"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 42.72251,
+          "lng": -113.0703
+        },
+        "name": "Runaway",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3957e1df-ac4d-5863-8901-aee265f9daee"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.72251,
+          "lng": -113.0703
+        },
+        "name": "Pick Your Poison",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4c107b55-a367-527b-a327-8e666e2405a8"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.72251,
+          "lng": -113.0703
+        },
+        "name": "Ground Zero",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4c33dd36-86da-5923-90b6-016699bad057"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 42.72251,
+          "lng": -113.0703
+        },
+        "name": "Alzheimers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "517b3243-2436-5808-8997-d51401ca6ef4"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72251,
+          "lng": -113.0703
+        },
+        "name": "Bold in the Bathtub",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5dc9a5a5-b613-5105-9117-8d78984d4a99"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.72251,
+          "lng": -113.0703
+        },
+        "name": "Velvet Sky",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6968f11e-e238-5263-a558-6f3e5e1ebdf4"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.72251,
+          "lng": -113.0703
+        },
+        "name": "Pumpster Diving",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6bb1305e-3b7a-553a-86eb-f6635a7b5c79"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.72251,
+          "lng": -113.0703
+        },
+        "name": "Dust in the Wind",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "981a4aba-5aa6-518b-82c5-1ad32efae41c"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72251,
+          "lng": -113.0703
+        },
+        "name": "Redneck Recycling Center",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a711ca0e-4409-5584-88c0-50380a68e0ab"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.72251,
+          "lng": -113.0703
+        },
+        "name": "Beer Thirty",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "af12f69e-1270-5c1b-ad58-1ca31b6d3626"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.72251,
+          "lng": -113.0703
+        },
+        "name": "Finger Dance",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c0276377-96f4-5f8f-980d-588ca3b8915c"
+      }
+    ],
+    "metadata": {
+      "lat": 42.72251,
+      "lng": -113.0703
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "01. The Pit and Juniper Wall",
+      "1. The Pit"
+    ],
+    "uuid": "64d200bb-d3cf-56ab-ad9d-2a8969dc528d"
+  },
+  "fetched_at": "2026-07-03T19:20:51.057699+00:00",
+  "parent_uuid": "8180562f-abee-596d-9d9d-cad7a5df8c2b"
+}

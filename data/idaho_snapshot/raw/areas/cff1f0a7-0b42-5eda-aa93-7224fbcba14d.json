@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "Global Tetrahedron",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5-6"
+        },
+        "metadata": {
+          "lat": 42.12329,
+          "lng": -113.67063
+        },
+        "name": "Zero's Revenge",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1eadbfe2-ca03-507d-963b-c25243ca6dbf"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 42.12329,
+          "lng": -113.67063
+        },
+        "name": "Global Tetrahedron",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "84f24b76-bc32-57ba-a393-111a557ff192"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3-4"
+        },
+        "metadata": {
+          "lat": 42.12329,
+          "lng": -113.67063
+        },
+        "name": "Checkerboard Traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bc21a21d-4681-568e-bb75-c4c23bf941ca"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.12329,
+          "lng": -113.67063
+        },
+        "name": "Warm up Slab 1",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f72010c2-95a3-5a47-bbc2-fc531837d6a9"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12329,
+      "lng": -113.67063
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks Bouldering",
+      "Global Tetrahedron"
+    ],
+    "uuid": "cff1f0a7-0b42-5eda-aa93-7224fbcba14d"
+  },
+  "fetched_at": "2026-07-03T19:20:34.513755+00:00",
+  "parent_uuid": "a55b47ad-8d37-5aba-a8c1-c9a74482c738"
+}

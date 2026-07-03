@@ -1,0 +1,80 @@
+{
+  "node_id": "d5598407-4a9e-5e5c-b1fd-d3f7f0aea680",
+  "source_area_uuid": "d5598407-4a9e-5e5c-b1fd-d3f7f0aea680",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "Badger Creek Boulders",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Badger Creek Boulders"
+  ],
+  "child_ids": [
+    "d9483fab-1e6d-545f-b63e-348097a9dcfa",
+    "720d19d4-9ecc-5fdb-a3a6-e737068d0f41",
+    "011c57ba-c1f4-5b9d-a72d-53ff094535d1",
+    "9e82e415-2170-53e4-899b-f2e5c95ef5ee",
+    "2aadfcbc-d18e-5316-b4e7-da0c1adf3560",
+    "b38dd5b4-87cd-5c6d-a83c-765b5165af51",
+    "baf7ae53-a6cd-56f5-95b5-f16ceac168ee",
+    "01211b9c-8825-5468-9fab-d0e97c9e6eab"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 11,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 11
+  },
+  "latitude": 43.863543750000005,
+  "longitude": -111.15113125,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.1521,
+    43.86331,
+    -111.15028,
+    43.86384
+  ],
+  "depth": 2,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

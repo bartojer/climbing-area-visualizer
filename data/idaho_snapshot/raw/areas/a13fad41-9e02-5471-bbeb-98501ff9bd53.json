@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "03. Africa Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.71578,
+          "lng": -113.07412
+        },
+        "name": "Crazy Rap Bolters",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0246298f-59c5-5dc8-94d9-4cc675a9e5a1"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.71578,
+          "lng": -113.07412
+        },
+        "name": "? *aka The Question Mark*",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "75bf6f29-f49d-5147-ac2b-6251e3682df3"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.71578,
+          "lng": -113.07412
+        },
+        "name": "Zulu Queen",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d1bccda6-7b74-5e29-a6f3-91773c0fdac6"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.71578,
+          "lng": -113.07412
+        },
+        "name": "Jungle Boogie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dfea6f4d-8813-5db7-892a-870127d6be82"
+      }
+    ],
+    "metadata": {
+      "lat": 42.71578,
+      "lng": -113.07412
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "07. The Sandbox Area",
+      "03. Africa Wall"
+    ],
+    "uuid": "a13fad41-9e02-5471-bbeb-98501ff9bd53"
+  },
+  "fetched_at": "2026-07-03T19:20:50.672450+00:00",
+  "parent_uuid": "754aae29-c71b-547b-8422-d5cd47342cec"
+}

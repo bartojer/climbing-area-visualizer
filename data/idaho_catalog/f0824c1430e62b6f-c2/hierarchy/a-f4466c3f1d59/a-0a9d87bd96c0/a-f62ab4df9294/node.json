@@ -1,0 +1,75 @@
+{
+  "node_id": "f62ab4df-9294-5902-bb83-8ea6a4426af8",
+  "source_area_uuid": "f62ab4df-9294-5902-bb83-8ea6a4426af8",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "Ross Park",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Ross Park"
+  ],
+  "child_ids": [
+    "4c12fc9b-95f6-5e99-9e43-af61c74626c1",
+    "125b1b94-8367-5d5d-8c24-af7ead7ac83a"
+  ],
+  "runtime_child_ids": [
+    "4c12fc9b-95f6-5e99-9e43-af61c74626c1",
+    "125b1b94-8367-5d5d-8c24-af7ead7ac83a"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 65,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 81,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 146,
+  "included_count": 146,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.841055000000004,
+  "longitude": -112.41855166666667,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.419,
+    42.837,
+    -112.41759,
+    42.8449
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 14,
+  "icon_id": "chart-22574133607b67ac"
+}

@@ -1,0 +1,74 @@
+{
+  "node_id": "ac4e7034-25bf-52b2-a0fe-a87501c1df19",
+  "source_area_uuid": "ac4e7034-25bf-52b2-a0fe-a87501c1df19",
+  "parent_id": "79b04311-2adb-5ce1-8b17-22e366cef64b",
+  "name": "Chamber, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Teton Dam (Lower Teton River Canyon)",
+    "Chamber, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 2
+  },
+  "exclusions": {
+    "bouldering": 2
+  },
+  "latitude": 43.9032,
+  "longitude": -111.5521,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.5521,
+    43.9032,
+    -111.5521,
+    43.9032
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

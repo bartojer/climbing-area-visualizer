@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Jammin Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.67835,
+          "lng": -112.98686
+        },
+        "name": "I\u2019d Rather be Jammin",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1c8764a4-1652-57e2-9a24-50a5454c5631"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67835,
+      "lng": -112.98686
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Jammin Boulder"
+    ],
+    "uuid": "7994c496-ce77-526d-b952-3ab187ef0e33"
+  },
+  "fetched_at": "2026-07-03T19:20:52.918207+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

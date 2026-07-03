@@ -1,0 +1,174 @@
+{
+  "area": {
+    "area_name": "Rolling Stone Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Sticky Fingers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0aaae9c8-2ed1-5786-a1cd-33c2530fa1f0"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Mick's Lips",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "223f4a43-594a-5fa3-9bd7-1d9f3a043ec8"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "35 Miles Per Hour",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "35361705-b92b-574f-a729-15cfcf71cf87"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Head Trip",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4800450f-6bc3-58a4-8477-db79dfe332ad"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Emotional Rescue",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "54f4e75c-a56a-5aec-b983-8774e564ebf7"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Brown Sugar",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6f8f73d5-a5b0-57e3-ba17-2e5977695963"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Mickey Mantle Mantra",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7603487b-0ac6-574d-bd30-ede9c8d869ae"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Heart of Stone",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c4dfd707-f66b-5cb5-9041-deebd77ec8c2"
+      }
+    ],
+    "metadata": {
+      "lat": 45.82036,
+      "lng": -115.85298
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "South Fork of the Clearwater",
+      "Rolling Stone Wall"
+    ],
+    "uuid": "6cac2868-b2e6-5444-b6ac-3d4e50e24986"
+  },
+  "fetched_at": "2026-07-03T19:20:01.998814+00:00",
+  "parent_uuid": "f956d297-58e8-5dcd-86e2-1c544d110fad"
+}

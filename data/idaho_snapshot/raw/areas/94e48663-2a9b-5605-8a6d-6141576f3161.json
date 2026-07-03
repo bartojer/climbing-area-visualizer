@@ -1,0 +1,97 @@
+{
+  "area": {
+    "area_name": "John Day Basin",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 45.59031,
+          "lng": -116.19414
+        },
+        "name": "unclimbed crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "31a606fc-42f8-5ca8-b8e8-141c4f7c8b45"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 45.59031,
+          "lng": -116.19414
+        },
+        "name": "Down With Big Brother",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "4c03a642-1f3b-5999-bb62-431028045512"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 45.59031,
+          "lng": -116.19414
+        },
+        "name": "Thought Police",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "7d9d950f-360a-5298-a361-d90018c12a17"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 45.59031,
+          "lng": -116.19414
+        },
+        "name": "1984 is a Reality",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "8a3bd466-621b-56f3-a787-9d442fbfd3a5"
+      }
+    ],
+    "metadata": {
+      "lat": 45.59031,
+      "lng": -116.19414
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "John Day Basin"
+    ],
+    "uuid": "94e48663-2a9b-5605-8a6d-6141576f3161"
+  },
+  "fetched_at": "2026-07-03T19:19:51.058094+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

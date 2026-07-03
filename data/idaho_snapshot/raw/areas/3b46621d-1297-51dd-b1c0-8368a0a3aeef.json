@@ -1,0 +1,63 @@
+{
+  "area": {
+    "area_name": "Gemini",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.68175,
+          "lng": -112.98576
+        },
+        "name": "Duality AKA Green Toe",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "95b671f7-d216-55d9-885e-49580158f8e0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.68175,
+          "lng": -112.98576
+        },
+        "name": "Moonstone",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c87c246d-2cd6-5d48-8c0f-b4640e6df6cb"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68175,
+      "lng": -112.98576
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Garden of the Gods",
+      "Ancient Cluster",
+      "Gemini"
+    ],
+    "uuid": "3b46621d-1297-51dd-b1c0-8368a0a3aeef"
+  },
+  "fetched_at": "2026-07-03T19:21:00.052823+00:00",
+  "parent_uuid": "be9afceb-0dbb-56bd-a98c-4651305bb9e2"
+}

@@ -1,0 +1,29 @@
+{
+  "area": {
+    "area_name": "Rocky Canyon",
+    "children": [
+      {
+        "area_name": "Twinkle Toes Area",
+        "uuid": "5911a724-75b3-5a1c-a09f-f97a94ea1fdf"
+      },
+      {
+        "area_name": "Bee Block",
+        "uuid": "18f1c3ff-3f6d-5e93-9c27-4a6e2de4e406"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.625105000000005,
+      "lng": -116.134975
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Rocky Canyon"
+    ],
+    "uuid": "6665047a-3ed6-58fc-9176-5988f33ac730"
+  },
+  "fetched_at": "2026-07-03T19:19:50.527959+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

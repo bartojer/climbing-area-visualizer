@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Lakeside Boulders",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0+"
+        },
+        "metadata": {
+          "lat": 42.14449,
+          "lng": -111.57421
+        },
+        "name": "Midnight Stroll",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5290b652-c175-519a-b5d7-4fa39d582993"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 42.14449,
+          "lng": -111.57421
+        },
+        "name": "Bloomin' Onion",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d7da0c18-15da-5cf9-a1cc-e02b0de5076f"
+      }
+    ],
+    "metadata": {
+      "lat": 42.14449,
+      "lng": -111.57421
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Bloomington Lake",
+      "Lakeside Boulders"
+    ],
+    "uuid": "f21d377f-2903-54db-89f2-e0686602171f"
+  },
+  "fetched_at": "2026-07-03T19:20:20.645263+00:00",
+  "parent_uuid": "9798f93d-1928-52cc-8cb6-8426f088411e"
+}

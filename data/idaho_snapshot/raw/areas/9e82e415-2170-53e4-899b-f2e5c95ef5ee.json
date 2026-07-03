@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Free Bluff",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2+"
+        },
+        "metadata": {
+          "lat": 43.86356,
+          "lng": -111.15121
+        },
+        "name": "Pocket Full of Bees",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7d7a79b0-b380-5ddf-834c-2ef9071e3403"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.86356,
+          "lng": -111.15121
+        },
+        "name": "On/Off",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d86a9a6b-39f3-51f2-9fa7-eeef710fcbaa"
+      }
+    ],
+    "metadata": {
+      "lat": 43.86356,
+      "lng": -111.15121
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Badger Creek Boulders",
+      "Free Bluff"
+    ],
+    "uuid": "9e82e415-2170-53e4-899b-f2e5c95ef5ee"
+  },
+  "fetched_at": "2026-07-03T19:20:20.969713+00:00",
+  "parent_uuid": "d5598407-4a9e-5e5c-b1fd-d3f7f0aea680"
+}

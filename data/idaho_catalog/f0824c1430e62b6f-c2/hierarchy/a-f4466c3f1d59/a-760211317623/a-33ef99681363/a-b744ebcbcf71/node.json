@@ -1,0 +1,76 @@
+{
+  "node_id": "b744ebcb-cf71-5e46-8260-0782e39f6b96",
+  "source_area_uuid": "b744ebcb-cf71-5e46-8260-0782e39f6b96",
+  "parent_id": "33ef9968-1363-5930-96e6-07b124cace10",
+  "name": "Auger Falls Park",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Twin Falls and the Snake River Canyon",
+    "Auger Falls Park"
+  ],
+  "child_ids": [
+    "1f99c861-e505-5005-9725-7b0016f75c3d",
+    "2c9463c4-e26a-5741-9e05-b66ce40273a0"
+  ],
+  "runtime_child_ids": [
+    "1f99c861-e505-5005-9725-7b0016f75c3d",
+    "2c9463c4-e26a-5741-9e05-b66ce40273a0"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 6,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 9,
+  "included_count": 9,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.624624999999995,
+  "longitude": -114.516835,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.51874,
+    42.62379,
+    -114.51493,
+    42.62546
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 16,
+  "icon_id": "chart-35f8a1b6876a5eb3"
+}

@@ -1,0 +1,193 @@
+{
+  "area": {
+    "area_name": "Roundabout Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 44.15405,
+          "lng": -114.90893
+        },
+        "name": "Unkown",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1251c29b-7d5e-59a3-97a4-a8f09cb8408b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 44.15405,
+          "lng": -114.90893
+        },
+        "name": "Pocket full of crystals",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "20e9337d-5f06-51d2-a024-4711ac2cb9d0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 44.15405,
+          "lng": -114.90893
+        },
+        "name": "Where'd the tree go?!",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2cb2b4c1-b4ea-545f-ac37-2a4212b788b4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 44.15405,
+          "lng": -114.90893
+        },
+        "name": "Be Line",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "32e8dd7f-7566-5c18-8877-e5051fa11cce"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 44.15405,
+          "lng": -114.90893
+        },
+        "name": "Bigger than hip-hop",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3900c7f5-1a7c-5592-a2b8-4b58f184c037"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 44.15405,
+          "lng": -114.90893
+        },
+        "name": "What chu bonobo bout that",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8ab5c7f1-2085-536c-ba09-5185c8bc80a4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3-4"
+        },
+        "metadata": {
+          "lat": 44.15405,
+          "lng": -114.90893
+        },
+        "name": "Family Affair",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "aae185fb-459c-5ab0-888c-f68b524a715b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 44.15405,
+          "lng": -114.90893
+        },
+        "name": "Big Stinker",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cd9bdf8f-262c-55d5-92ef-c5c648ed3003"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0-1"
+        },
+        "metadata": {
+          "lat": 44.15405,
+          "lng": -114.90893
+        },
+        "name": "Between Two Trees",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f135747b-ee60-55ff-a2ad-f51b6e8f70f4"
+      }
+    ],
+    "metadata": {
+      "lat": 44.15405,
+      "lng": -114.90893
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Redfish Lake Bouldering",
+      "Roundabout Boulder"
+    ],
+    "uuid": "8b0942b7-1e10-5a82-aa24-ec827db988a5"
+  },
+  "fetched_at": "2026-07-03T19:19:56.483489+00:00",
+  "parent_uuid": "cceadd79-e0bd-5647-a0f3-ee4d086ecec0"
+}

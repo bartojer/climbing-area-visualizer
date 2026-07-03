@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "BLM Rock - West Corridor",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.04312,
+          "lng": -113.7189
+        },
+        "name": "Do Rangers Dream of Electric Sheep?",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "24b2df20-f94a-5b52-a78f-9f8ba33cb251"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.04312,
+          "lng": -113.7189
+        },
+        "name": "Good Enough for Government Work",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "27467da6-9128-5624-bc77-093d3c180d81"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.04312,
+          "lng": -113.7189
+        },
+        "name": "The Ranger's a Psycho",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2da59a87-81a1-5dd9-9abe-baef8c22b78c"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.04312,
+          "lng": -113.7189
+        },
+        "name": "Scene of the Crime",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5694baf6-7212-5f3a-b6ee-574183767509"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.04312,
+          "lng": -113.7189
+        },
+        "name": "Where Rangers Retire",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "79a5651d-0929-54ab-b82d-785c6dc20ef8"
+      }
+    ],
+    "metadata": {
+      "lat": 42.04312,
+      "lng": -113.7189
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "BLM Rock - West Corridor"
+    ],
+    "uuid": "07309f08-27f2-5aee-850e-87e016d53190"
+  },
+  "fetched_at": "2026-07-03T19:20:10.676579+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

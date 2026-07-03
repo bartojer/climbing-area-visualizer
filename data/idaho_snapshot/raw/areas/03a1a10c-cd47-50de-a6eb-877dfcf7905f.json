@@ -1,0 +1,43 @@
+{
+  "area": {
+    "area_name": "Declo Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.06533,
+          "lng": -113.70952
+        },
+        "name": "Declo",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "222d845b-566b-5076-8d12-ec79bc8b1584"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06533,
+      "lng": -113.70952
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Checkered Demon",
+      "Declo Boulder"
+    ],
+    "uuid": "03a1a10c-cd47-50de-a6eb-877dfcf7905f"
+  },
+  "fetched_at": "2026-07-03T19:20:57.460847+00:00",
+  "parent_uuid": "f5d3a149-5ed9-54c5-b0f2-e24bd8046e18"
+}

@@ -1,0 +1,70 @@
+{
+  "node_id": "853a1151-515e-5706-a116-ff4f81c55625",
+  "source_area_uuid": "853a1151-515e-5706-a116-ff4f81c55625",
+  "parent_id": "e0e049b8-e56d-563d-8f92-5bcb071616b0",
+  "name": "Lower Ledge",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Arcane",
+    "Lower Ledge"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.61569,
+  "longitude": -111.53955,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.53955,
+    43.61569,
+    -111.53955,
+    43.61569
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-826cada040c6a288"
+}

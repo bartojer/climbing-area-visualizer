@@ -1,0 +1,71 @@
+{
+  "node_id": "0ddeb273-10dd-53b0-8916-a7b0ad29f54c",
+  "source_area_uuid": "0ddeb273-10dd-53b0-8916-a7b0ad29f54c",
+  "parent_id": "be4169e8-2db5-5891-9c40-c0a04f8399d7",
+  "name": "Purcy's Pillar",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "South Hills",
+    "Purcy's Pillar"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 2,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.13317,
+  "longitude": -113.67132,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.67132,
+    42.13317,
+    -113.67132,
+    42.13317
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 15,
+  "max_zoom": 17,
+  "icon_id": "chart-6c17e912cba75dd0"
+}

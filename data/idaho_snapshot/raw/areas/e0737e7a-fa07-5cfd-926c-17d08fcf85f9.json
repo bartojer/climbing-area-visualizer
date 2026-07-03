@@ -1,0 +1,441 @@
+{
+  "area": {
+    "area_name": "Decadent Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "Adolescent Homosapien",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "031ceb6c-e292-56b2-8cb4-126d1bca8c8a"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "Bestiality",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1153777a-aa2f-57e2-90c4-b90c0ba74466"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "[Redacted]",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "20c6e64a-a9de-5c62-a9c1-b0740c785690"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "Lowe Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "25dbc7a4-8f89-54b7-bbc0-f8891eca8091"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "Sex, Drugs and Rock & Roll",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "39256fff-b89d-55bc-b8f1-bd4e43b972c0"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "Sexual Dysfunction",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "460c895a-934d-5140-9a49-b3581a7a5e7a"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "[Redacted]",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6562cd41-6583-5f76-a615-2810acbb869a"
+      },
+      {
+        "grades": {
+          "french": "4a",
+          "yds": "5.4"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "Loafers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "6788c9ac-d108-5b9d-a7e3-12fa86eb1148"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "Divine Decadence",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "793f9273-5f24-5706-80f5-69752a6553fd"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "The Big Easy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "aec7fe84-2930-5abc-acbc-1927b3dd4956"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "McKenzie's Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b1f487c7-968b-592f-bbc3-685868cf0af9"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "FDC",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "bdff5c17-372e-5d57-b62a-2de9a92cee76"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "Flesh for Fantasy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c4dcd993-f35b-5048-aeaa-b2d2eb4be4c6"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "Testosterone Test",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cc4c5ff2-80ec-5eef-a0e1-d3bd50c4a0d3"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "Twilight",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ccfc2e8b-d16e-5e34-86a7-988074e874f3"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "Another Greg Lowe Route (aka Preteen Sex)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cd146233-8041-5895-82a0-96c62e3bb2c7"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "Carol's Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d2f4622d-c081-5291-8547-23889a32488a"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "Pluton Playground",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e62d8e98-d285-552a-b6f6-acb2f29629b2"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "Impotence",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e81a89b4-9ab5-5e4c-b9fb-a5b2334f87a3"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "Dimples and Tits",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ea5b8768-e7e5-5b4d-a9f3-61b01e315f0e"
+      },
+      {
+        "grades": {
+          "french": "4a",
+          "yds": "5.4"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "[Redacted]",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f784c7a8-05d4-5fb4-8d81-172d48a34cdd"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.08612,
+          "lng": -113.72944
+        },
+        "name": "Too Much Testosterone",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "fd8658b4-ee89-53a2-80bc-d434c8ea19ca"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08612,
+      "lng": -113.72944
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Breadloaves",
+      "Decadent Wall"
+    ],
+    "uuid": "e0737e7a-fa07-5cfd-926c-17d08fcf85f9"
+  },
+  "fetched_at": "2026-07-03T19:20:30.603431+00:00",
+  "parent_uuid": "d666a404-5c2b-5e93-b458-e8e3b80f63ed"
+}

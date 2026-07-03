@@ -1,0 +1,75 @@
+{
+  "node_id": "6d182aab-9013-5e77-817b-b3484de0d839",
+  "source_area_uuid": "6d182aab-9013-5e77-817b-b3484de0d839",
+  "parent_id": "a6cb674e-69e3-5fc2-83da-88a12bda8020",
+  "name": "Goomba Boulder",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Pocatello Area Bouldering",
+    "Massacre Rocks State Park",
+    "Goomba Boulder"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 8,
+  "candidate_count": 8,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 8
+  },
+  "exclusions": {
+    "bouldering": 8
+  },
+  "latitude": 42.6762,
+  "longitude": -112.98937,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.98937,
+    42.6762,
+    -112.98937,
+    42.6762
+  ],
+  "depth": 4,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

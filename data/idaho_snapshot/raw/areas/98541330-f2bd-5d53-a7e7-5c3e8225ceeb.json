@@ -1,0 +1,270 @@
+{
+  "area": {
+    "area_name": "Heffalump",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8-"
+        },
+        "metadata": {
+          "lat": 42.13587,
+          "lng": -113.66384
+        },
+        "name": "Pooh Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "25c69b26-7e24-55fe-850f-52b098d0fb44"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.13587,
+          "lng": -113.66384
+        },
+        "name": "Eeyore's Smile",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2c5bde0b-bea9-569a-bd5a-87d0694c5c3e"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.13587,
+          "lng": -113.66384
+        },
+        "name": "Humor Me",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "32ccfdca-7e90-52c6-b8a6-3347c0d3f350"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.13587,
+          "lng": -113.66384
+        },
+        "name": "Knobhobbin",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "51a287e0-1939-5c4b-b133-f84183bf9f5e"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.13587,
+          "lng": -113.66384
+        },
+        "name": "Bear Paw",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "61d97d40-877c-5d16-b2bf-f9fae6b37b02"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13587,
+          "lng": -113.66384
+        },
+        "name": "Heffalump Trap",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "81d723cb-af63-560d-9f3e-d78c0cb88795"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13587,
+          "lng": -113.66384
+        },
+        "name": "Pooh's Honey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8dda051e-abc9-5bad-9801-1924c6e03229"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13587,
+          "lng": -113.66384
+        },
+        "name": "Two Fer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a9e5fb54-b9b3-5ad0-be0c-bd4945cc2dfe"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.13587,
+          "lng": -113.66384
+        },
+        "name": "Sweet Roberta",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "adf1a7ce-3a29-54e3-bbd7-b46873fef5ad"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.13587,
+          "lng": -113.66384
+        },
+        "name": "Oh, Bother",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b1f6b7b5-5e25-5113-9850-9e8cc2b736ea"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13587,
+          "lng": -113.66384
+        },
+        "name": "Tiddly Pom",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "eb9a4e6d-fb15-5f3a-81df-cb7673840df9"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.13587,
+          "lng": -113.66384
+        },
+        "name": "Piglet Tip Toes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f895c47b-ca7d-5802-9a3c-58b26d0f01db"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.13587,
+          "lng": -113.66384
+        },
+        "name": "Pork Chop",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fd3ddc31-bb25-57c4-8d74-e2796c70088d"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13587,
+      "lng": -113.66384
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "Heffalump"
+    ],
+    "uuid": "98541330-f2bd-5d53-a7e7-5c3e8225ceeb"
+  },
+  "fetched_at": "2026-07-03T19:20:32.309121+00:00",
+  "parent_uuid": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611"
+}

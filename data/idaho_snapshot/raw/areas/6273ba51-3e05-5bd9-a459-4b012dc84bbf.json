@@ -1,0 +1,175 @@
+{
+  "area": {
+    "area_name": "East Gully",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.57385,
+          "lng": -112.30914
+        },
+        "name": "Apple Num Num",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5611cb70-c420-58d3-9be6-ec64de879759"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.57385,
+          "lng": -112.30914
+        },
+        "name": "Unnamed Sport Climb #1",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "645945cf-8f49-58dc-bdc5-7471626c7dcd"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.57385,
+          "lng": -112.30914
+        },
+        "name": "Vidalia",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9fb03e6f-e975-5460-bb20-b6ecc3ffb1c9"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.57385,
+          "lng": -112.30914
+        },
+        "name": "Unnamed Sport Climb #2",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c268f575-4f51-5862-bab3-8bbbcb19e328"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.57385,
+          "lng": -112.30914
+        },
+        "name": "Whoopsie Daisy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cb2d531c-ec4a-5967-b812-f4cf32d13020"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.57385,
+          "lng": -112.30914
+        },
+        "name": "Dirt Nap",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "db083269-64e5-57c4-836d-3161fc26c1e6"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.57385,
+          "lng": -112.30914
+        },
+        "name": "Open Book",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "eb55a32c-abf6-5de0-b1c4-ff8c8b788262"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.57385,
+          "lng": -112.30914
+        },
+        "name": "Sweet Pea",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fe472621-b500-52bc-9693-367412aa1baa"
+      }
+    ],
+    "metadata": {
+      "lat": 42.57385,
+      "lng": -112.30914
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Garden Creek Gap",
+      "North Side",
+      "East Gully"
+    ],
+    "uuid": "6273ba51-3e05-5bd9-a459-4b012dc84bbf"
+  },
+  "fetched_at": "2026-07-03T19:20:56.568285+00:00",
+  "parent_uuid": "0f15c897-dd9e-54b5-8b4a-60f9d69105bb"
+}

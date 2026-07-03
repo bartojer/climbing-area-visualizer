@@ -1,0 +1,63 @@
+{
+  "area": {
+    "area_name": "Fig Leaf",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98638
+        },
+        "name": "Wedding Tackle",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dffacb63-9f2e-5f37-8377-79c49c86bd24"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98638
+        },
+        "name": "Fig Leaf",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "feee4783-fae4-5ae4-931f-a5cef5ad89fb"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68119,
+      "lng": -112.98638
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Garden of the Gods",
+      "Olympic Cluster",
+      "Fig Leaf"
+    ],
+    "uuid": "d585ce8f-98ea-5042-8e2e-fd424077409f"
+  },
+  "fetched_at": "2026-07-03T19:20:59.796893+00:00",
+  "parent_uuid": "b2d6cbaa-c844-500f-af10-3d97dcbbffe2"
+}

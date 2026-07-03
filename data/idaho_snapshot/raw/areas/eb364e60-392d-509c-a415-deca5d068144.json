@@ -1,0 +1,43 @@
+{
+  "area": {
+    "area_name": "East Side",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.1362,
+          "lng": -113.6683
+        },
+        "name": "Wall Candy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dd78d43a-de18-5a5b-998c-474d94be68cf"
+      }
+    ],
+    "metadata": {
+      "lat": 42.1362,
+      "lng": -113.6683
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "Sweet 17",
+      "East Side"
+    ],
+    "uuid": "eb364e60-392d-509c-a415-deca5d068144"
+  },
+  "fetched_at": "2026-07-03T19:20:57.761962+00:00",
+  "parent_uuid": "02af286a-7e6f-55e6-a4fd-4b875721150b"
+}

@@ -1,0 +1,74 @@
+{
+  "node_id": "5911a724-75b3-5a1c-a09f-f97a94ea1fdf",
+  "source_area_uuid": "5911a724-75b3-5a1c-a09f-f97a94ea1fdf",
+  "parent_id": "6665047a-3ed6-58fc-9176-5988f33ac730",
+  "name": "Twinkle Toes Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Rocky Canyon",
+    "Twinkle Toes Area"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 1,
+  "direct_exclusions": {
+    "bouldering": 1
+  },
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 43.62145,
+  "longitude": -116.13953,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.13953,
+    43.62145,
+    -116.13953,
+    43.62145
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-711bcfc7ef02494c"
+}

@@ -1,0 +1,76 @@
+{
+  "node_id": "2057c73e-a76c-598e-ada2-9923f70d6e3c",
+  "source_area_uuid": "2057c73e-a76c-598e-ada2-9923f70d6e3c",
+  "parent_id": "36be57fb-7219-5717-a053-6a44c083ddc3",
+  "name": "Zoo York Boulder",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Pocatello Area Bouldering",
+    "Ross Park Bouldering",
+    "Aquatic Complex/Zoo",
+    "Zoo York Boulder"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 2
+  },
+  "exclusions": {
+    "bouldering": 2
+  },
+  "latitude": 42.84034,
+  "longitude": -112.42033,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.42033,
+    42.84034,
+    -112.42033,
+    42.84034
+  ],
+  "depth": 5,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

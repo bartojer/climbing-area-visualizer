@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Grandjean",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 44.15801,
+          "lng": -115.16359
+        },
+        "name": "Dia de los Padres",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "685c406a-322e-5926-ae25-fdb2aba393d1"
+      }
+    ],
+    "metadata": {
+      "lat": 44.15801,
+      "lng": -115.16359
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Sawtooth Range, The",
+      "Grandjean"
+    ],
+    "uuid": "29992abb-9342-51f4-b924-677add314aab"
+  },
+  "fetched_at": "2026-07-03T19:19:58.794724+00:00",
+  "parent_uuid": "8266fe69-367d-5b54-85ff-1179675b468e"
+}

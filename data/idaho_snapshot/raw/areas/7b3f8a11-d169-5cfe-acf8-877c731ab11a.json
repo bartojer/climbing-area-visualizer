@@ -1,0 +1,29 @@
+{
+  "area": {
+    "area_name": "Mores Mountain",
+    "children": [
+      {
+        "area_name": "Roadside Rock",
+        "uuid": "24a374f0-a704-5cc2-a997-031dfed6604f"
+      },
+      {
+        "area_name": "Pincer, The",
+        "uuid": "06eb5e93-f9be-5a4b-a76b-4caba652d4bf"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.800025,
+      "lng": -116.08666
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Mores Mountain"
+    ],
+    "uuid": "7b3f8a11-d169-5cfe-acf8-877c731ab11a"
+  },
+  "fetched_at": "2026-07-03T19:19:50.527959+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

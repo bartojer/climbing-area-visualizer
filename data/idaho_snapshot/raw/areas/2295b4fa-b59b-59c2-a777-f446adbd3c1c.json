@@ -1,0 +1,232 @@
+{
+  "area": {
+    "area_name": "Jet A Sector",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Outnumbered But Not Outgunned",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "08cc11af-5963-548d-a4e4-feca7e6ee437"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Rise of Cobra",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0ba3bd26-f546-51cd-9099-a877ca06c9a7"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Curse of Mumm-Ra",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "21c8bb44-91c5-5540-ac74-40cdcff53a64"
+      },
+      {
+        "grades": {
+          "french": "8a+",
+          "yds": "5.13c"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Bunny Massacre",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2846a275-d1ee-5d96-8cad-66d1a54d837d"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Mr. Long Arm",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "299480c4-9c88-5002-9671-4646bb4c72b2"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Water from Stone",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "60f3536d-166c-57d7-b766-6f6da0e3e5f6"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Jet A",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "723eb198-dd0c-547c-8d22-cea71a30566e"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Bees? BEES!!!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "be110235-2abe-5182-af87-5b9807443bd8"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13b"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Viva Mantequilla",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c080d0ec-f608-557a-976d-1388a70e75b7"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "G.I. Joe Bouncy Tank",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ce01c2ca-bd67-554e-b473-fb46a51a673e"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Atomic Potato",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f7fef958-01ed-52e1-a06a-1399fb79dcc6"
+      }
+    ],
+    "metadata": {
+      "lat": 43.72721,
+      "lng": -113.08171
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Discovery Wall, The",
+      "Jet A Sector"
+    ],
+    "uuid": "2295b4fa-b59b-59c2-a777-f446adbd3c1c"
+  },
+  "fetched_at": "2026-07-03T19:20:23.037160+00:00",
+  "parent_uuid": "af76c2ce-3961-5581-b998-1bd01df6c5ea"
+}

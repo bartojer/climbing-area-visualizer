@@ -1,0 +1,231 @@
+{
+  "area": {
+    "area_name": "Ball Creek Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 48.79828,
+          "lng": -116.4898
+        },
+        "name": "Money Ball",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "0304b6d6-ee96-5fc8-89c8-6bde9eace754"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.79828,
+          "lng": -116.4898
+        },
+        "name": "Bawling",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "03f21107-c4ad-591a-8667-874bb67c587e"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 48.79828,
+          "lng": -116.4898
+        },
+        "name": "Monkey Balls",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "10eb53cb-02bb-58e8-8476-3a8469e5bbcd"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 48.79828,
+          "lng": -116.4898
+        },
+        "name": "fall ball",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6693c941-263f-5fb4-8756-9a4b44564b77"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 48.79828,
+          "lng": -116.4898
+        },
+        "name": "Balls to the Wall",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6b35bc8f-8844-5dcc-8b5e-c0aeef8135a1"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 48.79828,
+          "lng": -116.4898
+        },
+        "name": "Have a Ball",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6e7d8640-7274-512d-b486-67107c4907b2"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 48.79828,
+          "lng": -116.4898
+        },
+        "name": "Ballroom Dancing",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "77543aeb-18a2-5167-a0fe-ccb92e9956fc"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 48.79828,
+          "lng": -116.4898
+        },
+        "name": "Free Balling",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "8fd361a6-7311-5017-8d68-3d6975070f6b"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 48.79828,
+          "lng": -116.4898
+        },
+        "name": "Balls and Beauty",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b8330a65-3118-598c-9abe-d37bbdd68d85"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 48.79828,
+          "lng": -116.4898
+        },
+        "name": "Un-ball-ievable",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d48901b3-eaa4-5008-80e0-dceee1c91bff"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 48.79828,
+          "lng": -116.4898
+        },
+        "name": "play ball",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "de287a45-bc91-598f-b23e-fe97e82e2518"
+      }
+    ],
+    "metadata": {
+      "lat": 48.79828,
+      "lng": -116.4898
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Boundary County Climbing Areas",
+      "Ball Creek Wall"
+    ],
+    "uuid": "8b853134-54eb-50f8-8d29-cd187ed581aa"
+  },
+  "fetched_at": "2026-07-03T19:20:15.741060+00:00",
+  "parent_uuid": "e514badf-df8f-53a6-bfb3-917122c37528"
+}

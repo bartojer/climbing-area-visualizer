@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Lower Canyon Slabs",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.86112,
+          "lng": -112.91922
+        },
+        "name": "It Ain't a Perfect World",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5abeec74-af92-52cb-ac88-658d21468520"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.86112,
+          "lng": -112.91922
+        },
+        "name": "Wish List",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ee16c9bb-efc7-56c9-8a7e-e56375254f83"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.86112,
+          "lng": -112.91922
+        },
+        "name": "Same at it Never Was",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fb8f7418-d912-5b63-80a5-a7ca9c1b7a2d"
+      }
+    ],
+    "metadata": {
+      "lat": 43.86112,
+      "lng": -112.91922
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Box Canyon",
+      "Lower Canyon Slabs"
+    ],
+    "uuid": "470d0cd1-ca8f-5401-8894-c6db552d10f8"
+  },
+  "fetched_at": "2026-07-03T19:19:59.763111+00:00",
+  "parent_uuid": "c9b92ca8-27ab-5725-80f5-7c6302875b3c"
+}

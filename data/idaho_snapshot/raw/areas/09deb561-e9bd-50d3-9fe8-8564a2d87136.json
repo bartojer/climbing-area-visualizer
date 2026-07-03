@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "Buzzard Perch",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 42.08525,
+          "lng": -113.72139
+        },
+        "name": "Terror of Tiny Town",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1b07c56a-70a5-5ede-b0ac-f5b2f3d47bbf"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08525,
+          "lng": -113.72139
+        },
+        "name": "Body God",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d97ac271-3aad-5958-be01-cdb396358063"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.08525,
+          "lng": -113.72139
+        },
+        "name": "Fat Lip",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e39cb7c2-7ce1-558a-aaec-fe63e4637c8b"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.08525,
+          "lng": -113.72139
+        },
+        "name": "Summit Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e907a884-e3d2-5869-ad92-39abcfcc48af"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12+"
+        },
+        "metadata": {
+          "lat": 42.08525,
+          "lng": -113.72139
+        },
+        "name": "Ghetto Blaster AKA Straight out of the Ghetto",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ec38bada-803d-5a5a-88c4-0a6aabd824e4"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.08525,
+          "lng": -113.72139
+        },
+        "name": "Laceration",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "edc1a630-6f6c-578a-8b6b-8521b4188200"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08525,
+      "lng": -113.72139
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Buzzard Perch"
+    ],
+    "uuid": "09deb561-e9bd-50d3-9fe8-8564a2d87136"
+  },
+  "fetched_at": "2026-07-03T19:20:10.392866+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

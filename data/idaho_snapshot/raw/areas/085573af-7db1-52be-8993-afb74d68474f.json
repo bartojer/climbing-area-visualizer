@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Cirque Lake Peak (Central Tower)",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 44.07755,
+          "lng": -115.05187
+        },
+        "name": "South Rib",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8cbb7594-3498-58f0-b2ae-61dab0ccb326"
+      }
+    ],
+    "metadata": {
+      "lat": 44.07755,
+      "lng": -115.05187
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Sawtooth Range, The",
+      "Cirque Lake Peak (Central Tower)"
+    ],
+    "uuid": "085573af-7db1-52be-8993-afb74d68474f"
+  },
+  "fetched_at": "2026-07-03T19:19:59.113862+00:00",
+  "parent_uuid": "8266fe69-367d-5b54-85ff-1179675b468e"
+}

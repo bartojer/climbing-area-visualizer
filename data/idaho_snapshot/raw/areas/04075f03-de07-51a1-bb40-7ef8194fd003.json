@@ -1,0 +1,156 @@
+{
+  "area": {
+    "area_name": "1 Left Wing Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Moonstruck",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "322d16c4-0205-5b82-a4bf-634571a2fed1"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Three Dogs for a Dollar",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "83d58b98-5dbb-5dca-9a03-28a11f60e6ef"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Hole-In-The-Wall",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c399ff7b-a137-53da-a1f5-372ead08f56d"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Dim Reefer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ca1faf01-ef12-5e08-b2c7-418418bc6d37"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Ice Breaker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "efdc42e3-3aec-5196-abda-dd45d45fb3b7"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Grim R.P. er",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fb6a04ab-e5f9-58e2-a3ec-e86d7bed228d"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Sundance",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fef0251a-2d21-5850-895d-acfae882a502"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67509,
+      "lng": -112.99827
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Main Wall",
+      "1 Left Wing Wall"
+    ],
+    "uuid": "04075f03-de07-51a1-bb40-7ef8194fd003"
+  },
+  "fetched_at": "2026-07-03T19:20:55.531711+00:00",
+  "parent_uuid": "7c378e70-5a23-541c-beca-8d6b7977e7aa"
+}

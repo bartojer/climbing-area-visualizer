@@ -1,0 +1,75 @@
+{
+  "node_id": "cff1f0a7-0b42-5eda-aa93-7224fbcba14d",
+  "source_area_uuid": "cff1f0a7-0b42-5eda-aa93-7224fbcba14d",
+  "parent_id": "a55b47ad-8d37-5aba-a8c1-c9a74482c738",
+  "name": "Global Tetrahedron",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "Castle Rocks Bouldering",
+    "Global Tetrahedron"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 4,
+  "candidate_count": 4,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 4
+  },
+  "exclusions": {
+    "bouldering": 4
+  },
+  "latitude": 42.12329,
+  "longitude": -113.67063,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.67063,
+    42.12329,
+    -113.67063,
+    42.12329
+  ],
+  "depth": 4,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

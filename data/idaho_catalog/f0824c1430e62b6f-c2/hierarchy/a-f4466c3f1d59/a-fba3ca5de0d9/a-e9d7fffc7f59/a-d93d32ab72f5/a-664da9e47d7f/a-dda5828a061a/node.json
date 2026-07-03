@@ -1,0 +1,76 @@
+{
+  "node_id": "dda5828a-061a-59cf-8016-325c2533f777",
+  "source_area_uuid": "dda5828a-061a-59cf-8016-325c2533f777",
+  "parent_id": "664da9e4-7d7f-53bf-9a77-6d8e3fc9485a",
+  "name": "Creekside Bottom",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "High Valley",
+    "FR 643 Boulders",
+    "Creekside Boulders",
+    "Creekside Bottom"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 2
+  },
+  "exclusions": {
+    "bouldering": 2
+  },
+  "latitude": 44.20139,
+  "longitude": -116.14969,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.14969,
+    44.20139,
+    -116.14969,
+    44.20139
+  ],
+  "depth": 5,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

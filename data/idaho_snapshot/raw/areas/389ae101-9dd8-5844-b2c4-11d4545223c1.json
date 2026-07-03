@@ -1,0 +1,174 @@
+{
+  "area": {
+    "area_name": "Death Fall Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 47.70276,
+          "lng": -116.95679
+        },
+        "name": "Death Fall Far Left (Unknown)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "1dba52a7-2ce9-58e3-8cd4-f4c2f4e33cdf"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 47.70276,
+          "lng": -116.95679
+        },
+        "name": "Death Blocks",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "29d0bfaf-53de-5ce4-a741-4b4af6eab4d1"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 47.70276,
+          "lng": -116.95679
+        },
+        "name": "Lil Dabby",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "38288d7e-3abe-5356-9617-25bf241fb06f"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 47.70276,
+          "lng": -116.95679
+        },
+        "name": "Death Fall",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "69b4336f-da71-53d9-98b7-5fd372d7b3be"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 47.70276,
+          "lng": -116.95679
+        },
+        "name": "Dolly Parton",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8e87ae24-b3f8-51d4-889f-0169dec2f5a9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5+"
+        },
+        "metadata": {
+          "lat": 47.70276,
+          "lng": -116.95679
+        },
+        "name": "Moms Spaghetti",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cacf4571-013c-58d3-941e-b4a4738284ca"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 47.70276,
+          "lng": -116.95679
+        },
+        "name": "Fatboy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "f4593ae7-5567-5151-9257-51aea1fd568e"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 47.70276,
+          "lng": -116.95679
+        },
+        "name": "Jude 24",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "f68da1c9-87e9-5d7f-81ce-70331de04ec0"
+      }
+    ],
+    "metadata": {
+      "lat": 47.70276,
+      "lng": -116.95679
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park",
+      "Death Fall Wall"
+    ],
+    "uuid": "389ae101-9dd8-5844-b2c4-11d4545223c1"
+  },
+  "fetched_at": "2026-07-03T19:20:13.392235+00:00",
+  "parent_uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+}

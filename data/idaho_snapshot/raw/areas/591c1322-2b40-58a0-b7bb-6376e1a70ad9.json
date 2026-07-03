@@ -1,0 +1,232 @@
+{
+  "area": {
+    "area_name": "Bath Rock - West",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.07578,
+          "lng": -113.7227
+        },
+        "name": "Tarantula",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "12169af2-931d-5fab-b1f2-e1572036d95e"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.07578,
+          "lng": -113.7227
+        },
+        "name": "Donini's Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5ba8494d-4675-564c-9be1-38ba9068beb5"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.07578,
+          "lng": -113.7227
+        },
+        "name": "Gemini",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5bf82d44-2119-531a-82b2-f593644a81c4"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.07578,
+          "lng": -113.7227
+        },
+        "name": "Private Idaho",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6ecfb2a9-6b46-5918-90c2-543414c3e9fe"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.07578,
+          "lng": -113.7227
+        },
+        "name": "Maximum Impact",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "732dc33d-a26c-5146-8b34-994f0f38a24a"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 42.07578,
+          "lng": -113.7227
+        },
+        "name": "The Whip",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "882710f7-42ad-5533-a1f7-be24e38df03c"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.07578,
+          "lng": -113.7227
+        },
+        "name": "Loch Ness Monster",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "896cc55b-55fd-5993-9af2-9bf23ed19147"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.07578,
+          "lng": -113.7227
+        },
+        "name": "Rollercoaster",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "9b218f5d-af04-57f6-a066-f4ffd611b2a2"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.07578,
+          "lng": -113.7227
+        },
+        "name": "Coffee and Cornflakes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d0415dae-7b98-544d-a269-d7e9aa9a6fcd"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.07578,
+          "lng": -113.7227
+        },
+        "name": "Colossus",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e1e2c53a-4b06-56ed-b2da-3ea01236f55e"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.07578,
+          "lng": -113.7227
+        },
+        "name": "Wild Country",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "fa569f52-c3bf-59b3-a532-009ac7713cb3"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07578,
+      "lng": -113.7227
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Bath Rock",
+      "Bath Rock - West"
+    ],
+    "uuid": "591c1322-2b40-58a0-b7bb-6376e1a70ad9"
+  },
+  "fetched_at": "2026-07-03T19:20:30.937073+00:00",
+  "parent_uuid": "01dd8e0f-2fb2-5c5f-9917-7c996dc01b1d"
+}

@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Shade Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.86829,
+          "lng": -112.9155
+        },
+        "name": "Spirit World",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c4549bef-713f-5d0a-b32c-e28acb2b20e2"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.86829,
+          "lng": -112.9155
+        },
+        "name": "Nappy Dread",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d046c9df-864c-54d8-aefb-a39aa11994a1"
+      }
+    ],
+    "metadata": {
+      "lat": 43.86829,
+      "lng": -112.9155
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Box Canyon",
+      "Shade Wall"
+    ],
+    "uuid": "9de771b5-b56e-5ee4-b45b-7b7a39b12bf4"
+  },
+  "fetched_at": "2026-07-03T19:19:59.395352+00:00",
+  "parent_uuid": "c9b92ca8-27ab-5725-80f5-7c6302875b3c"
+}

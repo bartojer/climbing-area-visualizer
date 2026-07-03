@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Office, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 42.08122,
+          "lng": -113.72105
+        },
+        "name": "King of the Hangdogs",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "08913fff-37bb-5d1d-b01b-6b313f86c7a8"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08122,
+          "lng": -113.72105
+        },
+        "name": "Scar Tissue",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "089c6551-e2e3-54a9-8471-0fe8c4b9cbe7"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 42.08122,
+          "lng": -113.72105
+        },
+        "name": "Tunnel Vision",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2ea41020-973d-57b9-8cdf-ac99e0eab5a9"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.08122,
+          "lng": -113.72105
+        },
+        "name": "Silent Partner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9133f26e-ddfe-5198-9085-ec7ecf6f0a24"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.08122,
+          "lng": -113.72105
+        },
+        "name": "Terrebonne Jacks",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f446cf56-5f0b-5f60-9fc6-c95d74c8383d"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08122,
+      "lng": -113.72105
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Office, The"
+    ],
+    "uuid": "559dbf84-076d-59b7-9dd9-d866bbaeadf7"
+  },
+  "fetched_at": "2026-07-03T19:20:08.044247+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

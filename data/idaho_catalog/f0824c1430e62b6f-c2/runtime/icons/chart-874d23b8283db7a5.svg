@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<circle cx="32.0" cy="32.0" r="31.04" fill="#fff" fill-opacity="0.94"/>
+<path d="M 32.000 9.920 A 22.08 22.08 0 0 1 53.919 34.661 L 45.024 33.581 A 13.12 13.12 0 0 0 32.000 18.880 Z" fill="#A8C85A" stroke="#fff" stroke-width="0.80"/>
+<path d="M 32.000 0.960 A 31.04 31.04 0 0 1 34.342 1.048 L 33.762 8.707 A 23.36 23.36 0 0 0 32.000 8.640 Z" fill="#0B8F87" stroke="#fff" stroke-width="0.80"/>
+<path d="M 34.342 1.048 A 31.04 31.04 0 0 1 57.545 14.367 L 51.225 18.730 A 23.36 23.36 0 0 0 33.762 8.707 Z" fill="#173F73" stroke="#fff" stroke-width="0.80"/>
+<path d="M 57.545 14.367 A 31.04 31.04 0 0 1 62.814 35.741 L 55.190 34.816 A 23.36 23.36 0 0 0 51.225 18.730 Z" fill="#E2B33D" stroke="#fff" stroke-width="0.80"/>
+<path d="M 53.919 34.661 A 22.08 22.08 0 1 1 23.550 11.601 L 26.979 19.879 A 13.12 13.12 0 1 0 45.024 33.581 Z" fill="#E17854" stroke="#fff" stroke-width="0.80"/>
+<path d="M 62.814 35.741 A 31.04 31.04 0 0 1 62.444 38.056 L 54.911 36.557 A 23.36 23.36 0 0 0 55.190 34.816 Z" fill="#0B8F87" stroke="#fff" stroke-width="0.80"/>
+<path d="M 62.444 38.056 A 31.04 31.04 0 0 1 1.048 29.658 L 8.707 30.238 A 23.36 23.36 0 0 0 54.911 36.557 Z" fill="#173F73" stroke="#fff" stroke-width="0.80"/>
+<path d="M 1.048 29.658 A 31.04 31.04 0 0 1 20.122 3.323 L 23.061 10.418 A 23.36 23.36 0 0 0 8.707 30.238 Z" fill="#E2B33D" stroke="#fff" stroke-width="0.80"/>
+<path d="M 23.550 11.601 A 22.08 22.08 0 0 1 32.000 9.920 L 32.000 18.880 A 13.12 13.12 0 0 0 26.979 19.879 Z" fill="#983B5B" stroke="#fff" stroke-width="0.80"/>
+<path d="M 20.122 3.323 A 31.04 31.04 0 0 1 31.062 0.974 L 31.294 8.651 A 23.36 23.36 0 0 0 23.061 10.418 Z" fill="#173F73" stroke="#fff" stroke-width="0.80"/>
+<path d="M 31.062 0.974 A 31.04 31.04 0 0 1 32.000 0.960 L 32.000 8.640 A 23.36 23.36 0 0 0 31.294 8.651 Z" fill="#E2B33D" stroke="#fff" stroke-width="0.80"/>
+<circle cx="32.0" cy="32.0" r="12.319999999999999" fill="#fffdf7"/>
+<text x="32.0" y="37.22" font-family="Trebuchet MS,Segoe UI,sans-serif" font-size="15.36" font-weight="700" text-anchor="middle" fill="#17231f">416</text>
+</svg>

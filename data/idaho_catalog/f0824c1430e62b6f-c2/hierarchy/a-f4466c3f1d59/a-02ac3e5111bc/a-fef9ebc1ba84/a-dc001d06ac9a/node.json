@@ -1,0 +1,70 @@
+{
+  "node_id": "dc001d06-ac9a-5d6a-ade6-56e41ed4b1fe",
+  "source_area_uuid": "dc001d06-ac9a-5d6a-ade6-56e41ed4b1fe",
+  "parent_id": "fef9ebc1-ba84-53b0-b5ac-b9919207aeb6",
+  "name": "Honing Stone, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Fins, The",
+    "Honing Stone, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.73009,
+  "longitude": -113.08374,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.08374,
+    43.73009,
+    -113.08374,
+    43.73009
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-78c8b9afcf8284bd"
+}

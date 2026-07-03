@@ -1,0 +1,193 @@
+{
+  "area": {
+    "area_name": "Dark Side, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.5368,
+          "lng": -116.0949
+        },
+        "name": "Wire Brush Hair Cut",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2c8c8fdc-0134-5020-a072-8cfb1c97f549"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.5368,
+          "lng": -116.0949
+        },
+        "name": "D.O.A.",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2ee2b621-1b3d-50f9-9e63-cbed759d3084"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.5368,
+          "lng": -116.0949
+        },
+        "name": "Good Friday",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "33333728-f9e7-50f4-8d1a-50463673580d"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 43.5368,
+          "lng": -116.0949
+        },
+        "name": "Physical Graffiti",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "70f93781-5e28-57b7-a6ab-d6cb12cd3ca9"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.5368,
+          "lng": -116.0949
+        },
+        "name": "The Virgin",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8e94d99b-0c45-5932-b09b-d93ac7c13274"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 43.5368,
+          "lng": -116.0949
+        },
+        "name": "Groveler",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9239320f-ed79-567a-a021-5b31d003d707"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.5368,
+          "lng": -116.0949
+        },
+        "name": "Promiscuity Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b1ae8fca-52e4-5749-a4e2-db65b34ef309"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.5368,
+          "lng": -116.0949
+        },
+        "name": "Floating on Gravel",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c03a14b8-81b3-50a1-99dd-ab8cf5df763a"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.5368,
+          "lng": -116.0949
+        },
+        "name": "Safety Dance",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d0a47200-b531-5ac2-afa5-fdf53ea198a4"
+      }
+    ],
+    "metadata": {
+      "lat": 43.5368,
+      "lng": -116.0949
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Black Cliffs",
+      "Dark Side, The"
+    ],
+    "uuid": "9dde01bf-f3b9-5704-9b25-aab44d065f65"
+  },
+  "fetched_at": "2026-07-03T19:20:05.566674+00:00",
+  "parent_uuid": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c"
+}

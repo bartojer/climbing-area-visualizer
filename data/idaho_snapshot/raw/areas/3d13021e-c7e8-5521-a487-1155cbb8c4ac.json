@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Conglomerate Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Chunky",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cd52eac0-9c19-5b44-be3a-eb275f03473a"
+      }
+    ],
+    "metadata": {
+      "lat": 43.2494,
+      "lng": -116.3772
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Swan Falls",
+      "Mogway Area",
+      "Conglomerate Boulder"
+    ],
+    "uuid": "3d13021e-c7e8-5521-a487-1155cbb8c4ac"
+  },
+  "fetched_at": "2026-07-03T19:20:23.868748+00:00",
+  "parent_uuid": "5ab7e2f9-986f-5787-b3a6-5c0a5b68e00b"
+}

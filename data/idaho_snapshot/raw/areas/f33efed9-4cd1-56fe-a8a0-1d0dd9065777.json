@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "East Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "The Devil in Miss Jones",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "234b45cd-c7ec-5098-8a05-9151720f3f7a"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Tradmania",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3a82265f-c4c5-5212-b884-6f9ea78e3aba"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Two Minute Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8955a9f1-db23-5ccf-8cd7-70fd3d5c2ab4"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Rock-A-Bye Baby",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a5fb79d2-64b9-59b8-b4e0-ce28f75ba726"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Unknown",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "aee69b2d-985e-589c-867e-f1a3978ada7f"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Born to Rock",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "daa69ecf-bff0-5473-a5e7-fd72333a4830"
+      }
+    ],
+    "metadata": {
+      "lat": 43.6361,
+      "lng": -111.6744
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Heise Rock",
+      "East Wall"
+    ],
+    "uuid": "f33efed9-4cd1-56fe-a8a0-1d0dd9065777"
+  },
+  "fetched_at": "2026-07-03T19:20:20.358990+00:00",
+  "parent_uuid": "f039be0b-9033-5b46-b8cf-89a0b2ef84c2"
+}

@@ -1,0 +1,70 @@
+{
+  "node_id": "b15e326d-0ba6-5d45-a9e5-cd5d84c65d8e",
+  "source_area_uuid": "b15e326d-0ba6-5d45-a9e5-cd5d84c65d8e",
+  "parent_id": "ee49da5a-2539-54e5-b190-7ad5ece21316",
+  "name": "King Wall, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "King Wall, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 4,
+  "candidate_count": 4,
+  "included_count": 4,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.67782,
+  "longitude": -113.00912,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.00912,
+    42.67782,
+    -113.00912,
+    42.67782
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-57a3b4b1c3946e22"
+}

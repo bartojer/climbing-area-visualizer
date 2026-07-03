@@ -1,0 +1,230 @@
+{
+  "area": {
+    "area_name": "towers at 202, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 44.26735,
+          "lng": -114.73981
+        },
+        "name": "Tick Magnet",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0229f406-5c0c-535a-9812-5831e813ff27"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 44.26735,
+          "lng": -114.73981
+        },
+        "name": "Rats in the belfry",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "29c507cd-217a-56e2-8da0-9352ce794ca6"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 44.26735,
+          "lng": -114.73981
+        },
+        "name": "Aftershocks and Afterthoughts",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "508de7a4-f54f-55ac-82f6-d6fb6e0531ad"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 44.26735,
+          "lng": -114.73981
+        },
+        "name": "Tower block neurosis",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "583cd3ee-d4f9-5778-b0d0-bdf3bbf6e0c6"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 44.26735,
+          "lng": -114.73981
+        },
+        "name": "Make it two Utah",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5a71dbf0-3101-53b3-abbb-d2d59498040d"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 44.26735,
+          "lng": -114.73981
+        },
+        "name": "High rise heist",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6d375590-fc36-5b16-916a-d9cf432dbd10"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 44.26735,
+          "lng": -114.73981
+        },
+        "name": "Gas leak",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "97e2ddca-8a46-5504-b8f2-370394470531"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 44.26735,
+          "lng": -114.73981
+        },
+        "name": "Slap Happy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "99a26d8e-d5de-54db-a6d3-844c7229be6c"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 44.26735,
+          "lng": -114.73981
+        },
+        "name": "Bodie was a bad man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c8007151-ea47-55be-bbdf-c72203e6a407"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 44.26735,
+          "lng": -114.73981
+        },
+        "name": "Penthouse sweet",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d940acd8-b8f8-54c0-8ea4-faabe7669185"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 44.26735,
+          "lng": -114.73981
+        },
+        "name": "Road kill",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e341cbe3-2e0d-5d03-a689-661627259285"
+      }
+    ],
+    "metadata": {
+      "lat": 44.26735,
+      "lng": -114.73981
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "towers at 202, The"
+    ],
+    "uuid": "9b31511d-a688-5259-8717-1ad494118efe"
+  },
+  "fetched_at": "2026-07-03T19:19:49.155451+00:00",
+  "parent_uuid": "02ac3e51-11bc-5ac4-a837-7c27e05506b4"
+}

@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Conchord Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.67485,
+          "lng": -112.98776
+        },
+        "name": "Albi's Undercling",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1245ba15-9677-540d-8a82-0c8eec81e170"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.67485,
+          "lng": -112.98776
+        },
+        "name": "Lockin-OffTheTopOfThis-Esophagus",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cb7121ab-a65b-540a-8845-e1142ec1d4a7"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67485,
+      "lng": -112.98776
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Conchord Boulder"
+    ],
+    "uuid": "1b33d38d-e1b8-5672-bdae-cb6f7e47b24c"
+  },
+  "fetched_at": "2026-07-03T19:20:53.633434+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

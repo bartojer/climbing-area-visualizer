@@ -1,0 +1,37 @@
+{
+  "area": {
+    "area_name": "Trail Creek - Sun Valley, Idaho",
+    "children": [
+      {
+        "area_name": "Roadside Crag",
+        "uuid": "241b81c8-7166-54c5-a9c0-d1c3b1218c19"
+      },
+      {
+        "area_name": "Red Arete",
+        "uuid": "aee62530-f4ff-509a-abe2-79a6b82da276"
+      },
+      {
+        "area_name": "Muscle Beach",
+        "uuid": "7aaab5ef-5363-5182-a192-872a07af160f"
+      },
+      {
+        "area_name": "Angry Youth Crag",
+        "uuid": "36591ca2-df3d-55ee-a153-638492df8447"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.80699249999999,
+      "lng": -114.257335
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Trail Creek - Sun Valley, Idaho"
+    ],
+    "uuid": "24461060-662e-5615-8e14-dbc0132a0f8d"
+  },
+  "fetched_at": "2026-07-03T19:19:49.430619+00:00",
+  "parent_uuid": "02ac3e51-11bc-5ac4-a837-7c27e05506b4"
+}

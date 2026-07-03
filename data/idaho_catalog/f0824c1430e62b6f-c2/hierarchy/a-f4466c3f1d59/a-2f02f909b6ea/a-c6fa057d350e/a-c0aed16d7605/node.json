@@ -1,0 +1,74 @@
+{
+  "node_id": "c0aed16d-7605-59d0-90f8-22ece1399cb5",
+  "source_area_uuid": "c0aed16d-7605-59d0-90f8-22ece1399cb5",
+  "parent_id": "c6fa057d-350e-584e-8788-b61dac797d9b",
+  "name": "2 Rocks",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Daveggio Knob",
+    "2 Rocks"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 2
+  },
+  "exclusions": {
+    "bouldering": 2
+  },
+  "latitude": 47.19716,
+  "longitude": -116.02208,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.02208,
+    47.19716,
+    -116.02208,
+    47.19716
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

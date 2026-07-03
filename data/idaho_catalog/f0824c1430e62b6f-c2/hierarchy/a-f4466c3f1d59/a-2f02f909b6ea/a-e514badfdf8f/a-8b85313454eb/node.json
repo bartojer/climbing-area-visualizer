@@ -1,0 +1,70 @@
+{
+  "node_id": "8b853134-54eb-50f8-8d29-cd187ed581aa",
+  "source_area_uuid": "8b853134-54eb-50f8-8d29-cd187ed581aa",
+  "parent_id": "e514badf-df8f-53a6-bfb3-917122c37528",
+  "name": "Ball Creek Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Boundary County Climbing Areas",
+    "Ball Creek Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 2,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 2,
+      "Sport": 3,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 2,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 2,
+      "Sport": 3,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 11,
+  "candidate_count": 11,
+  "included_count": 11,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.79828,
+  "longitude": -116.4898,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.4898,
+    48.79828,
+    -116.4898,
+    48.79828
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 9,
+  "max_zoom": 17,
+  "icon_id": "chart-68a2575e4157321b"
+}

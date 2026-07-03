@@ -1,0 +1,71 @@
+{
+  "node_id": "c721512b-b630-581e-937e-97393ee1461f",
+  "source_area_uuid": "c721512b-b630-581e-937e-97393ee1461f",
+  "parent_id": "7c378e70-5a23-541c-beca-8d6b7977e7aa",
+  "name": "7 Bop and Beta Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Main Wall",
+    "7 Bop and Beta Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 14,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 14,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 18,
+  "candidate_count": 18,
+  "included_count": 18,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.67509,
+  "longitude": -112.99827,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.99827,
+    42.67509,
+    -112.99827,
+    42.67509
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-c0b6a75722e6135f"
+}

@@ -1,0 +1,71 @@
+{
+  "node_id": "1faa8fa8-5cb8-5b85-af0c-e94f8abbd27d",
+  "source_area_uuid": "1faa8fa8-5cb8-5b85-af0c-e94f8abbd27d",
+  "parent_id": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea",
+  "name": "Short Subject",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Twin Falls and the Snake River Canyon",
+    "Dierkes Lake",
+    "Short Subject"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 2,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.59644,
+  "longitude": -114.38767,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.38767,
+    42.59644,
+    -114.38767,
+    42.59644
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-00d2b36c0ae7a808"
+}

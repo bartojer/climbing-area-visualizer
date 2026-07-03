@@ -1,0 +1,69 @@
+{
+  "node_id": "169e4e54-525e-52e6-a353-c04110875bfb",
+  "source_area_uuid": "169e4e54-525e-52e6-a353-c04110875bfb",
+  "parent_id": "2f02f909-b6ea-50fb-ac23-8155de306359",
+  "name": "Granite Point",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Granite Point"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.09847,
+  "longitude": -116.43153,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.43153,
+    48.09847,
+    -116.43153,
+    48.09847
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 17,
+  "icon_id": "chart-9007b66864e3cc17"
+}

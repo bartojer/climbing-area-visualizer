@@ -1,0 +1,175 @@
+{
+  "area": {
+    "area_name": "01. The Snout",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.72062,
+          "lng": -113.0656
+        },
+        "name": "Devil\u2019s Tool",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "126259f5-bcec-5b61-820d-69055c3bb24c"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72062,
+          "lng": -113.0656
+        },
+        "name": "Feeding Frenzy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "160dc0ae-16de-56e8-953f-4f5c51e81049"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72062,
+          "lng": -113.0656
+        },
+        "name": "Jump Street",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4a5d5d91-46f4-5726-9d4b-229bd12dfaa4"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.72062,
+          "lng": -113.0656
+        },
+        "name": "Unrepentant",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4b21fefb-c1f0-5920-8521-4a485bf97571"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72062,
+          "lng": -113.0656
+        },
+        "name": "Snake Eyes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5e778139-05d7-5b8c-b965-43c610097549"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72062,
+          "lng": -113.0656
+        },
+        "name": "GoDoG",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "62423c39-f9d6-5471-a0b0-9fff248cf7af"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72062,
+          "lng": -113.0656
+        },
+        "name": "Sunsigns",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "92d6ae96-eb37-5cb3-b605-07765778a32a"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72062,
+          "lng": -113.0656
+        },
+        "name": "Get Over It",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d76d7eb0-9db0-594b-9629-81a7e8273415"
+      }
+    ],
+    "metadata": {
+      "lat": 42.72062,
+      "lng": -113.0656
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "05. The Nose",
+      "01. The Snout"
+    ],
+    "uuid": "814a7ced-6c5a-5d4a-adac-af91f6b7583c"
+  },
+  "fetched_at": "2026-07-03T19:20:51.057699+00:00",
+  "parent_uuid": "701c97fa-9425-5dae-b393-3d0ed881ba85"
+}

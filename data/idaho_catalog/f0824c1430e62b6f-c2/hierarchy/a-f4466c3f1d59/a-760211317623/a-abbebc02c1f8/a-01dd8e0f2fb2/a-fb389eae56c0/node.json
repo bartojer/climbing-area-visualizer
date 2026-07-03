@@ -1,0 +1,71 @@
+{
+  "node_id": "fb389eae-56c0-5979-92d6-35b76fb6a32d",
+  "source_area_uuid": "fb389eae-56c0-5979-92d6-35b76fb6a32d",
+  "parent_id": "01dd8e0f-2fb2-5c5f-9917-7c996dc01b1d",
+  "name": "Bath Rock - South",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Bath Rock",
+    "Bath Rock - South"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 5,
+  "candidate_count": 5,
+  "included_count": 5,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.07486,
+  "longitude": -113.72163,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.72163,
+    42.07486,
+    -113.72163,
+    42.07486
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-1e1b0a2b0fed58fa"
+}

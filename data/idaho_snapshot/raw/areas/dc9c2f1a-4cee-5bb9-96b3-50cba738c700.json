@@ -1,0 +1,155 @@
+{
+  "area": {
+    "area_name": "Big Times Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1+"
+        },
+        "metadata": {
+          "lat": 43.5943,
+          "lng": -116.1469
+        },
+        "name": "Tall Face",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0a66dda6-7c0c-5f16-b4ef-7f630de07365"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3+"
+        },
+        "metadata": {
+          "lat": 43.5943,
+          "lng": -116.1469
+        },
+        "name": "Sharp Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1c907246-f3ba-566b-a09f-3be9f10fe0cc"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0-"
+        },
+        "metadata": {
+          "lat": 43.5943,
+          "lng": -116.1469
+        },
+        "name": "Hunchback Layback",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "47b883b6-3116-54f6-89b0-3f2681dc3533"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0+"
+        },
+        "metadata": {
+          "lat": 43.5943,
+          "lng": -116.1469
+        },
+        "name": "Corner to Pocket Traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4836f266-6e7b-5a90-8f0d-ceaba58f89ee"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.5943,
+          "lng": -116.1469
+        },
+        "name": "Comfortably Numb",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "54e7e94d-370a-57c9-b2b3-d4e95ba535ae"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 43.5943,
+          "lng": -116.1469
+        },
+        "name": "Wayback Layback",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5f874ac6-91b3-5c3b-b8f0-c8c2877bdeb9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0-"
+        },
+        "metadata": {
+          "lat": 43.5943,
+          "lng": -116.1469
+        },
+        "name": "Mickey Mantel",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c8be0d57-038c-5d54-bca6-2e3d80cc3dd3"
+      }
+    ],
+    "metadata": {
+      "lat": 43.5943,
+      "lng": -116.1469
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Table Rock",
+      "Big Times Area"
+    ],
+    "uuid": "dc9c2f1a-4cee-5bb9-96b3-50cba738c700"
+  },
+  "fetched_at": "2026-07-03T19:20:00.913728+00:00",
+  "parent_uuid": "ede80cab-7601-5f2f-801b-6ab48c26d132"
+}

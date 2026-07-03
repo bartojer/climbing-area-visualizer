@@ -1,0 +1,71 @@
+{
+  "node_id": "98541330-f2bd-5d53-a7e7-5c3e8225ceeb",
+  "source_area_uuid": "98541330-f2bd-5d53-a7e7-5c3e8225ceeb",
+  "parent_id": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611",
+  "name": "Heffalump",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "East Sector",
+    "Heffalump"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 5
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 5
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 13,
+  "candidate_count": 13,
+  "included_count": 13,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.13587,
+  "longitude": -113.66384,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.66384,
+    42.13587,
+    -113.66384,
+    42.13587
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-e58faa4ccf0cd466"
+}

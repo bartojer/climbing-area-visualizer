@@ -1,0 +1,71 @@
+{
+  "node_id": "2fb03539-0c12-500f-9308-b6589486a1f2",
+  "source_area_uuid": "2fb03539-0c12-500f-9308-b6589486a1f2",
+  "parent_id": "01dd8e0f-2fb2-5c5f-9917-7c996dc01b1d",
+  "name": "Bath Rock - East",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Bath Rock",
+    "Bath Rock - East"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 8
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 8
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 8,
+  "candidate_count": 8,
+  "included_count": 8,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.07583,
+  "longitude": -113.72191,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.72191,
+    42.07583,
+    -113.72191,
+    42.07583
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-3ff75a9166709182"
+}

@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "James Bond Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.86318,
+          "lng": -112.91806
+        },
+        "name": "High Society",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1dfe15b1-42d9-5315-8159-11419dab4af2"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12c/d"
+        },
+        "metadata": {
+          "lat": 43.86318,
+          "lng": -112.91806
+        },
+        "name": "Dr. No.",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "32cf7a33-084c-5f50-bf2f-477b28f565dd"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.86318,
+          "lng": -112.91806
+        },
+        "name": "Oddjob",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8b25c797-cb63-58e6-b6fa-3e111b68ab85"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 43.86318,
+          "lng": -112.91806
+        },
+        "name": "Barely Legal",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b30ea2aa-4ea9-5518-8d5e-34b87bcb7e0e"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 43.86318,
+          "lng": -112.91806
+        },
+        "name": "Thunderball",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eb34c6e7-89d4-5b57-9bcd-9003e0f095ca"
+      }
+    ],
+    "metadata": {
+      "lat": 43.86318,
+      "lng": -112.91806
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Box Canyon",
+      "James Bond Wall"
+    ],
+    "uuid": "4b102cce-e246-5830-9760-70beec754d55"
+  },
+  "fetched_at": "2026-07-03T19:19:59.763111+00:00",
+  "parent_uuid": "c9b92ca8-27ab-5725-80f5-7c6302875b3c"
+}

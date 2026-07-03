@@ -1,0 +1,117 @@
+{
+  "node_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "source_area_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "parent_id": "f4466c3f-1d59-56da-9fa9-8ef51d12d53e",
+  "name": "East Idaho",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho"
+  ],
+  "child_ids": [
+    "79b04311-2adb-5ce1-8b17-22e366cef64b",
+    "90daed56-2f77-5441-ab9f-234bade219df",
+    "aad4ba07-7cbc-5988-9b1b-369b371828b9",
+    "01372cf3-e980-56b0-9cf5-e1f2580489ad",
+    "ea7b1d3f-afe5-5fea-bde5-271b1f281dc1",
+    "37b9829a-aa9e-5b36-aae5-5161038bb0f0",
+    "708104d7-681b-5360-9daf-d80e2c6bf4c7",
+    "ff20106e-0efa-5922-9dba-5a1d85725e96",
+    "ae67b236-74f6-5bc0-8f2c-72702f3e4a37",
+    "8271fcf6-2176-5c41-92be-a7435b892570",
+    "977ce419-34d8-52a0-b5c5-a5e2b30353c2",
+    "f62ab4df-9294-5902-bb83-8ea6a4426af8",
+    "8e90f9df-9e30-5aaa-b21d-0b8f6cc66cff",
+    "6877c85e-9c9c-5e78-b3ec-97c68c8f8de5",
+    "97e572f4-a0e6-55fa-aa4d-4aedf4dee8a6",
+    "eabc5227-465a-5c94-8c8b-3aabd90517d1",
+    "ee49da5a-2539-54e5-b190-7ad5ece21316",
+    "f039be0b-9033-5b46-b8cf-89a0b2ef84c2",
+    "d2c35978-ea3c-580b-b371-f10ab493e741",
+    "3903bd66-fb2d-556e-8fa6-addea851bb64",
+    "eb1011fc-fc19-51ad-bfdc-6e7491c5bd1a",
+    "9798f93d-1928-52cc-8cb6-8426f088411e",
+    "d5598407-4a9e-5e5c-b1fd-d3f7f0aea680",
+    "e0e049b8-e56d-563d-8f92-5bcb071616b0"
+  ],
+  "runtime_child_ids": [
+    "90daed56-2f77-5441-ab9f-234bade219df",
+    "aad4ba07-7cbc-5988-9b1b-369b371828b9",
+    "01372cf3-e980-56b0-9cf5-e1f2580489ad",
+    "ea7b1d3f-afe5-5fea-bde5-271b1f281dc1",
+    "37b9829a-aa9e-5b36-aae5-5161038bb0f0",
+    "708104d7-681b-5360-9daf-d80e2c6bf4c7",
+    "ff20106e-0efa-5922-9dba-5a1d85725e96",
+    "ae67b236-74f6-5bc0-8f2c-72702f3e4a37",
+    "977ce419-34d8-52a0-b5c5-a5e2b30353c2",
+    "f62ab4df-9294-5902-bb83-8ea6a4426af8",
+    "8e90f9df-9e30-5aaa-b21d-0b8f6cc66cff",
+    "6877c85e-9c9c-5e78-b3ec-97c68c8f8de5",
+    "eabc5227-465a-5c94-8c8b-3aabd90517d1",
+    "ee49da5a-2539-54e5-b190-7ad5ece21316",
+    "f039be0b-9033-5b46-b8cf-89a0b2ef84c2",
+    "d2c35978-ea3c-580b-b371-f10ab493e741",
+    "3903bd66-fb2d-556e-8fa6-addea851bb64",
+    "eb1011fc-fc19-51ad-bfdc-6e7491c5bd1a",
+    "e0e049b8-e56d-563d-8f92-5bcb071616b0"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 84,
+      "Sport": 81,
+      "Trad": 25
+    },
+    "5.10-5.12": {
+      "Top rope": 100,
+      "Sport": 622,
+      "Trad": 39
+    },
+    "5.13+": {
+      "Top rope": 1,
+      "Sport": 25,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 1331,
+  "included_count": 977,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 350,
+    "not top rope, sport, or trad": 1,
+    "mixed": 3
+  },
+  "latitude": 43.20970381503943,
+  "longitude": -111.84704195773473,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.07421,
+    42.14369,
+    -111.0238,
+    43.9084
+  ],
+  "depth": 1,
+  "display": true,
+  "min_zoom": 5,
+  "max_zoom": 7,
+  "icon_id": "chart-9a864fc4a9d05ffc"
+}

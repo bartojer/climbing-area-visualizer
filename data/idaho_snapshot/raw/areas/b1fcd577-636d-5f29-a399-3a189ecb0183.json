@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Shock and Awe Shelter Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.12407,
+          "lng": -113.67285
+        },
+        "name": "Rail-to-Rail",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9bef0e77-ff93-5912-948d-3840e42aea58"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 42.12407,
+          "lng": -113.67285
+        },
+        "name": "Bow Tie Arete or EZ Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cea3164b-c291-55e8-b00e-4591dadd6441"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12407,
+      "lng": -113.67285
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks Bouldering",
+      "Shock and Awe Shelter Area"
+    ],
+    "uuid": "b1fcd577-636d-5f29-a399-3a189ecb0183"
+  },
+  "fetched_at": "2026-07-03T19:20:34.140618+00:00",
+  "parent_uuid": "a55b47ad-8d37-5aba-a8c1-c9a74482c738"
+}

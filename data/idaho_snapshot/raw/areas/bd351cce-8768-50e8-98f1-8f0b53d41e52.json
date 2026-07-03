@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Triangle Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.46007,
+          "lng": -114.34824
+        },
+        "name": "Struggle bus",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "03570ba7-739e-5f2c-805e-580fc237b7f5"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46007,
+          "lng": -114.34824
+        },
+        "name": "Damn Slab",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bf814125-fedb-53a1-97e4-380971fe43b6"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.46007,
+          "lng": -114.34824
+        },
+        "name": "Soup or Solid",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f555fda2-4e94-5605-b961-9c68f8d0a15f"
+      }
+    ],
+    "metadata": {
+      "lat": 43.46007,
+      "lng": -114.34824
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Rock Creek (Croy) Bouldering",
+      "Triangle Boulder"
+    ],
+    "uuid": "bd351cce-8768-50e8-98f1-8f0b53d41e52"
+  },
+  "fetched_at": "2026-07-03T19:19:55.408043+00:00",
+  "parent_uuid": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3"
+}

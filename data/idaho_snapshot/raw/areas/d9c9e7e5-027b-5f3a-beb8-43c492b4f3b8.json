@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Mount Regan",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "1",
+          "yds": "4th"
+        },
+        "metadata": {
+          "lat": 44.1595,
+          "lng": -115.06131
+        },
+        "name": "Southeast Ridge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "da33b88f-c907-59bc-a746-091673cb9e55"
+      }
+    ],
+    "metadata": {
+      "lat": 44.1595,
+      "lng": -115.06131
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Sawtooth Range, The",
+      "Mount Regan"
+    ],
+    "uuid": "d9c9e7e5-027b-5f3a-beb8-43c492b4f3b8"
+  },
+  "fetched_at": "2026-07-03T19:19:58.523679+00:00",
+  "parent_uuid": "8266fe69-367d-5b54-85ff-1179675b468e"
+}

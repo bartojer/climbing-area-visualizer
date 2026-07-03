@@ -1,0 +1,71 @@
+{
+  "node_id": "462eb107-f96e-55f4-9818-c22ea1e0f814",
+  "source_area_uuid": "462eb107-f96e-55f4-9818-c22ea1e0f814",
+  "parent_id": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea",
+  "name": "Skunk Cave",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Twin Falls and the Snake River Canyon",
+    "Dierkes Lake",
+    "Skunk Cave"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 6,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.59755,
+  "longitude": -114.38383,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.38383,
+    42.59755,
+    -114.38383,
+    42.59755
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-9f31b10c9ea93bbf"
+}

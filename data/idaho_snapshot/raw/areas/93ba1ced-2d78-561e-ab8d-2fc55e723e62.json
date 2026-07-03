@@ -1,0 +1,155 @@
+{
+  "area": {
+    "area_name": "Naples Crag",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 48.5932,
+          "lng": -116.41826
+        },
+        "name": "Monkey Makeover",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "0c25ffd9-4314-5d6f-9bc2-788c17f2a9eb"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 48.5932,
+          "lng": -116.41826
+        },
+        "name": "Two Cheeky Monkeys",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "46d1fbe3-83ce-5917-9b6d-83cf1f2029e1"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.5932,
+          "lng": -116.41826
+        },
+        "name": "Gorilla Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "57823aac-914b-5d52-af62-114e33ede3e6"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 48.5932,
+          "lng": -116.41826
+        },
+        "name": "Monkeys On Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "65d5479c-54b6-5314-8913-cf4451e22deb"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 48.5932,
+          "lng": -116.41826
+        },
+        "name": "Finger Lock'n Good",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "823704e0-e3b5-53a8-87d3-d486e15b3f87"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 48.5932,
+          "lng": -116.41826
+        },
+        "name": "Banana Split",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "ac4b09a0-7f25-5064-ab81-284d483834e2"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 48.5932,
+          "lng": -116.41826
+        },
+        "name": "Split Finger",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "d01a7158-04a8-53a6-9ac1-8ceb9c9956e1"
+      }
+    ],
+    "metadata": {
+      "lat": 48.5932,
+      "lng": -116.41826
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Boundary County Climbing Areas",
+      "Naples Crag"
+    ],
+    "uuid": "93ba1ced-2d78-561e-ab8d-2fc55e723e62"
+  },
+  "fetched_at": "2026-07-03T19:20:14.575392+00:00",
+  "parent_uuid": "e514badf-df8f-53a6-bfb3-917122c37528"
+}

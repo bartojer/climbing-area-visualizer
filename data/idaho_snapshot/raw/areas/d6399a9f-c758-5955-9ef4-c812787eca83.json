@@ -1,0 +1,536 @@
+{
+  "area": {
+    "area_name": "South of the Border Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Hasta La Hoopla",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "03f91f1d-5afb-58ef-9970-36e41bf4100c"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Jose Can You See",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "13216e30-8f71-5d9e-b491-323a99ed004a"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Jalapeno",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1a2732eb-7fa5-53e4-a7ad-5a90648186cb"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Tres Hombres",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "25aeb2fa-99d6-57cd-97b8-71d1c026703f"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Easier Said Than Done",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "37fa73f2-d6f4-5055-99b3-d1e985050262"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Cinco de Mayo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3871a4bf-9cbd-5f7c-8754-9803d7100fd3"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Caca-Mongo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3c33726d-3f3e-5e68-a2c5-089cb142996e"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Fiesta",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "55ca5840-c3d2-5e3c-a95e-9d1656cee9c5"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Zorro",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "60927c3a-774e-5545-aa44-9c702adc41c0"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Cartoon Violence",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "64cdfa96-7e15-5924-b4db-68c5dfb01e6a"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Run For the Border",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6f682b06-3d67-57c7-93e9-3ee2ea34242e"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Speedy Gonzales",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "79bd8ed7-c94b-59f0-a164-b0f3fbc2d981"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Low Rider",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7cef5d13-223a-51b9-9829-d9ae10ffb32c"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Acapulco Cliff Diving",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "84501206-d7a6-5453-bf4e-1fac0f03cedc"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "El Grande Corvette",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8d3e2029-2c7c-590c-914c-86b132a1bcf6"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Mexican Standoff",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8e292f3a-cc86-5b80-b184-0c9df79b9387"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Dos Equis",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9853e5ab-55d0-5ce3-bb21-bd8a7bcd7cfd"
+      },
+      {
+        "grades": {
+          "french": "8a+",
+          "yds": "5.13b/c"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Teguilla Sunrise",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a0ed73c6-1eba-5ad9-957c-ed7c59cfd7c3"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "The Hobo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "aa5bc41a-3bd0-5533-9d77-3cd3fdd28c5a"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Pasta La Poopla",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b155976e-1315-58fa-b153-4748920dbcd1"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Little Miss Muffet",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b3bc70d9-8271-56c6-9c97-0d833f0e1824"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Roadrunner Roof",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b84deedf-5841-52a1-83a2-5fa2b0b2ffc6"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Star Spangled Banger",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "baf3fea4-4ee2-5e87-acc4-63c46e0da9b2"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "The Tick",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bf15b807-801e-5df7-8d44-10f1aeb0342c"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "I-Chi-Hua-Hua",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c1d7fa31-e7a2-5f14-9ccf-30e37c55e47c"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "The Breeze",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c4d13b0b-e771-5625-8764-66e58f1e25cd"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -113.00426
+        },
+        "name": "Stella",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e3146afb-e26e-53f8-af93-1be986f87b85"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67658,
+      "lng": -113.00426
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "All American Area",
+      "South of the Border Area"
+    ],
+    "uuid": "d6399a9f-c758-5955-9ef4-c812787eca83"
+  },
+  "fetched_at": "2026-07-03T19:20:56.272861+00:00",
+  "parent_uuid": "40b9201e-c77a-5f36-8f31-31a644afd84e"
+}

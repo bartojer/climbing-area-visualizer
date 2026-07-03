@@ -1,0 +1,71 @@
+{
+  "node_id": "3ca33dd7-97a6-5e50-8e27-2429c030d720",
+  "source_area_uuid": "3ca33dd7-97a6-5e50-8e27-2429c030d720",
+  "parent_id": "61cc963b-a61e-52d7-880c-7b28bf97241f",
+  "name": "05. Psychedelic Rock",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Fins, The",
+    "Mortal Earth",
+    "05. Psychedelic Rock"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 16,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 16,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 19,
+  "candidate_count": 19,
+  "included_count": 19,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.7201,
+  "longitude": -113.07682,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.07682,
+    43.7201,
+    -113.07682,
+    43.7201
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-9f9d9e2c5e00550a"
+}

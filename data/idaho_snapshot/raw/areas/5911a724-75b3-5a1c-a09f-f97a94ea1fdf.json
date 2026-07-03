@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Twinkle Toes Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.62145,
+          "lng": -116.13953
+        },
+        "name": "Twinkle Toes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "233a2bf1-0b8c-5686-b7a3-a742ef3ce6a9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.62145,
+          "lng": -116.13953
+        },
+        "name": "Roadside Boulder Problem",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "506fced9-4618-5040-be6d-f2e2e4c4d45d"
+      }
+    ],
+    "metadata": {
+      "lat": 43.62145,
+      "lng": -116.13953
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Rocky Canyon",
+      "Twinkle Toes Area"
+    ],
+    "uuid": "5911a724-75b3-5a1c-a09f-f97a94ea1fdf"
+  },
+  "fetched_at": "2026-07-03T19:20:02.612547+00:00",
+  "parent_uuid": "6665047a-3ed6-58fc-9176-5988f33ac730"
+}

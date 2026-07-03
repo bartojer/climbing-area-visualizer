@@ -1,0 +1,193 @@
+{
+  "area": {
+    "area_name": "Manning Crevice Bridge Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-2"
+        },
+        "metadata": {
+          "lat": 45.40157,
+          "lng": -116.11719
+        },
+        "name": "Diamond Back Crack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "26653652-439f-56ac-831d-e0ae57c418d2"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 45.40157,
+          "lng": -116.11719
+        },
+        "name": "Lil\u2019 River Dance",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "29bb7038-4f36-5146-b7a4-1c521056b0f9"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 45.40157,
+          "lng": -116.11719
+        },
+        "name": "Nubbin' But Fun",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "55c5ada4-8c62-5cb2-99c9-5922c0a89945"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 45.40157,
+          "lng": -116.11719
+        },
+        "name": "Salmon River Quiver",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6214f9e7-f24c-5021-a1ec-6ddb1292d373"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 45.40157,
+          "lng": -116.11719
+        },
+        "name": "Egg shell",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7d57f445-1ea5-585c-a5df-6f31288d9aee"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 45.40157,
+          "lng": -116.11719
+        },
+        "name": "Lifestyles of the Poor & Dangerous",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7d9832a3-275c-5ac1-bffc-30ec4d5612ff"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 45.40157,
+          "lng": -116.11719
+        },
+        "name": "Moon Crazed",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "82af7cb8-fe75-560f-9bd3-985b8aa7cb6e"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 45.40157,
+          "lng": -116.11719
+        },
+        "name": "The Obelisk",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "941ba398-3a0a-5d89-9600-c79270bb29ed"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 45.40157,
+          "lng": -116.11719
+        },
+        "name": "Slab in the Sky",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bed1a443-8dbe-5450-aaa2-ef5e1040f5ec"
+      }
+    ],
+    "metadata": {
+      "lat": 45.40157,
+      "lng": -116.11719
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Riggins",
+      "Manning Crevice Bridge Area"
+    ],
+    "uuid": "f6c27ebe-f94d-5e22-8a92-4259ad6a4146"
+  },
+  "fetched_at": "2026-07-03T19:19:56.159405+00:00",
+  "parent_uuid": "c3ce3100-4239-5735-9ad4-47fc7799f57d"
+}

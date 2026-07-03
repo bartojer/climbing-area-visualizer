@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "King Wall, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67782,
+          "lng": -113.00912
+        },
+        "name": "Don't be Cruel",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "37d5d224-d246-5f0d-afe9-67f3757f81e3"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67782,
+          "lng": -113.00912
+        },
+        "name": "Black Velvet Elvis",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3c0998bc-dc7b-50f7-8563-07f869c8dd95"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67782,
+          "lng": -113.00912
+        },
+        "name": "Burning Love",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b7fb9cdb-f0dd-5813-8ee4-b0a87567869f"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67782,
+          "lng": -113.00912
+        },
+        "name": "Now or Never",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b8cf1b02-1f3f-5cc4-a338-d6a474aa94cf"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67782,
+      "lng": -113.00912
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "King Wall, The"
+    ],
+    "uuid": "b15e326d-0ba6-5d45-a9e5-cd5d84c65d8e"
+  },
+  "fetched_at": "2026-07-03T19:20:19.674579+00:00",
+  "parent_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+}

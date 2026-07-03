@@ -1,0 +1,71 @@
+{
+  "node_id": "ef2362af-af40-5df7-b166-52a554b6a839",
+  "source_area_uuid": "ef2362af-af40-5df7-b166-52a554b6a839",
+  "parent_id": "d666a404-5c2b-5e93-b458-e8e3b80f63ed",
+  "name": "Upper Breadloaves - West",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Breadloaves",
+    "Upper Breadloaves - West"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 7,
+  "candidate_count": 7,
+  "included_count": 7,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.08797,
+  "longitude": -113.72939,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.72939,
+    42.08797,
+    -113.72939,
+    42.08797
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-069b410c4b2b54d9"
+}

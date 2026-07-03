@@ -1,0 +1,70 @@
+{
+  "node_id": "0e0e7ddd-9643-563a-9bfd-4b8cad1f7cf5",
+  "source_area_uuid": "0e0e7ddd-9643-563a-9bfd-4b8cad1f7cf5",
+  "parent_id": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b",
+  "name": "Block, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Q'Emilin Park",
+    "Block, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 2,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 2,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 47.7029,
+  "longitude": -116.9528,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.9528,
+    47.7029,
+    -116.9528,
+    47.7029
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-74cec5a198d93fc1"
+}

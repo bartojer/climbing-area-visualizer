@@ -1,0 +1,75 @@
+{
+  "node_id": "ee9838ac-69ff-5aeb-819a-f9542e6ae32f",
+  "source_area_uuid": "ee9838ac-69ff-5aeb-819a-f9542e6ae32f",
+  "parent_id": "d93d32ab-72f5-5588-9267-3014213d7777",
+  "name": "Roadside Boulders.",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "High Valley",
+    "FR 643 Boulders",
+    "Roadside Boulders."
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 1
+  },
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 44.20453,
+  "longitude": -116.14547,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.14547,
+    44.20453,
+    -116.14547,
+    44.20453
+  ],
+  "depth": 4,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

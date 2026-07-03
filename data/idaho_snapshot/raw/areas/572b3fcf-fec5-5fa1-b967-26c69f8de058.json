@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Flaring Chosswidth Tower - CLOSED TO CLIMBING!!",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.13363,
+          "lng": -113.67626
+        },
+        "name": "Flaring Chosswidth - PERMANENTLY CLOSED TO CLIMBING!!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a36c5fe8-635c-578e-b798-87cbcc7242c3"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13363,
+      "lng": -113.67626
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "South Hills",
+      "Flaring Chosswidth Tower - CLOSED TO CLIMBING!!"
+    ],
+    "uuid": "572b3fcf-fec5-5fa1-b967-26c69f8de058"
+  },
+  "fetched_at": "2026-07-03T19:20:31.631304+00:00",
+  "parent_uuid": "be4169e8-2db5-5891-9c40-c0a04f8399d7"
+}

@@ -1,0 +1,40 @@
+{
+  "area": {
+    "area_name": "Challis Pallis",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 44.46795,
+          "lng": -114.21922
+        },
+        "name": "Die Another Day",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "def41fa6-6d75-5609-ab7c-3135ee1eb1ff"
+      }
+    ],
+    "metadata": {
+      "lat": 44.46795,
+      "lng": -114.21922
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Challis Pallis"
+    ],
+    "uuid": "b02c8369-9661-5b2e-a9fc-3c3c7283f69b"
+  },
+  "fetched_at": "2026-07-03T19:19:48.436022+00:00",
+  "parent_uuid": "02ac3e51-11bc-5ac4-a837-7c27e05506b4"
+}

@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "White Lightning",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.04566,
+          "lng": -113.72183
+        },
+        "name": "White Lightning",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f69d929b-e31f-59fc-b08f-943933bf85d8"
+      }
+    ],
+    "metadata": {
+      "lat": 42.04566,
+      "lng": -113.72183
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "White Lightning"
+    ],
+    "uuid": "f3364e4e-3023-5438-85d4-004764459092"
+  },
+  "fetched_at": "2026-07-03T19:20:07.200048+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

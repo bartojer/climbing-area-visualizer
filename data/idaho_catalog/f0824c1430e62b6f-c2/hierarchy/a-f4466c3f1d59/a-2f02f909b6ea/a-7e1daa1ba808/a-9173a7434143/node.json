@@ -1,0 +1,70 @@
+{
+  "node_id": "9173a743-4143-5687-96e9-e80018d1f906",
+  "source_area_uuid": "9173a743-4143-5687-96e9-e80018d1f906",
+  "parent_id": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b",
+  "name": "Grotto, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Q'Emilin Park",
+    "Grotto, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 47.70378,
+  "longitude": -116.95698,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.95698,
+    47.70378,
+    -116.95698,
+    47.70378
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-78c8b9afcf8284bd"
+}

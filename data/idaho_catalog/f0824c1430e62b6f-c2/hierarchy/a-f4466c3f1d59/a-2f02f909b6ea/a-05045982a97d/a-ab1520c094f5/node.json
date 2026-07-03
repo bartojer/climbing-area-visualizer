@@ -1,0 +1,70 @@
+{
+  "node_id": "ab1520c0-94f5-5a58-8b5e-b0d5393027cb",
+  "source_area_uuid": "ab1520c0-94f5-5a58-8b5e-b0d5393027cb",
+  "parent_id": "05045982-a97d-5e4d-a227-507e9f26aed7",
+  "name": "Laclede Ice West",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Laclede",
+    "Laclede Ice West"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 0,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.14805,
+  "longitude": -116.83785,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.83785,
+    48.14805,
+    -116.83785,
+    48.14805
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

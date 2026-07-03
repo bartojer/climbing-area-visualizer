@@ -1,0 +1,59 @@
+{
+  "area": {
+    "area_name": "Long Mountain (Selkirk Mountains)",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 48.83486,
+          "lng": -116.61552
+        },
+        "name": "Nature's Underboob",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "0d5b8e5d-411d-584a-afb5-f72c5d1be775"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 48.83486,
+          "lng": -116.61552
+        },
+        "name": "Beginner's Luck",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "3ff557c6-e62b-5777-8d51-a6ca840a2102"
+      }
+    ],
+    "metadata": {
+      "lat": 48.83486,
+      "lng": -116.61552
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Long Mountain (Selkirk Mountains)"
+    ],
+    "uuid": "cb7363d6-d76b-565f-8680-1ff5f2e7ce39"
+  },
+  "fetched_at": "2026-07-03T19:19:52.453383+00:00",
+  "parent_uuid": "2f02f909-b6ea-50fb-ac23-8155de306359"
+}

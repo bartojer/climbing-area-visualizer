@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "02. Barrier Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 42.71559,
+          "lng": -113.07412
+        },
+        "name": "Desertion",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "76c56f5d-fa90-5909-9c00-1b41fa3f27c0"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.71559,
+          "lng": -113.07412
+        },
+        "name": "Warm Fuzzy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9289bf52-3fed-5565-962c-134172e9d6df"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.71559,
+          "lng": -113.07412
+        },
+        "name": "John Paul\u2019s Alter Boy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "940715c7-194d-52c7-9b18-549ec6526484"
+      }
+    ],
+    "metadata": {
+      "lat": 42.71559,
+      "lng": -113.07412
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "07. The Sandbox Area",
+      "02. Barrier Wall"
+    ],
+    "uuid": "0a45994b-69e8-5ad0-8739-33476f30b2c4"
+  },
+  "fetched_at": "2026-07-03T19:20:50.672450+00:00",
+  "parent_uuid": "754aae29-c71b-547b-8422-d5cd47342cec"
+}

@@ -1,0 +1,22 @@
+{
+  "area": {
+    "area_name": "Hobbit Wall",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.67714,
+      "lng": -113.00159
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Le Petite Covette",
+      "Hobbit Wall"
+    ],
+    "uuid": "e5342b20-3769-5762-a759-066822b5181f"
+  },
+  "fetched_at": "2026-07-03T19:20:55.531711+00:00",
+  "parent_uuid": "86f60d04-5764-5d82-bc26-b2c2c33ea2a0"
+}

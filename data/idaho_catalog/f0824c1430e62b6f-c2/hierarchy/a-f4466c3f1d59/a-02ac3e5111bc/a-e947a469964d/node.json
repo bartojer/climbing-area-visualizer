@@ -1,0 +1,69 @@
+{
+  "node_id": "e947a469-964d-572a-a7d4-0d318d06a3c3",
+  "source_area_uuid": "e947a469-964d-572a-a7d4-0d318d06a3c3",
+  "parent_id": "02ac3e51-11bc-5ac4-a837-7c27e05506b4",
+  "name": "Yankee Fork Crag",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Yankee Fork Crag"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 6,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 44.28391,
+  "longitude": -114.7273,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.7273,
+    44.28391,
+    -114.7273,
+    44.28391
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 17,
+  "icon_id": "chart-0c503962dc1fb7a2"
+}

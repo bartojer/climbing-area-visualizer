@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "Scree Boulders (Main Area, The Hideout Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6-7"
+        },
+        "metadata": {
+          "lat": 44.84755,
+          "lng": -115.9579
+        },
+        "name": "Wrist Rocket",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "337439fb-b23e-5fc7-849b-76eb39404222"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6-"
+        },
+        "metadata": {
+          "lat": 44.84755,
+          "lng": -115.9579
+        },
+        "name": "Clyde",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "34c6b94f-27b7-53a0-be9a-e5f8da321721"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 44.84755,
+          "lng": -115.9579
+        },
+        "name": "What's in Your Pocket?",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7ccdde17-4f7c-5f6e-b702-4642ddbf1e61"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 44.84755,
+          "lng": -115.9579
+        },
+        "name": "Happy to See You",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eedcec60-4b18-5213-8da0-4118942cc352"
+      }
+    ],
+    "metadata": {
+      "lat": 44.84755,
+      "lng": -115.9579
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "McCall Area",
+      "Jug Handle Bouldering",
+      "Scree Boulders (Main Area, The Hideout Area"
+    ],
+    "uuid": "a510d9cd-ab5f-5212-8ef2-3aa45911469f"
+  },
+  "fetched_at": "2026-07-03T19:20:23.868748+00:00",
+  "parent_uuid": "3ff7e3be-4269-568f-bf10-8d2f8a474185"
+}

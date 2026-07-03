@@ -1,0 +1,70 @@
+{
+  "node_id": "9de771b5-b56e-5ee4-b45b-7b7a39b12bf4",
+  "source_area_uuid": "9de771b5-b56e-5ee4-b45b-7b7a39b12bf4",
+  "parent_id": "c9b92ca8-27ab-5725-80f5-7c6302875b3c",
+  "name": "Shade Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Box Canyon",
+    "Shade Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 2,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.86829,
+  "longitude": -112.9155,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.9155,
+    43.86829,
+    -112.9155,
+    43.86829
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-00d2b36c0ae7a808"
+}

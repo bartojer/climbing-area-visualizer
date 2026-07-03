@@ -1,0 +1,33 @@
+{
+  "area": {
+    "area_name": "Reynolds Creek",
+    "children": [
+      {
+        "area_name": "Reynolds Creek Route Climbing",
+        "uuid": "fb41211c-2264-573c-b17e-15f385264c83"
+      },
+      {
+        "area_name": "Peaches Boulder",
+        "uuid": "affb574c-2ff5-5c55-a839-6c57f943a8bc"
+      },
+      {
+        "area_name": "Main Area",
+        "uuid": "306fa72e-b285-5b0f-819e-e468031bc696"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.278259999999996,
+      "lng": -116.70438
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Reynolds Creek"
+    ],
+    "uuid": "64354393-7ae4-55da-becb-e4e5b4174030"
+  },
+  "fetched_at": "2026-07-03T19:19:50.527959+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

@@ -1,0 +1,74 @@
+{
+  "node_id": "eb8d85ea-6e94-5e83-9d52-f0f056e33ba8",
+  "source_area_uuid": "eb8d85ea-6e94-5e83-9d52-f0f056e33ba8",
+  "parent_id": "ede80cab-7601-5f2f-801b-6ab48c26d132",
+  "name": "Blasted Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Table Rock",
+    "Blasted Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 11,
+  "candidate_count": 11,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 11
+  },
+  "exclusions": {
+    "bouldering": 11
+  },
+  "latitude": 43.5932,
+  "longitude": -116.1468,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.1468,
+    43.5932,
+    -116.1468,
+    43.5932
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

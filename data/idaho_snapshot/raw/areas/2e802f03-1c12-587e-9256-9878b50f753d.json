@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Wall of Zen",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.67764,
+          "lng": -113.01355
+        },
+        "name": "Yang",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2a4c8849-e0f5-59bf-9958-04ba16fd0bb4"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 42.67764,
+          "lng": -113.01355
+        },
+        "name": "Yen",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "98ab186f-5207-5d64-9688-719f30ac2a11"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 42.67764,
+          "lng": -113.01355
+        },
+        "name": "Zen",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f2f2331b-dfef-557b-a293-ea9d4d17c595"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67764,
+      "lng": -113.01355
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Wall of Zen"
+    ],
+    "uuid": "2e802f03-1c12-587e-9256-9878b50f753d"
+  },
+  "fetched_at": "2026-07-03T19:20:19.014275+00:00",
+  "parent_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+}

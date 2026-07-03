@@ -1,0 +1,70 @@
+{
+  "node_id": "d45cfbe1-9a2b-599b-91d7-c1bd42c75466",
+  "source_area_uuid": "d45cfbe1-9a2b-599b-91d7-c1bd42c75466",
+  "parent_id": "ad2a37f4-8c08-5e60-910d-bfbb1b703748",
+  "name": "Silver Dollar Peak",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Selkirk Crest, The",
+    "Silver Dollar Peak"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.63188,
+  "longitude": -116.67288,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.67288,
+    48.63188,
+    -116.67288,
+    48.63188
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 9,
+  "max_zoom": 17,
+  "icon_id": "chart-e79f75ea5d394832"
+}

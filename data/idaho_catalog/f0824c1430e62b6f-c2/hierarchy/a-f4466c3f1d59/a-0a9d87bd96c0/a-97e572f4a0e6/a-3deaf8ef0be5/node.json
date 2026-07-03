@@ -1,0 +1,74 @@
+{
+  "node_id": "3deaf8ef-0be5-5149-aa71-9ea766dd95e4",
+  "source_area_uuid": "3deaf8ef-0be5-5149-aa71-9ea766dd95e4",
+  "parent_id": "97e572f4-a0e6-55fa-aa4d-4aedf4dee8a6",
+  "name": "Redhill Trail Bouldering",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Pocatello Area Bouldering",
+    "Redhill Trail Bouldering"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 19,
+  "candidate_count": 19,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 19
+  },
+  "exclusions": {
+    "bouldering": 19
+  },
+  "latitude": 42.85618,
+  "longitude": -112.42518,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.42518,
+    42.85618,
+    -112.42518,
+    42.85618
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

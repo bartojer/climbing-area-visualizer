@@ -1,0 +1,43 @@
+{
+  "area": {
+    "area_name": "Heretic Boulder, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7-8"
+        },
+        "metadata": {
+          "lat": 42.06754,
+          "lng": -113.70541
+        },
+        "name": "The Heretic Boulder",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9024769b-8eeb-55f1-9056-1b87c81cbc9a"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06754,
+      "lng": -113.70541
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Dungeon, The",
+      "Heretic Boulder, The"
+    ],
+    "uuid": "405ddea2-4889-518a-be7b-87881ecdcf0f"
+  },
+  "fetched_at": "2026-07-03T19:20:57.174998+00:00",
+  "parent_uuid": "ff974629-f3eb-5cc4-b7c5-b7cdb919e9f8"
+}

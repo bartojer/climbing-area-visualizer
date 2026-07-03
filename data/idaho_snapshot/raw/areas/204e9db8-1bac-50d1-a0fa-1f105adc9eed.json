@@ -1,0 +1,34 @@
+{
+  "area": {
+    "area_name": "Cedar Creek",
+    "children": [
+      {
+        "area_name": "Via Ferrata Wall",
+        "uuid": "6b306178-c25c-54e5-84a0-a836c0d3e096"
+      },
+      {
+        "area_name": "Main Wall",
+        "uuid": "4a4d28df-1b5a-56ee-9ad4-5076a07cfa08"
+      },
+      {
+        "area_name": "GFC Wall",
+        "uuid": "9c27fd46-63a1-5cd9-9538-9b6d7d4e1c2c"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.12275333333333,
+      "lng": -113.80846666666667
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Cedar Creek"
+    ],
+    "uuid": "204e9db8-1bac-50d1-a0fa-1f105adc9eed"
+  },
+  "fetched_at": "2026-07-03T19:19:57.894867+00:00",
+  "parent_uuid": "74992ab8-2456-5299-9b77-355c41f08e90"
+}

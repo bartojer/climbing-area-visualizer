@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Inner Circle",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.07565,
+          "lng": -113.70354
+        },
+        "name": "Friends Invited",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "15d1c663-95d2-5ea6-bc89-7f334c257623"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.07565,
+          "lng": -113.70354
+        },
+        "name": "Inner Circle",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "979c4c6f-892d-5c60-817e-e28cc32869ef"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07565,
+      "lng": -113.70354
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Inner Circle"
+    ],
+    "uuid": "a0768336-83b1-5531-86e5-716d3044b3c5"
+  },
+  "fetched_at": "2026-07-03T19:20:08.971095+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

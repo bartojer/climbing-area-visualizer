@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Press boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.45895,
+          "lng": -114.34586
+        },
+        "name": "Fake News",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "69a786db-6862-5fa2-9ee2-200acd537101"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.45895,
+          "lng": -114.34586
+        },
+        "name": "French Press",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9d30c1b2-3eee-5ea0-af1c-687c894d558a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.45895,
+          "lng": -114.34586
+        },
+        "name": "Read all about it",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e01db46f-d12d-5a1d-9fcb-da25c57c8a05"
+      }
+    ],
+    "metadata": {
+      "lat": 43.45895,
+      "lng": -114.34586
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Rock Creek (Croy) Bouldering",
+      "Press boulder"
+    ],
+    "uuid": "4931a931-9a9e-5cc5-a3fd-5f41bba09913"
+  },
+  "fetched_at": "2026-07-03T19:19:55.740619+00:00",
+  "parent_uuid": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3"
+}

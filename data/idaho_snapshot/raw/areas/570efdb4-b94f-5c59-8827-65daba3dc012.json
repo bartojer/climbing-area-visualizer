@@ -1,0 +1,212 @@
+{
+  "area": {
+    "area_name": "Green Acres",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.5373,
+          "lng": -116.0958
+        },
+        "name": "Fairway to Heaven",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "030bfbf5-3c4d-5d7f-baf8-91b25ad2d2e0"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.5373,
+          "lng": -116.0958
+        },
+        "name": "Order From Anarchy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "658f2653-d513-5528-bde8-fbd4d836bcc5"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.5373,
+          "lng": -116.0958
+        },
+        "name": "Piss & Vinegar",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "87c6da9a-43f1-55fb-986e-84a680286697"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.5373,
+          "lng": -116.0958
+        },
+        "name": "Geologic Time Includes Now",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "967aec66-e07c-555a-be0a-c94386db2f3c"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.5373,
+          "lng": -116.0958
+        },
+        "name": "Pigeon Holer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "bc31a468-9dfb-5fca-a2c0-ad65ae09563b"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.5373,
+          "lng": -116.0958
+        },
+        "name": "Irreconcilable Differences",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c7a7be2e-46fa-56c3-b65a-9402e1e65a81"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.5373,
+          "lng": -116.0958
+        },
+        "name": "GW Loves Peanut Butter",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e32f6110-719c-5e15-a04c-cda978c9e714"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.5373,
+          "lng": -116.0958
+        },
+        "name": "Feelin' Green",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e68b8c66-8a80-5267-9bbc-19e5e9e0b2f9"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.5373,
+          "lng": -116.0958
+        },
+        "name": "Urge to Purge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ed177a12-16b2-5c2b-9eef-ab7e99449071"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.5373,
+          "lng": -116.0958
+        },
+        "name": "The Garden",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f4e58a7c-12b4-5e10-88a0-72e7ca18267d"
+      }
+    ],
+    "metadata": {
+      "lat": 43.5373,
+      "lng": -116.0958
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Black Cliffs",
+      "Green Acres"
+    ],
+    "uuid": "570efdb4-b94f-5c59-8827-65daba3dc012"
+  },
+  "fetched_at": "2026-07-03T19:20:05.251157+00:00",
+  "parent_uuid": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c"
+}

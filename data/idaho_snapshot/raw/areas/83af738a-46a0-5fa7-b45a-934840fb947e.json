@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Saddle Mountain",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "1-",
+          "yds": "3rd"
+        },
+        "metadata": {
+          "lat": 44.24517,
+          "lng": -113.17539
+        },
+        "name": "East Ridge - Middle Canyon Approach",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b874e792-88da-56d1-b14e-3ca200a9bd47"
+      }
+    ],
+    "metadata": {
+      "lat": 44.24517,
+      "lng": -113.17539
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lemhi Range",
+      "Saddle Mountain"
+    ],
+    "uuid": "83af738a-46a0-5fa7-b45a-934840fb947e"
+  },
+  "fetched_at": "2026-07-03T19:19:56.770388+00:00",
+  "parent_uuid": "adecc309-9c54-5f6e-95a5-3dc8bf795a41"
+}

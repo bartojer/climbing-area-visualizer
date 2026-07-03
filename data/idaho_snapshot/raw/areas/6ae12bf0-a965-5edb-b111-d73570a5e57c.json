@@ -1,0 +1,497 @@
+{
+  "area": {
+    "area_name": "Head Wall, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Drunk As A Skunk",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "030ac33e-48e4-5e0c-a65a-8a0431821929"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "When Vegans Attack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "08e55437-5894-5e76-b528-5bb3ddad52a2"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Middle Man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0d1053e6-f0e7-5bf7-84ed-d3b512f911da"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Koona",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "15dbb24e-efef-592b-8c51-f87d991ba0f0"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Time Will Tell",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "17527794-7001-50ef-b9b3-d2af1117ecb7"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Al's Diner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2d5331c3-b321-5bd7-9a76-55e3dbf8edc4"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Bean Fiddler",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "44fe1bb6-7a3b-5d94-a9c6-a396607f6835"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12+"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Munchies",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "455d4fdf-fdb1-5445-917b-792748154463"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Baked Potato",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "485230bc-ae78-58ff-9889-5b92b6fffcf3"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Little Black Spot",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "58452dbe-bac5-561d-bea3-9655b8bb78be"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Hydroponics",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "63d6b5cb-3207-5dac-8d29-8c1f69b9819a"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Don't Stop Retrievin'",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6e6cd5e8-d223-5de3-b309-015a48ff56be"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Ghost in the Shell",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "715fa1a1-46c1-5179-b7b8-9950987923be"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Stems and Seeds",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "91aedeae-5b1e-5b28-b09f-49bbbd1d82e1"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "White Rhino",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9740ab1a-beed-5249-b0c5-9f7f10783289"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "S Curve",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9bf4b1b4-7888-50dd-8da8-4cf319e6cb61"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Bolt to Bolt Sailsman (aka: Virgins of Howe)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "be3577a0-5d52-504f-8547-5e32dc9c6cbc"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "And The Thunder Rolls",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c5c100ab-4502-51a2-8428-a361a6ecaf9f"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Bad Ass Weed",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d6e4e6e8-ee7a-56db-b180-2d5f3e366620"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Yukon Gold",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e466d339-be57-57cc-97f6-3545d310c271"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Seven Arrows",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e7ab8569-ed51-543a-827b-f21cbb0b8be7"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Bong's Away (aka: Clips from the Bong)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ecbb4998-7b2e-5805-ba38-816bb077eeea"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Two Hitter Quitter",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f23a6c8a-f6c0-5af1-b764-83f91a2f5ca9"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Prompt Critical",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f909db04-74a4-5a1d-aed2-408aad9fbea7"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.73023,
+          "lng": -113.08384
+        },
+        "name": "Koona Kahuna",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fa7eba66-f5b9-5c39-ac41-f94b7f4fea07"
+      }
+    ],
+    "metadata": {
+      "lat": 43.73023,
+      "lng": -113.08384
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Head Wall, The"
+    ],
+    "uuid": "6ae12bf0-a965-5edb-b111-d73570a5e57c"
+  },
+  "fetched_at": "2026-07-03T19:19:57.165351+00:00",
+  "parent_uuid": "fef9ebc1-ba84-53b0-b5ac-b9919207aeb6"
+}

@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Fern, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 47.71088,
+          "lng": -116.95361
+        },
+        "name": "Free Mahi Mahi",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "68316c87-bea0-5cda-8a27-4444cd3afaa3"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 47.71088,
+          "lng": -116.95361
+        },
+        "name": "\u201cAre you topping out?\u201d",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b8a7e026-8767-5029-9451-744baece311c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 47.71088,
+          "lng": -116.95361
+        },
+        "name": "That\u2019s Not Punk Rock",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bf22f13a-d78a-5461-bf60-26d811d2451d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 47.71088,
+          "lng": -116.95361
+        },
+        "name": "JP!",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c9ad76d6-9d54-590d-84c6-bdb1c6c731fc"
+      }
+    ],
+    "metadata": {
+      "lat": 47.71088,
+      "lng": -116.95361
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park",
+      "Fern, The"
+    ],
+    "uuid": "b62a5d7a-a603-5e95-98d4-854e4f202dbe"
+  },
+  "fetched_at": "2026-07-03T19:20:13.392235+00:00",
+  "parent_uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+}

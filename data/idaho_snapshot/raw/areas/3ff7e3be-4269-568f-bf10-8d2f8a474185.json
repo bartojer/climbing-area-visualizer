@@ -1,0 +1,34 @@
+{
+  "area": {
+    "area_name": "Jug Handle Bouldering",
+    "children": [
+      {
+        "area_name": "Scree Boulders (Main Area, The Hideout Area",
+        "uuid": "a510d9cd-ab5f-5212-8ef2-3aa45911469f"
+      },
+      {
+        "area_name": "Scree Boulders (Main Area, Midnight Boulder)",
+        "uuid": "0f60694a-9d50-5fce-89b3-c789671154a0"
+      },
+      {
+        "area_name": "Lakeside Boulders (The Rim Boulder)",
+        "uuid": "18d8686e-5cac-525f-99e2-e917e113997d"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.84841666666666,
+      "lng": -115.95922
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "McCall Area",
+      "Jug Handle Bouldering"
+    ],
+    "uuid": "3ff7e3be-4269-568f-bf10-8d2f8a474185"
+  },
+  "fetched_at": "2026-07-03T19:20:03.500063+00:00",
+  "parent_uuid": "016bf552-895c-5457-baee-c47b6382ae93"
+}

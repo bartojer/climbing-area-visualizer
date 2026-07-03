@@ -1,0 +1,74 @@
+{
+  "node_id": "d7cd19c0-4330-59ac-a3ff-213215333379",
+  "source_area_uuid": "d7cd19c0-4330-59ac-a3ff-213215333379",
+  "parent_id": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b",
+  "name": "Garden Boulder",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Q'Emilin Park",
+    "Garden Boulder"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 3
+  },
+  "exclusions": {
+    "bouldering": 3
+  },
+  "latitude": 47.7044,
+  "longitude": -116.96342,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.96342,
+    47.7044,
+    -116.96342,
+    47.7044
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

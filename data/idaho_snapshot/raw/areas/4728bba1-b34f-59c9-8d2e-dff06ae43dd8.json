@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "North Face",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 48.7861,
+          "lng": -116.72039
+        },
+        "name": "Lion Tamer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c0ec2f57-79e2-5f5d-af0e-d62bab7bf975"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 48.7861,
+          "lng": -116.72039
+        },
+        "name": "East Buttress",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c52aba60-c028-55d7-8131-a532b49ef236"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.7861,
+          "lng": -116.72039
+        },
+        "name": "The Great White Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d83ebe0d-ac67-58c1-be50-9b73f3270d4a"
+      }
+    ],
+    "metadata": {
+      "lat": 48.7861,
+      "lng": -116.72039
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Lion's Head",
+      "North Face"
+    ],
+    "uuid": "4728bba1-b34f-59c9-8d2e-dff06ae43dd8"
+  },
+  "fetched_at": "2026-07-03T19:20:13.996359+00:00",
+  "parent_uuid": "948ebe41-ebb2-591c-af7c-9714e770e94f"
+}

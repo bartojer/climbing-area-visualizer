@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Honing Stone, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.73009,
+          "lng": -113.08374
+        },
+        "name": "The Ginsu Variation",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1424c30d-5409-527e-8d15-efe79a8b980a"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.73009,
+          "lng": -113.08374
+        },
+        "name": "Cicada",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c42224a0-4cce-5042-b60f-ab82e6b1eaf3"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.73009,
+          "lng": -113.08374
+        },
+        "name": "The Ginsu",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "edc44a8b-b41c-581f-ad0d-e3e882853ae5"
+      }
+    ],
+    "metadata": {
+      "lat": 43.73009,
+      "lng": -113.08374
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Honing Stone, The"
+    ],
+    "uuid": "dc001d06-ac9a-5d6a-ade6-56e41ed4b1fe"
+  },
+  "fetched_at": "2026-07-03T19:19:57.165351+00:00",
+  "parent_uuid": "fef9ebc1-ba84-53b0-b5ac-b9919207aeb6"
+}

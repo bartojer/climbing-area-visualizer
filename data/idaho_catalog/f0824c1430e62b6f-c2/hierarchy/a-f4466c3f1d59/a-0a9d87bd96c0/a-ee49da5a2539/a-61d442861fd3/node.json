@@ -1,0 +1,70 @@
+{
+  "node_id": "61d44286-1fd3-5d92-81dc-c0c4678075d3",
+  "source_area_uuid": "61d44286-1fd3-5d92-81dc-c0c4678075d3",
+  "parent_id": "ee49da5a-2539-54e5-b190-7ad5ece21316",
+  "name": "Red Light District",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Red Light District"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 2,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 25,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 2,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 25,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 30,
+  "candidate_count": 30,
+  "included_count": 30,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.68103,
+  "longitude": -113.0098,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.0098,
+    42.68103,
+    -113.0098,
+    42.68103
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-ad2e911846dc782b"
+}

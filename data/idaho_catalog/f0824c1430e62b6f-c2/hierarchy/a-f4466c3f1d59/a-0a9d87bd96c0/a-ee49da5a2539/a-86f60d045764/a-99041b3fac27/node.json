@@ -1,0 +1,71 @@
+{
+  "node_id": "99041b3f-ac27-5da2-88ce-756dc126c5a7",
+  "source_area_uuid": "99041b3f-ac27-5da2-88ce-756dc126c5a7",
+  "parent_id": "86f60d04-5764-5d82-bc26-b2c2c33ea2a0",
+  "name": "French Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Le Petite Covette",
+    "French Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 14,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 14,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 15,
+  "candidate_count": 15,
+  "included_count": 15,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.67787,
+  "longitude": -113.00141,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.00141,
+    42.67787,
+    -113.00141,
+    42.67787
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-75c3e26a358359cc"
+}

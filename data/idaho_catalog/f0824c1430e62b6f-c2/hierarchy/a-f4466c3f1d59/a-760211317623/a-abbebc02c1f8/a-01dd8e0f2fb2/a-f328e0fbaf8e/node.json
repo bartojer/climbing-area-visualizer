@@ -1,0 +1,71 @@
+{
+  "node_id": "f328e0fb-af8e-504b-a18a-a7ba5b0736dc",
+  "source_area_uuid": "f328e0fb-af8e-504b-a18a-a7ba5b0736dc",
+  "parent_id": "01dd8e0f-2fb2-5c5f-9917-7c996dc01b1d",
+  "name": "Bath Rock - Southwest",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Bath Rock",
+    "Bath Rock - Southwest"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 4,
+  "candidate_count": 4,
+  "included_count": 4,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.07493,
+  "longitude": -113.72219,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.72219,
+    42.07493,
+    -113.72219,
+    42.07493
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-db8e6121fc521751"
+}

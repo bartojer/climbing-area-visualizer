@@ -1,0 +1,118 @@
+{
+  "area": {
+    "area_name": "02. The Snort",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72035,
+          "lng": -113.06523
+        },
+        "name": "Cry Baby",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0401fb38-c677-5186-baf1-a816e640ee8a"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.72035,
+          "lng": -113.06523
+        },
+        "name": "Under the Radar",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1066bad1-5b4f-53cf-ba94-34d8087064b3"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.72035,
+          "lng": -113.06523
+        },
+        "name": "Shake It Off",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "74bb916b-aeba-5094-a148-c87a6aa6e0cc"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.72035,
+          "lng": -113.06523
+        },
+        "name": "A Little Cranky",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7d1e2362-a756-5a26-be22-1b543bb42f4d"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 42.72035,
+          "lng": -113.06523
+        },
+        "name": "Beauty Climb",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f8119394-27d7-5a8a-824e-7951aafa076f"
+      }
+    ],
+    "metadata": {
+      "lat": 42.72035,
+      "lng": -113.06523
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "05. The Nose",
+      "02. The Snort"
+    ],
+    "uuid": "684b1445-ad7b-50a0-9696-10c7fd4741a0"
+  },
+  "fetched_at": "2026-07-03T19:20:51.057699+00:00",
+  "parent_uuid": "701c97fa-9425-5dae-b393-3d0ed881ba85"
+}

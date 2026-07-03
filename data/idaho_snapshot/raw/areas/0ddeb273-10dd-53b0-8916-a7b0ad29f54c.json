@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Purcy's Pillar",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.13317,
+          "lng": -113.67132
+        },
+        "name": "KandK",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "63582291-5e65-5524-9058-fb740d6a7c1a"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 42.13317,
+          "lng": -113.67132
+        },
+        "name": "Begging For A Bolt",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e2e4f2e2-2191-549b-a435-43a73d19c956"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13317,
+      "lng": -113.67132
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "South Hills",
+      "Purcy's Pillar"
+    ],
+    "uuid": "0ddeb273-10dd-53b0-8916-a7b0ad29f54c"
+  },
+  "fetched_at": "2026-07-03T19:20:31.631304+00:00",
+  "parent_uuid": "be4169e8-2db5-5891-9c40-c0a04f8399d7"
+}

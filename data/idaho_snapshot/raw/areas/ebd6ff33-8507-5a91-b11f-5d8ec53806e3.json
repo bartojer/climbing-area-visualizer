@@ -1,0 +1,193 @@
+{
+  "area": {
+    "area_name": "Propeller Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 43.593,
+          "lng": -116.1458
+        },
+        "name": "Snake Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "2970755f-4f54-56e5-96a8-842bb43f83e9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.593,
+          "lng": -116.1458
+        },
+        "name": "Peanut Butter Prophecy",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6e305da5-412e-5d79-9286-c8e9eda7bf89"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.593,
+          "lng": -116.1458
+        },
+        "name": "It's Not My Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "81d943b8-90f4-5df7-aa3a-54e1a94f3a1d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.593,
+          "lng": -116.1458
+        },
+        "name": "The Grinch",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ac0dbe35-dc7c-534a-a832-909d61f018b0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.593,
+          "lng": -116.1458
+        },
+        "name": "Peanut Butter Left Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c48c5979-432b-562a-ad78-210fbff6dfc4"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 43.593,
+          "lng": -116.1458
+        },
+        "name": "Propeller",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "d7c14367-74a6-505d-94f1-9b3347826c58"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 43.593,
+          "lng": -116.1458
+        },
+        "name": "Nuclear Sunset",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "d8145694-2352-5e1f-891b-16f8e6876e8f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.593,
+          "lng": -116.1458
+        },
+        "name": "Peanut Butter Pockets",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ec893d4c-420d-51f6-89ea-49c2a716edc3"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0+"
+        },
+        "metadata": {
+          "lat": 43.593,
+          "lng": -116.1458
+        },
+        "name": "Peanut Butter Right Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fab54674-985b-58c3-ab6f-3e7eb4958ee3"
+      }
+    ],
+    "metadata": {
+      "lat": 43.593,
+      "lng": -116.1458
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Table Rock",
+      "Propeller Area"
+    ],
+    "uuid": "ebd6ff33-8507-5a91-b11f-5d8ec53806e3"
+  },
+  "fetched_at": "2026-07-03T19:20:00.328318+00:00",
+  "parent_uuid": "ede80cab-7601-5f2f-801b-6ab48c26d132"
+}

@@ -1,0 +1,74 @@
+{
+  "node_id": "e3c8a6fb-213d-5503-9f86-b3efbd2b756b",
+  "source_area_uuid": "e3c8a6fb-213d-5503-9f86-b3efbd2b756b",
+  "parent_id": "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8",
+  "name": "Spice Girls Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Swan Falls",
+    "Spice Girls Area"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 9,
+  "candidate_count": 9,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 9
+  },
+  "exclusions": {
+    "bouldering": 9
+  },
+  "latitude": 43.2494,
+  "longitude": -116.3772,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.3772,
+    43.2494,
+    -116.3772,
+    43.2494
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

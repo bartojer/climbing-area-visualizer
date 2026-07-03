@@ -1,0 +1,72 @@
+{
+  "node_id": "a3eb93ca-a520-5278-8e1d-c8cb48a9bbde",
+  "source_area_uuid": "a3eb93ca-a520-5278-8e1d-c8cb48a9bbde",
+  "parent_id": "fa4cb753-db92-5c55-a1c5-a6d400b57edd",
+  "name": "Johnson Creek Trail",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "Johnson Creek Trail"
+  ],
+  "child_ids": [
+    "8b8def78-88ec-5d85-87eb-38ba4dc77730"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.13416,
+  "longitude": -113.67806,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.67806,
+    42.13416,
+    -113.67806,
+    42.13416
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": "chart-24070b5469eaa700"
+}

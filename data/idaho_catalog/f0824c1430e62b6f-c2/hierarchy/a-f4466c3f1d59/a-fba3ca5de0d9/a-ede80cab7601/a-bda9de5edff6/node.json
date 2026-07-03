@@ -1,0 +1,74 @@
+{
+  "node_id": "bda9de5e-dff6-5a86-a3c6-b7bc3fe77de0",
+  "source_area_uuid": "bda9de5e-dff6-5a86-a3c6-b7bc3fe77de0",
+  "parent_id": "ede80cab-7601-5f2f-801b-6ab48c26d132",
+  "name": "Boulders, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Table Rock",
+    "Boulders, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 4,
+  "candidate_count": 4,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 4
+  },
+  "exclusions": {
+    "bouldering": 4
+  },
+  "latitude": 43.5931,
+  "longitude": -116.14427,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.14427,
+    43.5931,
+    -116.14427,
+    43.5931
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

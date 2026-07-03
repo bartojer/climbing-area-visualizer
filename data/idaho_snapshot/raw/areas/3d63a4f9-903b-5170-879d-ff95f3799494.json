@@ -1,0 +1,155 @@
+{
+  "area": {
+    "area_name": "Rocky Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 47.7029,
+          "lng": -116.9528
+        },
+        "name": "Rocky",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "03fb0bbf-cf65-5018-aff5-5170112215ea"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 47.7029,
+          "lng": -116.9528
+        },
+        "name": "Fearless Leader",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "1382ffd3-cda3-54bf-98af-53cb1e12a2b9"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 47.7029,
+          "lng": -116.9528
+        },
+        "name": "Garden Weeder",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "40cd0ef4-7456-55d3-8afc-8e3eaf681b3e"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 47.7029,
+          "lng": -116.9528
+        },
+        "name": "Bullwinkle",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "660936ba-1f47-5105-bbe2-bf1e39563f05"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 47.7029,
+          "lng": -116.9528
+        },
+        "name": "Paleface",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8cfd45ba-46e7-5b59-bba6-00c6da020afa"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 47.7029,
+          "lng": -116.9528
+        },
+        "name": "Duddly Do Right",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b46f73e2-2fa5-5dce-9879-00984faeb6e3"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 47.7029,
+          "lng": -116.9528
+        },
+        "name": "Trailer Park",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "cda6c3ac-2402-55e1-94b2-c31701ed8a0e"
+      }
+    ],
+    "metadata": {
+      "lat": 47.7029,
+      "lng": -116.9528
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park",
+      "Rocky Wall"
+    ],
+    "uuid": "3d63a4f9-903b-5170-879d-ff95f3799494"
+  },
+  "fetched_at": "2026-07-03T19:20:12.784309+00:00",
+  "parent_uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+}

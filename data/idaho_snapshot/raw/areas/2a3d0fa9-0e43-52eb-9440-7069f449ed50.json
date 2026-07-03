@@ -1,0 +1,269 @@
+{
+  "area": {
+    "area_name": "Little Quarry, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0-"
+        },
+        "metadata": {
+          "lat": 43.59538,
+          "lng": -116.14701
+        },
+        "name": "Bobby's Traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2f69a566-ade9-5b75-b4cd-eeafa7ee0368"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.59538,
+          "lng": -116.14701
+        },
+        "name": "Kobe's Forehead",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "59b80ce0-e63e-54fb-8d05-a4b29e91e09d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.59538,
+          "lng": -116.14701
+        },
+        "name": "Super Nova",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "667d6fc3-1c34-5c36-8976-89d2b2191417"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.59538,
+          "lng": -116.14701
+        },
+        "name": "Zimbo",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6b3b034f-18ba-53ab-870c-09846e76a18b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.59538,
+          "lng": -116.14701
+        },
+        "name": "Sudden Meltdown",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "78928790-da00-5411-9a6e-027489102003"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 43.59538,
+          "lng": -116.14701
+        },
+        "name": "Laid Back",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7a465bd2-cbd9-566d-85a8-63734b360db7"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.59538,
+          "lng": -116.14701
+        },
+        "name": "The Cutting Edge Traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "80fc7797-9fb5-5d55-8e29-fcc185d0a90b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 43.59538,
+          "lng": -116.14701
+        },
+        "name": "Junior Achievement",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "839721c7-e820-5ace-8732-bd3724b4eed2"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0+"
+        },
+        "metadata": {
+          "lat": 43.59538,
+          "lng": -116.14701
+        },
+        "name": "Pop Tart",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "83e63733-ca30-5897-af93-dc2fd23c76fa"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 43.59538,
+          "lng": -116.14701
+        },
+        "name": "Santa's Secret",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "86f2d204-6c0d-5ae4-a1cd-ba0e42c4f8f0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.59538,
+          "lng": -116.14701
+        },
+        "name": "Psycho Braill",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "90bde266-33d2-5d9a-8718-256a627d734f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 43.59538,
+          "lng": -116.14701
+        },
+        "name": "Humdrum",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cc1c8bba-b281-5f31-9365-c214cf947f40"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.59538,
+          "lng": -116.14701
+        },
+        "name": "Nova",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ec651886-d124-59c8-a1af-3c32cde9b4dd"
+      }
+    ],
+    "metadata": {
+      "lat": 43.59538,
+      "lng": -116.14701
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Table Rock",
+      "Little Quarry, The"
+    ],
+    "uuid": "2a3d0fa9-0e43-52eb-9440-7069f449ed50"
+  },
+  "fetched_at": "2026-07-03T19:20:00.647152+00:00",
+  "parent_uuid": "ede80cab-7601-5f2f-801b-6ab48c26d132"
+}

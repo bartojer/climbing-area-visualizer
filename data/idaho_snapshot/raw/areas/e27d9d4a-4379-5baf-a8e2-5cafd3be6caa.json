@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "Echo Point",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.6806,
+          "lng": -113.005
+        },
+        "name": "Out Of The Flying Pan",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "20cb948c-ee3e-5aa3-91ea-cc304713cf41"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12c/d"
+        },
+        "metadata": {
+          "lat": 42.6806,
+          "lng": -113.005
+        },
+        "name": "Flambe",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "64d66c29-babb-517c-aa6a-cf6bb60cac13"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.6806,
+          "lng": -113.005
+        },
+        "name": "Echo Phobia",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7859b7a0-a807-547a-834a-9bcdc23233cb"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.6806,
+          "lng": -113.005
+        },
+        "name": "Yo-Yo-Ma-Ma",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8c3dc1d9-fa21-5adc-b9a6-bf6bc83c54f0"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 42.6806,
+          "lng": -113.005
+        },
+        "name": "King Kong",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a67dfd9f-d944-5304-8ef3-ad2fae42feca"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.6806,
+          "lng": -113.005
+        },
+        "name": "Flame On",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d9243e44-7267-563c-af6e-64869778e552"
+      }
+    ],
+    "metadata": {
+      "lat": 42.6806,
+      "lng": -113.005
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Echo Point"
+    ],
+    "uuid": "e27d9d4a-4379-5baf-a8e2-5cafd3be6caa"
+  },
+  "fetched_at": "2026-07-03T19:20:19.674579+00:00",
+  "parent_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+}

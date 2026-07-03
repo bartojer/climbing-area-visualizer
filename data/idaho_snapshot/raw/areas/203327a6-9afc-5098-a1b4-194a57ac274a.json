@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "56 Wall, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.72956,
+          "lng": -113.08335
+        },
+        "name": "56",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0e679a0d-e086-509d-9053-67f6d3379fc9"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 43.72956,
+          "lng": -113.08335
+        },
+        "name": "Wascally Wabbit",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7f6c1c3a-03f5-5f4b-9549-d45be6b3b6f4"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.72956,
+          "lng": -113.08335
+        },
+        "name": "Escape From Choss Angeles",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c29a0288-adf1-5c0b-9e5a-fe70e60a06ff"
+      }
+    ],
+    "metadata": {
+      "lat": 43.72956,
+      "lng": -113.08335
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "56 Wall, The"
+    ],
+    "uuid": "203327a6-9afc-5098-a1b4-194a57ac274a"
+  },
+  "fetched_at": "2026-07-03T19:19:57.165351+00:00",
+  "parent_uuid": "fef9ebc1-ba84-53b0-b5ac-b9919207aeb6"
+}

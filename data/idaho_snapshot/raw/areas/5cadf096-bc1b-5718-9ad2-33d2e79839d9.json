@@ -1,0 +1,30 @@
+{
+  "area": {
+    "area_name": "Building Blocks",
+    "children": [
+      {
+        "area_name": "Building Blocks - West",
+        "uuid": "8e476770-24cb-54ec-acbf-66c0c239e2fc"
+      },
+      {
+        "area_name": "Building Blocks - East",
+        "uuid": "fdada0d1-1bf3-557d-9d7d-d22de968426e"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.08494,
+      "lng": -113.69766
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Building Blocks"
+    ],
+    "uuid": "5cadf096-bc1b-5718-9ad2-33d2e79839d9"
+  },
+  "fetched_at": "2026-07-03T19:20:11.531422+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

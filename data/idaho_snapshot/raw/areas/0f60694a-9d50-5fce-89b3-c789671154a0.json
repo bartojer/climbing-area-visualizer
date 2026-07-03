@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "Scree Boulders (Main Area, Midnight Boulder)",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 44.84735,
+          "lng": -115.9579
+        },
+        "name": "Midnight Mile",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0abfa16d-fcd4-5122-bfa2-18df126f9208"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 44.84735,
+          "lng": -115.9579
+        },
+        "name": "Midnight Direct",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "714e0070-8199-5f67-9d1d-6b7533006540"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 44.84735,
+          "lng": -115.9579
+        },
+        "name": "Midnight Escape",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e9c389aa-b6a8-5d3e-9c01-dc64d8fec6e7"
+      }
+    ],
+    "metadata": {
+      "lat": 44.84735,
+      "lng": -115.9579
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "McCall Area",
+      "Jug Handle Bouldering",
+      "Scree Boulders (Main Area, Midnight Boulder)"
+    ],
+    "uuid": "0f60694a-9d50-5fce-89b3-c789671154a0"
+  },
+  "fetched_at": "2026-07-03T19:20:24.239820+00:00",
+  "parent_uuid": "3ff7e3be-4269-568f-bf10-8d2f8a474185"
+}

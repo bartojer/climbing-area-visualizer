@@ -1,0 +1,74 @@
+{
+  "node_id": "42e8f463-4dfc-51da-9161-42cacd85f3db",
+  "source_area_uuid": "42e8f463-4dfc-51da-9161-42cacd85f3db",
+  "parent_id": "97e572f4-a0e6-55fa-aa4d-4aedf4dee8a6",
+  "name": "Ross Park Bouldering",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Pocatello Area Bouldering",
+    "Ross Park Bouldering"
+  ],
+  "child_ids": [
+    "36be57fb-7219-5717-a053-6a44c083ddc3"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 2,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 2
+  },
+  "latitude": 42.84034,
+  "longitude": -112.42033,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.42033,
+    42.84034,
+    -112.42033,
+    42.84034
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Surgeon Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.67707,
+          "lng": -112.98881
+        },
+        "name": "Spinal Tap",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "47d45757-4ace-5aee-962e-132e0f15d322"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.67707,
+          "lng": -112.98881
+        },
+        "name": "RhinoVirus",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9ca3e7fe-46fd-57d9-b6e1-5a6517cc8d9e"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67707,
+      "lng": -112.98881
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Surgeon Boulder"
+    ],
+    "uuid": "75a613f1-00e3-5265-8a36-3f3f1a57ae08"
+  },
+  "fetched_at": "2026-07-03T19:20:51.569343+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Midwest, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13"
+        },
+        "metadata": {
+          "lat": 48.15792,
+          "lng": -116.79435
+        },
+        "name": "Mother of All Battles",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2563eaa6-d0fe-51ca-b80e-b70c821ca9ba"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.15792,
+          "lng": -116.79435
+        },
+        "name": "Survey Says",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e7a93e6b-5c9b-57f8-93b4-c15e73b15ce8"
+      }
+    ],
+    "metadata": {
+      "lat": 48.15792,
+      "lng": -116.79435
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Laclede",
+      "East Pull Out",
+      "Midwest, The"
+    ],
+    "uuid": "c7ab5ada-438f-5415-84f7-1d7fe7890236"
+  },
+  "fetched_at": "2026-07-03T19:20:50.281399+00:00",
+  "parent_uuid": "bc14a07f-4e44-5df3-b9f9-4d26446db141"
+}

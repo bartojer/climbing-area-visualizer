@@ -1,0 +1,71 @@
+{
+  "node_id": "f78ed223-5e0e-5fde-b4dc-58d748a64c3b",
+  "source_area_uuid": "f78ed223-5e0e-5fde-b4dc-58d748a64c3b",
+  "parent_id": "86f60d04-5764-5d82-bc26-b2c2c33ea2a0",
+  "name": "Runt Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Le Petite Covette",
+    "Runt Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 3,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 3,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.67745,
+  "longitude": -113.00336,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.00336,
+    42.67745,
+    -113.00336,
+    42.67745
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-81aa8c3af7bf2f5f"
+}

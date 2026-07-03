@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Carmen View Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3-4"
+        },
+        "metadata": {
+          "lat": 45.27106,
+          "lng": -113.93777
+        },
+        "name": "Donut Hole",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3e55c88a-d0b5-5ca5-ae8d-dabcbce70537"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-2"
+        },
+        "metadata": {
+          "lat": 45.27106,
+          "lng": -113.93777
+        },
+        "name": "Foot Fungus",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d16566b2-f64f-5828-9149-dc896d035722"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 45.27106,
+          "lng": -113.93777
+        },
+        "name": "El Zorro",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d5a53a9d-5e49-55b9-884f-667466c82c21"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 45.27106,
+          "lng": -113.93777
+        },
+        "name": "Momma's Boy",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e82df550-6780-5d26-aa68-6708ebad191c"
+      }
+    ],
+    "metadata": {
+      "lat": 45.27106,
+      "lng": -113.93777
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Salmon Idaho Bouldering",
+      "Carmen View Boulder"
+    ],
+    "uuid": "b727e8db-b163-54d9-8608-ceefe85c9e93"
+  },
+  "fetched_at": "2026-07-03T19:20:00.031679+00:00",
+  "parent_uuid": "1ac30e92-c6eb-577d-aea3-56bc61879d8a"
+}

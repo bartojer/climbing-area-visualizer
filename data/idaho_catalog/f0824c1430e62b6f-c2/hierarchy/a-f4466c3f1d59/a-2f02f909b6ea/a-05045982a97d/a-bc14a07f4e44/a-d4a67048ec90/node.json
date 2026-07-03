@@ -1,0 +1,71 @@
+{
+  "node_id": "d4a67048-ec90-5a94-9426-8dd74d4547f7",
+  "source_area_uuid": "d4a67048-ec90-5a94-9426-8dd74d4547f7",
+  "parent_id": "bc14a07f-4e44-5df3-b9f9-4d26446db141",
+  "name": "Upper Main",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Laclede",
+    "East Pull Out",
+    "Upper Main"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 2,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 2,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 5,
+  "candidate_count": 5,
+  "included_count": 5,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.15814,
+  "longitude": -116.79387,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.79387,
+    48.15814,
+    -116.79387,
+    48.15814
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-11738d0d106211e7"
+}

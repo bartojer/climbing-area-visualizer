@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Four Brothers Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3-4"
+        },
+        "metadata": {
+          "lat": 45.28504,
+          "lng": -113.94872
+        },
+        "name": "Two in The Bush",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4649b77d-b87d-59e7-8e36-584cc36943e1"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5-6"
+        },
+        "metadata": {
+          "lat": 45.28504,
+          "lng": -113.94872
+        },
+        "name": "One in the Hand",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cfdcdb93-67ee-5db4-baa4-383ba99b28e2"
+      }
+    ],
+    "metadata": {
+      "lat": 45.28504,
+      "lng": -113.94872
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Salmon Idaho Bouldering",
+      "Four Brothers Boulder"
+    ],
+    "uuid": "aef47858-accf-538c-9826-0c99a590ae92"
+  },
+  "fetched_at": "2026-07-03T19:20:00.031679+00:00",
+  "parent_uuid": "1ac30e92-c6eb-577d-aea3-56bc61879d8a"
+}

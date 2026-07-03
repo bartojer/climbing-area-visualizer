@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "East Face of Gunsight Peak",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 48.58419,
+          "lng": -116.69307
+        },
+        "name": "Shadow of the Marmot",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f33844ef-911f-507b-8643-d060bb80e475"
+      }
+    ],
+    "metadata": {
+      "lat": 48.58419,
+      "lng": -116.69307
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Selkirk Crest, The",
+      "Gunsight Peak",
+      "East Face of Gunsight Peak"
+    ],
+    "uuid": "769aac49-45b8-591b-869e-70ad0b474ead"
+  },
+  "fetched_at": "2026-07-03T19:20:50.281399+00:00",
+  "parent_uuid": "031e8c58-3e58-576d-b48b-5714c05bfbf4"
+}

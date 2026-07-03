@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "Madre",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.67734,
+          "lng": -112.98679
+        },
+        "name": "Mama Tried",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1693b8dd-29d3-5d85-b82f-11753b0b7c78"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.67734,
+          "lng": -112.98679
+        },
+        "name": "Mother's Little Helper",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "40a37877-2a1f-5001-9e84-6d89c263072b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.67734,
+          "lng": -112.98679
+        },
+        "name": "Mother's Milk",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4ac27655-af27-5b3d-aab7-03085203939c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6-7"
+        },
+        "metadata": {
+          "lat": 42.67734,
+          "lng": -112.98679
+        },
+        "name": "Madre Mia",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ddfc9da1-edf4-54d0-bc4d-00c1547788d3"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67734,
+      "lng": -112.98679
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Madre"
+    ],
+    "uuid": "3801837e-aaba-5b2d-9bf7-9394cdd43c1a"
+  },
+  "fetched_at": "2026-07-03T19:20:52.587655+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "2nd Pullout Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 48.15732,
+          "lng": -116.79316
+        },
+        "name": "Crackle",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7b2a2c97-62b5-53ab-9750-fff5c9afe809"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6-"
+        },
+        "metadata": {
+          "lat": 48.15732,
+          "lng": -116.79316
+        },
+        "name": "Drill Sargent",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ec97a130-7d91-5d33-9e65-87f1134fefd3"
+      }
+    ],
+    "metadata": {
+      "lat": 48.15732,
+      "lng": -116.79316
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Laclede",
+      "2nd Pullout Boulder"
+    ],
+    "uuid": "4be2144f-247b-525e-b865-3710a1f62b1d"
+  },
+  "fetched_at": "2026-07-03T19:20:13.996359+00:00",
+  "parent_uuid": "05045982-a97d-5e4d-a227-507e9f26aed7"
+}

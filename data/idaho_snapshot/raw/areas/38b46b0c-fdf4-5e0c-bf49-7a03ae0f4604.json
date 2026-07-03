@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Huddleson Bluff",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Realities Realm",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0693e672-c1eb-5a68-ac1d-4f51b018c732"
+      }
+    ],
+    "metadata": {
+      "lat": 45.82036,
+      "lng": -115.85298
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "South Fork of the Clearwater",
+      "Huddleson Bluff"
+    ],
+    "uuid": "38b46b0c-fdf4-5e0c-bf49-7a03ae0f4604"
+  },
+  "fetched_at": "2026-07-03T19:20:02.315564+00:00",
+  "parent_uuid": "f956d297-58e8-5dcd-86e2-1c544d110fad"
+}

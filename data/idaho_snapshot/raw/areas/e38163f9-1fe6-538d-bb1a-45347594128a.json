@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Roll the Dice",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.67517,
+          "lng": -112.98803
+        },
+        "name": "Roll the Dice",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "aefee08a-6716-5d35-aed5-474378fc88bd"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67517,
+      "lng": -112.98803
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Roll the Dice"
+    ],
+    "uuid": "e38163f9-1fe6-538d-bb1a-45347594128a"
+  },
+  "fetched_at": "2026-07-03T19:20:51.866626+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

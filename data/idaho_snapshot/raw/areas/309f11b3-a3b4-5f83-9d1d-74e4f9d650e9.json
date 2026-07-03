@@ -1,0 +1,29 @@
+{
+  "area": {
+    "area_name": "Shoshone Lava Tubes",
+    "children": [
+      {
+        "area_name": "\"Little\" Cave, The",
+        "uuid": "8946bba7-609c-57f6-92d2-a5e08aa94a6d"
+      },
+      {
+        "area_name": "\"Big\" Cave, The",
+        "uuid": "5c06e295-c18a-58d5-91eb-357154e2bf3e"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.15878,
+      "lng": -114.32683499999999
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Shoshone Lava Tubes"
+    ],
+    "uuid": "309f11b3-a3b4-5f83-9d1d-74e4f9d650e9"
+  },
+  "fetched_at": "2026-07-03T19:19:51.736386+00:00",
+  "parent_uuid": "76021131-7623-5f5b-9efb-5dda911ccca8"
+}

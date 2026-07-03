@@ -1,0 +1,43 @@
+{
+  "area": {
+    "area_name": "Blue Ribbon",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 42.06768,
+          "lng": -113.70553
+        },
+        "name": "Blue Ribbon",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cfe2baaa-13ec-5244-a720-da95fa96a1a9"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06768,
+      "lng": -113.70553
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Dungeon, The",
+      "Blue Ribbon"
+    ],
+    "uuid": "15f5fe54-47a7-5827-a1d6-fa80e42066b7"
+  },
+  "fetched_at": "2026-07-03T19:20:57.174998+00:00",
+  "parent_uuid": "ff974629-f3eb-5cc4-b7c5-b7cdb919e9f8"
+}

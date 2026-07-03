@@ -1,0 +1,73 @@
+{
+  "node_id": "c3ce3100-4239-5735-9ad4-47fc7799f57d",
+  "source_area_uuid": "c3ce3100-4239-5735-9ad4-47fc7799f57d",
+  "parent_id": "02ac3e51-11bc-5ac4-a837-7c27e05506b4",
+  "name": "Riggins",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Riggins"
+  ],
+  "child_ids": [
+    "f6c27ebe-f94d-5e22-8a92-4259ad6a4146"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 4
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 9,
+  "included_count": 7,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 2
+  },
+  "latitude": 45.40157,
+  "longitude": -116.11719,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.11719,
+    45.40157,
+    -116.11719,
+    45.40157
+  ],
+  "depth": 2,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": "chart-0cc8aeb3911c3146"
+}

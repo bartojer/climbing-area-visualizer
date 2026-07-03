@@ -1,0 +1,383 @@
+{
+  "area": {
+    "area_name": "Upper Fifth Canyon",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "Dyno Boy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "09399ad9-7fbc-5648-bc8b-069d205f7127"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "The Mangler",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0a3cb61c-3a64-5f1b-ad34-0d6ccc83b975"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "Free Taters For Out Of Staters",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0e340148-440a-551e-9dcb-088fba79b874"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "Spur of the Moment",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "1caf35da-ab4d-5be9-afb0-c068a3a0e45d"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "In Reverse",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "3514870a-e2f3-550e-bab7-8f958ea754c6"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "Lost Arrow Spur",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "490dd1a9-e8ca-52e2-a65b-978a32ee708c"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "Safeway Supply",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4be81a44-6ef1-5da4-8bc9-84cd2fb4b684"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "Peter Beater",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "524f9faa-ec68-5721-aaaa-3f7cd7d370e3"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "7) Identity Crisis",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "59c88bac-ac22-5f01-a573-71addebd7f69"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "Through the Looking Glass",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "66e71457-588a-5055-a47e-672af8c87203"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "Layback",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "866117d9-3e03-5180-85b4-43aab8b781e9"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "Alice in Jugland",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "88910dea-7853-55cf-a446-fd4dbadd8ced"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "Sidewinder",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9d8200cc-d228-5fa2-bf4c-d01e731fa61d"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "F.S.R.",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "a6eb635b-70b0-508c-88c2-a71a542ede75"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "One for Sisiphus",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a8ee9a0a-16a5-5fea-9190-c22f201a0781"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "LSH",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "c0712c3b-199b-56ff-9445-abeb7e9c4ca9"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "Mangled up in blue",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f081c916-3e43-5e23-b880-a2e522a644f5"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "Bonzai",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f57f21f2-3539-5bdd-98a6-7f74808bd203"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 47.7024,
+          "lng": -116.96111
+        },
+        "name": "Black Diamond",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "fc290c28-8f70-551e-bf47-33b726b6846e"
+      }
+    ],
+    "metadata": {
+      "lat": 47.7024,
+      "lng": -116.96111
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park",
+      "Upper Fifth Canyon"
+    ],
+    "uuid": "796e173b-466e-574f-8d88-a01461904d60"
+  },
+  "fetched_at": "2026-07-03T19:20:12.784309+00:00",
+  "parent_uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+}

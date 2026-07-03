@@ -1,0 +1,77 @@
+{
+  "node_id": "d2c35978-ea3c-580b-b371-f10ab493e741",
+  "source_area_uuid": "d2c35978-ea3c-580b-b371-f10ab493e741",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "Garden Creek Gap",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Garden Creek Gap"
+  ],
+  "child_ids": [
+    "ac537316-6887-5417-b7cb-ddfab952a497",
+    "0f15c897-dd9e-54b5-8b4a-60f9d69105bb"
+  ],
+  "runtime_child_ids": [
+    "ac537316-6887-5417-b7cb-ddfab952a497",
+    "6273ba51-3e05-5bd9-a459-4b012dc84bbf"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 5,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 12,
+  "included_count": 9,
+  "direct_exclusions": {},
+  "exclusions": {
+    "mixed": 3
+  },
+  "latitude": 42.57338,
+  "longitude": -112.30985,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.31056,
+    42.57291,
+    -112.30914,
+    42.57385
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 16,
+  "icon_id": "chart-e8df85e02f15b8df"
+}

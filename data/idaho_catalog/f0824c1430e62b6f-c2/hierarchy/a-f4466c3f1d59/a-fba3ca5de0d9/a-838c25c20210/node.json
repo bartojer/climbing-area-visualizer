@@ -1,0 +1,73 @@
+{
+  "node_id": "838c25c2-0210-5246-a6fb-5faf6ea32f9d",
+  "source_area_uuid": "838c25c2-0210-5246-a6fb-5faf6ea32f9d",
+  "parent_id": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad",
+  "name": "Valley of the Trolls",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Valley of the Trolls"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 14,
+  "candidate_count": 14,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 14
+  },
+  "exclusions": {
+    "bouldering": 14
+  },
+  "latitude": 43.58982,
+  "longitude": -116.156,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.156,
+    43.58982,
+    -116.156,
+    43.58982
+  ],
+  "depth": 2,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

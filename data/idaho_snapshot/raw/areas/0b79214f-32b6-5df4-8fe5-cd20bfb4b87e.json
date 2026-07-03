@@ -1,0 +1,479 @@
+{
+  "area": {
+    "area_name": "Asylum Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Freudian Slip",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0654e636-b869-513e-9949-bd64c1fc61ab"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "ADHD",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "08f9970c-15f2-5570-92e2-6f6f312d5755"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Amnesia",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0986f3ae-a798-5e93-92c4-e9479e16cf8f"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Psycho Billy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0f5e9d82-16c6-515e-b201-8572ffe5a09a"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Cat-A-Tonic",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1396b0b7-080c-5a6b-977e-2515ecb59b99"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Welcome To The Funny Farm",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "271f88ac-3e12-5301-8e29-f3dd2c7967e0"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Chalk Therapy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "28b5494b-671b-5a49-8b83-a07414a5c10f"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Zigman Void",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2bbc3e9f-c1b5-5b69-9ce1-1bd5a71b7cfb"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Pavlov's Dogs",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "33573246-8534-5e47-916e-461f6e999382"
+      },
+      {
+        "grades": {
+          "french": "8a+",
+          "yds": "5.13b/c"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Committed",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3e33b824-3b47-5363-9897-429be5caab30"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Off Your Rocker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "49de0079-0262-5ffd-b5fd-66c57b4f28f9"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Psychopath",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4b479ea6-9ed3-5c05-8461-3a2c4b696cb3"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Waiter, There's A Fly In My Supe",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8ed82ed1-57b9-5e74-97b7-c3c51f15c8cb"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Maniac",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "92684b02-1906-5544-bc43-ccfab5822d58"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Sweethearts Of The Rodeo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9444de52-03e7-5fe3-a3ee-fe0afe256bb1"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Brain Dead But Good In Bed",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "99c929da-5415-506d-a280-951733cfc231"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Pervert's Pleasures",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "aa4682da-6712-56d0-95f0-f6e66fd7fa6c"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Acrophobia",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "be83bda9-33b5-5ef2-9ea2-73f684d74efa"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Coma Toes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c933d14b-0e04-57d0-a77a-59050fcbf175"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Oedipus Complex",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cc5d7b6e-2a0a-5340-a046-e41ebd3dab5e"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Pathological Flyer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d15dbade-4625-54c8-8758-0840c51bdc38"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "It's Time For Your Medication",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d4a52c67-89c6-5e29-9f46-a3e5ac8f19a4"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Sociopath",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d58bcc11-09d4-5579-abff-b8c0c0f5f4af"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67351,
+          "lng": -113.0011
+        },
+        "name": "Straight Jacket",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e65806f8-18dd-5881-829c-94848f276040"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67351,
+      "lng": -113.0011
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Owl Cove Area",
+      "Asylum Wall"
+    ],
+    "uuid": "0b79214f-32b6-5df4-8fe5-cd20bfb4b87e"
+  },
+  "fetched_at": "2026-07-03T19:20:54.536184+00:00",
+  "parent_uuid": "6cdac8c3-d9cc-5613-898d-8b81f7e499ef"
+}

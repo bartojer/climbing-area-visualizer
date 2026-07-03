@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "West Side - Excalibur Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.12457,
+          "lng": -113.67246
+        },
+        "name": "Excalibur",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "80e79cd8-c45e-56d6-be65-2017971b25f2"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12457,
+      "lng": -113.67246
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "West Side - Excalibur Area"
+    ],
+    "uuid": "3c184035-e748-500d-880b-62bb2f222b89"
+  },
+  "fetched_at": "2026-07-03T19:20:34.513755+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

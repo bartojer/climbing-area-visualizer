@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Blarney Stone - CLOSED TO CLIMBING!!, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.13543,
+          "lng": -113.67308
+        },
+        "name": "Blarney Stone - PERMANENTLY CLOSED TO CLIMBING!!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8aa429fb-e2b4-51c1-b2e9-25ca095d5abb"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13543,
+      "lng": -113.67308
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "South Hills",
+      "Blarney Stone - CLOSED TO CLIMBING!!, The"
+    ],
+    "uuid": "44311394-491e-5cff-af5c-b9d59d0df67f"
+  },
+  "fetched_at": "2026-07-03T19:20:31.931526+00:00",
+  "parent_uuid": "be4169e8-2db5-5891-9c40-c0a04f8399d7"
+}

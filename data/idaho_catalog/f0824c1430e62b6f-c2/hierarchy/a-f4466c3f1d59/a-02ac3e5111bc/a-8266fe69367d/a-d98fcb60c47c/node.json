@@ -1,0 +1,70 @@
+{
+  "node_id": "d98fcb60-c47c-53ff-8ed9-882a2e77de93",
+  "source_area_uuid": "d98fcb60-c47c-53ff-8ed9-882a2e77de93",
+  "parent_id": "8266fe69-367d-5b54-85ff-1179675b468e",
+  "name": "Finger of Fate",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Sawtooth Range, The",
+    "Finger of Fate"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 44.0262,
+  "longitude": -114.96179,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.96179,
+    44.0262,
+    -114.96179,
+    44.0262
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 9,
+  "max_zoom": 17,
+  "icon_id": "chart-9007b66864e3cc17"
+}

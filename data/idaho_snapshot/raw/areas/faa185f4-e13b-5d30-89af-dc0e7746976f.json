@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Geowatt",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.09275,
+          "lng": -113.69771
+        },
+        "name": "Continental Drift",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "063f81ba-32b4-5eb3-9a3a-cc69b8482988"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.09275,
+          "lng": -113.69771
+        },
+        "name": "Low Voltage Right",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "120c38ee-6e61-5ca0-8ab8-a19cdf43bbca"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.09275,
+          "lng": -113.69771
+        },
+        "name": "Never Leave Home Without It",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "14e2f85e-d9f8-5ca1-ad3d-e425961fba95"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.09275,
+          "lng": -113.69771
+        },
+        "name": "Low Voltage Left",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "377b2a8f-b0f0-5dca-bef8-35b164fc6a34"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.09275,
+          "lng": -113.69771
+        },
+        "name": "Carolyn in the City",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6521e3b4-0ce4-58b0-a9c4-f302145497e1"
+      }
+    ],
+    "metadata": {
+      "lat": 42.09275,
+      "lng": -113.69771
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Geowatt"
+    ],
+    "uuid": "faa185f4-e13b-5d30-89af-dc0e7746976f"
+  },
+  "fetched_at": "2026-07-03T19:20:09.739317+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

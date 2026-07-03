@@ -1,0 +1,76 @@
+{
+  "node_id": "cf118280-ec53-57c9-a903-2d7063c0399e",
+  "source_area_uuid": "cf118280-ec53-57c9-a903-2d7063c0399e",
+  "parent_id": "86772cd4-58b8-5ce0-ae51-96fb734f8b16",
+  "name": "2. Main Section",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Pocatello Area Bouldering",
+    "Tumbleweeds, The",
+    "Main Corridor",
+    "2. Main Section"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 21,
+  "candidate_count": 21,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 21
+  },
+  "exclusions": {
+    "bouldering": 21
+  },
+  "latitude": 42.82884,
+  "longitude": -112.40798,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.40798,
+    42.82884,
+    -112.40798,
+    42.82884
+  ],
+  "depth": 5,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

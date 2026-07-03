@@ -1,0 +1,76 @@
+{
+  "node_id": "117b2d2f-7e70-5b86-866f-70220ad7be81",
+  "source_area_uuid": "117b2d2f-7e70-5b86-866f-70220ad7be81",
+  "parent_id": "987547f7-de1b-591f-99e9-37b4393b3eec",
+  "name": "Owl Rock Bouldering",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "City of Rocks Bouldering",
+    "Owl Rock Bouldering"
+  ],
+  "child_ids": [
+    "209312ee-d159-5a43-af8e-d6044a7406c9",
+    "9c800aab-d854-55a4-aae3-a4cba9199d2b"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 2,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 2
+  },
+  "latitude": 42.085805,
+  "longitude": -113.72871,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.72887,
+    42.0856,
+    -113.72855,
+    42.08601
+  ],
+  "depth": 4,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

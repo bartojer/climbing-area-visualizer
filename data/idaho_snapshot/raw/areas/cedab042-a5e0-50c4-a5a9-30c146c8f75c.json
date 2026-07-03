@@ -1,0 +1,212 @@
+{
+  "area": {
+    "area_name": "Love Connection",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.68037,
+          "lng": -113.01051
+        },
+        "name": "Orgasmatron",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "22c37044-43e2-5107-9d40-647b083b2388"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13a/b"
+        },
+        "metadata": {
+          "lat": 42.68037,
+          "lng": -113.01051
+        },
+        "name": "Aphrodite",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "243a67c6-ebd0-55a8-9459-698e90a59af5"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13b"
+        },
+        "metadata": {
+          "lat": 42.68037,
+          "lng": -113.01051
+        },
+        "name": "Kama-Sutra",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5b88e4fa-9a05-52d0-9c11-ba05e26d01e5"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.68037,
+          "lng": -113.01051
+        },
+        "name": "Love Connection",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "606bad42-2f3a-5a4f-9d2b-fe1274872a82"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.68037,
+          "lng": -113.01051
+        },
+        "name": "La Femme Nikita",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6d9eed61-cf0f-55a6-ab3e-756cd7e34c21"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.68037,
+          "lng": -113.01051
+        },
+        "name": "Love on the Rocks",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8b7cd4c9-1966-5b04-a7c6-8ffc02180263"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 42.68037,
+          "lng": -113.01051
+        },
+        "name": "Aphrodisiac",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "92a405d8-842d-5aaf-8534-bcbd360c5064"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.68037,
+          "lng": -113.01051
+        },
+        "name": "French Connection",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a7ea7630-6aaf-517e-a873-4bfa97682214"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 42.68037,
+          "lng": -113.01051
+        },
+        "name": "[Redacted]",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c8828c50-7b42-5d9d-aa0e-93bdd3706762"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 42.68037,
+          "lng": -113.01051
+        },
+        "name": "One Night Fling",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d94c9586-ff53-53e9-8658-2a583682aa7c"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68037,
+      "lng": -113.01051
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Love Connection"
+    ],
+    "uuid": "cedab042-a5e0-50c4-a5a9-30c146c8f75c"
+  },
+  "fetched_at": "2026-07-03T19:20:19.335120+00:00",
+  "parent_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+}

@@ -1,0 +1,155 @@
+{
+  "area": {
+    "area_name": "Walrus",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "The Walrus and the Carpenter",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3426963a-feab-5f95-bb1a-b287a268d5e1"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "Snake Eyes",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5958ed55-07aa-5ea0-9295-e95e1f43dbf5"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3+"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "Grace Under Water",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7c766ca0-97a5-52aa-af2d-9ee3c3a212f0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "Snake Eyes Direct",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9672b1c7-55f2-51a9-b699-0ba0c4a75d24"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "The Walrus",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dec8b7f7-970d-5e8e-aa1b-f536e7bd6ddb"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "Snake Eyes Indirect",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f9681ff6-a060-5d46-a5e2-633332965364"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "In the Pooper",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ff61a7ad-f363-5783-88c1-a93eafe6195b"
+      }
+    ],
+    "metadata": {
+      "lat": 43.9084,
+      "lng": -111.5371
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Walrus"
+    ],
+    "uuid": "d5db8e8a-f3b4-5ef9-b609-a302e9dc9629"
+  },
+  "fetched_at": "2026-07-03T19:20:15.741060+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

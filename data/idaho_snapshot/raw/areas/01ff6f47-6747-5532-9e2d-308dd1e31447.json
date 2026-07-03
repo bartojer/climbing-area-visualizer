@@ -1,0 +1,327 @@
+{
+  "area": {
+    "area_name": "03. The Snarl",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.72,
+          "lng": -113.06523
+        },
+        "name": "Baby Steps",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "072c465a-6f12-5950-88fc-7fd3fc5442aa"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.72,
+          "lng": -113.06523
+        },
+        "name": "Vern's Jewels",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "238b2623-220e-5caa-88be-fa41f4892a3c"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72,
+          "lng": -113.06523
+        },
+        "name": "Back in Business",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "34e3a6c4-3947-5b7c-9418-04de7f1ea305"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.72,
+          "lng": -113.06523
+        },
+        "name": "I Need to Move",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3949c1c1-4e41-56df-945f-c5868446fead"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72,
+          "lng": -113.06523
+        },
+        "name": "Air of the Dog",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "51ec6c1f-ae8c-5c34-856f-bfb2bf25d5d2"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72,
+          "lng": -113.06523
+        },
+        "name": "Hey Boo Boo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "565b7799-52ca-5c2a-9d9e-7f5e35bf39b7"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.72,
+          "lng": -113.06523
+        },
+        "name": "Busted",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "766f4dd8-c8f9-5f42-a7bc-7664b22482b8"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72,
+          "lng": -113.06523
+        },
+        "name": "Neo Con",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7aa491ea-cf03-5e4c-9a00-7ed2fdc1bc89"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.72,
+          "lng": -113.06523
+        },
+        "name": "Bad Boyz",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a224d9f4-9654-5410-9c61-dcf8cdd6e636"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 42.72,
+          "lng": -113.06523
+        },
+        "name": "Air of Feasibility",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b1ec52c6-81f3-5068-955a-e6702b743e58"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.72,
+          "lng": -113.06523
+        },
+        "name": "Yogi",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "b5763657-813d-5237-a62a-3834d2419812"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.72,
+          "lng": -113.06523
+        },
+        "name": "Bedtime Story",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c2be9fd0-53e3-51af-a4b0-ba319f030954"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.72,
+          "lng": -113.06523
+        },
+        "name": "Bromancing the Stone",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c4fb18d7-568b-5f8d-97a7-4d06c84084b5"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.72,
+          "lng": -113.06523
+        },
+        "name": "Pacifier",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c7464af4-da9b-5368-b78f-e406339875df"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.72,
+          "lng": -113.06523
+        },
+        "name": "T-Rex",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e9de492c-2b3b-52a8-be79-951841457006"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 42.72,
+          "lng": -113.06523
+        },
+        "name": "Holding Out for a Hero",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f14f3242-b5e3-5807-8352-5b2cf1c08664"
+      }
+    ],
+    "metadata": {
+      "lat": 42.72,
+      "lng": -113.06523
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "05. The Nose",
+      "03. The Snarl"
+    ],
+    "uuid": "01ff6f47-6747-5532-9e2d-308dd1e31447"
+  },
+  "fetched_at": "2026-07-03T19:20:51.057699+00:00",
+  "parent_uuid": "701c97fa-9425-5dae-b393-3d0ed881ba85"
+}

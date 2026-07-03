@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Highway Face",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.5332,
+          "lng": -116.07868
+        },
+        "name": "Firefighter",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "09125670-a948-5ab1-ae67-72f08067aa3d"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.5332,
+          "lng": -116.07868
+        },
+        "name": "Modern Mythology",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "564e2563-c0e8-5a09-9dd4-b5872e417899"
+      }
+    ],
+    "metadata": {
+      "lat": 43.5332,
+      "lng": -116.07868
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Black Cliffs",
+      "Highway Face"
+    ],
+    "uuid": "159f7324-29a0-594f-a2f1-fdb4dccfa473"
+  },
+  "fetched_at": "2026-07-03T19:20:05.251157+00:00",
+  "parent_uuid": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c"
+}

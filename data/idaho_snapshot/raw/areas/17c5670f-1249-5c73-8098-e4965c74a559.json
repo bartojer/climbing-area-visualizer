@@ -1,0 +1,50 @@
+{
+  "area": {
+    "area_name": "Dierkes Lake Bouldering",
+    "children": [
+      {
+        "area_name": "Stairs Right/South",
+        "uuid": "6d328814-79dc-5cec-9078-7782495078a6"
+      },
+      {
+        "area_name": "Stairs Left/North",
+        "uuid": "ba196826-0a39-521e-8e7b-094f64c84ca9"
+      },
+      {
+        "area_name": "Kid Boulder Area",
+        "uuid": "a4cadba0-09fd-544f-a350-3d0dafe27f42"
+      },
+      {
+        "area_name": "Jackpot Area",
+        "uuid": "0e3d716c-4f6c-5b86-ba3e-13328f1fbff8"
+      },
+      {
+        "area_name": "Greenroom Area",
+        "uuid": "c9ed6365-fb3c-5577-8d7a-6b3e3be91dae"
+      },
+      {
+        "area_name": "Down Under Corridor Area",
+        "uuid": "30352d85-4061-5011-b936-154eaff83715"
+      },
+      {
+        "area_name": "Alcove Left/South",
+        "uuid": "9d5e6763-a9f9-5917-9ca4-84a4b9d91f9e"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.59655857142858,
+      "lng": -114.38999285714286
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake Bouldering"
+    ],
+    "uuid": "17c5670f-1249-5c73-8098-e4965c74a559"
+  },
+  "fetched_at": "2026-07-03T19:20:06.553197+00:00",
+  "parent_uuid": "33ef9968-1363-5930-96e6-07b124cace10"
+}

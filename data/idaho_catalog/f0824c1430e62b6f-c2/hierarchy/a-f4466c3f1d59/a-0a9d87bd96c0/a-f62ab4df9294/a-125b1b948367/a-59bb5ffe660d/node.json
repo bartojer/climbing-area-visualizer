@@ -1,0 +1,71 @@
+{
+  "node_id": "59bb5ffe-660d-5024-8352-28ea11adfbd2",
+  "source_area_uuid": "59bb5ffe-660d-5024-8352-28ea11adfbd2",
+  "parent_id": "125b1b94-8367-5d5d-8c24-af7ead7ac83a",
+  "name": "Middle Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Ross Park",
+    "Sunny Side",
+    "Middle Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 7,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 15,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 7,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 15,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 22,
+  "candidate_count": 22,
+  "included_count": 22,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.837,
+  "longitude": -112.41759,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.41759,
+    42.837,
+    -112.41759,
+    42.837
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-a0b7b5754d27df02"
+}

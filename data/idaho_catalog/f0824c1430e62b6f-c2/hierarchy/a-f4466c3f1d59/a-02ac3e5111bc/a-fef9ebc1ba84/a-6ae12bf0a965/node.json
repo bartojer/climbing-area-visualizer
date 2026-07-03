@@ -1,0 +1,70 @@
+{
+  "node_id": "6ae12bf0-a965-5edb-b111-d73570a5e57c",
+  "source_area_uuid": "6ae12bf0-a965-5edb-b111-d73570a5e57c",
+  "parent_id": "fef9ebc1-ba84-53b0-b5ac-b9919207aeb6",
+  "name": "Head Wall, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Fins, The",
+    "Head Wall, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 23,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 23,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 25,
+  "candidate_count": 25,
+  "included_count": 25,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.73023,
+  "longitude": -113.08384,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.08384,
+    43.73023,
+    -113.08384,
+    43.73023
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-c1f3939e03d6c5dc"
+}

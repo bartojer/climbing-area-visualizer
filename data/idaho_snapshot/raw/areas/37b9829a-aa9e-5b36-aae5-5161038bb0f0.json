@@ -1,0 +1,249 @@
+{
+  "area": {
+    "area_name": "Playground, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.2631,
+          "lng": -112.0439
+        },
+        "name": "I\u2019m Too Sexy for My Lycra",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5c7a0a94-fa32-5c73-85b6-770d0bfc464b"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12+"
+        },
+        "metadata": {
+          "lat": 43.2631,
+          "lng": -112.0439
+        },
+        "name": "tequila hangover",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a5fe3710-5988-52f2-871d-89ff139d67f2"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.2631,
+          "lng": -112.0439
+        },
+        "name": "Tequila Sunrise",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b04449be-5fd3-517e-b786-43d126668ef5"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.2631,
+          "lng": -112.0439
+        },
+        "name": "American Gladiator",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "bc844643-ecf5-52e4-af06-750ab5b02151"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.2631,
+          "lng": -112.0439
+        },
+        "name": "Toprope Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "be5c3184-e3d7-5d3c-b7a0-0a98d76fbae7"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.2631,
+          "lng": -112.0439
+        },
+        "name": "Cure for the Hangover",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c5a7d32d-393a-558f-8ab7-a240a36f5233"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 43.2631,
+          "lng": -112.0439
+        },
+        "name": "UNNAMED",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c9eee3ff-0742-5e7d-ba45-534b267d4b99"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.2631,
+          "lng": -112.0439
+        },
+        "name": "Yo Mama",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "ce36f8ef-b3e8-5d09-a8f0-accc7921eaa4"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.2631,
+          "lng": -112.0439
+        },
+        "name": "Toejam",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d5e4da5b-8f7d-5343-b5e9-85c2a87e2df3"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.2631,
+          "lng": -112.0439
+        },
+        "name": "Anchored to the Sky",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d8c3dbf4-c8c6-5afb-a5f2-428b660474b4"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 43.2631,
+          "lng": -112.0439
+        },
+        "name": "Predicaligament",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d9fdaec1-c3f6-5992-9d6d-f41b8a579a42"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.2631,
+          "lng": -112.0439
+        },
+        "name": "[Redacted]",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "feed11ef-37b2-5fac-ac15-829170e24954"
+      }
+    ],
+    "metadata": {
+      "lat": 43.2631,
+      "lng": -112.0439
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Playground, The"
+    ],
+    "uuid": "37b9829a-aa9e-5b36-aae5-5161038bb0f0"
+  },
+  "fetched_at": "2026-07-03T19:19:53.723883+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Horstmann Peak",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 44.11356,
+          "lng": -115.00131
+        },
+        "name": "Freaking Frazzled",
+        "type": {
+          "bouldering": null,
+          "mixed": true,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "776f72c9-79f7-58ac-a300-3b8c1f280a1f"
+      }
+    ],
+    "metadata": {
+      "lat": 44.11356,
+      "lng": -115.00131
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Sawtooth Range, The",
+      "Horstmann Peak"
+    ],
+    "uuid": "5c1dfe2d-e732-5779-b0c2-373fa58161b3"
+  },
+  "fetched_at": "2026-07-03T19:19:58.794724+00:00",
+  "parent_uuid": "8266fe69-367d-5b54-85ff-1179675b468e"
+}

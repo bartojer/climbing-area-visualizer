@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "Gallstone, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.06579,
+          "lng": -113.70856
+        },
+        "name": "Biliary Tree",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1962a917-2b82-529d-850f-7af4a9ed28ac"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.06579,
+          "lng": -113.70856
+        },
+        "name": "No Pun Intended",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1afcaa70-9a08-5ecc-8972-7d68bb605e06"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 42.06579,
+          "lng": -113.70856
+        },
+        "name": "Meningitis",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "44c904cb-d524-556a-aa8f-799e021d23aa"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.06579,
+          "lng": -113.70856
+        },
+        "name": "Rock Lobster",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6cf2a237-7f2d-5aee-a69c-cf58cd21fb9b"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.06579,
+          "lng": -113.70856
+        },
+        "name": "Conceptual Reality",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "991beaa0-3427-503a-a6d7-ff0fbf405e1e"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.06579,
+          "lng": -113.70856
+        },
+        "name": "I've Got Gall",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ee252962-34cb-5c46-be1f-1c4c96e63a8f"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06579,
+      "lng": -113.70856
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Gallstone, The"
+    ],
+    "uuid": "31343e12-3c8f-501f-87ae-4bc23b6ac6ee"
+  },
+  "fetched_at": "2026-07-03T19:20:09.739317+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

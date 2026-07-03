@@ -1,0 +1,382 @@
+{
+  "area": {
+    "area_name": "Pointless Crag",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "Rock-in My Sports Bra",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0fc0aa00-9b0a-5b49-8e07-d6cefa5a43ac"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "4-Alarm Fire",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "18009a8d-8ac0-539f-b761-d544f8c80770"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "Sleepwalker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1b9db0c7-78de-5ee4-9df3-2b2db1309987"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "Head on a Silver Platypus",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "41de6b46-8d47-5082-8045-5800ffe7191a"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "Lords-a-Leaping (formerly 5.7 Crack)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5b0e86d9-10e2-5829-835d-0de652c2197c"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "Disappearing Hat Trick",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "65b892c8-0e8d-5e96-b632-f38f240f21c8"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "Team Trailer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6e781a9b-5b2d-52bc-8bf2-35e9cfd73b19"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "Goat Meal",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "86bbdddd-f968-5c50-a310-ea31a3f11635"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "Black Betty",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9ea37708-1980-57ff-b561-db723d20bf54"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10c/d"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "Stingray",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "aab08c9c-1732-512b-8b55-58e1eec3f80b"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "Orbit",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b32dc915-53d7-5be3-a47f-3ae9b31325a0"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "Hustle and Flow",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b64fd060-1746-513e-b946-eca5094ed451"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "Black Bear",
+        "type": {
+          "bouldering": false,
+          "mixed": false,
+          "sport": false,
+          "tr": false,
+          "trad": false
+        },
+        "uuid": "bbd904c1-7fcd-5c81-a91e-0b6f9f0bf015"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "Hungry Eyes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c492b81f-84be-53f5-b587-f5396465d625"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "The Bicycle Thief",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c91ec76b-5f3b-5716-9d99-6a02e5def365"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "11 O'clock",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cc3b82da-e530-57ef-a23f-0704be6b6a76"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "Hoppe Hill",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e71c40c7-ebf7-5ba9-8fd4-55fc3e86e524"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "What's the Point?",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f445aa58-77ba-57ee-af82-63d99c7689b4"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.60011,
+          "lng": -111.64161
+        },
+        "name": "Alien Pod",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f5766236-01b1-5f09-9c3d-0e494c39432e"
+      }
+    ],
+    "metadata": {
+      "lat": 43.60011,
+      "lng": -111.64161
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pointless Crag"
+    ],
+    "uuid": "ea7b1d3f-afe5-5fea-bde5-271b1f281dc1"
+  },
+  "fetched_at": "2026-07-03T19:19:53.723883+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

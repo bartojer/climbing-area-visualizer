@@ -1,0 +1,118 @@
+{
+  "area": {
+    "area_name": "Undertow Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 45.383,
+          "lng": -116.45447
+        },
+        "name": "Rug Doctor",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1ee9faf8-8e91-5980-9314-80bf79f391a3"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 45.383,
+          "lng": -116.45447
+        },
+        "name": "Forcemeat",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2e870366-c14a-57a9-9d99-780dc2633204"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 45.383,
+          "lng": -116.45447
+        },
+        "name": "Kleenex",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "54f64991-16bc-540d-87bb-531d94558abc"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 45.383,
+          "lng": -116.45447
+        },
+        "name": "Undertow",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ea1458b3-2b34-5714-8af7-433abb1c226f"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 45.383,
+          "lng": -116.45447
+        },
+        "name": "Salmonella Inn",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fcc638d1-85ec-53c7-8b4c-bb7ff76b7b92"
+      }
+    ],
+    "metadata": {
+      "lat": 45.383,
+      "lng": -116.45447
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Riggins Limestone",
+      "Projects, The",
+      "Undertow Wall"
+    ],
+    "uuid": "cc7816d5-2f7a-5f04-8aba-cf231e24281c"
+  },
+  "fetched_at": "2026-07-03T19:20:24.239820+00:00",
+  "parent_uuid": "1513c56c-d3b1-5a01-87f9-34c9a545ee4a"
+}

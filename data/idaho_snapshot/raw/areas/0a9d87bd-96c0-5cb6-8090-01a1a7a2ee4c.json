@@ -1,0 +1,116 @@
+{
+  "area": {
+    "area_name": "East Idaho",
+    "children": [
+      {
+        "area_name": "Teton Dam (Lower Teton River Canyon)",
+        "uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+      },
+      {
+        "area_name": "Teddy Bear Cove",
+        "uuid": "90daed56-2f77-5441-ab9f-234bade219df"
+      },
+      {
+        "area_name": "RPM Wall",
+        "uuid": "aad4ba07-7cbc-5988-9b1b-369b371828b9"
+      },
+      {
+        "area_name": "Ririe Reservoir",
+        "uuid": "01372cf3-e980-56b0-9cf5-e1f2580489ad"
+      },
+      {
+        "area_name": "Pointless Crag",
+        "uuid": "ea7b1d3f-afe5-5fea-bde5-271b1f281dc1"
+      },
+      {
+        "area_name": "Playground, The",
+        "uuid": "37b9829a-aa9e-5b36-aae5-5161038bb0f0"
+      },
+      {
+        "area_name": "Paris Ice Caves",
+        "uuid": "708104d7-681b-5360-9daf-d80e2c6bf4c7"
+      },
+      {
+        "area_name": "South Park",
+        "uuid": "ff20106e-0efa-5922-9dba-5a1d85725e96"
+      },
+      {
+        "area_name": "Paramount Rock",
+        "uuid": "ae67b236-74f6-5bc0-8f2c-72702f3e4a37"
+      },
+      {
+        "area_name": "Palisades Quarry Ridge",
+        "uuid": "8271fcf6-2176-5c41-92be-a7435b892570"
+      },
+      {
+        "area_name": "Midget Widget",
+        "uuid": "977ce419-34d8-52a0-b5c5-a5e2b30353c2"
+      },
+      {
+        "area_name": "Ross Park",
+        "uuid": "f62ab4df-9294-5902-bb83-8ea6a4426af8"
+      },
+      {
+        "area_name": "Desperate Wall (Blackfoot River Canyon)",
+        "uuid": "8e90f9df-9e30-5aaa-b21d-0b8f6cc66cff"
+      },
+      {
+        "area_name": "Portnuef Range",
+        "uuid": "6877c85e-9c9c-5e78-b3ec-97c68c8f8de5"
+      },
+      {
+        "area_name": "Pocatello Area Bouldering",
+        "uuid": "97e572f4-a0e6-55fa-aa4d-4aedf4dee8a6"
+      },
+      {
+        "area_name": "Palisades Creek",
+        "uuid": "eabc5227-465a-5c94-8c8b-3aabd90517d1"
+      },
+      {
+        "area_name": "Massacre Rocks",
+        "uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+      },
+      {
+        "area_name": "Heise Rock",
+        "uuid": "f039be0b-9033-5b46-b8cf-89a0b2ef84c2"
+      },
+      {
+        "area_name": "Garden Creek Gap",
+        "uuid": "d2c35978-ea3c-580b-b371-f10ab493e741"
+      },
+      {
+        "area_name": "Darby Canyon",
+        "uuid": "3903bd66-fb2d-556e-8fa6-addea851bb64"
+      },
+      {
+        "area_name": "Crank Cave",
+        "uuid": "eb1011fc-fc19-51ad-bfdc-6e7491c5bd1a"
+      },
+      {
+        "area_name": "Bloomington Lake",
+        "uuid": "9798f93d-1928-52cc-8cb6-8426f088411e"
+      },
+      {
+        "area_name": "Badger Creek Boulders",
+        "uuid": "d5598407-4a9e-5e5c-b1fd-d3f7f0aea680"
+      },
+      {
+        "area_name": "Arcane",
+        "uuid": "e0e049b8-e56d-563d-8f92-5bcb071616b0"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.20970381503943,
+      "lng": -111.84704195773473
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho"
+    ],
+    "uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+  },
+  "fetched_at": "2026-07-03T19:19:48.051911+00:00",
+  "parent_uuid": "f4466c3f-1d59-56da-9fa9-8ef51d12d53e"
+}

@@ -1,0 +1,71 @@
+{
+  "node_id": "4ceeb3ef-be75-5de9-bf23-b48d8af6b40e",
+  "source_area_uuid": "4ceeb3ef-be75-5de9-bf23-b48d8af6b40e",
+  "parent_id": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611",
+  "name": "Eagle Rock Grove",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "East Sector",
+    "Eagle Rock Grove"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 9,
+  "candidate_count": 9,
+  "included_count": 9,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.13564,
+  "longitude": -113.66251,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.66251,
+    42.13564,
+    -113.66251,
+    42.13564
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-1a76bfb33e84cccd"
+}

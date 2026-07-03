@@ -1,0 +1,74 @@
+{
+  "node_id": "e0bfb138-31ac-5f98-9c29-d8e17853cebf",
+  "source_area_uuid": "e0bfb138-31ac-5f98-9c29-d8e17853cebf",
+  "parent_id": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3",
+  "name": "Knob Hill",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Rock Creek (Croy) Bouldering",
+    "Knob Hill"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 8,
+  "candidate_count": 8,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 8
+  },
+  "exclusions": {
+    "bouldering": 8
+  },
+  "latitude": 43.46352,
+  "longitude": -114.35075,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.35075,
+    43.46352,
+    -114.35075,
+    43.46352
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

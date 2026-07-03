@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "Rabbit Rock - Northeast",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Hesitation Blues",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "46ce89dc-8051-5163-b8ef-93458da6e534"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Wide 8",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "516ec9a3-ad7d-5763-a984-4cab1ab27955"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Roadkill",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "81985df0-87eb-5bee-80db-9598e54913d6"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Beyond and Back",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9d40491f-0176-54be-9fe8-62088de32beb"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Dupree's Diamond Blues",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a557977b-ca3e-564e-9208-918aa911d9b4"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "City Fathers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f2d4111f-2c8d-51d0-8566-f78b5cbd7cda"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08358,
+      "lng": -113.72075
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Rabbit Rock",
+      "Rabbit Rock - Northeast"
+    ],
+    "uuid": "03503a9e-a33b-573e-96a8-e83bb8ea91ae"
+  },
+  "fetched_at": "2026-07-03T19:20:27.945535+00:00",
+  "parent_uuid": "52463b99-18c4-5cdb-bcec-8fade08baf21"
+}

@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Bad Seed - Eviction",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.0899,
+          "lng": -113.6928
+        },
+        "name": "Chip off the Old Block",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "39e40ecb-6209-5e3d-9119-7a34c391266e"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.0899,
+          "lng": -113.6928
+        },
+        "name": "The Eviction",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7a3606d9-5705-5103-97a1-9470b46e06bd"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.0899,
+          "lng": -113.6928
+        },
+        "name": "Like Father, Like Son",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d0b3a784-f97e-5586-8b2c-ee384d0a819f"
+      }
+    ],
+    "metadata": {
+      "lat": 42.0899,
+      "lng": -113.6928
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Bad Seed - Eviction"
+    ],
+    "uuid": "515b7ecf-6cf1-5ceb-bae8-5502b7a73a3e"
+  },
+  "fetched_at": "2026-07-03T19:20:11.218448+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

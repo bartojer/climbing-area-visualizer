@@ -1,0 +1,62 @@
+{
+  "area": {
+    "area_name": "Zoo York Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8-9"
+        },
+        "metadata": {
+          "lat": 42.84034,
+          "lng": -112.42033
+        },
+        "name": "Evil Petting Zoo",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6815db38-91d4-5f7a-9e99-a665274d3c34"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.84034,
+          "lng": -112.42033
+        },
+        "name": "Zoo York",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f8663d6a-a7aa-5c8a-9dda-1cd1900a07fc"
+      }
+    ],
+    "metadata": {
+      "lat": 42.84034,
+      "lng": -112.42033
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Ross Park Bouldering",
+      "Aquatic Complex/Zoo",
+      "Zoo York Boulder"
+    ],
+    "uuid": "2057c73e-a76c-598e-ada2-9923f70d6e3c"
+  },
+  "fetched_at": "2026-07-03T19:20:59.063649+00:00",
+  "parent_uuid": "36be57fb-7219-5717-a053-6a44c083ddc3"
+}

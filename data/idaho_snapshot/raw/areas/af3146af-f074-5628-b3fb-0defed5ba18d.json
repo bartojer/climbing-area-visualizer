@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "Fin, The",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 45.82036,
+      "lng": -115.85298
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "South Fork of the Clearwater",
+      "Fin, The"
+    ],
+    "uuid": "af3146af-f074-5628-b3fb-0defed5ba18d"
+  },
+  "fetched_at": "2026-07-03T19:20:02.315564+00:00",
+  "parent_uuid": "f956d297-58e8-5dcd-86e2-1c544d110fad"
+}

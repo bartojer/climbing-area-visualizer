@@ -1,0 +1,29 @@
+{
+  "area": {
+    "area_name": "Pins And Needles (McCall Area)",
+    "children": [
+      {
+        "area_name": "Pins, The",
+        "uuid": "220f5faa-a9af-5155-a5ca-cbc251506f3a"
+      },
+      {
+        "area_name": "Needles",
+        "uuid": "c761c6ed-7ff4-5a63-bd1a-c8a41fd882df"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.729350000000004,
+      "lng": -115.848595
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Pins And Needles (McCall Area)"
+    ],
+    "uuid": "3057c7b0-1efe-5f0c-a2fb-44322d73a358"
+  },
+  "fetched_at": "2026-07-03T19:19:51.058094+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

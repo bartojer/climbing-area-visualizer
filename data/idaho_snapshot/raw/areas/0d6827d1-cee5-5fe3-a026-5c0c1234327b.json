@@ -1,0 +1,251 @@
+{
+  "area": {
+    "area_name": "06. Rock of Ages",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.72066,
+          "lng": -113.0772
+        },
+        "name": "Slow Ride",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "14879482-cfa8-5f7f-9885-b544489178bb"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.72066,
+          "lng": -113.0772
+        },
+        "name": "Purple Haze",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "27584ffa-4a01-5c38-8840-18c7ee7cce1e"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.72066,
+          "lng": -113.0772
+        },
+        "name": "Octopus's Garden",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4eca343e-e8ea-5033-be09-9703fae75ccc"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.72066,
+          "lng": -113.0772
+        },
+        "name": "Goodbye Yellow Brick Road",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "54ccc789-a4ec-54de-b468-8f0b21ccde4c"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 43.72066,
+          "lng": -113.0772
+        },
+        "name": "Go Your Own Way",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6b6355b3-9ab7-5b18-a207-39809c0bd27b"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.72066,
+          "lng": -113.0772
+        },
+        "name": "Shakin'",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "882aed1d-f04e-5ae6-9ca2-ef938f8500d3"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.72066,
+          "lng": -113.0772
+        },
+        "name": "Heart of Gold",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a3c44943-0efd-5c6d-b8ca-2e16397c7fa9"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 43.72066,
+          "lng": -113.0772
+        },
+        "name": "The Joker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a9a4ceb1-3435-5461-8430-91b87574a66d"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 43.72066,
+          "lng": -113.0772
+        },
+        "name": "Evil Ways",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "be91dba2-3e72-5ecc-8b89-504d8d5b1c4a"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.72066,
+          "lng": -113.0772
+        },
+        "name": "It's So Easy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c2cb2ce1-787e-5810-8061-0c7ac2534d3f"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.72066,
+          "lng": -113.0772
+        },
+        "name": "Orange Crush",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d42bd423-87a6-5e55-9ce2-587dd2b58043"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.72066,
+          "lng": -113.0772
+        },
+        "name": "You're So Vain",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d4bf0cb5-0339-5082-bd2a-007d51e96cef"
+      }
+    ],
+    "metadata": {
+      "lat": 43.72066,
+      "lng": -113.0772
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Mortal Earth",
+      "06. Rock of Ages"
+    ],
+    "uuid": "0d6827d1-cee5-5fe3-a026-5c0c1234327b"
+  },
+  "fetched_at": "2026-07-03T19:20:22.157646+00:00",
+  "parent_uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+}

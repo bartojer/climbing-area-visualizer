@@ -1,0 +1,38 @@
+{
+  "area": {
+    "area_name": "Bear Creek Wall",
+    "children": [
+      {
+        "area_name": "Right Flank, The",
+        "uuid": "225c6104-eead-50f0-a9df-4f02b6c595dc"
+      },
+      {
+        "area_name": "Main Wall, The",
+        "uuid": "6349be71-e26c-533c-aec4-4a5c3c40f19d"
+      },
+      {
+        "area_name": "Lower Tier",
+        "uuid": "11f19dd9-c5bc-59c7-8ed7-d3750e6895aa"
+      },
+      {
+        "area_name": "Left Side, The",
+        "uuid": "3a7e3872-d7f2-5060-a8b5-74908498b732"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.9879825,
+      "lng": -113.49402500000001
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Bear Creek Wall"
+    ],
+    "uuid": "7498becc-451e-5984-b08b-2d04a9d5f36f"
+  },
+  "fetched_at": "2026-07-03T19:19:57.894867+00:00",
+  "parent_uuid": "74992ab8-2456-5299-9b77-355c41f08e90"
+}

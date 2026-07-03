@@ -1,0 +1,30 @@
+{
+  "area": {
+    "area_name": "King on the Throne",
+    "children": [
+      {
+        "area_name": "King on the Throne - West",
+        "uuid": "78e5f77d-0fa7-5ed9-99a1-9581bfe114b7"
+      },
+      {
+        "area_name": "King on the Throne - East",
+        "uuid": "29a68900-0f5e-5f4c-9e42-897010be9848"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.08476,
+      "lng": -113.72663
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "King on the Throne"
+    ],
+    "uuid": "6418f078-2f13-5a29-97eb-07e1ff3d6df3"
+  },
+  "fetched_at": "2026-07-03T19:20:09.739317+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

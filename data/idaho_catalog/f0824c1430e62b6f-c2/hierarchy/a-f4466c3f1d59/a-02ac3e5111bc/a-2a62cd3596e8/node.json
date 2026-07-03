@@ -1,0 +1,69 @@
+{
+  "node_id": "2a62cd35-96e8-57be-b0c1-e47b5e1eab1e",
+  "source_area_uuid": "2a62cd35-96e8-57be-b0c1-e47b5e1eab1e",
+  "parent_id": "02ac3e51-11bc-5ac4-a837-7c27e05506b4",
+  "name": "dam buttress, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "dam buttress, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 4
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 4
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 7,
+  "candidate_count": 7,
+  "included_count": 7,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 44.2673,
+  "longitude": -114.7385,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.7385,
+    44.2673,
+    -114.7385,
+    44.2673
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 17,
+  "icon_id": "chart-875d6552e20d4e47"
+}

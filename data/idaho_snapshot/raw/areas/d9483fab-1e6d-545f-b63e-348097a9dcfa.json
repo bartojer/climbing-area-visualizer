@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "Tower, The",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.8638,
+      "lng": -111.15028
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Badger Creek Boulders",
+      "Tower, The"
+    ],
+    "uuid": "d9483fab-1e6d-545f-b63e-348097a9dcfa"
+  },
+  "fetched_at": "2026-07-03T19:20:20.969713+00:00",
+  "parent_uuid": "d5598407-4a9e-5e5c-b1fd-d3f7f0aea680"
+}

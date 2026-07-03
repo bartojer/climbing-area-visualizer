@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Garden Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 47.7044,
+          "lng": -116.96342
+        },
+        "name": "U-Turn",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1430a5e8-8065-55b0-b444-807c33148047"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 47.7044,
+          "lng": -116.96342
+        },
+        "name": "Excalibur",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "86fba74e-5d2e-5ad9-b0cb-e570eaec887a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1+"
+        },
+        "metadata": {
+          "lat": 47.7044,
+          "lng": -116.96342
+        },
+        "name": "Beached Whale",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8896b20f-354c-5fce-a7e0-ca33d85ca8af"
+      }
+    ],
+    "metadata": {
+      "lat": 47.7044,
+      "lng": -116.96342
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park",
+      "Garden Boulder"
+    ],
+    "uuid": "d7cd19c0-4330-59ac-a3ff-213215333379"
+  },
+  "fetched_at": "2026-07-03T19:20:13.392235+00:00",
+  "parent_uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+}

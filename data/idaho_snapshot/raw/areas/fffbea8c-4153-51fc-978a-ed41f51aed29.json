@@ -1,0 +1,250 @@
+{
+  "area": {
+    "area_name": "Outback Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 47.70493,
+          "lng": -116.96347
+        },
+        "name": "White Whale",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "02b48f83-f74b-5eec-ad76-5f47ae874b2b"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 47.70493,
+          "lng": -116.96347
+        },
+        "name": "Wall O.B.",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1587fef6-34e4-5738-bc69-10d159daf987"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 47.70493,
+          "lng": -116.96347
+        },
+        "name": "Walkabout",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "1a5179d9-0281-517c-96cc-bd038f11931c"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 47.70493,
+          "lng": -116.96347
+        },
+        "name": "Kangaroo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "30a5fb12-0280-54fa-a36b-55aafd01a44f"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 47.70493,
+          "lng": -116.96347
+        },
+        "name": "Stingray Steve",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "67292b0a-a3fa-596a-b82f-90fe4ae9344b"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 47.70493,
+          "lng": -116.96347
+        },
+        "name": "Arete",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "70d7642b-4780-50f1-9932-ebe92749800b"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 47.70493,
+          "lng": -116.96347
+        },
+        "name": "Didgerdoo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "717cba6f-47d0-5f9e-815d-1f73bc1dcb05"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 47.70493,
+          "lng": -116.96347
+        },
+        "name": "Tri-amine Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7339b8fd-c11b-53df-a33d-6f9b849b738e"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 47.70493,
+          "lng": -116.96347
+        },
+        "name": "Footprint",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "8708332d-6761-57fd-bcba-4b9e88ebd599"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 47.70493,
+          "lng": -116.96347
+        },
+        "name": "Mad Max Crax",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "997744d0-39d9-5ab8-b837-208a30424ed8"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 47.70493,
+          "lng": -116.96347
+        },
+        "name": "Crocodile Dundee",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "9f36f36b-661a-5e53-843d-395b94ab64d4"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 47.70493,
+          "lng": -116.96347
+        },
+        "name": "Barrier Reef",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "e1858223-a112-55f7-8185-42665e501564"
+      }
+    ],
+    "metadata": {
+      "lat": 47.70493,
+      "lng": -116.96347
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park",
+      "Outback Wall"
+    ],
+    "uuid": "fffbea8c-4153-51fc-978a-ed41f51aed29"
+  },
+  "fetched_at": "2026-07-03T19:20:13.073205+00:00",
+  "parent_uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+}

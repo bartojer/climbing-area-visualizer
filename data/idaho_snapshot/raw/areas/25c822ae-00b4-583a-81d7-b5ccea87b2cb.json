@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Beef Butte",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Baby Beef",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2c6f1e4b-ff06-5a96-9159-1cead8e5c193"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Chit Happens",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8684c92b-4420-5675-a6a3-4b464112a086"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12418,
+      "lng": -113.6714
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "Beef Butte"
+    ],
+    "uuid": "25c822ae-00b4-583a-81d7-b5ccea87b2cb"
+  },
+  "fetched_at": "2026-07-03T19:20:49.895098+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

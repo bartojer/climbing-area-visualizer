@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "Poultry Pillar - Wedding Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Opuntia",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2f613ed9-3067-59bc-879d-82a891b30921"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Groom with a View",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "49b1e8e6-a031-5ba2-a9f4-9b6fbf29d0e4"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "To Honor and Obey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5eee47f9-9aad-518c-b40f-feddfa126ba5"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "To Have and to Hold",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "99b7aa1f-d319-516d-ac10-b591614e0f35"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12418,
+      "lng": -113.6714
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "Poultry Pillar - Wedding Wall"
+    ],
+    "uuid": "95f7f2ee-ee16-524c-a12c-665e74044348"
+  },
+  "fetched_at": "2026-07-03T19:20:48.895854+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

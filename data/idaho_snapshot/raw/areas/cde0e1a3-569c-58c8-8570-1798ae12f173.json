@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "01. Rolling Stone",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.72111,
+          "lng": -113.07679
+        },
+        "name": "Start Me Up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "02e09be4-a748-5f18-b577-122b5d71fb8f"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 43.72111,
+          "lng": -113.07679
+        },
+        "name": "Brown Sugar",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1a7ac4b0-406d-533c-9085-8ca8b764400a"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.72111,
+          "lng": -113.07679
+        },
+        "name": "Beggar's Banquet",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2c81c560-beb2-5085-b789-1cf51bf8d47b"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 43.72111,
+          "lng": -113.07679
+        },
+        "name": "Sympathy for the Devil",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3c82ec04-e4e2-5d74-b8d4-2246a98d89b1"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.72111,
+          "lng": -113.07679
+        },
+        "name": "Monkey Man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "52849e18-4917-5ab5-ada1-c99e9b7abce6"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 43.72111,
+          "lng": -113.07679
+        },
+        "name": "Satisfaction",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bdee89f2-36f8-575f-b4d5-ece6d421ee91"
+      }
+    ],
+    "metadata": {
+      "lat": 43.72111,
+      "lng": -113.07679
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Mortal Earth",
+      "01. Rolling Stone"
+    ],
+    "uuid": "cde0e1a3-569c-58c8-8570-1798ae12f173"
+  },
+  "fetched_at": "2026-07-03T19:20:22.746260+00:00",
+  "parent_uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+}

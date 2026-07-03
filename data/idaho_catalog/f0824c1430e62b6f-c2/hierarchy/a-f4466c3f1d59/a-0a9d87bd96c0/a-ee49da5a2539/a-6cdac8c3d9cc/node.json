@@ -1,0 +1,84 @@
+{
+  "node_id": "6cdac8c3-d9cc-5613-898d-8b81f7e499ef",
+  "source_area_uuid": "6cdac8c3-d9cc-5613-898d-8b81f7e499ef",
+  "parent_id": "ee49da5a-2539-54e5-b190-7ad5ece21316",
+  "name": "Owl Cove Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Owl Cove Area"
+  ],
+  "child_ids": [
+    "f65cca65-2597-54d4-b902-d89488434c2d",
+    "8d2ac696-127a-59cd-a9cd-fac782ae8970",
+    "07a23c39-bb94-500a-ac41-2b57e6acb650",
+    "0b5632f9-e68b-51fe-a483-97115afff61d",
+    "7f37ab18-906a-5952-b260-4ee0eab3b3f7",
+    "0b79214f-32b6-5df4-8fe5-cd20bfb4b87e"
+  ],
+  "runtime_child_ids": [
+    "f65cca65-2597-54d4-b902-d89488434c2d",
+    "8d2ac696-127a-59cd-a9cd-fac782ae8970",
+    "07a23c39-bb94-500a-ac41-2b57e6acb650",
+    "0b5632f9-e68b-51fe-a483-97115afff61d",
+    "7f37ab18-906a-5952-b260-4ee0eab3b3f7",
+    "0b79214f-32b6-5df4-8fe5-cd20bfb4b87e"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 72,
+      "Trad": 5
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 84,
+  "included_count": 84,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.67307666666667,
+  "longitude": -113.00106833333332,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.0016,
+    42.67265,
+    -113.0006,
+    42.67351
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 16,
+  "icon_id": "chart-bff751d790f5775e"
+}

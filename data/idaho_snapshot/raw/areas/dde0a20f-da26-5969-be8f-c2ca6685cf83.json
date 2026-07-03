@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Texas Barbecue",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.86606,
+          "lng": -112.91872
+        },
+        "name": "Acupuncture Slab",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "063d2451-b830-5246-bd73-eb635fde5e37"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.86606,
+          "lng": -112.91872
+        },
+        "name": "Texas Barbecue",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5fb395f3-cab7-51c9-9ea7-9e562c072ec5"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.86606,
+          "lng": -112.91872
+        },
+        "name": "Weaner Dogs Ripped my Flesh",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c75f5bee-4934-5c59-821e-7254d5b60514"
+      }
+    ],
+    "metadata": {
+      "lat": 43.86606,
+      "lng": -112.91872
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Box Canyon",
+      "Texas Barbecue"
+    ],
+    "uuid": "dde0a20f-da26-5969-be8f-c2ca6685cf83"
+  },
+  "fetched_at": "2026-07-03T19:19:59.395352+00:00",
+  "parent_uuid": "c9b92ca8-27ab-5725-80f5-7c6302875b3c"
+}

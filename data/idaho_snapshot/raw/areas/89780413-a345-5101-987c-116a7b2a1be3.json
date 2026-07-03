@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Head of Sasquatch Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 45.383,
+          "lng": -116.45446
+        },
+        "name": "Night Shade",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c2a535c3-ad75-534c-930a-afa8b2849997"
+      }
+    ],
+    "metadata": {
+      "lat": 45.383,
+      "lng": -116.45446
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Riggins Limestone",
+      "Projects, The",
+      "Head of Sasquatch Wall"
+    ],
+    "uuid": "89780413-a345-5101-987c-116a7b2a1be3"
+  },
+  "fetched_at": "2026-07-03T19:20:24.556993+00:00",
+  "parent_uuid": "1513c56c-d3b1-5a01-87f9-34c9a545ee4a"
+}

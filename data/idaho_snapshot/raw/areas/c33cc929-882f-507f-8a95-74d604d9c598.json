@@ -1,0 +1,120 @@
+{
+  "area": {
+    "area_name": "Aztec",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Sacrificial Altar",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1888a109-5c69-5c06-840d-7ae9b6ef9698"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Spicy Hot Coco",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "85076b61-9b64-573d-91e9-ea83df45ec59"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "El Dorado",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b7571a0c-2b9c-5cb7-b7ee-263dac5c9c77"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "El Conquistador",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c098b1a4-aa45-5345-a150-d6f560809057"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.68163,
+          "lng": -112.98597
+        },
+        "name": "Xibalba",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c1d4481e-dff1-5cf4-b293-10ead409b537"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68163,
+      "lng": -112.98597
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Garden of the Gods",
+      "Ancient Cluster",
+      "Aztec"
+    ],
+    "uuid": "c33cc929-882f-507f-8a95-74d604d9c598"
+  },
+  "fetched_at": "2026-07-03T19:21:00.052823+00:00",
+  "parent_uuid": "be9afceb-0dbb-56bd-a98c-4651305bb9e2"
+}

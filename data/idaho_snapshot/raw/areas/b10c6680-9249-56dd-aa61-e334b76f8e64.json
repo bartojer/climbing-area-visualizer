@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Rattlesnake Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.67861,
+          "lng": -112.98656
+        },
+        "name": "Venom Crack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "445e4da8-e385-5109-bab3-5dc87a651ceb"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67861,
+      "lng": -112.98656
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Rattlesnake Boulder"
+    ],
+    "uuid": "b10c6680-9249-56dd-aa61-e334b76f8e64"
+  },
+  "fetched_at": "2026-07-03T19:20:52.212307+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

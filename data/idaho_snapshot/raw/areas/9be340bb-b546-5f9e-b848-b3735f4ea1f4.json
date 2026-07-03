@@ -1,0 +1,175 @@
+{
+  "area": {
+    "area_name": "Green Wall, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V12"
+        },
+        "metadata": {
+          "lat": 42.13758,
+          "lng": -113.6672
+        },
+        "name": "The Bag Piper",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "016154e0-7f95-5918-914f-eb709b849312"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V12"
+        },
+        "metadata": {
+          "lat": 42.13758,
+          "lng": -113.6672
+        },
+        "name": "Green In The Face",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "113d40e9-9da1-5bbe-8c1b-d74b51c624c2"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.13758,
+          "lng": -113.6672
+        },
+        "name": "Waxie Pants",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "26d27b7d-829b-5ac9-9c9d-5b70c07ca6e7"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.13758,
+          "lng": -113.6672
+        },
+        "name": "Waxie Darbles",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "639771e7-e845-5970-815b-03b52e96b78c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.13758,
+          "lng": -113.6672
+        },
+        "name": "Pissy Pants",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "718cc63b-d0fe-519c-8efd-b794be8f007f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V10"
+        },
+        "metadata": {
+          "lat": 42.13758,
+          "lng": -113.6672
+        },
+        "name": "Golden Chandelier",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7b613bf1-df44-5fee-9692-22f4244a93d1"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V9"
+        },
+        "metadata": {
+          "lat": 42.13758,
+          "lng": -113.6672
+        },
+        "name": "Heart",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a0880b6c-adc1-55df-8cf4-828068474110"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2+"
+        },
+        "metadata": {
+          "lat": 42.13758,
+          "lng": -113.6672
+        },
+        "name": "The Rail",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c6cf42d5-f8ef-5a5f-ad50-d8dbbc9310a2"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13758,
+      "lng": -113.6672
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks Bouldering",
+      "Green Wall, The"
+    ],
+    "uuid": "9be340bb-b546-5f9e-b848-b3735f4ea1f4"
+  },
+  "fetched_at": "2026-07-03T19:20:34.140618+00:00",
+  "parent_uuid": "a55b47ad-8d37-5aba-a8c1-c9a74482c738"
+}

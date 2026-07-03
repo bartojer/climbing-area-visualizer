@@ -1,0 +1,62 @@
+{
+  "area": {
+    "area_name": "Creekside Bottom",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 44.20139,
+          "lng": -116.14969
+        },
+        "name": "Beware of Meese",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "024830ab-bf40-598e-813d-03ddb3a79a8e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 44.20139,
+          "lng": -116.14969
+        },
+        "name": "Fetus Clunk",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "aae5c4fd-bc64-5b60-bf39-c77111c3c617"
+      }
+    ],
+    "metadata": {
+      "lat": 44.20139,
+      "lng": -116.14969
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "High Valley",
+      "FR 643 Boulders",
+      "Creekside Boulders",
+      "Creekside Bottom"
+    ],
+    "uuid": "dda5828a-061a-59cf-8016-325c2533f777"
+  },
+  "fetched_at": "2026-07-03T19:20:56.851278+00:00",
+  "parent_uuid": "664da9e4-7d7f-53bf-9a77-6d8e3fc9485a"
+}

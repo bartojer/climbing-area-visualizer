@@ -1,0 +1,76 @@
+{
+  "node_id": "fd25b180-b70e-5fc8-bd33-6bbc1a00e1a2",
+  "source_area_uuid": "fd25b180-b70e-5fc8-bd33-6bbc1a00e1a2",
+  "parent_id": "ee49da5a-2539-54e5-b190-7ad5ece21316",
+  "name": "Eagle Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Eagle Wall"
+  ],
+  "child_ids": [
+    "8edc3c75-27e3-5f3b-aac9-fb57a83ab547",
+    "13e0d04f-c628-550c-827b-2de7975010e9"
+  ],
+  "runtime_child_ids": [
+    "8edc3c75-27e3-5f3b-aac9-fb57a83ab547",
+    "13e0d04f-c628-550c-827b-2de7975010e9"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 43,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 46,
+  "included_count": 46,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.68142,
+  "longitude": -113.004475,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.0045,
+    42.68112,
+    -113.00445,
+    42.68172
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 16,
+  "icon_id": "chart-f9cc262b67ca42db"
+}

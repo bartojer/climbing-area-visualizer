@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Main Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V10"
+        },
+        "metadata": {
+          "lat": 43.25947,
+          "lng": -116.70688
+        },
+        "name": "Catalysis",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0abc9da2-5a3d-5356-99bf-2b3c7b171d9a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 43.25947,
+          "lng": -116.70688
+        },
+        "name": "Humping the Lorax",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c1e91c63-b84f-565c-b7c0-698d5cd93e73"
+      }
+    ],
+    "metadata": {
+      "lat": 43.25947,
+      "lng": -116.70688
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Reynolds Creek",
+      "Main Area"
+    ],
+    "uuid": "306fa72e-b285-5b0f-819e-e468031bc696"
+  },
+  "fetched_at": "2026-07-03T19:20:02.885964+00:00",
+  "parent_uuid": "64354393-7ae4-55da-becb-e4e5b4174030"
+}

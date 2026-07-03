@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "14. X-Crack Crag",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 43.72245,
+          "lng": -113.07709
+        },
+        "name": "X-Files",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a33b2fef-caa6-5778-83bc-bae3b13ed8ff"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 43.72245,
+          "lng": -113.07709
+        },
+        "name": "Exodus",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ad447aa5-92ee-5193-ba4d-1c5e5014a5ef"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.72245,
+          "lng": -113.07709
+        },
+        "name": "X-Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f9151d42-3738-54fe-acf5-deb7d193ce50"
+      }
+    ],
+    "metadata": {
+      "lat": 43.72245,
+      "lng": -113.07709
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Mortal Earth",
+      "14. X-Crack Crag"
+    ],
+    "uuid": "b48985ab-64c9-5da6-b25f-602a852a5faa"
+  },
+  "fetched_at": "2026-07-03T19:20:21.581670+00:00",
+  "parent_uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+}

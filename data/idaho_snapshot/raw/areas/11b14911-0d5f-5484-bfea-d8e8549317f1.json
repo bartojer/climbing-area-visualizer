@@ -1,0 +1,326 @@
+{
+  "area": {
+    "area_name": "Post Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 47.70358,
+          "lng": -116.95771
+        },
+        "name": "Billy Goat",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "059bfddc-dcc4-5a77-9a6d-31f3e7d42322"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 47.70358,
+          "lng": -116.95771
+        },
+        "name": "Step It Up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1dbed7e4-bfb0-5fc6-9fa2-4f3f20068432"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 47.70358,
+          "lng": -116.95771
+        },
+        "name": "Quit Your Whining",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "25aad179-26a6-523e-bbdc-eee94b5f30cd"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 47.70358,
+          "lng": -116.95771
+        },
+        "name": "Janet Jackson",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5ba8df9a-1bfc-5ef3-9d42-0e286fe996ef"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 47.70358,
+          "lng": -116.95771
+        },
+        "name": "Rolling Thunder",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "5cc48240-f1f5-58c5-8598-dd70ef4f9c10"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 47.70358,
+          "lng": -116.95771
+        },
+        "name": "War",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5ef04208-9f03-5e58-82a1-74f98bc1be74"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 47.70358,
+          "lng": -116.95771
+        },
+        "name": "End Piece Goes to Night Flight",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "77fda075-7abf-55ac-87ee-03e622c8adbe"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 47.70358,
+          "lng": -116.95771
+        },
+        "name": "The Young and the Pampered",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7ae3a939-9bdf-5afc-b21e-6da3526ce9f2"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 47.70358,
+          "lng": -116.95771
+        },
+        "name": "Big River",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b0228a76-db9f-50bd-8f59-16d7e7a08d0c"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 47.70358,
+          "lng": -116.95771
+        },
+        "name": "Quit Your Whining Direct",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b86128e9-aa1e-5ae0-a7a7-d344dd04f838"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 47.70358,
+          "lng": -116.95771
+        },
+        "name": "Cadence",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c42e54ad-f03e-58be-ba3b-ca9a8eab1de5"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 47.70358,
+          "lng": -116.95771
+        },
+        "name": "Frostbite",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "caa60654-d8a8-59d4-9440-b65ea7e7d81f"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 47.70358,
+          "lng": -116.95771
+        },
+        "name": "[Redacted]",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cbf5ed34-b75e-539b-9bb9-b9690b17604d"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 47.70358,
+          "lng": -116.95771
+        },
+        "name": "Whitewater",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "deed7645-bed0-5d9e-9662-713a4ec4f194"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 47.70358,
+          "lng": -116.95771
+        },
+        "name": "Lion of the North",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "e267ba74-1f9a-549e-8d61-c77000cc2169"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 47.70358,
+          "lng": -116.95771
+        },
+        "name": "Big River Direct",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e6e2e83a-0416-5f63-9197-ab7ba58b2856"
+      }
+    ],
+    "metadata": {
+      "lat": 47.70358,
+      "lng": -116.95771
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park",
+      "Post Wall"
+    ],
+    "uuid": "11b14911-0d5f-5484-bfea-d8e8549317f1"
+  },
+  "fetched_at": "2026-07-03T19:20:12.784309+00:00",
+  "parent_uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+}

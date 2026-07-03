@@ -1,0 +1,118 @@
+{
+  "area": {
+    "area_name": "Anteater - East",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08229,
+          "lng": -113.7218
+        },
+        "name": "No Net",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "164b9e9a-fde9-5dac-99d2-2a21729ae02f"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08229,
+          "lng": -113.7218
+        },
+        "name": "Circus Direct",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2b2ab1fa-cec1-550d-8f93-40cfcfe3a8c2"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.08229,
+          "lng": -113.7218
+        },
+        "name": "Circus Roof",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3dc9c979-024c-5857-8eb4-b86d068f1835"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08229,
+          "lng": -113.7218
+        },
+        "name": "Vulture Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "40a71885-0b50-538d-ae22-ef67a3febf6a"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.08229,
+          "lng": -113.7218
+        },
+        "name": "Flyboy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5660785a-057a-56b5-8666-5b4e6bd7bad0"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08229,
+      "lng": -113.7218
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Anteater Rock",
+      "Anteater - East"
+    ],
+    "uuid": "c9c9a958-a499-5e76-b6eb-5900c835495a"
+  },
+  "fetched_at": "2026-07-03T19:20:31.259019+00:00",
+  "parent_uuid": "9eaf6699-196a-584d-82d7-b273c524bbe6"
+}

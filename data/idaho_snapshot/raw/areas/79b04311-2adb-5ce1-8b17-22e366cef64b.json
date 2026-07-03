@@ -1,0 +1,89 @@
+{
+  "area": {
+    "area_name": "Teton Dam (Lower Teton River Canyon)",
+    "children": [
+      {
+        "area_name": "Walrus",
+        "uuid": "d5db8e8a-f3b4-5ef9-b609-a302e9dc9629"
+      },
+      {
+        "area_name": "Slabtastic (BDB cluster)",
+        "uuid": "fdd9fd5b-88f5-5f69-8883-5cae97b60650"
+      },
+      {
+        "area_name": "Quarry, The",
+        "uuid": "5aca0bcd-b152-5b0d-b439-7f94045396a1"
+      },
+      {
+        "area_name": "Power Box Boulders",
+        "uuid": "6d0a734d-6d40-58e2-ac7d-6acaee1a0257"
+      },
+      {
+        "area_name": "Mothership and Steak Boulders",
+        "uuid": "ad945c1d-f66f-569e-967f-1d19ec080522"
+      },
+      {
+        "area_name": "Lilly's Boulder",
+        "uuid": "30f50b12-4af9-591f-a2e5-8d42252e1dce"
+      },
+      {
+        "area_name": "Hobbit Rock",
+        "uuid": "e5cd306a-2d0c-5844-864a-073d09a14c94"
+      },
+      {
+        "area_name": "Gothic Boulder",
+        "uuid": "06444092-ded5-5226-aec5-e054f3958644"
+      },
+      {
+        "area_name": "Driftwood Boulder",
+        "uuid": "a7af6fe8-f3b4-5105-af22-3ec1c768fb7d"
+      },
+      {
+        "area_name": "Chick Rock (BDB cluster)",
+        "uuid": "0e5912a5-2ced-59fa-b89b-46b91b0d9d8c"
+      },
+      {
+        "area_name": "Cheese Wedge (BDB Cluster)",
+        "uuid": "cdabe84d-80ea-567b-a638-dad10f68bfc5"
+      },
+      {
+        "area_name": "Chamber, The",
+        "uuid": "ac4e7034-25bf-52b2-a0fe-a87501c1df19"
+      },
+      {
+        "area_name": "Cement Pipe Boulder",
+        "uuid": "deb0255f-5183-5124-a059-42d79d934772"
+      },
+      {
+        "area_name": "Catacombs and the Crypt (BDB cluster)",
+        "uuid": "5ddfb06c-156a-5208-9486-ed7e6549ee00"
+      },
+      {
+        "area_name": "Brad Pit Boulder",
+        "uuid": "4b2f8063-e8bb-55b5-a3a5-ea35822979cc"
+      },
+      {
+        "area_name": "Big Dam Boulder",
+        "uuid": "4d91ca09-da4f-54c7-bb80-2e08b6a3b54d"
+      },
+      {
+        "area_name": "Aromatherapy Boulder",
+        "uuid": "0dd69fa1-81db-58bc-80e7-b72df24fd379"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.90559764705882,
+      "lng": -111.54468647058822
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)"
+    ],
+    "uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+  },
+  "fetched_at": "2026-07-03T19:19:53.395086+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

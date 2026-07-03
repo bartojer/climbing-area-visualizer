@@ -1,0 +1,75 @@
+{
+  "node_id": "7b3f8a11-d169-5cfe-acf8-877c731ab11a",
+  "source_area_uuid": "7b3f8a11-d169-5cfe-acf8-877c731ab11a",
+  "parent_id": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad",
+  "name": "Mores Mountain",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Mores Mountain"
+  ],
+  "child_ids": [
+    "24a374f0-a704-5cc2-a997-031dfed6604f",
+    "06eb5e93-f9be-5a4b-a76b-4caba652d4bf"
+  ],
+  "runtime_child_ids": [
+    "24a374f0-a704-5cc2-a997-031dfed6604f",
+    "06eb5e93-f9be-5a4b-a76b-4caba652d4bf"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 11,
+  "included_count": 11,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.800025,
+  "longitude": -116.08666,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.08682,
+    43.79985,
+    -116.0865,
+    43.8002
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 16,
+  "icon_id": "chart-46fcd166463e3e72"
+}

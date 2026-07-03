@@ -1,0 +1,30 @@
+{
+  "area": {
+    "area_name": "Auger Falls Park",
+    "children": [
+      {
+        "area_name": "Moss Rock",
+        "uuid": "1f99c861-e505-5005-9725-7b0016f75c3d"
+      },
+      {
+        "area_name": "Megablock, The",
+        "uuid": "2c9463c4-e26a-5741-9e05-b66ce40273a0"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.624624999999995,
+      "lng": -114.516835
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Auger Falls Park"
+    ],
+    "uuid": "b744ebcb-cf71-5e46-8260-0782e39f6b96"
+  },
+  "fetched_at": "2026-07-03T19:20:06.553197+00:00",
+  "parent_uuid": "33ef9968-1363-5930-96e6-07b124cace10"
+}

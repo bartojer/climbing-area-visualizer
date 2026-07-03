@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Mall, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08948,
+          "lng": -113.72753
+        },
+        "name": "Masochistic Opposite",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5e2e49e0-08ed-5ee2-9095-0be83f16774d"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.08948,
+          "lng": -113.72753
+        },
+        "name": "Dragonfly",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d70eed99-6068-5572-8c7e-c66437d9e914"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08948,
+      "lng": -113.72753
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Mall, The"
+    ],
+    "uuid": "b49b1048-840f-5634-b45a-1dcde0397b29"
+  },
+  "fetched_at": "2026-07-03T19:20:08.697244+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

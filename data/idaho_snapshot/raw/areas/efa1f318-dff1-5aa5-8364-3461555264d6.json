@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "East crag",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.46002,
+      "lng": -114.34829
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Rock Creek (Croy) Bouldering",
+      "East crag"
+    ],
+    "uuid": "efa1f318-dff1-5aa5-8364-3461555264d6"
+  },
+  "fetched_at": "2026-07-03T19:19:55.740619+00:00",
+  "parent_uuid": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3"
+}

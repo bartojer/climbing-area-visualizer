@@ -1,0 +1,81 @@
+{
+  "area": {
+    "area_name": "Comp Rock - Dihedrals",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13561,
+          "lng": -113.66901
+        },
+        "name": "Rose Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3c5428d7-4b4c-5497-88a7-ca028233284d"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.13561,
+          "lng": -113.66901
+        },
+        "name": "Shut Up & Scrub",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "69051c42-1ad3-5331-88f5-e721bb1bfdb9"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.13561,
+          "lng": -113.66901
+        },
+        "name": "Unnamed 5.10d",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d8a29324-48c0-57ea-a7d0-e116b4b64cd2"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13561,
+      "lng": -113.66901
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "Comp Rock",
+      "Comp Rock - Dihedrals"
+    ],
+    "uuid": "a76fc430-476a-5d92-8d02-f864627bf367"
+  },
+  "fetched_at": "2026-07-03T19:20:58.084137+00:00",
+  "parent_uuid": "17364357-af19-5c53-9397-9f4f8da25523"
+}

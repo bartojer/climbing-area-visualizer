@@ -1,0 +1,97 @@
+{
+  "area": {
+    "area_name": "Desperate Wall (Blackfoot River Canyon)",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.2564,
+          "lng": -112.0388
+        },
+        "name": "The Hidden",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "135d55c5-de3a-53b6-bac3-8803226f5e3d"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 43.2564,
+          "lng": -112.0388
+        },
+        "name": "Cliffhanger",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "99310bdb-d645-5289-a683-9f709262af01"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.2564,
+          "lng": -112.0388
+        },
+        "name": "Desperado",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b96a447c-4224-56de-a183-3ef5983080b3"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.2564,
+          "lng": -112.0388
+        },
+        "name": "The Widowmaker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ec18e25f-8b0d-5628-9eaf-56bdaae744a1"
+      }
+    ],
+    "metadata": {
+      "lat": 43.2564,
+      "lng": -112.0388
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Desperate Wall (Blackfoot River Canyon)"
+    ],
+    "uuid": "8e90f9df-9e30-5aaa-b21d-0b8f6cc66cff"
+  },
+  "fetched_at": "2026-07-03T19:19:54.128761+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

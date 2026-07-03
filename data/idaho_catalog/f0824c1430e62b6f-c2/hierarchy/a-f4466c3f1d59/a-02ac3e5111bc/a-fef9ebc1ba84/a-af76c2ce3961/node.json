@@ -1,0 +1,78 @@
+{
+  "node_id": "af76c2ce-3961-5581-b998-1bd01df6c5ea",
+  "source_area_uuid": "af76c2ce-3961-5581-b998-1bd01df6c5ea",
+  "parent_id": "fef9ebc1-ba84-53b0-b5ac-b9919207aeb6",
+  "name": "Discovery Wall, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Fins, The",
+    "Discovery Wall, The"
+  ],
+  "child_ids": [
+    "228dddd2-4006-576d-9cff-6e9dcf1592a4",
+    "e04a0b98-94ca-5ed0-8a12-29d214c83b6f",
+    "2295b4fa-b59b-59c2-a777-f446adbd3c1c"
+  ],
+  "runtime_child_ids": [
+    "228dddd2-4006-576d-9cff-6e9dcf1592a4",
+    "e04a0b98-94ca-5ed0-8a12-29d214c83b6f",
+    "2295b4fa-b59b-59c2-a777-f446adbd3c1c"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 25,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 14,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 39,
+  "included_count": 39,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.72720999999999,
+  "longitude": -113.08171,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.08171,
+    43.72721,
+    -113.08171,
+    43.72721
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 16,
+  "icon_id": "chart-b0bab8dbb84bb602"
+}

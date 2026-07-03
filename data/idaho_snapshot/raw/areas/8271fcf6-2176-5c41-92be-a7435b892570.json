@@ -1,0 +1,40 @@
+{
+  "area": {
+    "area_name": "Palisades Quarry Ridge",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.1809,
+          "lng": -111.1281
+        },
+        "name": "Ghost Horse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c770fa0d-ae7c-57be-8fc7-e0e9bd42094c"
+      }
+    ],
+    "metadata": {
+      "lat": 43.1809,
+      "lng": -111.1281
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Palisades Quarry Ridge"
+    ],
+    "uuid": "8271fcf6-2176-5c41-92be-a7435b892570"
+  },
+  "fetched_at": "2026-07-03T19:19:54.128761+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

@@ -1,0 +1,72 @@
+{
+  "node_id": "c7c95ce2-d47d-5d72-a550-b4d74b626c66",
+  "source_area_uuid": "c7c95ce2-d47d-5d72-a550-b4d74b626c66",
+  "parent_id": "05545efe-f26a-561c-9a78-e7cee62e121d",
+  "name": "Black Pine Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "South Fork of the Clearwater",
+    "Lightning Dome",
+    "Lightning Dome - Left Side",
+    "Black Pine Area"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 4,
+  "candidate_count": 4,
+  "included_count": 4,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.82036,
+  "longitude": -115.85298,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -115.85298,
+    45.82036,
+    -115.85298,
+    45.82036
+  ],
+  "depth": 5,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-8769cb94e7d3c242"
+}

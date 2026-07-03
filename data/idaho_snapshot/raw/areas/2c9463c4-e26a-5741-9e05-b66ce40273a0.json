@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "Megablock, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.62546,
+          "lng": -114.51874
+        },
+        "name": "Ride the Wave",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0fa8dab7-79da-508d-8961-f968a5f1168f"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.62546,
+          "lng": -114.51874
+        },
+        "name": "Ahoy Pahoehoe",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "183e4d5b-5742-545a-a29d-3f678986dd3c"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.62546,
+          "lng": -114.51874
+        },
+        "name": "Scour Power",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d7623ab1-e275-5813-ab8c-3e3aee53f77f"
+      }
+    ],
+    "metadata": {
+      "lat": 42.62546,
+      "lng": -114.51874
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Auger Falls Park",
+      "Megablock, The"
+    ],
+    "uuid": "2c9463c4-e26a-5741-9e05-b66ce40273a0"
+  },
+  "fetched_at": "2026-07-03T19:20:27.434653+00:00",
+  "parent_uuid": "b744ebcb-cf71-5e46-8260-0782e39f6b96"
+}

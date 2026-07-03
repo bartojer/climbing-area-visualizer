@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "Game Show Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.67634,
+          "lng": -113.01014
+        },
+        "name": "What's My Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "157eed73-b506-5cbb-bfcc-9341f2fc23bf"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67634,
+          "lng": -113.01014
+        },
+        "name": "What's Behind Door #3?",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6799dd32-0732-5274-909e-0bd1b642e3ae"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67634,
+          "lng": -113.01014
+        },
+        "name": "Password",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bf21d844-2d19-5e54-a446-c97661da6578"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.67634,
+          "lng": -113.01014
+        },
+        "name": "The Price is Right",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c48a97aa-6137-569d-8621-d18fa6833a54"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 42.67634,
+          "lng": -113.01014
+        },
+        "name": "The Gong Show",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cde86355-7fab-55c2-abd7-490754ddc324"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.67634,
+          "lng": -113.01014
+        },
+        "name": "T. S. Productions",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ce5bd5b0-d2ca-5957-adb7-9b07d223e567"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67634,
+      "lng": -113.01014
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Game Show Wall"
+    ],
+    "uuid": "5fcc6898-0fcb-56fe-90dc-3e353d03e586"
+  },
+  "fetched_at": "2026-07-03T19:20:19.674579+00:00",
+  "parent_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+}

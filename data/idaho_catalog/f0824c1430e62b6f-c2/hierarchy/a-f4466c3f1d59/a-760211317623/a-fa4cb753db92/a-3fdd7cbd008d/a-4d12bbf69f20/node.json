@@ -1,0 +1,71 @@
+{
+  "node_id": "4d12bbf6-9f20-574d-bd12-9fb55cf40eb8",
+  "source_area_uuid": "4d12bbf6-9f20-574d-bd12-9fb55cf40eb8",
+  "parent_id": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa",
+  "name": "Hostess Gully - West Corridor",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "Castle Rocks",
+    "Hostess Gully - West Corridor"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 9,
+      "Trad": 4
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 9,
+      "Trad": 4
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 9,
+      "Trad": 4
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 9,
+      "Trad": 4
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 26,
+  "candidate_count": 26,
+  "included_count": 26,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.12433,
+  "longitude": -113.67199,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.67199,
+    42.12433,
+    -113.67199,
+    42.12433
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-c3942f4ccb2e74b1"
+}

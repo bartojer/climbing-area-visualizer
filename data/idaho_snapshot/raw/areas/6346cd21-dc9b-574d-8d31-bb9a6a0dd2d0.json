@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "Super Hits - Bloody Fingers",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08728,
+          "lng": -113.72925
+        },
+        "name": "New Toy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2042bdb9-6424-549a-8a6e-072fb9c53eb0"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08728,
+          "lng": -113.72925
+        },
+        "name": "Mystery Achievement",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2c623691-cd96-5b04-8f03-b63d0d8457e8"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08728,
+          "lng": -113.72925
+        },
+        "name": "Twist and Crawl",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "67f32003-5562-5520-acdd-17a1fd37afd6"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08728,
+          "lng": -113.72925
+        },
+        "name": "Bloody Fingers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8630de83-12fb-5070-bed3-b73f372411c2"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.08728,
+          "lng": -113.72925
+        },
+        "name": "Chimney",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e58b29ff-1080-5f56-842c-2e4c175b73dd"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08728,
+          "lng": -113.72925
+        },
+        "name": "Double Vision",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f554acdb-652c-5aef-b3eb-de0a1bcf1f6f"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08728,
+      "lng": -113.72925
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Breadloaves",
+      "Super Hits - Bloody Fingers"
+    ],
+    "uuid": "6346cd21-dc9b-574d-8d31-bb9a6a0dd2d0"
+  },
+  "fetched_at": "2026-07-03T19:20:30.603431+00:00",
+  "parent_uuid": "d666a404-5c2b-5e93-b458-e8e3b80f63ed"
+}

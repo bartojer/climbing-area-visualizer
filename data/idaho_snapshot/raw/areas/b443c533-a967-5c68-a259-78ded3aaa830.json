@@ -1,0 +1,155 @@
+{
+  "area": {
+    "area_name": "03. JR\u2019s Place",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.72184,
+          "lng": -113.06829
+        },
+        "name": "Rastaman",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "37a02ea0-51e2-5db4-be6e-2aa9c3a3ad33"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72184,
+          "lng": -113.06829
+        },
+        "name": "Bully Pulpit",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6eb300be-f20a-508c-ac15-ea6c2e2a6f58"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.72184,
+          "lng": -113.06829
+        },
+        "name": "Homo Erectus",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "78aa2426-14e5-51eb-a5c8-d4ad44eea6c3"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72184,
+          "lng": -113.06829
+        },
+        "name": "Astro Poodle",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "99168557-6b15-5041-8578-ec8bd8a753f9"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 42.72184,
+          "lng": -113.06829
+        },
+        "name": "AstroBear",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a66d6d18-0b18-5782-978c-fe80835c3211"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.72184,
+          "lng": -113.06829
+        },
+        "name": "Caveman",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c54ae857-b297-5c68-9652-fc431a505bec"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.72184,
+          "lng": -113.06829
+        },
+        "name": "Rough Rider",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fb7fee5a-627f-50ee-9071-f7abc6d65bfa"
+      }
+    ],
+    "metadata": {
+      "lat": 42.72184,
+      "lng": -113.06829
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "03. JR\u2019s Place"
+    ],
+    "uuid": "b443c533-a967-5c68-a259-78ded3aaa830"
+  },
+  "fetched_at": "2026-07-03T19:20:17.184702+00:00",
+  "parent_uuid": "90daed56-2f77-5441-ab9f-234bade219df"
+}

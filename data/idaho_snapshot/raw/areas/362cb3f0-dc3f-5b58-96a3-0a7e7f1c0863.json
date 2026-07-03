@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Sun Slab",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.86301,
+          "lng": -112.92034
+        },
+        "name": "Curious George",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "20fd37a1-306e-5708-84b6-fccfaab45ce0"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.86301,
+          "lng": -112.92034
+        },
+        "name": "Ms. Rumphius",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7cfa67d4-3373-5d22-a348-8bf66e5a9d5c"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.86301,
+          "lng": -112.92034
+        },
+        "name": "The Grinch",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a73a7bf5-93c2-5243-b7c8-ca495bc85e70"
+      }
+    ],
+    "metadata": {
+      "lat": 43.86301,
+      "lng": -112.92034
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Box Canyon",
+      "Sun Slab"
+    ],
+    "uuid": "362cb3f0-dc3f-5b58-96a3-0a7e7f1c0863"
+  },
+  "fetched_at": "2026-07-03T19:19:59.395352+00:00",
+  "parent_uuid": "c9b92ca8-27ab-5725-80f5-7c6302875b3c"
+}

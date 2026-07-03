@@ -1,0 +1,213 @@
+{
+  "area": {
+    "area_name": "12. Cannonball Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.72184,
+          "lng": -113.0781
+        },
+        "name": "Nowhere Man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0f27de31-5154-5a47-8a3a-3e0530ca5d9a"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.72184,
+          "lng": -113.0781
+        },
+        "name": "100",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2e17cd24-4a72-57e5-b7e6-17c4a17d86b4"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.72184,
+          "lng": -113.0781
+        },
+        "name": "Cherry Bomb",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "38da9e34-45c2-58de-8b15-8aff14292238"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.72184,
+          "lng": -113.0781
+        },
+        "name": "Jaws",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3c9da894-b08a-52dc-8b67-f5cc5724d429"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.72184,
+          "lng": -113.0781
+        },
+        "name": "Dreams Die Hard",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3f32a0c8-d6af-5be2-a37e-c40b300373ef"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.72184,
+          "lng": -113.0781
+        },
+        "name": "Won't Back Down",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "995da7c9-71d3-5e7d-822f-a79d294a2c83"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.72184,
+          "lng": -113.0781
+        },
+        "name": "Anyway You Want It",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c2396499-bac4-5ee5-8c55-cffe07fb0bce"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.72184,
+          "lng": -113.0781
+        },
+        "name": "Eye in the Sky",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cd03b414-2379-5702-a70f-9dc6d27c2857"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.72184,
+          "lng": -113.0781
+        },
+        "name": "Stir It Up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e41331ba-1d1e-53fb-92e0-6a9ea1700207"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.72184,
+          "lng": -113.0781
+        },
+        "name": "Dreamer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f0960716-5297-5a5f-9e42-36ac8b354216"
+      }
+    ],
+    "metadata": {
+      "lat": 43.72184,
+      "lng": -113.0781
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Mortal Earth",
+      "12. Cannonball Wall"
+    ],
+    "uuid": "160fc1c9-8a58-5334-9f45-0e3ebf63d0f4"
+  },
+  "fetched_at": "2026-07-03T19:20:21.581670+00:00",
+  "parent_uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+}

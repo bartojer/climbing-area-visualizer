@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Volcom Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.45865,
+          "lng": -114.34659
+        },
+        "name": "Volcom chimney",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "46e73edd-cab2-5033-b4d4-68a877d9fffd"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.45865,
+          "lng": -114.34659
+        },
+        "name": "Volcom slab",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "59c7614b-4ae8-53c5-ab83-78bd56740b23"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.45865,
+          "lng": -114.34659
+        },
+        "name": "Q traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "93e6313f-e11a-55a0-b0b4-dee538eb265a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.45865,
+          "lng": -114.34659
+        },
+        "name": "Dab if you do, damned if you don\u2019t",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f7457128-d93b-57d0-85df-7210d4475dd1"
+      }
+    ],
+    "metadata": {
+      "lat": 43.45865,
+      "lng": -114.34659
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Rock Creek (Croy) Bouldering",
+      "Volcom Boulder"
+    ],
+    "uuid": "92f8d6de-b6d1-53a3-8d5e-d786e6626933"
+  },
+  "fetched_at": "2026-07-03T19:19:55.408043+00:00",
+  "parent_uuid": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3"
+}

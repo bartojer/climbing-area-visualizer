@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "Upper Broadloaves - North",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08838,
+          "lng": -113.7291
+        },
+        "name": "The Black Hand",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "07445114-8ad4-53f5-a2e5-af307ff0ef5f"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.08838,
+          "lng": -113.7291
+        },
+        "name": "Stolen Thunder",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "16dfd4f9-99c3-50ef-b193-503e7c1df497"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08838,
+          "lng": -113.7291
+        },
+        "name": "Interceptor",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3a0d32a4-1f02-597a-9d9d-a8fa6a40c239"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08838,
+          "lng": -113.7291
+        },
+        "name": "Tide Country",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "62bf1941-3411-51e0-8a67-2efae3972988"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08838,
+          "lng": -113.7291
+        },
+        "name": "Route 66",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6ab0bca4-abb5-5cc9-acf2-ced2d4f64c2c"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.08838,
+          "lng": -113.7291
+        },
+        "name": "Savage Attack!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6c17a396-81f2-5e01-9f29-0c6e1736ed74"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08838,
+      "lng": -113.7291
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Breadloaves",
+      "Upper Broadloaves - North"
+    ],
+    "uuid": "34306b1a-0019-524f-b971-d3ff62d204df"
+  },
+  "fetched_at": "2026-07-03T19:20:30.200134+00:00",
+  "parent_uuid": "d666a404-5c2b-5e93-b458-e8e3b80f63ed"
+}

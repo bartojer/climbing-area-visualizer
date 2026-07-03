@@ -1,0 +1,154 @@
+{
+  "area": {
+    "area_name": "dam buttress, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 44.2673,
+          "lng": -114.7385
+        },
+        "name": "Kung fu orgy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "37975b43-1ca2-5c15-bc4a-a1a30200d2c3"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 44.2673,
+          "lng": -114.7385
+        },
+        "name": "Eddy out",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7424f630-863a-5ee1-aa60-f3fd55f8c52c"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 44.2673,
+          "lng": -114.7385
+        },
+        "name": "Dam nation",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "814121eb-12e6-5123-86e2-6c1fa3321ef0"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 44.2673,
+          "lng": -114.7385
+        },
+        "name": "What the salmon said when it hit the wall",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a41a4bf4-39ba-52bc-ba14-f3b9f2629f9e"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 44.2673,
+          "lng": -114.7385
+        },
+        "name": "The fish ladder",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c9d37f33-9fcc-5be5-8f86-1a51f087f34c"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 44.2673,
+          "lng": -114.7385
+        },
+        "name": "Kung fu fighting( everybody was )",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e2518b4e-c3b1-5a55-b751-dc0a636c8a2f"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 44.2673,
+          "lng": -114.7385
+        },
+        "name": "Hydro electric",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f971082d-b903-51b2-a985-a2aab218ccf5"
+      }
+    ],
+    "metadata": {
+      "lat": 44.2673,
+      "lng": -114.7385
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "dam buttress, The"
+    ],
+    "uuid": "2a62cd35-96e8-57be-b0c1-e47b5e1eab1e"
+  },
+  "fetched_at": "2026-07-03T19:19:48.436022+00:00",
+  "parent_uuid": "02ac3e51-11bc-5ac4-a837-7c27e05506b4"
+}

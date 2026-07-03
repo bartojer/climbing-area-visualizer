@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "04. Burning Spear",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.71993,
+          "lng": -113.07668
+        },
+        "name": "Light My Fire",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2457a422-4cf9-5530-a270-7688fc06fc6b"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.71993,
+          "lng": -113.07668
+        },
+        "name": "Burning Spear",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "889a490b-ebbd-50d5-b7b8-630de791b0a3"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 43.71993,
+          "lng": -113.07668
+        },
+        "name": "Born to Be Wild",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a3d0a2d1-17ba-5016-98ac-6815826fe143"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 43.71993,
+          "lng": -113.07668
+        },
+        "name": "Maybe I'm Amazed",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c9276432-8804-5f05-b6ff-585640a5324e"
+      }
+    ],
+    "metadata": {
+      "lat": 43.71993,
+      "lng": -113.07668
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Mortal Earth",
+      "04. Burning Spear"
+    ],
+    "uuid": "d2afe53b-fb85-5185-a2a8-84896019688c"
+  },
+  "fetched_at": "2026-07-03T19:20:22.746260+00:00",
+  "parent_uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+}

@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Betty Boop Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.46297,
+          "lng": -114.35234
+        },
+        "name": "Flapper Vision",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "42cb034c-eb20-554f-8fb7-a11da867a767"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-2"
+        },
+        "metadata": {
+          "lat": 43.46297,
+          "lng": -114.35234
+        },
+        "name": "Steve Irwin",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "57dc4319-e6ec-5baa-80ac-7b39e0a79d6e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.46297,
+          "lng": -114.35234
+        },
+        "name": "Propane In a Blender",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ca563b30-a1d5-5759-b928-83f061118a19"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.46297,
+          "lng": -114.35234
+        },
+        "name": "No Protection",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f74c860a-1e72-59d8-a73c-f54011f9c4c3"
+      }
+    ],
+    "metadata": {
+      "lat": 43.46297,
+      "lng": -114.35234
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Rock Creek (Croy) Bouldering",
+      "Betty Boop Boulder"
+    ],
+    "uuid": "9206b0fb-f478-5aaf-be6e-fd876f5f8f70"
+  },
+  "fetched_at": "2026-07-03T19:19:56.159405+00:00",
+  "parent_uuid": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3"
+}

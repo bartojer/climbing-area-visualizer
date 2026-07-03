@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "Aspen Boulder and outlying areas, The",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.96591,
+      "lng": -116.05341
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "McCall Area",
+      "Aspen Boulder and outlying areas, The"
+    ],
+    "uuid": "11c8619e-99c3-566b-a70b-7a9b6ee4c20c"
+  },
+  "fetched_at": "2026-07-03T19:20:03.500063+00:00",
+  "parent_uuid": "016bf552-895c-5457-baee-c47b6382ae93"
+}

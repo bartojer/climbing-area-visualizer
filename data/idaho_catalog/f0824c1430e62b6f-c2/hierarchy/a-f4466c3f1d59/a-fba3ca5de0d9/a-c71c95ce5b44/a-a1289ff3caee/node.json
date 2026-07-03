@@ -1,0 +1,70 @@
+{
+  "node_id": "a1289ff3-caee-58cc-a50e-2f5f074195d9",
+  "source_area_uuid": "a1289ff3-caee-58cc-a50e-2f5f074195d9",
+  "parent_id": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c",
+  "name": "Face Canyon",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Black Cliffs",
+    "Face Canyon"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 4
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 10,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 4
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 10,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 16,
+  "candidate_count": 16,
+  "included_count": 16,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.53309,
+  "longitude": -116.07777,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.07777,
+    43.53309,
+    -116.07777,
+    43.53309
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-a6a1a32398ae55b1"
+}

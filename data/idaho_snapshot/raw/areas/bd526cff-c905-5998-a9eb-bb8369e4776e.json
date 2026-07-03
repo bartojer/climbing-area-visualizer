@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Lost Arrow Spire",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.08568,
+          "lng": -113.71267
+        },
+        "name": "Fists of Fury",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4e2afd30-4b67-5b7a-b4f8-6a505360d091"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08568,
+          "lng": -113.71267
+        },
+        "name": "Dying for Exposure",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "78854733-6bfe-5c3b-9219-533dc887d7e0"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08568,
+          "lng": -113.71267
+        },
+        "name": "Forkash & Riches",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9aed05f1-bf2f-5065-8bcf-8d6444d785d0"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.08568,
+          "lng": -113.71267
+        },
+        "name": "Ischemic Pain / Body Buster",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a26c7b18-f88c-58a6-ad76-267c58c75195"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08568,
+          "lng": -113.71267
+        },
+        "name": "Lost Arrow",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d587efd1-a27e-56cb-9915-d960fe7e3896"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08568,
+      "lng": -113.71267
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Lost Arrow Spire"
+    ],
+    "uuid": "bd526cff-c905-5998-a9eb-bb8369e4776e"
+  },
+  "fetched_at": "2026-07-03T19:20:08.971095+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

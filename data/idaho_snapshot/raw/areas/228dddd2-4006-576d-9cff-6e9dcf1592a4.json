@@ -1,0 +1,194 @@
+{
+  "area": {
+    "area_name": "Mothership Sector",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Mothership",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "25b2a6cd-0349-5990-adcd-816dffabe7ea"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13b"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Yellowbrick Road",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "67323fb5-844e-522a-8359-512e508e756f"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12+"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Skeletor",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6a692cd8-7185-5d54-8295-9d248285941b"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13b"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Bare Knuckle Boxer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8b83dc92-92c8-53d8-8afd-fc82d13f8077"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Bushido",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ac4e6551-6a1b-5a25-98b7-f2e096f49e42"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Mission Control",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cc3a7d3c-382f-519a-8c69-1d592433a2c8"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Hapachulo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cf5866d0-b24e-57ac-8eeb-e7c8cfa8f471"
+      },
+      {
+        "grades": {
+          "french": "8a+",
+          "yds": "5.13c"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "La Cabanita Especial",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e0a30e0f-8d08-597c-adc4-0ce99ab12df9"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12c/d"
+        },
+        "metadata": {
+          "lat": 43.72721,
+          "lng": -113.08171
+        },
+        "name": "Gulag Dance Party",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fd572e04-1c39-5b56-a411-4a04ff6fcf2e"
+      }
+    ],
+    "metadata": {
+      "lat": 43.72721,
+      "lng": -113.08171
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Discovery Wall, The",
+      "Mothership Sector"
+    ],
+    "uuid": "228dddd2-4006-576d-9cff-6e9dcf1592a4"
+  },
+  "fetched_at": "2026-07-03T19:20:23.037160+00:00",
+  "parent_uuid": "af76c2ce-3961-5581-b998-1bd01df6c5ea"
+}

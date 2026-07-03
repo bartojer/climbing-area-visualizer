@@ -1,0 +1,71 @@
+{
+  "node_id": "8f56f165-a5cd-5e53-91b6-543f07b15de7",
+  "source_area_uuid": "8f56f165-a5cd-5e53-91b6-543f07b15de7",
+  "parent_id": "52463b99-18c4-5cdb-bcec-8fade08baf21",
+  "name": "Rabbit's Tail",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Rabbit Rock",
+    "Rabbit's Tail"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 2,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.08287,
+  "longitude": -113.71975,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.71975,
+    42.08287,
+    -113.71975,
+    42.08287
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-00d2b36c0ae7a808"
+}

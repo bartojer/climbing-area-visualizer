@@ -1,0 +1,649 @@
+{
+  "area": {
+    "area_name": "04. Send Town",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Wild Thing",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0002e209-e7bf-5ee6-9751-e6567aa6ca23"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13-"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Chaos (Open project)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "06c3cd44-1662-58cb-ad0f-2cdebf2ca7bf"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Ms. Snatchural",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1a9f2135-af63-55f9-a564-eedf8ddd0941"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Futurama",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "28b0cb63-4a3f-539c-a67c-82a90b582dd6"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "The Gloves Come Off",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "30365360-0534-57cd-97e6-02817b1cdf2e"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Buck Fever",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3f5383a1-3d09-511c-b682-c68be8eb4fe3"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Holier Than Thou",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "49e6be1f-db0f-51c3-9f27-391e80c4b928"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Holey Moley",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4a2d92c9-2b61-5c5b-9886-5c21b876ef63"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Road Warrior",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4c554ce9-81cd-5f7b-8699-0228e25813d3"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Barely Legal",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4d7f9c8b-bc3e-5c45-a481-52d0032d3f4a"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Rocktoberfest",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "58cbf5ff-df04-5a2d-bb7d-9e017ef5cbc1"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Beginning of the End (aka JR\u2019s An Asshole)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "668aa412-031e-531a-8671-e8f01dfc8fc8"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Black Ops",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "777d7091-cd56-517f-bcfd-7082455c649f"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Egomaniacs",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7b6731e7-c68c-55e5-9c7e-5cfd24a8ce4d"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Black Lung",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "81c76fd7-8625-57d8-bb86-eb10d46b5fb6"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Sandstorm",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "81d06208-05ef-5b16-9301-f2698fabff16"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Holey Roller",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "89e47291-55ff-5d5a-b36e-0c43d3af6498"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Dust Devil",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9bfbf707-d592-52aa-8f36-33cb5b42e422"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "The Whuppin\u2019",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9ebbefee-23b0-546a-904a-c0aeb72fb374"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Desert Solitaire",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a19395a3-cf7f-5688-940f-ba46618b3d5d"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Entropy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a800adee-4dbc-54cc-a635-315bd79b67bb"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Mad Max",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ae5ab37b-6e46-5970-9d8b-99ba7c369fd0"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Danger Zone",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b54a5fa6-5f67-5a6a-803e-b52d3916e58f"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Thor\u2019s Hammer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c0cf7fca-9d74-5516-a6b9-8fde8741080b"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Beat Down",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c2620fc4-d6ca-5c1a-ab3e-d431c1e9d5ce"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Steep Thrills",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c26c18c2-608d-5b98-9696-944436bdf3a8"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "The Gloves Go On",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cc67fead-3c0d-54b0-ba1f-fa13654c6fb7"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12+"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Shogun",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d1cd5bde-f926-5abc-8a0e-d393f857236c"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "No Time",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dcf01dc3-337f-5c5e-b16f-04dd665c4432"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Caleb\u2019s Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e4fd73ca-cc09-5ec5-a789-371735bf9a66"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Jailbait",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e62ad528-7fa6-557f-8052-43e6efc08063"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Warpath",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e7813f23-be4b-5efe-8dea-db2e418d3e67"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.72206,
+          "lng": -113.06776
+        },
+        "name": "Flop Sweat",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fd6c3f89-696b-5850-b3e9-5704cb3ce9fc"
+      }
+    ],
+    "metadata": {
+      "lat": 42.72206,
+      "lng": -113.06776
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "04. Send Town"
+    ],
+    "uuid": "481f1d0f-4893-5686-9a2a-cccfd4dab62e"
+  },
+  "fetched_at": "2026-07-03T19:20:17.184702+00:00",
+  "parent_uuid": "90daed56-2f77-5441-ab9f-234bade219df"
+}

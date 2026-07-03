@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Harrison Peak",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.68799,
+          "lng": -116.64632
+        },
+        "name": "Keystone Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0c5d48f3-f8b6-5fbd-abfe-be793296344b"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 48.68799,
+          "lng": -116.64632
+        },
+        "name": "South Face Standard Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "102965b1-88eb-5850-b4a8-4a987d256d82"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.68799,
+          "lng": -116.64632
+        },
+        "name": "Running Flakes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "12991589-85ac-567b-9e18-276fc10366d1"
+      },
+      {
+        "grades": {
+          "french": "4a",
+          "yds": "5.4"
+        },
+        "metadata": {
+          "lat": 48.68799,
+          "lng": -116.64632
+        },
+        "name": "Beehive Five",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c553d202-e778-593b-8498-a7a63d7c8f2f"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 48.68799,
+          "lng": -116.64632
+        },
+        "name": "Twin Flakes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f87e365b-2607-5528-9e6f-8444d81f689e"
+      }
+    ],
+    "metadata": {
+      "lat": 48.68799,
+      "lng": -116.64632
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Selkirk Crest, The",
+      "Harrison Peak"
+    ],
+    "uuid": "d0ef304d-0888-5574-8b9d-c95d36549b8f"
+  },
+  "fetched_at": "2026-07-03T19:20:12.174035+00:00",
+  "parent_uuid": "ad2a37f4-8c08-5e60-910d-bfbb1b703748"
+}

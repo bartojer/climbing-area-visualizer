@@ -1,0 +1,244 @@
+{
+  "schema_version": 2,
+  "build_id": "f0824c1430e62b6f-c2",
+  "capture_id": "f0824c1430e62b6f",
+  "root_node_id": "f4466c3f-1d59-56da-9fa9-8ef51d12d53e",
+  "area_node_count": 759,
+  "synthetic_node_count": 0,
+  "display_node_count": 489,
+  "unique_icon_count": 471,
+  "candidate_route_count": 3920,
+  "included_route_count": 3050,
+  "excluded_route_count": 870,
+  "root_matrix": {
+    "5.9 and lower": {
+      "Top rope": 205,
+      "Sport": 351,
+      "Trad": 453
+    },
+    "5.10-5.12": {
+      "Top rope": 182,
+      "Sport": 1419,
+      "Trad": 362
+    },
+    "5.13+": {
+      "Top rope": 1,
+      "Sport": 74,
+      "Trad": 3
+    }
+  },
+  "root_exclusions": {
+    "bouldering": 863,
+    "mixed": 6,
+    "not top rope, sport, or trad": 1
+  },
+  "zoom_feature_counts": {
+    "4": 1,
+    "5": 5,
+    "6": 6,
+    "7": 31,
+    "8": 49,
+    "9": 62,
+    "10": 77,
+    "11": 90,
+    "12": 102,
+    "13": 122,
+    "14": 179,
+    "15": 223,
+    "16": 298
+  },
+  "validation": {
+    "zoom_conservation": true,
+    "unmappable_positive_nodes": 0,
+    "maximum_tree_depth": 6,
+    "collapsed_unary_nodes": 15,
+    "coordinate_sources": {
+      "openbeta": 504
+    },
+    "zoom_feature_counts": {
+      "4": 1,
+      "5": 5,
+      "6": 6,
+      "7": 31,
+      "8": 49,
+      "9": 62,
+      "10": 77,
+      "11": 90,
+      "12": 102,
+      "13": 122,
+      "14": 179,
+      "15": 223,
+      "16": 298
+    },
+    "projected_icon_collisions": {
+      "4": {
+        "close_pair_count": 0,
+        "nodes_with_neighbor_within_32px": 0,
+        "coincident_node_count": 0,
+        "minimum_distance_pixels": null
+      },
+      "5": {
+        "close_pair_count": 0,
+        "nodes_with_neighbor_within_32px": 0,
+        "coincident_node_count": 0,
+        "minimum_distance_pixels": 39.581
+      },
+      "6": {
+        "close_pair_count": 0,
+        "nodes_with_neighbor_within_32px": 0,
+        "coincident_node_count": 0,
+        "minimum_distance_pixels": 85.736
+      },
+      "7": {
+        "close_pair_count": 0,
+        "nodes_with_neighbor_within_32px": 0,
+        "coincident_node_count": 0,
+        "minimum_distance_pixels": 40.274
+      },
+      "8": {
+        "close_pair_count": 0,
+        "nodes_with_neighbor_within_32px": 0,
+        "coincident_node_count": 0,
+        "minimum_distance_pixels": 37.879
+      },
+      "9": {
+        "close_pair_count": 0,
+        "nodes_with_neighbor_within_32px": 0,
+        "coincident_node_count": 0,
+        "minimum_distance_pixels": 37.247
+      },
+      "10": {
+        "close_pair_count": 0,
+        "nodes_with_neighbor_within_32px": 0,
+        "coincident_node_count": 0,
+        "minimum_distance_pixels": 38.438
+      },
+      "11": {
+        "close_pair_count": 0,
+        "nodes_with_neighbor_within_32px": 0,
+        "coincident_node_count": 0,
+        "minimum_distance_pixels": 37.51
+      },
+      "12": {
+        "close_pair_count": 0,
+        "nodes_with_neighbor_within_32px": 0,
+        "coincident_node_count": 0,
+        "minimum_distance_pixels": 37.56
+      },
+      "13": {
+        "close_pair_count": 0,
+        "nodes_with_neighbor_within_32px": 0,
+        "coincident_node_count": 0,
+        "minimum_distance_pixels": 39.017
+      },
+      "14": {
+        "close_pair_count": 0,
+        "nodes_with_neighbor_within_32px": 0,
+        "coincident_node_count": 0,
+        "minimum_distance_pixels": 36.637
+      },
+      "15": {
+        "close_pair_count": 0,
+        "nodes_with_neighbor_within_32px": 0,
+        "coincident_node_count": 0,
+        "minimum_distance_pixels": 36.874
+      },
+      "16": {
+        "close_pair_count": 0,
+        "nodes_with_neighbor_within_32px": 0,
+        "coincident_node_count": 0,
+        "minimum_distance_pixels": 36.028
+      }
+    },
+    "audit_only_omissions": {
+      "4": {
+        "candidate_routes": 0,
+        "exclusions": {}
+      },
+      "5": {
+        "candidate_routes": 0,
+        "exclusions": {}
+      },
+      "6": {
+        "candidate_routes": 222,
+        "exclusions": {
+          "bouldering": 222
+        }
+      },
+      "7": {
+        "candidate_routes": 562,
+        "exclusions": {
+          "bouldering": 561,
+          "mixed": 1
+        }
+      },
+      "8": {
+        "candidate_routes": 562,
+        "exclusions": {
+          "bouldering": 561,
+          "mixed": 1
+        }
+      },
+      "9": {
+        "candidate_routes": 563,
+        "exclusions": {
+          "bouldering": 561,
+          "mixed": 2
+        }
+      },
+      "10": {
+        "candidate_routes": 563,
+        "exclusions": {
+          "bouldering": 561,
+          "mixed": 2
+        }
+      },
+      "11": {
+        "candidate_routes": 711,
+        "exclusions": {
+          "bouldering": 709,
+          "mixed": 2
+        }
+      },
+      "12": {
+        "candidate_routes": 711,
+        "exclusions": {
+          "bouldering": 709,
+          "mixed": 2
+        }
+      },
+      "13": {
+        "candidate_routes": 751,
+        "exclusions": {
+          "bouldering": 749,
+          "mixed": 2
+        }
+      },
+      "14": {
+        "candidate_routes": 760,
+        "exclusions": {
+          "bouldering": 758,
+          "mixed": 2
+        }
+      },
+      "15": {
+        "candidate_routes": 762,
+        "exclusions": {
+          "bouldering": 760,
+          "mixed": 2
+        }
+      },
+      "16": {
+        "candidate_routes": 827,
+        "exclusions": {
+          "bouldering": 825,
+          "mixed": 2
+        }
+      }
+    }
+  },
+  "runtime_catalog": "runtime/catalog.json",
+  "runtime_zoom_dir": "runtime/zoom",
+  "runtime_icon_dir": "runtime/icons",
+  "hierarchy_dir": "hierarchy"
+}

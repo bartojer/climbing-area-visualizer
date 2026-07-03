@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "03. Alt Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 43.71977,
+          "lng": -113.07604
+        },
+        "name": "Bang and Blame",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1758243f-fd0b-5db0-b960-006ffa633c63"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.71977,
+          "lng": -113.07604
+        },
+        "name": "Nevermind",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "47c6fba3-3636-5171-a10c-86751e62b7a0"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 43.71977,
+          "lng": -113.07604
+        },
+        "name": "Give It Away",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7ad225d2-c696-5748-8007-1b941c00e285"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.71977,
+          "lng": -113.07604
+        },
+        "name": "Dookie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8e4ece9f-3ec7-5617-b50a-c71158c6eb25"
+      }
+    ],
+    "metadata": {
+      "lat": 43.71977,
+      "lng": -113.07604
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Mortal Earth",
+      "03. Alt Rock"
+    ],
+    "uuid": "cae1fe30-6b06-53e2-a6cb-8dab8b8cee5a"
+  },
+  "fetched_at": "2026-07-03T19:20:22.746260+00:00",
+  "parent_uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+}

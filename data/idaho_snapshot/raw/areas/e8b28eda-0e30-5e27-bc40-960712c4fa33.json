@@ -1,0 +1,34 @@
+{
+  "area": {
+    "area_name": "Playground, The",
+    "children": [
+      {
+        "area_name": "Llama boulder, The",
+        "uuid": "447b58e0-d992-51af-a449-132da9a7b4eb"
+      },
+      {
+        "area_name": "Brad's Pit",
+        "uuid": "344f5fd7-00f6-58d2-8b60-388739b2db06"
+      },
+      {
+        "area_name": "Bee's Knees",
+        "uuid": "c9a7431a-06af-50c4-91dd-39b35f088f50"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.73441,
+      "lng": -116.1377
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Bogus Boulders",
+      "Playground, The"
+    ],
+    "uuid": "e8b28eda-0e30-5e27-bc40-960712c4fa33"
+  },
+  "fetched_at": "2026-07-03T19:20:04.500484+00:00",
+  "parent_uuid": "ec2fe27f-3c61-557c-bb29-9d7b0e7ed570"
+}

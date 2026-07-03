@@ -1,0 +1,30 @@
+{
+  "area": {
+    "area_name": "Window Rock",
+    "children": [
+      {
+        "area_name": "Window Rock - West",
+        "uuid": "4ecffed8-2273-5724-9319-2369c79d73f2"
+      },
+      {
+        "area_name": "Window Rock - East",
+        "uuid": "c1d94d8b-67eb-539c-be97-be7ca0bf5fd6"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.085679999999996,
+      "lng": -113.72270499999999
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Window Rock"
+    ],
+    "uuid": "ab78d129-309c-5f6d-8085-f9f23df201ae"
+  },
+  "fetched_at": "2026-07-03T19:20:07.783463+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

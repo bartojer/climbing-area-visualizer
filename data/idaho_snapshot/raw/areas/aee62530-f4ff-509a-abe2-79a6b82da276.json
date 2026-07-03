@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Red Arete",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.80729,
+          "lng": -114.25756
+        },
+        "name": "Corner Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "221e134d-d116-504a-b2f6-4013b8a81ee5"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.80729,
+          "lng": -114.25756
+        },
+        "name": "Old Ten-A",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5c86c159-1d19-529f-b293-61db1f119de8"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 43.80729,
+          "lng": -114.25756
+        },
+        "name": "Local Color",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8235c2aa-499a-580e-94c2-dd14cc8665b2"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 43.80729,
+          "lng": -114.25756
+        },
+        "name": "Layback Flake",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a93ebb2d-9b48-5e6f-b7c8-065c6fa22deb"
+      }
+    ],
+    "metadata": {
+      "lat": 43.80729,
+      "lng": -114.25756
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Trail Creek - Sun Valley, Idaho",
+      "Red Arete"
+    ],
+    "uuid": "aee62530-f4ff-509a-abe2-79a6b82da276"
+  },
+  "fetched_at": "2026-07-03T19:19:58.216386+00:00",
+  "parent_uuid": "24461060-662e-5615-8e14-dbc0132a0f8d"
+}

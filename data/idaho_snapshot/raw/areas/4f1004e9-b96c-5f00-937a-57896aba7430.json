@@ -1,0 +1,29 @@
+{
+  "area": {
+    "area_name": "Riggins Limestone",
+    "children": [
+      {
+        "area_name": "Amphitheater, The",
+        "uuid": "89f3c83b-f157-5c06-92c2-362e1f91efcc"
+      },
+      {
+        "area_name": "Projects, The",
+        "uuid": "1513c56c-d3b1-5a01-87f9-34c9a545ee4a"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 45.385745,
+      "lng": -116.44489416666667
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Riggins Limestone"
+    ],
+    "uuid": "4f1004e9-b96c-5f00-937a-57896aba7430"
+  },
+  "fetched_at": "2026-07-03T19:19:51.058094+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

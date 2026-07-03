@@ -1,0 +1,71 @@
+{
+  "node_id": "07a23c39-bb94-500a-ac41-2b57e6acb650",
+  "source_area_uuid": "07a23c39-bb94-500a-ac41-2b57e6acb650",
+  "parent_id": "6cdac8c3-d9cc-5613-898d-8b81f7e499ef",
+  "name": "Lower Tier of the Asylum Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Owl Cove Area",
+    "Lower Tier of the Asylum Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 20,
+      "Trad": 4
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 20,
+      "Trad": 4
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 24,
+  "candidate_count": 24,
+  "included_count": 24,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.67316,
+  "longitude": -113.00091,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.00091,
+    42.67316,
+    -113.00091,
+    42.67316
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-efc56f3ac4de47f9"
+}

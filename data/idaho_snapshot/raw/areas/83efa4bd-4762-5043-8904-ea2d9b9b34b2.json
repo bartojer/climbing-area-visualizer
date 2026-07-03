@@ -1,0 +1,479 @@
+{
+  "area": {
+    "area_name": "Rural Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Sunshine",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "047bc7f4-3610-596b-bf37-4d2c42634f13"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "G.I. Joe",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "095808bb-8c99-58de-85d4-81f0396691ed"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Moonbeam",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "205157e4-bd11-5fa2-aac5-ba265da79a7e"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Butt Cleavage",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "23297b08-3699-5f1d-ac68-68ab15b113ef"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Coyote Bait",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2b9fa0e0-211f-54b1-b4e0-b642f48f3523"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Wide Load",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "34dba88f-af3f-5cb3-a0e8-ff18593113c4"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Fire Inside",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3694ccce-b59f-5255-afc3-373691e594c4"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Tick Fever",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3ee45ca2-1995-5d5c-8ed1-0ae0cefe96e5"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Prize Fight",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "42b9a984-52cc-5fd1-8c22-3fa8cb87154a"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Rosy the Riveter",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "45228eb3-3da4-54f9-9fe0-56af2d2ff28a"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Barbie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "474b722d-370a-5161-b168-22c69915a358"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Rodeo Queen",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5d097dc4-948f-5403-9b43-e3f3a62e7103"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Famous Potatoes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "62e980be-e615-567e-9c1a-56e84d0d2862"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Burnt Toast",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7f80d6f8-c1b9-5ded-bc69-a03021ebf9bb"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Biscuits and Gravy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "90501145-da6c-5539-bcc6-0d24e90451e5"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Sunny Side Up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "b66a39c3-2281-571f-ba79-5dc740d2748a"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Rawhide",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c28b5b6a-c8e9-5fa2-9131-b406508dcea7"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Fire Flies",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c9d12f73-59c6-5519-bab1-5ab267fe5506"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Whining Babies",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "d383444b-e33b-5781-a83c-909a9bea8348"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Working Man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f099f0b3-5843-5871-bb3b-7add023ff4d3"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10c/d"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Totally Agricultural",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f102d934-572c-5d1b-a135-1aaa2d819b03"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Cracker Jacker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f21006c4-20cd-5771-8ff4-fa2abb65990f"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Lolita",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f47f7d4b-5fba-5e2f-b40f-487afd6b6274"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.67674,
+          "lng": -113.00573
+        },
+        "name": "Migrant Labor",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ff7e5af6-82bf-5233-b56d-345c845ef9a0"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67674,
+      "lng": -113.00573
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "All American Area",
+      "Rural Wall"
+    ],
+    "uuid": "83efa4bd-4762-5043-8904-ea2d9b9b34b2"
+  },
+  "fetched_at": "2026-07-03T19:20:56.272861+00:00",
+  "parent_uuid": "40b9201e-c77a-5f36-8f31-31a644afd84e"
+}

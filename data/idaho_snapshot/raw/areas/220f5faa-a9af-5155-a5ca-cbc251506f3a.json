@@ -1,0 +1,30 @@
+{
+  "area": {
+    "area_name": "Pins, The",
+    "children": [
+      {
+        "area_name": "Terrapin",
+        "uuid": "e40f50c6-f5a4-5d62-b6eb-b70d9afed7f9"
+      },
+      {
+        "area_name": "Patina Pin",
+        "uuid": "8ccfcadc-5a09-5bab-a653-07e425b04283"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.725930000000005,
+      "lng": -115.86955
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Pins And Needles (McCall Area)",
+      "Pins, The"
+    ],
+    "uuid": "220f5faa-a9af-5155-a5ca-cbc251506f3a"
+  },
+  "fetched_at": "2026-07-03T19:20:03.831573+00:00",
+  "parent_uuid": "3057c7b0-1efe-5f0c-a2fb-44322d73a358"
+}

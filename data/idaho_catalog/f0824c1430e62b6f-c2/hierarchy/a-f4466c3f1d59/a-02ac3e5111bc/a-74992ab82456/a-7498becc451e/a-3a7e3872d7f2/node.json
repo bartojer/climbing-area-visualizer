@@ -1,0 +1,71 @@
+{
+  "node_id": "3a7e3872-d7f2-5060-a8b5-74908498b732",
+  "source_area_uuid": "3a7e3872-d7f2-5060-a8b5-74908498b732",
+  "parent_id": "7498becc-451e-5984-b08b-2d04a9d5f36f",
+  "name": "Left Side, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Lost River Range",
+    "Bear Creek Wall",
+    "Left Side, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 6
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 6
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 6,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.9876,
+  "longitude": -113.49358,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.49358,
+    43.9876,
+    -113.49358,
+    43.9876
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-d617770a017fa8cf"
+}

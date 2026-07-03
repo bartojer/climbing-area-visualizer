@@ -1,0 +1,70 @@
+{
+  "node_id": "34e3a22f-e23b-582a-bc8b-a5b250e51b7d",
+  "source_area_uuid": "34e3a22f-e23b-582a-bc8b-a5b250e51b7d",
+  "parent_id": "c9b92ca8-27ab-5725-80f5-7c6302875b3c",
+  "name": "Narrows Right Side, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Box Canyon",
+    "Narrows Right Side, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.86941,
+  "longitude": -112.91581,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.91581,
+    43.86941,
+    -112.91581,
+    43.86941
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-2714894bc418dcbd"
+}

@@ -1,0 +1,212 @@
+{
+  "area": {
+    "area_name": "Bedrock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46228,
+          "lng": -114.35206
+        },
+        "name": "Barney Rubble",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0c82d499-29c2-505e-bd2e-b03f9ab4d0bf"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.46228,
+          "lng": -114.35206
+        },
+        "name": "Wilma\u2019s way",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "65943f37-75ac-5138-af29-81c08063b602"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.46228,
+          "lng": -114.35206
+        },
+        "name": "Pebbles",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6ea909b8-9e3b-59fd-af9c-ba5591c471e6"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.46228,
+          "lng": -114.35206
+        },
+        "name": "Yabadabadoo!",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7483a4b6-2753-5656-9e37-1f6213406743"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46228,
+          "lng": -114.35206
+        },
+        "name": "Dino\u2019s dyno",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "81af7df9-9b74-53aa-a280-2ec5697b69f9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46228,
+          "lng": -114.35206
+        },
+        "name": "Betty\u2019s crack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "98714e82-c33e-5d92-a836-4f029f5dd238"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.46228,
+          "lng": -114.35206
+        },
+        "name": "Fred\u2019s forehead",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b77a78df-982d-58c0-a7c1-b61466bad2a2"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.46228,
+          "lng": -114.35206
+        },
+        "name": "Bamm Bamm",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dd72948e-75f0-582d-9a68-0cb5bb6fa5f4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.46228,
+          "lng": -114.35206
+        },
+        "name": "Twinkle toes",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e55749c9-c1ef-59cd-8659-d870a8fde97b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.46228,
+          "lng": -114.35206
+        },
+        "name": "Flintstoned",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ec770c76-eafd-5e3c-b1a0-83e5241f0984"
+      }
+    ],
+    "metadata": {
+      "lat": 43.46228,
+      "lng": -114.35206
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Rock Creek (Croy) Bouldering",
+      "Bedrock"
+    ],
+    "uuid": "7e505490-9c4d-5738-b0ff-6d7001b7567d"
+  },
+  "fetched_at": "2026-07-03T19:19:56.159405+00:00",
+  "parent_uuid": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3"
+}

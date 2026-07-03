@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Filing Cabinet, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.08106,
+          "lng": -113.72077
+        },
+        "name": "Combat Conditions",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ca86b621-64af-50d1-aa97-df087dec3e1a"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 42.08106,
+          "lng": -113.72077
+        },
+        "name": "Sabotage",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cf784e47-0ba8-5a6f-b5b8-8fb86cf52597"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08106,
+      "lng": -113.72077
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Filing Cabinet, The"
+    ],
+    "uuid": "e3e05e15-6aaf-51fd-aac0-4951811bcf98"
+  },
+  "fetched_at": "2026-07-03T19:20:10.076844+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

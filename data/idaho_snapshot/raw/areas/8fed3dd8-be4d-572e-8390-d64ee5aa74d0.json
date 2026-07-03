@@ -1,0 +1,62 @@
+{
+  "area": {
+    "area_name": "Crumbly Boulder (Site 17)",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-"
+        },
+        "metadata": {
+          "lat": 42.07315,
+          "lng": -113.70781
+        },
+        "name": "Jiji's Path",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0dd8d72b-fa66-5593-ad20-30a776062aa3"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.07315,
+          "lng": -113.70781
+        },
+        "name": "Pine in the Butt",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fcef1858-426a-5ce1-9bc2-18e596ea6232"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07315,
+      "lng": -113.70781
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Campground 5-19 Circuit",
+      "Crumbly Boulder (Site 17)"
+    ],
+    "uuid": "8fed3dd8-be4d-572e-8390-d64ee5aa74d0"
+  },
+  "fetched_at": "2026-07-03T19:20:57.761962+00:00",
+  "parent_uuid": "4114cad6-60cb-5d15-936d-0798a862a6ce"
+}

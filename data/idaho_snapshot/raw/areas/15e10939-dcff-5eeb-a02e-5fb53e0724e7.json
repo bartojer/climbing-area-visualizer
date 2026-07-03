@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Arena, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 43.59297,
+          "lng": -116.14497
+        },
+        "name": "Road Runner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "bda66e34-7d09-5d76-ba87-3423ca9c4775"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.59297,
+          "lng": -116.14497
+        },
+        "name": "Dihedrral",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "c61bf182-9189-5f16-bcb9-d0b854891fd0"
+      }
+    ],
+    "metadata": {
+      "lat": 43.59297,
+      "lng": -116.14497
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Table Rock",
+      "Arena, The"
+    ],
+    "uuid": "15e10939-dcff-5eeb-a02e-5fb53e0724e7"
+  },
+  "fetched_at": "2026-07-03T19:20:00.913728+00:00",
+  "parent_uuid": "ede80cab-7601-5f2f-801b-6ab48c26d132"
+}

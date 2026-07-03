@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "South Face",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 48.78559,
+      "lng": -116.72045
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Lion's Head",
+      "South Face"
+    ],
+    "uuid": "d1f99479-5e53-5cc1-9c51-8bbc42609143"
+  },
+  "fetched_at": "2026-07-03T19:20:13.692960+00:00",
+  "parent_uuid": "948ebe41-ebb2-591c-af7c-9714e770e94f"
+}

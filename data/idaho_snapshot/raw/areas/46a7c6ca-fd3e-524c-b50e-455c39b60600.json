@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Tahitian Rocks",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 42.09151,
+          "lng": -113.70618
+        },
+        "name": "Roratonga",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1e3cfb08-3880-5a09-b892-a0c29a71c4bc"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.09151,
+          "lng": -113.70618
+        },
+        "name": "The Good Stuff",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7b4f139f-a717-58e2-8e59-a675e8529ef2"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.09151,
+          "lng": -113.70618
+        },
+        "name": "Bora Bora",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c19ac069-b28c-564f-af48-3180bd31a1e3"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.09151,
+          "lng": -113.70618
+        },
+        "name": "Bikini Candy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c55d3c45-1369-55db-ab97-9bcca358276e"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.09151,
+          "lng": -113.70618
+        },
+        "name": "Chip Seal",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ed9bfbe4-63ea-5c5a-b38d-08b93ed7d1f9"
+      }
+    ],
+    "metadata": {
+      "lat": 42.09151,
+      "lng": -113.70618
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Tahitian Rocks"
+    ],
+    "uuid": "46a7c6ca-fd3e-524c-b50e-455c39b60600"
+  },
+  "fetched_at": "2026-07-03T19:20:07.200048+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

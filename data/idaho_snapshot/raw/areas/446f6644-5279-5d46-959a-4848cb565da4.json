@@ -1,0 +1,269 @@
+{
+  "area": {
+    "area_name": "Populace Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.53639,
+          "lng": -116.08633
+        },
+        "name": "Mood Swing",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0dcc2cea-5375-502f-949b-66c6d3430f02"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.53639,
+          "lng": -116.08633
+        },
+        "name": "Sweet and Sour",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1f6f7d0d-9040-5276-b8cc-1c9887222b7f"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.53639,
+          "lng": -116.08633
+        },
+        "name": "Mean Adene",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1fdf4f26-6f75-5726-a892-5f23e736c321"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.53639,
+          "lng": -116.08633
+        },
+        "name": "Populace Offwidth",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2d3b54c1-5cce-51f0-b011-d7d315859e87"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.53639,
+          "lng": -116.08633
+        },
+        "name": "Stems and Jammies",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4f11840c-3a37-54e6-aa07-1983111557bb"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.53639,
+          "lng": -116.08633
+        },
+        "name": "Sweet Adene",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7a6e2ccf-1ff4-505b-8aa9-dc1c81befae2"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.53639,
+          "lng": -116.08633
+        },
+        "name": "White Wash",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7bbe6b4d-4f5a-59e4-9473-d81e0e14232e"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.53639,
+          "lng": -116.08633
+        },
+        "name": "Little Nest",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "816364e5-3848-58ef-bae8-8e74f4b32f28"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.53639,
+          "lng": -116.08633
+        },
+        "name": "BSU Fantasy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9d751430-d475-5da3-a937-d810f15649a3"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.53639,
+          "lng": -116.08633
+        },
+        "name": "Perception vs. Reality",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a63e69b5-cfe5-5969-8d2d-576201b5bef3"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.53639,
+          "lng": -116.08633
+        },
+        "name": "School Daze",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b632b5e6-f991-5c8f-871a-170741f00886"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.53639,
+          "lng": -116.08633
+        },
+        "name": "Jungle Book",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "baeaff1d-b8a7-5612-a513-f7164adec6d7"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 43.53639,
+          "lng": -116.08633
+        },
+        "name": "Furst As Sent",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "bc2d52f7-d1f8-57c8-9ad9-4d518d3c9ddb"
+      }
+    ],
+    "metadata": {
+      "lat": 43.53639,
+      "lng": -116.08633
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Black Cliffs",
+      "Populace Wall"
+    ],
+    "uuid": "446f6644-5279-5d46-959a-4848cb565da4"
+  },
+  "fetched_at": "2026-07-03T19:20:04.890048+00:00",
+  "parent_uuid": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c"
+}

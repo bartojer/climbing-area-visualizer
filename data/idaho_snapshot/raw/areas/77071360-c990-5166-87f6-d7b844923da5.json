@@ -1,0 +1,346 @@
+{
+  "area": {
+    "area_name": "All American Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "Pretty Woman",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "01efdbb8-c0f5-527d-a7a3-faec5b09767d"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "If I Had An English Accent",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0f5eac4e-78ea-5452-82ad-b44433db1a94"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "Main Street",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "1263cb4b-7ee6-5854-b78d-3feb3fe7f3ee"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "Kitty Hawk",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "14061835-27d3-5e0d-a53e-15f76f51cf45"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "Ugly Old Man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "31e4970d-3f0a-57ac-8d2d-6acc61619be2"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "Sticky Situation",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3621cd3f-134c-5e38-9c15-bd92f7b29cc1"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "Banana Splits",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "456e37c6-5bcc-59f5-a001-e56fceb9c3b5"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "Wall Street",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "56afe789-cb26-5c79-8323-c3f948cf1263"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "Gear Jammer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "611a91e6-cea2-5dcf-91d0-7418054f2e7c"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "All American Man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6800310f-3a6a-53aa-ac28-c3d122634cf2"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "Peanut Gallery",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "68f410f8-0e2b-5e5c-acf1-df6744f40e35"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "Fried Chicken",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6ffbeeae-fce1-5bd1-a76a-9c2e1eacda44"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "Fireworks on the Fourth",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "88da60d9-a122-5c32-91da-82e6bcde6e69"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "Snickers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8e64a006-5dab-5dc4-a0d0-decb5283408a"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "Miss American Pie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bedde371-a2f4-54a8-b04d-4c21e368462c"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "Rock-A-Billy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bf397b34-49eb-5f7b-a4f1-bff7e9eabc20"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67677,
+          "lng": -113.00652
+        },
+        "name": "Little Big Man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c0a7a125-f128-5f30-b286-59ce89b100f9"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67677,
+      "lng": -113.00652
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "All American Area",
+      "All American Wall"
+    ],
+    "uuid": "77071360-c990-5166-87f6-d7b844923da5"
+  },
+  "fetched_at": "2026-07-03T19:20:56.272861+00:00",
+  "parent_uuid": "40b9201e-c77a-5f36-8f31-31a644afd84e"
+}

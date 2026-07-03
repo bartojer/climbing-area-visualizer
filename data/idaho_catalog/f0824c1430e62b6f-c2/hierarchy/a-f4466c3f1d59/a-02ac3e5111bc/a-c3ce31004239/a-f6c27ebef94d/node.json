@@ -1,0 +1,74 @@
+{
+  "node_id": "f6c27ebe-f94d-5e22-8a92-4259ad6a4146",
+  "source_area_uuid": "f6c27ebe-f94d-5e22-8a92-4259ad6a4146",
+  "parent_id": "c3ce3100-4239-5735-9ad4-47fc7799f57d",
+  "name": "Manning Crevice Bridge Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Riggins",
+    "Manning Crevice Bridge Area"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 4
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 4
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 9,
+  "candidate_count": 9,
+  "included_count": 7,
+  "direct_exclusions": {
+    "bouldering": 2
+  },
+  "exclusions": {
+    "bouldering": 2
+  },
+  "latitude": 45.40157,
+  "longitude": -116.11719,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.11719,
+    45.40157,
+    -116.11719,
+    45.40157
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 17,
+  "icon_id": "chart-0cc8aeb3911c3146"
+}

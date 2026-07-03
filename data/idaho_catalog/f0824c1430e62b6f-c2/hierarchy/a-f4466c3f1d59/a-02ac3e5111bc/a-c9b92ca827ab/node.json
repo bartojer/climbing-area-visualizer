@@ -1,0 +1,89 @@
+{
+  "node_id": "c9b92ca8-27ab-5725-80f5-7c6302875b3c",
+  "source_area_uuid": "c9b92ca8-27ab-5725-80f5-7c6302875b3c",
+  "parent_id": "02ac3e51-11bc-5ac4-a837-7c27e05506b4",
+  "name": "Box Canyon",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Box Canyon"
+  ],
+  "child_ids": [
+    "dde0a20f-da26-5969-be8f-c2ca6685cf83",
+    "362cb3f0-dc3f-5b58-96a3-0a7e7f1c0863",
+    "9ce9a6a2-9602-5862-aa3e-f12e4b3d0a9e",
+    "9de771b5-b56e-5ee4-b45b-7b7a39b12bf4",
+    "34e3a22f-e23b-582a-bc8b-a5b250e51b7d",
+    "11d1c1ee-02f3-5262-b960-8ba78ef5fb38",
+    "470d0cd1-ca8f-5401-8894-c6db552d10f8",
+    "4b102cce-e246-5830-9760-70beec754d55",
+    "7240b540-5a6e-53bf-834f-3051462958d6"
+  ],
+  "runtime_child_ids": [
+    "dde0a20f-da26-5969-be8f-c2ca6685cf83",
+    "362cb3f0-dc3f-5b58-96a3-0a7e7f1c0863",
+    "9ce9a6a2-9602-5862-aa3e-f12e4b3d0a9e",
+    "9de771b5-b56e-5ee4-b45b-7b7a39b12bf4",
+    "34e3a22f-e23b-582a-bc8b-a5b250e51b7d",
+    "11d1c1ee-02f3-5262-b960-8ba78ef5fb38",
+    "470d0cd1-ca8f-5401-8894-c6db552d10f8",
+    "4b102cce-e246-5830-9760-70beec754d55",
+    "7240b540-5a6e-53bf-834f-3051462958d6"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 6,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 15,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 24,
+  "included_count": 24,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.865764444444444,
+  "longitude": -112.91776666666667,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.92034,
+    43.86112,
+    -112.9155,
+    43.86941
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 14,
+  "icon_id": "chart-045ea7b881b754d1"
+}

@@ -1,0 +1,102 @@
+{
+  "area": {
+    "area_name": "Castle Rocks",
+    "children": [
+      {
+        "area_name": "West Side - Excalibur Area",
+        "uuid": "3c184035-e748-500d-880b-62bb2f222b89"
+      },
+      {
+        "area_name": "West Buttress - South",
+        "uuid": "ab5f679d-68fc-5fac-86d5-6ac102974b3c"
+      },
+      {
+        "area_name": "Warrior Rock",
+        "uuid": "6933b77c-ecf2-59fe-add6-52c8179074bb"
+      },
+      {
+        "area_name": "Tiny Town",
+        "uuid": "04b1f311-2851-531c-9c79-f01fe4e1dd98"
+      },
+      {
+        "area_name": "Sawtooth, The",
+        "uuid": "d0c8de47-9f5b-5474-9d5b-993e6fac54bb"
+      },
+      {
+        "area_name": "Saddle Horn",
+        "uuid": "15d84bdb-ea1d-5cab-b96c-251fde63cf20"
+      },
+      {
+        "area_name": "Poultry Pillar - West",
+        "uuid": "673cffdf-bbf3-5f43-8879-ddf4406bd912"
+      },
+      {
+        "area_name": "Poultry Pillar - Wedding Wall",
+        "uuid": "95f7f2ee-ee16-524c-a12c-665e74044348"
+      },
+      {
+        "area_name": "O-Town Spire West",
+        "uuid": "3a15cd43-148c-5cfa-bde5-39df309ad2d0"
+      },
+      {
+        "area_name": "Liberator of Baghdad Rock",
+        "uuid": "30fdfcf9-26f3-55eb-bae3-66cd9dbabb0f"
+      },
+      {
+        "area_name": "Kid Rock",
+        "uuid": "ee32ff41-ee25-5751-a7ef-0d5cda63a0c3"
+      },
+      {
+        "area_name": "Johnny Cash",
+        "uuid": "d96a64cf-0835-5c37-b32d-b5603a85b328"
+      },
+      {
+        "area_name": "Hostess Gully - West Corridor",
+        "uuid": "4d12bbf6-9f20-574d-bd12-9fb55cf40eb8"
+      },
+      {
+        "area_name": "Egg Wall",
+        "uuid": "e8cc4453-8ee8-542c-a782-cff9913c5319"
+      },
+      {
+        "area_name": "Cryin Shame Boulder",
+        "uuid": "2d1a77b9-88e9-5dd1-98d8-863f1fda46a6"
+      },
+      {
+        "area_name": "Crack House, The",
+        "uuid": "a3599981-af73-5c5d-b3b9-433008f0ca3a"
+      },
+      {
+        "area_name": "Castle Rock - South Face",
+        "uuid": "4adc957a-1f48-5ce7-a8fd-b8c0808aba86"
+      },
+      {
+        "area_name": "Castle Rock - North Spur",
+        "uuid": "d15e1237-7caf-5bf7-8c9a-d88c0ed45d3b"
+      },
+      {
+        "area_name": "Castle Rock - East Face",
+        "uuid": "bb43101f-5cff-5f2b-8abd-fdfd75629b92"
+      },
+      {
+        "area_name": "Beef Butte",
+        "uuid": "25c822ae-00b4-583a-81d7-b5ccea87b2cb"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.15371650000001,
+      "lng": -113.64571249999999
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks"
+    ],
+    "uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+  },
+  "fetched_at": "2026-07-03T19:20:12.174035+00:00",
+  "parent_uuid": "fa4cb753-db92-5c55-a1c5-a6d400b57edd"
+}

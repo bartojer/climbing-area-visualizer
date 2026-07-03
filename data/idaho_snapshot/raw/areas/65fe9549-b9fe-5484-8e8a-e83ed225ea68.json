@@ -1,0 +1,270 @@
+{
+  "area": {
+    "area_name": "3 Air Thee Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Sherlock Moans",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0f6c72b2-5e48-5a18-90df-1df2f4a836c7"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Slip Slid'n Away",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "289ea835-e002-5f42-8c1a-bbebfa790441"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "All Riled Up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "5375b36d-79cf-5d1e-8322-d8f42eff7be7"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Air Thee Well",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "69089dbb-aa2e-54ad-819e-f87089eba25b"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Country Rhodes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6fb67d30-1229-5479-b7e6-2951f0c81994"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Streets of Fire",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7432c10d-a374-536e-9856-88f8b1d4b9fb"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Be Scared And Hold On Tight",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8199ac0a-3de7-53a5-9264-cdd3e22bf46c"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Cruisen'n The Strip",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a8422b65-9cc3-5d0b-bdca-8498e1d92b46"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Freeway",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c66ac727-97af-5a28-8115-e5884e0d8b63"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Off-Ramp",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d04eef4b-28a8-52c6-a483-4c212b9066b0"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Grease Monkey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e976aeab-e91f-5423-9ccb-c04fa4c9953e"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Overpass",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f9b616b6-c6af-5f9c-9e61-af245d6a7819"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.67509,
+          "lng": -112.99827
+        },
+        "name": "Ted's Date Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "fdb09a0a-2104-59da-8a43-e8001510ec5d"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67509,
+      "lng": -112.99827
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Main Wall",
+      "3 Air Thee Wall"
+    ],
+    "uuid": "65fe9549-b9fe-5484-8e8a-e83ed225ea68"
+  },
+  "fetched_at": "2026-07-03T19:20:55.531711+00:00",
+  "parent_uuid": "7c378e70-5a23-541c-beca-8d6b7977e7aa"
+}

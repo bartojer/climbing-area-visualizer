@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Lion's Head",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.0917,
+          "lng": -113.6982
+        },
+        "name": "Lion Cling",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a14b78d2-f880-55f7-9d44-bd9d3d89fdd0"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 42.0917,
+          "lng": -113.6982
+        },
+        "name": "Lion of Judah",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c6651a5a-5bbb-53ca-8f36-d2e370b454ad"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.0917,
+          "lng": -113.6982
+        },
+        "name": "Hakuna Matada",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eb62101d-b3bb-5708-a96d-82e72cc27212"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.0917,
+          "lng": -113.6982
+        },
+        "name": "Simba's Pride",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fbb20b1c-c89f-522d-b52c-f6a56bfd3d26"
+      }
+    ],
+    "metadata": {
+      "lat": 42.0917,
+      "lng": -113.6982
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Lion's Head"
+    ],
+    "uuid": "085d0260-c0ac-52ee-bf1f-35d0f4a12173"
+  },
+  "fetched_at": "2026-07-03T19:20:08.971095+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

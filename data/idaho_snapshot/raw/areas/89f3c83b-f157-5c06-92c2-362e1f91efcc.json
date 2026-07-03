@@ -1,0 +1,383 @@
+{
+  "area": {
+    "area_name": "Amphitheater, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "8a+",
+          "yds": "5.13c"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Chunder",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0b72af53-31d6-51a3-8721-75699c0e187e"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Free Ballin'",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "166557b3-3359-5c21-8f4a-2cbb22a3b4c8"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "A day in the Wife",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1f8d557e-255e-53f7-9b2d-f966b6f83093"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12c/d"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Hole",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2a158e02-abd2-59fc-8c02-2816a54160b0"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13b"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Boo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2a9056fb-1af4-5129-bab5-95aaf4065546"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Devil Drives a Deere",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "41b1e8d1-7e8f-5e46-b4d5-130538af3d5e"
+      },
+      {
+        "grades": {
+          "french": "8b",
+          "yds": "5.13d"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "John Deere",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4a41fd59-5a24-5179-b638-6113e05966e3"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Lard",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "672d5096-ddbd-5a77-92ee-b52a4639c8d0"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13b"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Sgt. Stoger",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "69ec195c-5150-5863-b828-2060c622534c"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Chicken dinner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6a23399b-2413-5b58-85b5-a34ef63adf31"
+      },
+      {
+        "grades": {
+          "french": "8a+",
+          "yds": "5.13c"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Yellow Man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7504c23b-924b-55b1-8ea1-0130ff73b43e"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Whole Lotta Cotton",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "82562a4f-3d49-5505-b29b-67f1a165c75b"
+      },
+      {
+        "grades": {
+          "french": "8a+",
+          "yds": "5.13b/c"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Tractor Boy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "86465de0-7e66-5f6f-b6ca-ffb1c1600340"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Gilliwrinkle",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8d814fe5-742e-547c-83e2-27cd51a33a20"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Walking the Plank",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9bf91037-76ef-552b-80e4-b66edafe0fe8"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Shiver me Timbers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9d1298e4-9cdc-5d4b-827c-a880d9b5b521"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Chicken Choker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cd5f0b98-0d5a-5007-90bf-5518f9c5179d"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Soul Harvester",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "deeffdf4-c4ac-58e9-b77e-c0b0921d23f8"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 45.38849,
+          "lng": -116.43532
+        },
+        "name": "Tractor Girl",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eab0e6bc-0ea5-569b-bd88-b5fdb13f8e90"
+      }
+    ],
+    "metadata": {
+      "lat": 45.38849,
+      "lng": -116.43532
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Riggins Limestone",
+      "Amphitheater, The"
+    ],
+    "uuid": "89f3c83b-f157-5c06-92c2-362e1f91efcc"
+  },
+  "fetched_at": "2026-07-03T19:20:03.831573+00:00",
+  "parent_uuid": "4f1004e9-b96c-5f00-937a-57896aba7430"
+}

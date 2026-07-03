@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "Tall Cliffs",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 42.59658,
+          "lng": -114.38274
+        },
+        "name": "The Cutting Edge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "03d6e3d4-0429-5f58-8a3d-ff3b9564c2c7"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 42.59658,
+          "lng": -114.38274
+        },
+        "name": "Road to recovery",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a68fa20b-11bb-595d-9e18-00f7dc063171"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 42.59658,
+          "lng": -114.38274
+        },
+        "name": "Stretch It",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "fab26e57-f264-5c3e-baa8-13d8187488e7"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59658,
+      "lng": -114.38274
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake",
+      "Tall Cliffs"
+    ],
+    "uuid": "fecb5d00-f064-525d-b1de-1677b9fece29"
+  },
+  "fetched_at": "2026-07-03T19:20:25.853028+00:00",
+  "parent_uuid": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea"
+}

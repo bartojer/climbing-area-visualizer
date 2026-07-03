@@ -1,0 +1,70 @@
+{
+  "node_id": "0b75bf78-3766-55e9-b0df-5869f087276e",
+  "source_area_uuid": "0b75bf78-3766-55e9-b0df-5869f087276e",
+  "parent_id": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b",
+  "name": "Garden Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Q'Emilin Park",
+    "Garden Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 8,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 2,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 8,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 2,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 13,
+  "candidate_count": 13,
+  "included_count": 13,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 47.70393,
+  "longitude": -116.96313,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.96313,
+    47.70393,
+    -116.96313,
+    47.70393
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-4d9d535d42f910d4"
+}

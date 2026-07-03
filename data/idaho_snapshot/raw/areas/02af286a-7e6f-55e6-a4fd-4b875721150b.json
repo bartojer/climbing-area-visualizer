@@ -1,0 +1,31 @@
+{
+  "area": {
+    "area_name": "Sweet 17",
+    "children": [
+      {
+        "area_name": "West Side",
+        "uuid": "89385c22-ad02-563b-bc60-9c147a61fffc"
+      },
+      {
+        "area_name": "East Side",
+        "uuid": "eb364e60-392d-509c-a415-deca5d068144"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.1362,
+      "lng": -113.6683
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "Sweet 17"
+    ],
+    "uuid": "02af286a-7e6f-55e6-a4fd-4b875721150b"
+  },
+  "fetched_at": "2026-07-03T19:20:33.353673+00:00",
+  "parent_uuid": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611"
+}

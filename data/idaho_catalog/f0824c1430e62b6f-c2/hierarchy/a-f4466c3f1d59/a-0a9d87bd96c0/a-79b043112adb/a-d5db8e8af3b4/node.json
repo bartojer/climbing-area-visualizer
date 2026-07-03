@@ -1,0 +1,74 @@
+{
+  "node_id": "d5db8e8a-f3b4-5ef9-b609-a302e9dc9629",
+  "source_area_uuid": "d5db8e8a-f3b4-5ef9-b609-a302e9dc9629",
+  "parent_id": "79b04311-2adb-5ce1-8b17-22e366cef64b",
+  "name": "Walrus",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Teton Dam (Lower Teton River Canyon)",
+    "Walrus"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 7,
+  "candidate_count": 7,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 7
+  },
+  "exclusions": {
+    "bouldering": 7
+  },
+  "latitude": 43.9084,
+  "longitude": -111.5371,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.5371,
+    43.9084,
+    -111.5371,
+    43.9084
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

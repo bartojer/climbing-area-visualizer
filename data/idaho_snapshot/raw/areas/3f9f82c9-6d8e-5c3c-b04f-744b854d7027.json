@@ -1,0 +1,174 @@
+{
+  "area": {
+    "area_name": "West Face/Chimney Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.61835,
+          "lng": -116.69795
+        },
+        "name": "Sancho's",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0ec65360-b12d-55b5-91da-09e9e2df56cb"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 48.61835,
+          "lng": -116.69795
+        },
+        "name": "Rappel Chimney",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "12aebbfb-0888-5e02-abd5-94285f1fcb41"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 48.61835,
+          "lng": -116.69795
+        },
+        "name": "South Nose Exit",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "254d7fa8-e7ef-5ceb-91a3-2ebe1794fba3"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 48.61835,
+          "lng": -116.69795
+        },
+        "name": "Fun Roof",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2b37d4bf-bc33-5d26-9d64-359279ad6ee4"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.61835,
+          "lng": -116.69795
+        },
+        "name": "West Face Direct",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6317de0e-55cc-5260-83f7-5aae19996461"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.61835,
+          "lng": -116.69795
+        },
+        "name": "It Ain't Hay",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8c0c3148-30e0-525d-8558-a568cc075f35"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.61835,
+          "lng": -116.69795
+        },
+        "name": "Scuffin Up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "deb6dc65-6acf-5d06-a56f-95d0e97ca6d8"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 48.61835,
+          "lng": -116.69795
+        },
+        "name": "West Face Standard",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "fb8b6f87-652e-5f74-9d3d-df91ac61a720"
+      }
+    ],
+    "metadata": {
+      "lat": 48.61835,
+      "lng": -116.69795
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Chimney Rock",
+      "West Face/Chimney Rock"
+    ],
+    "uuid": "3f9f82c9-6d8e-5c3c-b04f-744b854d7027"
+  },
+  "fetched_at": "2026-07-03T19:20:14.575392+00:00",
+  "parent_uuid": "1e77ee73-5196-5665-9dd6-fea631efdec2"
+}

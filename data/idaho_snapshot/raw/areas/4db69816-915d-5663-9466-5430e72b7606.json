@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "08. American Beauty",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.72106,
+          "lng": -113.07745
+        },
+        "name": "Fire & Rain",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "26121938-9976-5d74-890c-df6adbb3ffe1"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.72106,
+          "lng": -113.07745
+        },
+        "name": "Stage Fright",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "62a11cb3-743b-564d-a323-c09d4548c5fc"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.72106,
+          "lng": -113.07745
+        },
+        "name": "Truckin'",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7ac37518-d4c4-5225-879b-ed273fc21ce6"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.72106,
+          "lng": -113.07745
+        },
+        "name": "Black Betty",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a42b69a6-f652-5f80-b2b2-ef46899a08c7"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.72106,
+          "lng": -113.07745
+        },
+        "name": "Black Hole Sun",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a6bdf68d-20cf-5128-9017-8aedc934085e"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 43.72106,
+          "lng": -113.07745
+        },
+        "name": "I Can See For Miles",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "af3cf0d3-3ce8-5926-adab-c8fae693671b"
+      }
+    ],
+    "metadata": {
+      "lat": 43.72106,
+      "lng": -113.07745
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Mortal Earth",
+      "08. American Beauty"
+    ],
+    "uuid": "4db69816-915d-5663-9466-5430e72b7606"
+  },
+  "fetched_at": "2026-07-03T19:20:22.157646+00:00",
+  "parent_uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+}

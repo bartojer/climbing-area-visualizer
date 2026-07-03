@@ -1,0 +1,71 @@
+{
+  "node_id": "11f19dd9-c5bc-59c7-8ed7-d3750e6895aa",
+  "source_area_uuid": "11f19dd9-c5bc-59c7-8ed7-d3750e6895aa",
+  "parent_id": "7498becc-451e-5984-b08b-2d04a9d5f36f",
+  "name": "Lower Tier",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Lost River Range",
+    "Bear Creek Wall",
+    "Lower Tier"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 9,
+  "candidate_count": 9,
+  "included_count": 9,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.98784,
+  "longitude": -113.49369,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.49369,
+    43.98784,
+    -113.49369,
+    43.98784
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-678d1aa7f779bee9"
+}

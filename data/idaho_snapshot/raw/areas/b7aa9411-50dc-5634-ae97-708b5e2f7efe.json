@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Devil's Bedstead",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "1+",
+          "yds": "Easy 5th"
+        },
+        "metadata": {
+          "lat": 43.79884,
+          "lng": -114.15227
+        },
+        "name": "NE Ridge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e4b60ad5-151b-52b3-9819-151b4d9adbe0"
+      }
+    ],
+    "metadata": {
+      "lat": 43.79884,
+      "lng": -114.15227
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Pioneer Range",
+      "Devil's Bedstead"
+    ],
+    "uuid": "b7aa9411-50dc-5634-ae97-708b5e2f7efe"
+  },
+  "fetched_at": "2026-07-03T19:19:56.483489+00:00",
+  "parent_uuid": "1626afb3-800a-58e7-a542-0812588298c8"
+}

@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Right Side, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.54339,
+          "lng": -116.11134
+        },
+        "name": "Abbey Road",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4073d301-40cd-5d6b-a129-9c2c6ec25344"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 43.54339,
+          "lng": -116.11134
+        },
+        "name": "Highway to Hell",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e87b875a-c07e-5c27-8dfc-b6a86602f4a4"
+      }
+    ],
+    "metadata": {
+      "lat": 43.54339,
+      "lng": -116.11134
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Highway 21 Boise",
+      "Right Side, The"
+    ],
+    "uuid": "486a5e91-f1e7-54a8-9b8b-1347e5c87677"
+  },
+  "fetched_at": "2026-07-03T19:20:03.831573+00:00",
+  "parent_uuid": "734efc68-d82f-56d5-ba2f-1dc146ebd80d"
+}

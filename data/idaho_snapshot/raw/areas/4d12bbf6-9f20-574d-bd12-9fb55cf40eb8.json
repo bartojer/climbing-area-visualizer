@@ -1,0 +1,517 @@
+{
+  "area": {
+    "area_name": "Hostess Gully - West Corridor",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "One for Matt",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0b4278e9-cb11-5abc-9a25-b51e6c3d2014"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Unknown",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "11c3fa6e-c8c7-5dca-971d-1601a0b03fe7"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Get Your Fixe",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2110919a-fd57-5d26-a989-0d4a33aea3d6"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Blind Pig",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "293a5ee5-776c-5300-b733-4c281be112ad"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Twinkie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "40a4b88a-4954-5b92-bcab-06879abcabd1"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Fruit Filling",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4a212d62-210a-5b64-8a88-5c9805e23308"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "El Castleton",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4c3ccbd7-5536-58cf-9f33-2a846c2d5b0c"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "13b",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "52a7518b-c726-5733-b759-eb4ffc512e30"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Zinger",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5fb6444f-a803-58e5-ab84-f3deefd0c1dc"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Southern Rock Opera",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "64fe0779-d2e5-5e62-8a3f-c1f1ff2f6686"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Cup Cake",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "67356341-8f82-5e0f-a245-0627530ac4f2"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10c/d"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Earth Muffin",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6a952ac0-7f2d-594a-a270-b010687db369"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Das Boot",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6c2ba9f1-3446-51b2-a0af-4cb3bf9daa5d"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Slab Happy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6f991c14-d30a-59e4-9395-be8d9b31bbce"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Fruit Pie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7ae5f894-cec2-515e-b507-4e1eabb32dcb"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Numbshull",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8f8553a3-7319-5ae2-b6d9-bbde76b05ed5"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Ho Ho",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8f96d155-dba2-5583-b875-7f40691a6104"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "It Takes Two",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8ff131ae-8dac-5071-b3cb-25354f54ad44"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Patina Atoll",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "939ce5e7-d3d5-55fd-a37c-765e489b4334"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Piece of Cake",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9668ee84-2e29-5489-89ed-c2b9191e1f92"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Hot Sticky Bun (P1)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b452d75b-1043-5a1f-8490-b6da9b9ee57d"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Red Rib",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c04d697f-8de9-5ca1-aced-2bc90c3809c5"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Three Bits",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c2d5f960-51f7-503b-8dd5-321e10dcee44"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Between Heaven and Earth",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c3e505d3-c9a3-5fea-926e-d67deda10759"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Country Western Ballad",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d32412a7-f750-569e-b6eb-ef25f9861e9f"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.12433,
+          "lng": -113.67199
+        },
+        "name": "Honeymoon in Almo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f8f4e63c-7255-59dd-b53d-34f399dcf5fe"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12433,
+      "lng": -113.67199
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "Hostess Gully - West Corridor"
+    ],
+    "uuid": "4d12bbf6-9f20-574d-bd12-9fb55cf40eb8"
+  },
+  "fetched_at": "2026-07-03T19:20:49.539098+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

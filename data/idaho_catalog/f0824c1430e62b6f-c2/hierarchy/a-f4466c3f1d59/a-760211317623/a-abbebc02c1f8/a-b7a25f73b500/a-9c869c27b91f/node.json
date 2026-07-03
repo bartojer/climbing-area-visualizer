@@ -1,0 +1,71 @@
+{
+  "node_id": "9c869c27-b91f-584c-a429-bf330ea47058",
+  "source_area_uuid": "9c869c27-b91f-584c-a429-bf330ea47058",
+  "parent_id": "b7a25f73-b500-5b7d-abb0-54cb669c9f6f",
+  "name": "Owl Rock - West",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Owl Rock",
+    "Owl Rock - West"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 6,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.0856,
+  "longitude": -113.72833,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.72833,
+    42.0856,
+    -113.72833,
+    42.0856
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 17,
+  "icon_id": "chart-e292d141a181e2bc"
+}

@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Grand Mogul",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4a",
+          "yds": "5.4"
+        },
+        "metadata": {
+          "lat": 44.08012,
+          "lng": -114.95994
+        },
+        "name": "Chockstone Couloir",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "34a95dc8-a9ff-5048-8a5e-a3838b0a85f8"
+      }
+    ],
+    "metadata": {
+      "lat": 44.08012,
+      "lng": -114.95994
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Sawtooth Range, The",
+      "Grand Mogul"
+    ],
+    "uuid": "7ec15896-99a0-5bf4-8d03-0f4a582921e5"
+  },
+  "fetched_at": "2026-07-03T19:19:58.794724+00:00",
+  "parent_uuid": "8266fe69-367d-5b54-85ff-1179675b468e"
+}

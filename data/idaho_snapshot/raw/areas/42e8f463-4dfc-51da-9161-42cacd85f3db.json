@@ -1,0 +1,26 @@
+{
+  "area": {
+    "area_name": "Ross Park Bouldering",
+    "children": [
+      {
+        "area_name": "Aquatic Complex/Zoo",
+        "uuid": "36be57fb-7219-5717-a053-6a44c083ddc3"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.84034,
+      "lng": -112.42033
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Ross Park Bouldering"
+    ],
+    "uuid": "42e8f463-4dfc-51da-9161-42cacd85f3db"
+  },
+  "fetched_at": "2026-07-03T19:20:19.014275+00:00",
+  "parent_uuid": "97e572f4-a0e6-55fa-aa4d-4aedf4dee8a6"
+}

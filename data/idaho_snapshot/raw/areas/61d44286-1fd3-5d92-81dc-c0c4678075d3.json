@@ -1,0 +1,592 @@
+{
+  "area": {
+    "area_name": "Red Light District",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Hollow Weenie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "01e9e152-a39b-5eb2-ac8c-f7aec925bee2"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "What A Climb, Max!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "052c4a92-2d2b-564b-8489-3454adbba398"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Lay Back and Enjoy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0d4699cc-a93d-5234-886c-14d07637d986"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Felix",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "13ec501b-ffdd-5064-8c33-77a4b5cdd464"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Bow Wow",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "17b07274-3346-5981-b714-73b458d34c14"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Love Canal",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "20663648-7153-5916-8e61-d4ff973727d0"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Girly Mon",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "34bdffa4-995a-51b9-a0e8-8ed7fe11b234"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Love Slave",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "36068a21-765d-5153-ae06-679eb4124769"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Twisted",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5369101a-b1ef-5e43-bbab-2d8d8ab6864d"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "[Redacted]",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5413e527-24e7-5e69-8d18-0454b85c8ef9"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "The Tease",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "60b825c5-2731-5fa7-a12b-563ab08ba9ca"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Jail Bait",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6fa94354-38a8-5dde-bc89-2a9108c497e0"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Dawg Daze",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7207b91f-9bc4-5f66-bf72-51bc382073ed"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Scared Stiff",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7b97bcd2-0438-5c5d-9568-b031dc3c6d0f"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Slam, Bam, Thank You Mam!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7e90ebe7-3708-53d6-9939-ebe79dd24865"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Tension Forever",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7eb824da-14fa-54fc-afdb-e973a6dda04c"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "No Hips, Hands, or Butts",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "9464fdc3-bb00-51e5-985e-c0520878fffd"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Kinky",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a97ce4a5-2ca7-5c27-9473-96b1078ba09b"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Lip Service",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b2d438ec-8322-54b4-bbdf-2d7b4a04dc55"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Paw Prints",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bcbf4a9a-bd56-53b0-b5ef-78d43b25df36"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Tricks Ain't For Kids",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c6de53b3-68ee-53f1-82c2-3390ff39d861"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12c/d"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Private Dancer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ca0e1905-3838-5ea4-a4bc-d6ddbde948fd"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Woody in the Woods",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "e55c1388-a974-58aa-b7e8-cf8cd82f92c5"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Boy Toy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e620dad9-a8e7-58c3-8380-6da9729b5e84"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12c/d"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Sweaty Betty",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e64b81ca-99a6-5423-94e2-147d37b8be1e"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Thrundler, 5.8",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e65eab82-3c2d-51fb-8d8e-d63971f16c97"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Barbara Dare",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e85f602f-3afb-57cf-9e50-2f9e7c247154"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "The Matinee",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e885c068-cf90-56eb-9125-e8226757000f"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Marathon Man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e94ef092-fa4a-5723-9c72-668eb6c3ea8a"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.68103,
+          "lng": -113.0098
+        },
+        "name": "Immaculate Deception",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f0bb022d-8666-5429-9a7b-73914893bf84"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68103,
+      "lng": -113.0098
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Red Light District"
+    ],
+    "uuid": "61d44286-1fd3-5d92-81dc-c0c4678075d3"
+  },
+  "fetched_at": "2026-07-03T19:20:19.335120+00:00",
+  "parent_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+}

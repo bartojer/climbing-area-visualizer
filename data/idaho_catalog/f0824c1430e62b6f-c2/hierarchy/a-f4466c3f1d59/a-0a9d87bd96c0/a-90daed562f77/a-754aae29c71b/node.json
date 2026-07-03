@@ -1,0 +1,78 @@
+{
+  "node_id": "754aae29-c71b-547b-8422-d5cd47342cec",
+  "source_area_uuid": "754aae29-c71b-547b-8422-d5cd47342cec",
+  "parent_id": "90daed56-2f77-5441-ab9f-234bade219df",
+  "name": "07. The Sandbox Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Teddy Bear Cove",
+    "07. The Sandbox Area"
+  ],
+  "child_ids": [
+    "a13fad41-9e02-5471-bbeb-98501ff9bd53",
+    "0a45994b-69e8-5ad0-8739-33476f30b2c4",
+    "404b01d4-5c7b-56bd-8b08-aa47fa563fe9"
+  ],
+  "runtime_child_ids": [
+    "a13fad41-9e02-5471-bbeb-98501ff9bd53",
+    "0a45994b-69e8-5ad0-8739-33476f30b2c4",
+    "404b01d4-5c7b-56bd-8b08-aa47fa563fe9"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 9,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 21,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 30,
+  "included_count": 30,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.715583333333335,
+  "longitude": -113.07414999999999,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.07421,
+    42.71538,
+    -113.07412,
+    42.71578
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 16,
+  "icon_id": "chart-150f6073825d4bbd"
+}

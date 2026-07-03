@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Gothmog",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.4579,
+          "lng": -114.34521
+        },
+        "name": "Gothmog Lean",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "71e30d2a-0884-5b10-a327-0817023cbda0"
+      }
+    ],
+    "metadata": {
+      "lat": 43.4579,
+      "lng": -114.34521
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Rock Creek (Croy) Bouldering",
+      "Gothmog"
+    ],
+    "uuid": "b23d502d-d257-55d3-a20f-1906749dc257"
+  },
+  "fetched_at": "2026-07-03T19:19:55.740619+00:00",
+  "parent_uuid": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3"
+}

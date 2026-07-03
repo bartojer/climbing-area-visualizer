@@ -1,0 +1,174 @@
+{
+  "area": {
+    "area_name": "Knob Hill",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46352,
+          "lng": -114.35075
+        },
+        "name": "Teeter Totter",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "50af17c2-8efe-5e87-bcf0-2297de431c7d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46352,
+          "lng": -114.35075
+        },
+        "name": "Cabezas de Pollo",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "57339372-73ce-589f-bfb9-91aae4c8b11a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.46352,
+          "lng": -114.35075
+        },
+        "name": "Chicken out",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "57c9d762-fcd4-59fb-88b0-56220a4003a1"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.46352,
+          "lng": -114.35075
+        },
+        "name": "Mini Fridge",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "590bed99-a203-517d-874b-cd2f1993451c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46352,
+          "lng": -114.35075
+        },
+        "name": "Monkey Bars",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "61c62940-83f1-5434-b862-8f7b8f7d9d8f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46352,
+          "lng": -114.35075
+        },
+        "name": "Chevy Chase",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6942bfbd-4621-587a-ba7c-7ce8a270a65a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46352,
+          "lng": -114.35075
+        },
+        "name": "3 Amigos",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "98343342-e555-5b96-acdf-8b1ea098205f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46352,
+          "lng": -114.35075
+        },
+        "name": "Pout Pout Fish",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c19632f3-6204-5449-9efa-9b5b74df40ce"
+      }
+    ],
+    "metadata": {
+      "lat": 43.46352,
+      "lng": -114.35075
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Rock Creek (Croy) Bouldering",
+      "Knob Hill"
+    ],
+    "uuid": "e0bfb138-31ac-5f98-9c29-d8e17853cebf"
+  },
+  "fetched_at": "2026-07-03T19:19:55.740619+00:00",
+  "parent_uuid": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3"
+}

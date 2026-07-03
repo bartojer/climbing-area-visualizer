@@ -1,0 +1,78 @@
+{
+  "area": {
+    "area_name": "Granite Point",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 48.09847,
+          "lng": -116.43153
+        },
+        "name": "Bee Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "099afec5-142a-57d4-8dde-0e09fba3921c"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 48.09847,
+          "lng": -116.43153
+        },
+        "name": "Main Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "74c85f7a-7b8e-5a27-a454-40cad43eac11"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.09847,
+          "lng": -116.43153
+        },
+        "name": "Ogre",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8fa7a259-0b73-598f-a79f-131fa07fed2c"
+      }
+    ],
+    "metadata": {
+      "lat": 48.09847,
+      "lng": -116.43153
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Granite Point"
+    ],
+    "uuid": "169e4e54-525e-52e6-a353-c04110875bfb"
+  },
+  "fetched_at": "2026-07-03T19:19:52.770850+00:00",
+  "parent_uuid": "2f02f909-b6ea-50fb-ac23-8155de306359"
+}

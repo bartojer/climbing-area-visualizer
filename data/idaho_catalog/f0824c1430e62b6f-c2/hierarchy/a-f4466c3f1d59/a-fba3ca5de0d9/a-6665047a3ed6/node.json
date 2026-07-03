@@ -1,0 +1,77 @@
+{
+  "node_id": "6665047a-3ed6-58fc-9176-5988f33ac730",
+  "source_area_uuid": "6665047a-3ed6-58fc-9176-5988f33ac730",
+  "parent_id": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad",
+  "name": "Rocky Canyon",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Rocky Canyon"
+  ],
+  "child_ids": [
+    "5911a724-75b3-5a1c-a09f-f97a94ea1fdf",
+    "18f1c3ff-3f6d-5e93-9c27-4a6e2de4e406"
+  ],
+  "runtime_child_ids": [
+    "5911a724-75b3-5a1c-a09f-f97a94ea1fdf",
+    "18f1c3ff-3f6d-5e93-9c27-4a6e2de4e406"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 4,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 8,
+  "included_count": 6,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 2
+  },
+  "latitude": 43.625105000000005,
+  "longitude": -116.134975,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.13953,
+    43.62145,
+    -116.13042,
+    43.62876
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 14,
+  "icon_id": "chart-f43887b9c97daf51"
+}

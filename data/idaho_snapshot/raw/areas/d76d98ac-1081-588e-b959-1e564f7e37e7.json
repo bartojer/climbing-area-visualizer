@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Orgasmo Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.2504,
+          "lng": -116.37926
+        },
+        "name": "Tall Face",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0fcbd2c5-3782-5325-8f8d-7276b50eaeb1"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.2504,
+          "lng": -116.37926
+        },
+        "name": "Groove Right",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "15403f7e-88fe-5976-9433-8d0f3b1a9378"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.2504,
+          "lng": -116.37926
+        },
+        "name": "Orgasmo",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "596ce94f-594e-5cbc-a627-40c53f140b80"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.2504,
+          "lng": -116.37926
+        },
+        "name": "Thin Face",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f87fd3ad-4a70-5501-9921-94dd16a49363"
+      }
+    ],
+    "metadata": {
+      "lat": 43.2504,
+      "lng": -116.37926
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Swan Falls",
+      "Orgasmo Boulder"
+    ],
+    "uuid": "d76d98ac-1081-588e-b959-1e564f7e37e7"
+  },
+  "fetched_at": "2026-07-03T19:20:01.727053+00:00",
+  "parent_uuid": "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8"
+}

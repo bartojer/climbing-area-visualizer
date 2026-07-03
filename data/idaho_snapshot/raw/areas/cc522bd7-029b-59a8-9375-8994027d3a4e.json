@@ -1,0 +1,193 @@
+{
+  "area": {
+    "area_name": "Brush Lake crags",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.89701,
+          "lng": -116.32991
+        },
+        "name": "Classic Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "16daf539-a457-5907-a4a3-98b9f76a1eb4"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 48.89701,
+          "lng": -116.32991
+        },
+        "name": "Positively Powerful",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "3f6d4784-c773-5180-8fd6-eb96c97bf083"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 48.89701,
+          "lng": -116.32991
+        },
+        "name": "sudoku",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "49db4b53-6a1c-5b5c-849f-2766e842d257"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 48.89701,
+          "lng": -116.32991
+        },
+        "name": "Ma Nature is a Drama Queen",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "63a39bed-f0ee-5090-83fe-2b9c53a74eaf"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 48.89701,
+          "lng": -116.32991
+        },
+        "name": "Bomber pinky jam",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "69c07687-f356-5621-8eac-f015eb16aae4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7-8"
+        },
+        "metadata": {
+          "lat": 48.89701,
+          "lng": -116.32991
+        },
+        "name": "Major Razor",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6a59e4ff-d4a7-59bd-8687-8b4897650d94"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.89701,
+          "lng": -116.32991
+        },
+        "name": "Wiggle, wiggle, wiggle",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "7eceacb1-af2b-5baf-a6ac-cb44c4ca302e"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.89701,
+          "lng": -116.32991
+        },
+        "name": "All my friend are flakes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "8a706b8a-1d96-5bb5-9423-3642bfc93c3f"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.89701,
+          "lng": -116.32991
+        },
+        "name": "Surf'n",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "f8262953-389a-5bae-bcb5-3b8baa141167"
+      }
+    ],
+    "metadata": {
+      "lat": 48.89701,
+      "lng": -116.32991
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Boundary County Climbing Areas",
+      "Brush Lake crags"
+    ],
+    "uuid": "cc522bd7-029b-59a8-9375-8994027d3a4e"
+  },
+  "fetched_at": "2026-07-03T19:20:15.741060+00:00",
+  "parent_uuid": "e514badf-df8f-53a6-bfb3-917122c37528"
+}

@@ -1,0 +1,37 @@
+{
+  "area": {
+    "area_name": "Boundary County Climbing Areas",
+    "children": [
+      {
+        "area_name": "Naples Crag",
+        "uuid": "93ba1ced-2d78-561e-ab8d-2fc55e723e62"
+      },
+      {
+        "area_name": "Myrtle  2 aka \"Turtle Arches\"",
+        "uuid": "64aa555a-369a-512d-8e02-902e4c1bd40d"
+      },
+      {
+        "area_name": "Brush Lake crags",
+        "uuid": "cc522bd7-029b-59a8-9375-8994027d3a4e"
+      },
+      {
+        "area_name": "Ball Creek Wall",
+        "uuid": "8b853134-54eb-50f8-8d29-cd187ed581aa"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 48.7505775,
+      "lng": -116.471605
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Boundary County Climbing Areas"
+    ],
+    "uuid": "e514badf-df8f-53a6-bfb3-917122c37528"
+  },
+  "fetched_at": "2026-07-03T19:19:53.395086+00:00",
+  "parent_uuid": "2f02f909-b6ea-50fb-ac23-8155de306359"
+}

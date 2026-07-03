@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "Slabtastic (BDB cluster)",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.9031,
+          "lng": -111.5537
+        },
+        "name": "The Edge of Left",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "37053cd9-0ed1-5ec4-826e-a8479e07dfaa"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9031,
+          "lng": -111.5537
+        },
+        "name": "Chocolate Eruption",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "43f6faa6-ee0c-58fd-9be9-7431aca8fca0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.9031,
+          "lng": -111.5537
+        },
+        "name": "Caveman",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "46713708-a109-55cb-804a-6e47f0cd7940"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.9031,
+          "lng": -111.5537
+        },
+        "name": "Booty Call",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4e495675-0d11-5852-8131-77f1010beb98"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 43.9031,
+          "lng": -111.5537
+        },
+        "name": "Slabtastic face",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7b593bf8-267b-5256-9d6c-b3693effddeb"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 43.9031,
+          "lng": -111.5537
+        },
+        "name": "Savoir Faire",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f3d07a63-9d35-5d30-915a-61f4556c396f"
+      }
+    ],
+    "metadata": {
+      "lat": 43.9031,
+      "lng": -111.5537
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Slabtastic (BDB cluster)"
+    ],
+    "uuid": "fdd9fd5b-88f5-5f69-8883-5cae97b60650"
+  },
+  "fetched_at": "2026-07-03T19:20:16.151251+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

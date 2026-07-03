@@ -1,0 +1,78 @@
+{
+  "node_id": "cea3240c-a4d6-5ff9-8514-99a707512987",
+  "source_area_uuid": "cea3240c-a4d6-5ff9-8514-99a707512987",
+  "parent_id": "dea86ff8-60e2-5126-b294-acab312f80b3",
+  "name": "Underworld Cluster",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Pocatello Area Bouldering",
+    "Massacre Rocks State Park",
+    "Garden of the Gods",
+    "Underworld Cluster"
+  ],
+  "child_ids": [
+    "20b18bd4-7853-541e-81fd-1c8e283bef41",
+    "c318ce7b-d353-513c-960c-466c832131a5",
+    "9da20414-1b39-5f23-aace-97869237c68a"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 9,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 9
+  },
+  "latitude": 42.681189999999994,
+  "longitude": -112.98637666666666,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.98638,
+    42.68119,
+    -112.98637,
+    42.68119
+  ],
+  "depth": 5,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

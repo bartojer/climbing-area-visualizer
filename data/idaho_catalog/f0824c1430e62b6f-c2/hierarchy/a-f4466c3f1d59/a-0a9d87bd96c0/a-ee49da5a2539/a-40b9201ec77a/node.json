@@ -1,0 +1,80 @@
+{
+  "node_id": "40b9201e-c77a-5f36-8f31-31a644afd84e",
+  "source_area_uuid": "40b9201e-c77a-5f36-8f31-31a644afd84e",
+  "parent_id": "ee49da5a-2539-54e5-b190-7ad5ece21316",
+  "name": "All American Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "All American Area"
+  ],
+  "child_ids": [
+    "4167021b-2b1d-5416-b7f9-5e09e5bef5b3",
+    "d6399a9f-c758-5955-9ef4-c812787eca83",
+    "83efa4bd-4762-5043-8904-ea2d9b9b34b2",
+    "77071360-c990-5166-87f6-d7b844923da5"
+  ],
+  "runtime_child_ids": [
+    "4167021b-2b1d-5416-b7f9-5e09e5bef5b3",
+    "d6399a9f-c758-5955-9ef4-c812787eca83",
+    "83efa4bd-4762-5043-8904-ea2d9b9b34b2",
+    "77071360-c990-5166-87f6-d7b844923da5"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 5,
+      "Sport": 8,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 62,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 79,
+  "included_count": 79,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.6766925,
+  "longitude": -113.00527,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.00652,
+    42.67658,
+    -113.00426,
+    42.67677
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 16,
+  "icon_id": "chart-da283f0628f6f289"
+}

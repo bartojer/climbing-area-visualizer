@@ -1,0 +1,71 @@
+{
+  "node_id": "0105d7d3-fd3b-5021-918f-be7dfc4d69fa",
+  "source_area_uuid": "0105d7d3-fd3b-5021-918f-be7dfc4d69fa",
+  "parent_id": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611",
+  "name": "Tidal Wave - CLOSED TO CLIMBING!!",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "East Sector",
+    "Tidal Wave - CLOSED TO CLIMBING!!"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 6,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.14028,
+  "longitude": -113.6706,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.6706,
+    42.14028,
+    -113.6706,
+    42.14028
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-fd52c0b01b32551e"
+}

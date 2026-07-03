@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "11 Wall, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 45.1292,
+          "lng": -116.738
+        },
+        "name": "The Gulcher",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fd79b3d4-caca-5672-ad51-bf473c148238"
+      }
+    ],
+    "metadata": {
+      "lat": 45.1292,
+      "lng": -116.738
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Hells Canyon",
+      "Big Dry Gulch",
+      "11 Wall, The"
+    ],
+    "uuid": "873ab684-aa14-510c-b46a-5a5189eb9582"
+  },
+  "fetched_at": "2026-07-03T19:20:24.870463+00:00",
+  "parent_uuid": "4e95a548-814e-555e-9ad3-174b0f05da4d"
+}

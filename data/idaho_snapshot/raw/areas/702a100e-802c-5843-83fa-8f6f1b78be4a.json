@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "Three Spires",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.1358,
+          "lng": -113.66795
+        },
+        "name": "Elf's Cap",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4e959d04-df00-5882-ba31-0597f90d284f"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.1358,
+          "lng": -113.66795
+        },
+        "name": "Gullet",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5ceb4698-e7a1-57cb-8bf6-142f57f3c7d9"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.1358,
+          "lng": -113.66795
+        },
+        "name": "Cleft Palace",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "98bf693a-0397-5771-a9b2-7364188a3592"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.1358,
+          "lng": -113.66795
+        },
+        "name": "The Patriot",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a51dff94-25b0-571b-a9e5-5fad010cf324"
+      }
+    ],
+    "metadata": {
+      "lat": 42.1358,
+      "lng": -113.66795
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "Three Spires"
+    ],
+    "uuid": "702a100e-802c-5843-83fa-8f6f1b78be4a"
+  },
+  "fetched_at": "2026-07-03T19:20:31.931526+00:00",
+  "parent_uuid": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611"
+}

@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "Tidal Wave - CLOSED TO CLIMBING!!",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.14028,
+          "lng": -113.6706
+        },
+        "name": "Point Break - PERMANENTLY CLOSED TO CLIMBING!!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2c8368bd-5a22-5880-9e55-7b55919eae45"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.14028,
+          "lng": -113.6706
+        },
+        "name": "Big Kahuna - PERMANENTLY CLOSED TO CLIMBING!!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4a2a172c-981d-5ab2-8ec2-a9afeb0c2a43"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 42.14028,
+          "lng": -113.6706
+        },
+        "name": "KP 109 - PERMANENTLY CLOSED TO CLIMBING!!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "61bfe67d-941d-5208-ade2-4d28d5397a65"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.14028,
+          "lng": -113.6706
+        },
+        "name": "Blue Crush - PERMANENTLY CLOSED TO CLIMBING!!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "67511dfa-f043-5728-be64-e9a1a9b5acf3"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.14028,
+          "lng": -113.6706
+        },
+        "name": "Tidal Wave - PERMANENTLY CLOSED TO CLIMBING!!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6ffd521b-b808-5c12-adf0-a1d1d67d086c"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.14028,
+          "lng": -113.6706
+        },
+        "name": "Riding Giants - PERMANENTLY CLOSED TO CLIMBING!!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7936ad46-a116-587d-91c0-5158a7d95414"
+      }
+    ],
+    "metadata": {
+      "lat": 42.14028,
+      "lng": -113.6706
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "Tidal Wave - CLOSED TO CLIMBING!!"
+    ],
+    "uuid": "0105d7d3-fd3b-5021-918f-be7dfc4d69fa"
+  },
+  "fetched_at": "2026-07-03T19:20:31.931526+00:00",
+  "parent_uuid": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611"
+}

@@ -1,0 +1,77 @@
+{
+  "node_id": "c318ce7b-d353-513c-960c-466c832131a5",
+  "source_area_uuid": "c318ce7b-d353-513c-960c-466c832131a5",
+  "parent_id": "cea3240c-a4d6-5ff9-8514-99a707512987",
+  "name": "Phalanx",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Pocatello Area Bouldering",
+    "Massacre Rocks State Park",
+    "Garden of the Gods",
+    "Underworld Cluster",
+    "Phalanx"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 3
+  },
+  "exclusions": {
+    "bouldering": 3
+  },
+  "latitude": 42.68119,
+  "longitude": -112.98637,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.98637,
+    42.68119,
+    -112.98637,
+    42.68119
+  ],
+  "depth": 6,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

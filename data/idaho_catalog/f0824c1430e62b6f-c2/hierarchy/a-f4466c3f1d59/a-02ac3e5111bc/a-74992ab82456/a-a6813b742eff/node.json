@@ -1,0 +1,74 @@
+{
+  "node_id": "a6813b74-2eff-58a2-9fbd-8dc5e399ce72",
+  "source_area_uuid": "a6813b74-2eff-58a2-9fbd-8dc5e399ce72",
+  "parent_id": "74992ab8-2456-5299-9b77-355c41f08e90",
+  "name": "Mt. Borah",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Lost River Range",
+    "Mt. Borah"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 2,
+  "direct_exclusions": {
+    "mixed": 1
+  },
+  "exclusions": {
+    "mixed": 1
+  },
+  "latitude": 44.13762,
+  "longitude": -113.78038,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.78038,
+    44.13762,
+    -113.78038,
+    44.13762
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 17,
+  "icon_id": "chart-6c17e912cba75dd0"
+}

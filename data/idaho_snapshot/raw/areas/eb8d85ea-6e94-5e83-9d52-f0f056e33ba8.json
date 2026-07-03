@@ -1,0 +1,231 @@
+{
+  "area": {
+    "area_name": "Blasted Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1468
+        },
+        "name": "Drilled Pockets",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1a60c21b-6e1e-59a1-a1ac-6429e93d7009"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1468
+        },
+        "name": "C & L Route",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "494ce58d-f1bd-5806-923a-f9f2adc46580"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1468
+        },
+        "name": "The Whole Ordeal",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "58f63edf-aa05-5472-9a50-383817e514f7"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1468
+        },
+        "name": "Drill Crack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8bea768c-f7e7-5437-83ab-04e63d0728b8"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0-"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1468
+        },
+        "name": "Boulder Crack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9267c471-5fb7-5c28-a0b2-eca4f7a0de06"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1468
+        },
+        "name": "Mantel and Pop",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9fe320a1-6078-5c99-8c8f-310690247dbb"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1468
+        },
+        "name": "Super Crack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c9b6e6df-5f97-5683-a810-09e0271f41f5"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1468
+        },
+        "name": "Blast Hole",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cafb2931-920e-521d-a628-4ef407bbeb6d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1468
+        },
+        "name": "Penicillin",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d43731fa-62ef-59d2-b438-c7f552ccdf73"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1468
+        },
+        "name": "Tubular",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f616ba28-be99-5332-bce4-5b745f031973"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0+"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1468
+        },
+        "name": "Sleeping Dog",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ff03d616-1d36-5dea-88d5-64d4e78fc962"
+      }
+    ],
+    "metadata": {
+      "lat": 43.5932,
+      "lng": -116.1468
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Table Rock",
+      "Blasted Wall"
+    ],
+    "uuid": "eb8d85ea-6e94-5e83-9d52-f0f056e33ba8"
+  },
+  "fetched_at": "2026-07-03T19:20:00.913728+00:00",
+  "parent_uuid": "ede80cab-7601-5f2f-801b-6ab48c26d132"
+}

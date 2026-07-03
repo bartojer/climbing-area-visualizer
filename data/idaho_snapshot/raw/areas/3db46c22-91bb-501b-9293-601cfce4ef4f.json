@@ -1,0 +1,33 @@
+{
+  "area": {
+    "area_name": "Projects, The",
+    "children": [
+      {
+        "area_name": "upper",
+        "uuid": "fb4370f8-f910-52da-95f7-898cae972e8c"
+      },
+      {
+        "area_name": "Lower Central",
+        "uuid": "b73ed703-0bb9-515a-a573-b83fe496501c"
+      },
+      {
+        "area_name": "central",
+        "uuid": "4d90e7b5-f7fd-5764-89d9-ed84eb23a44b"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.17087,
+      "lng": -116.51033333333332
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Projects, The"
+    ],
+    "uuid": "3db46c22-91bb-501b-9293-601cfce4ef4f"
+  },
+  "fetched_at": "2026-07-03T19:19:50.527959+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

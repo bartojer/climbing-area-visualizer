@@ -1,0 +1,72 @@
+{
+  "node_id": "0f15c897-dd9e-54b5-8b4a-60f9d69105bb",
+  "source_area_uuid": "0f15c897-dd9e-54b5-8b4a-60f9d69105bb",
+  "parent_id": "d2c35978-ea3c-580b-b371-f10ab493e741",
+  "name": "North Side",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Garden Creek Gap",
+    "North Side"
+  ],
+  "child_ids": [
+    "6273ba51-3e05-5bd9-a459-4b012dc84bbf"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 5,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 8,
+  "included_count": 8,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.57385,
+  "longitude": -112.30914,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.30914,
+    42.57385,
+    -112.30914,
+    42.57385
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": "chart-74e6b50cd2769729"
+}

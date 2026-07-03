@@ -1,0 +1,440 @@
+{
+  "area": {
+    "area_name": "Tall Cliffs",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "[Redacted]",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "296d6ff4-72a5-5d70-bb56-8485e7f55e7d"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "In Cahoots",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "2e5ddb0a-5283-554f-9688-3f6d7c3376be"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Balloon Party",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "390ddbd4-fc33-5847-b0b7-7b4fda780046"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Hara-Kiri in a Combine",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3d6c2c31-dddb-5560-8905-e9df658cfeba"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Circumciser",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5ca9163e-c425-5e70-9c9e-dfade7457591"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Thanks for the Mammaries",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5cd5539a-469a-51fc-8760-be44de3972ca"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Raptor Arete",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "648a7c0a-a0dd-5245-989e-1972b734705b"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Full Tilt Boogie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6926d7f1-63ec-56f2-8eeb-7493eb484a99"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10c/d"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Rosy Palms",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "76f99d45-b638-5311-b16c-1be15139bae7"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Grandpa's Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "79c81202-0c77-555a-892a-c6c5555c1e7f"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Headlights in the Fog",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7a905612-2cb0-54c1-8dcb-4ce8f468fe23"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Unknown bolted route between Number Eight and Dolly",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7e399260-aac5-5c8f-bd73-0cbe775544c0"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Horrible Human History",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8b947285-4e5a-5897-993d-8890aa139173"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Number Eight Left",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a66f68f1-5c79-53df-adf1-7a95895cab4f"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Joe Pro",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b231533f-bb08-57e3-b826-416301e39959"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Bosom Buddies",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c23eeed7-3dbc-5cda-9696-9c76cbe9310a"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "My Stinky Hole",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c4c31f5b-a5ad-5a5e-9290-a154428d20fe"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Fly the Friendly Skies",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c7beeb45-39a6-5755-bf5b-3af8f0c351bf"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Muchachas Borrachas",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d143bddf-52e9-5e01-b887-035aff09184c"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Number Eight",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ee7259fb-facc-5bc9-bf4d-db245270f47c"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Beta Junkie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f15d3603-6f26-5441-9910-dffcc0b8950d"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.5363,
+          "lng": -116.0857
+        },
+        "name": "Dolly",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "fe6754a9-9790-5de6-9cc6-2e24630aae28"
+      }
+    ],
+    "metadata": {
+      "lat": 43.5363,
+      "lng": -116.0857
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Black Cliffs",
+      "Tall Cliffs"
+    ],
+    "uuid": "bd5dd66f-a695-5ec9-bcac-9257d7d72048"
+  },
+  "fetched_at": "2026-07-03T19:20:04.500484+00:00",
+  "parent_uuid": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c"
+}

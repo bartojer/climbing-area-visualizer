@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "Skunk Cave",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.59755,
+          "lng": -114.38383
+        },
+        "name": "Skunk Cabbage",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2d25a584-d51c-5543-8e73-3a1b222b7890"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 42.59755,
+          "lng": -114.38383
+        },
+        "name": "Skunk Weed",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "48738205-6012-5fcd-80e5-ddd47e6a1490"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.59755,
+          "lng": -114.38383
+        },
+        "name": "Body By Jake",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "78aeee2e-4b8e-56ea-a2b3-45d333159947"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.59755,
+          "lng": -114.38383
+        },
+        "name": "Fire in the belly",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "864a1b2e-4512-53b0-a9b6-fc10802bc2b9"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.59755,
+          "lng": -114.38383
+        },
+        "name": "Mac Daddy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a2f3ea02-35ff-5559-b823-22129c89d147"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.59755,
+          "lng": -114.38383
+        },
+        "name": "Short, Hard, & Stupid",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a949e3a0-2041-5eac-a97d-e56a4e0bb7ad"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59755,
+      "lng": -114.38383
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake",
+      "Skunk Cave"
+    ],
+    "uuid": "462eb107-f96e-55f4-9818-c22ea1e0f814"
+  },
+  "fetched_at": "2026-07-03T19:20:26.458398+00:00",
+  "parent_uuid": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea"
+}

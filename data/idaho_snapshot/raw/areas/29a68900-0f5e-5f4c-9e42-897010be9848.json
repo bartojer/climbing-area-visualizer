@@ -1,0 +1,118 @@
+{
+  "area": {
+    "area_name": "King on the Throne - East",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.08476,
+          "lng": -113.72663
+        },
+        "name": "Stan's Roof",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "19aff4fb-6a36-5335-888b-5fb86966d2a8"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.08476,
+          "lng": -113.72663
+        },
+        "name": "Snakes and Ladders",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "79a113a9-f6ea-5492-93e9-96a0136ed029"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.08476,
+          "lng": -113.72663
+        },
+        "name": "Z-Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7a42c398-f915-5125-aef3-ce6517801206"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08476,
+          "lng": -113.72663
+        },
+        "name": "Jug World",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7ca404e7-6b38-5bb7-b72d-6eb9dc15fa76"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.08476,
+          "lng": -113.72663
+        },
+        "name": "Mouse Trap",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f7e94196-52dd-5c4c-9b10-3ed819073625"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08476,
+      "lng": -113.72663
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "King on the Throne",
+      "King on the Throne - East"
+    ],
+    "uuid": "29a68900-0f5e-5f4c-9e42-897010be9848"
+  },
+  "fetched_at": "2026-07-03T19:20:28.727204+00:00",
+  "parent_uuid": "6418f078-2f13-5a29-97eb-07e1ff3d6df3"
+}

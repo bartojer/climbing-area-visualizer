@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Nematode, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.06666,
+          "lng": -113.72257
+        },
+        "name": "Bovine Guidance",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "746b0e63-552c-5523-b7a2-59752beeb23b"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06666,
+      "lng": -113.72257
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Nematode, The"
+    ],
+    "uuid": "123c065f-45e0-5889-a733-f2589b21228a"
+  },
+  "fetched_at": "2026-07-03T19:20:08.334006+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

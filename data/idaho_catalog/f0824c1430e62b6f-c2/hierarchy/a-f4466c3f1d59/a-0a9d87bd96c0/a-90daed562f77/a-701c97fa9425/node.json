@@ -1,0 +1,78 @@
+{
+  "node_id": "701c97fa-9425-5dae-b393-3d0ed881ba85",
+  "source_area_uuid": "701c97fa-9425-5dae-b393-3d0ed881ba85",
+  "parent_id": "90daed56-2f77-5441-ab9f-234bade219df",
+  "name": "05. The Nose",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Teddy Bear Cove",
+    "05. The Nose"
+  ],
+  "child_ids": [
+    "01ff6f47-6747-5532-9e2d-308dd1e31447",
+    "684b1445-ad7b-50a0-9696-10c7fd4741a0",
+    "814a7ced-6c5a-5d4a-adac-af91f6b7583c"
+  ],
+  "runtime_child_ids": [
+    "01ff6f47-6747-5532-9e2d-308dd1e31447",
+    "684b1445-ad7b-50a0-9696-10c7fd4741a0",
+    "814a7ced-6c5a-5d4a-adac-af91f6b7583c"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 5,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 23,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 29,
+  "included_count": 29,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.72032333333333,
+  "longitude": -113.06535333333333,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.0656,
+    42.72,
+    -113.06523,
+    42.72062
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 16,
+  "icon_id": "chart-8b037895f188e15f"
+}

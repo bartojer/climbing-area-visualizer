@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Billiard Hall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.4575,
+          "lng": -114.34805
+        },
+        "name": "Scratch",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "de94850d-b0e3-536b-badb-4024b9b652cd"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.4575,
+          "lng": -114.34805
+        },
+        "name": "Slop counts",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eb39ceb1-547d-5e6e-a7e1-b5fadc954119"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.4575,
+          "lng": -114.34805
+        },
+        "name": "Rack em up",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f209b273-7aa2-5bb5-a3ee-d0ba35cdab90"
+      }
+    ],
+    "metadata": {
+      "lat": 43.4575,
+      "lng": -114.34805
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Rock Creek (Croy) Bouldering",
+      "Billiard Hall"
+    ],
+    "uuid": "ed83cdd2-3b64-54d5-9cf2-468f792a434b"
+  },
+  "fetched_at": "2026-07-03T19:19:55.740619+00:00",
+  "parent_uuid": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3"
+}

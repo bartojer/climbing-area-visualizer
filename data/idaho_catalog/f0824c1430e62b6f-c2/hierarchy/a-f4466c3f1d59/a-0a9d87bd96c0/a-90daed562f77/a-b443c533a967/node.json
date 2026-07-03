@@ -1,0 +1,70 @@
+{
+  "node_id": "b443c533-a967-5c68-a259-78ded3aaa830",
+  "source_area_uuid": "b443c533-a967-5c68-a259-78ded3aaa830",
+  "parent_id": "90daed56-2f77-5441-ab9f-234bade219df",
+  "name": "03. JR\u2019s Place",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Teddy Bear Cove",
+    "03. JR\u2019s Place"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 5,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 5,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 7,
+  "candidate_count": 7,
+  "included_count": 7,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.72184,
+  "longitude": -113.06829,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.06829,
+    42.72184,
+    -113.06829,
+    42.72184
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-f6a011ee59263f7a"
+}

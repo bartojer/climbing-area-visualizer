@@ -1,0 +1,118 @@
+{
+  "area": {
+    "area_name": "Warrior Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.12328,
+          "lng": -113.67247
+        },
+        "name": "The Road Back Home",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "077b0fb2-5514-5a9d-8c24-4470e9243226"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.12328,
+          "lng": -113.67247
+        },
+        "name": "Lacey\u2019s Smile",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "139f8761-0589-5843-b24a-92ed256ed3c2"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.12328,
+          "lng": -113.67247
+        },
+        "name": "Warrior\u2019s Tribe",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "436053f5-b962-5fc8-ad5d-be6a7e29503e"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.12328,
+          "lng": -113.67247
+        },
+        "name": "Thirteen Warriors",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "68f9992d-8ff5-5a25-aca7-115cefe2d47b"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.12328,
+          "lng": -113.67247
+        },
+        "name": "Little Warrior",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "86c416fa-73e5-5ee4-b591-ea070ae9413c"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12328,
+      "lng": -113.67247
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "Warrior Rock"
+    ],
+    "uuid": "6933b77c-ecf2-59fe-add6-52c8179074bb"
+  },
+  "fetched_at": "2026-07-03T19:20:44.086959+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

@@ -1,0 +1,70 @@
+{
+  "node_id": "11b14911-0d5f-5484-bfea-d8e8549317f1",
+  "source_area_uuid": "11b14911-0d5f-5484-bfea-d8e8549317f1",
+  "parent_id": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b",
+  "name": "Post Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Q'Emilin Park",
+    "Post Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 2,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 2,
+      "Sport": 8,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 2,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 2,
+      "Sport": 8,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 16,
+  "candidate_count": 16,
+  "included_count": 16,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 47.70358,
+  "longitude": -116.95771,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.95771,
+    47.70358,
+    -116.95771,
+    47.70358
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-5275a29517c3ac0d"
+}

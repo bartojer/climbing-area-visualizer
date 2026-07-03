@@ -1,0 +1,25 @@
+{
+  "area": {
+    "area_name": "Moscow Mountain",
+    "children": [
+      {
+        "area_name": "Nemesis Cliff (AKA Granite Point)",
+        "uuid": "496f27e2-fd83-5810-962b-d13a9d031a8e"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 46.81226,
+      "lng": -116.88094
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Moscow Mountain"
+    ],
+    "uuid": "0eb2935c-6456-5c96-ac08-c44bd9a9f1b6"
+  },
+  "fetched_at": "2026-07-03T19:19:52.770850+00:00",
+  "parent_uuid": "2f02f909-b6ea-50fb-ac23-8155de306359"
+}

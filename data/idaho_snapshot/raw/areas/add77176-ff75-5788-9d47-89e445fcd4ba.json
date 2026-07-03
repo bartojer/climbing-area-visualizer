@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Bucketland",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.08623,
+          "lng": -113.70079
+        },
+        "name": "Jug City",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3bd36585-c052-550e-be40-85abc6eca297"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08623,
+      "lng": -113.70079
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Bucketland"
+    ],
+    "uuid": "add77176-ff75-5788-9d47-89e445fcd4ba"
+  },
+  "fetched_at": "2026-07-03T19:20:10.676579+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

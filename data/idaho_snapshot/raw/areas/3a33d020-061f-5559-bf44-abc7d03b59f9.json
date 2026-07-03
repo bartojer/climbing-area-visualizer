@@ -1,0 +1,251 @@
+{
+  "area": {
+    "area_name": "02. Classic Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 43.71998,
+          "lng": -113.07632
+        },
+        "name": "Revolution",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0b01d4c7-a4cb-5de4-8dc6-758236bd69ff"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 43.71998,
+          "lng": -113.07632
+        },
+        "name": "Wall Flowers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "11f42f68-ffe3-56b5-b3e5-4c9b2488fc37"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 43.71998,
+          "lng": -113.07632
+        },
+        "name": "Rock Me",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1d2fcc52-e821-595d-86bd-c519d244e865"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 43.71998,
+          "lng": -113.07632
+        },
+        "name": "Free Falling",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3aab4b2c-2e17-5cf0-aba6-da3c9475274a"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 43.71998,
+          "lng": -113.07632
+        },
+        "name": "Bad Company",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6b4ef4c2-4d78-52d1-97b9-bb82207028ec"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 43.71998,
+          "lng": -113.07632
+        },
+        "name": "Yer Birthday",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6e04253d-168b-52d5-84f8-293c0135085b"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.71998,
+          "lng": -113.07632
+        },
+        "name": "Sweet Emotion",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "780664ca-295c-5ad8-897d-909faf2e9a75"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.71998,
+          "lng": -113.07632
+        },
+        "name": "Maneater",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7903a5f5-228b-5051-a132-16b9c945e035"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 43.71998,
+          "lng": -113.07632
+        },
+        "name": "Johnny B. Goode",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "95b95b9e-ee71-5d39-b349-d77f9520a98b"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 43.71998,
+          "lng": -113.07632
+        },
+        "name": "Gimme Shelter",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d1eaa008-f007-5a24-8dd8-8569d6c3adb0"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.71998,
+          "lng": -113.07632
+        },
+        "name": "Touch of Grey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ea648c00-228e-590a-ac33-1c6ad775611f"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.71998,
+          "lng": -113.07632
+        },
+        "name": "Sticky Fingers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f5b29ea1-f645-5e2f-8a0a-87a5864e0e32"
+      }
+    ],
+    "metadata": {
+      "lat": 43.71998,
+      "lng": -113.07632
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Mortal Earth",
+      "02. Classic Rock"
+    ],
+    "uuid": "3a33d020-061f-5559-bf44-abc7d03b59f9"
+  },
+  "fetched_at": "2026-07-03T19:20:22.746260+00:00",
+  "parent_uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+}

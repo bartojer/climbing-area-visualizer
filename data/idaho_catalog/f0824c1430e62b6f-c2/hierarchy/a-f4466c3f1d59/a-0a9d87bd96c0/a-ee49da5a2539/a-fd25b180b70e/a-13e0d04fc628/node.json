@@ -1,0 +1,71 @@
+{
+  "node_id": "13e0d04f-c628-550c-827b-2de7975010e9",
+  "source_area_uuid": "13e0d04f-c628-550c-827b-2de7975010e9",
+  "parent_id": "fd25b180-b70e-5fc8-bd33-6bbc1a00e1a2",
+  "name": "Eagle Wall - Left & Center",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Eagle Wall",
+    "Eagle Wall - Left & Center"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 31,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 31,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 33,
+  "candidate_count": 33,
+  "included_count": 33,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.68172,
+  "longitude": -113.00445,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.00445,
+    42.68172,
+    -113.00445,
+    42.68172
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-5b4b51e94a9c493d"
+}

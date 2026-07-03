@@ -1,0 +1,459 @@
+{
+  "area": {
+    "area_name": "Thinking Spot, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8-"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Beginner 1",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0ae83dce-650b-5062-b07e-8de4ad50afb1"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "The Thinker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0d847d1f-8d57-5540-bce6-130e18ac7a5b"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "5.7 corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "131c057c-e277-5d6a-bf6d-603547793664"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Rodin's Belly Button",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "15f1652c-41ff-59b1-a4fd-07c00b9db8c8"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Civil Disobedience",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2622704f-e9c1-5375-b3f4-4e9ee070f613"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Unnamed",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "26baf70d-2183-56ad-9b68-f39d016b419b"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Dirty August",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "278ec726-37be-5fb2-83c5-b6504c86a580"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Unnamed Chimney",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "29169df7-ae6b-584c-a1fd-f499c47d6258"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Big Ernies Revenge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "48069057-9bc2-58fa-b98a-09b2ea8e7541"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Cheers Mr Smith",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "48a727ec-17e0-59ea-87f6-08ec3dcf1918"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "5.11 roof",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "540d1fb9-e8dd-590e-8fcc-bd05c272d844"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Zig Zag corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "71d49aeb-63f3-564e-9b14-13294f2b3a6e"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Fire on the Mountain",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "74ac8500-3238-5f35-bbf9-7e55c9d645e0"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Beginner 3",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "944f45ce-fd53-5532-9e8a-10f2443ca3a7"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Sport route 1",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "98e79fe2-dfe2-5aee-9768-f031829adf64"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Perkolator",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b2ffd148-b193-5d95-9e35-f6c04f2473b1"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Oh Eight",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b5992a15-c145-52ba-90a8-aa70aa4c11b2"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Beginner 2",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b6f3c89f-6b1e-5e21-b1b5-177a51857f59"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Arete Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d6e10b48-3c70-5314-b53e-8b16f01a2ebb"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Unnamed",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e7d4c1b9-1a1b-5312-b705-861b9187ea95"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Silver Rush",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f3889545-4a5b-5c52-a9c4-13e86cf2e255"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Unnamed",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f3a0c5a9-cca7-5125-82ff-9658cc6ef744"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 45.00345,
+          "lng": -116.05926
+        },
+        "name": "Sparkle Dance",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f6e7fb6e-be90-5a79-bcf6-bdaa75d44e4c"
+      }
+    ],
+    "metadata": {
+      "lat": 45.00345,
+      "lng": -116.05926
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "McCall Area",
+      "Thinking Spot, The"
+    ],
+    "uuid": "e3fd5f96-5278-5cf1-bd6b-e41c3bbf5145"
+  },
+  "fetched_at": "2026-07-03T19:20:03.182648+00:00",
+  "parent_uuid": "016bf552-895c-5457-baee-c47b6382ae93"
+}

@@ -1,0 +1,71 @@
+{
+  "node_id": "160fc1c9-8a58-5334-9f45-0e3ebf63d0f4",
+  "source_area_uuid": "160fc1c9-8a58-5334-9f45-0e3ebf63d0f4",
+  "parent_id": "61cc963b-a61e-52d7-880c-7b28bf97241f",
+  "name": "12. Cannonball Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Fins, The",
+    "Mortal Earth",
+    "12. Cannonball Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 10,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 10,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 10,
+  "candidate_count": 10,
+  "included_count": 10,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.72184,
+  "longitude": -113.0781,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.0781,
+    43.72184,
+    -113.0781,
+    43.72184
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-b413a50123f536dd"
+}

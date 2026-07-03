@@ -1,0 +1,77 @@
+{
+  "node_id": "ff974629-f3eb-5cc4-b7c5-b7cdb919e9f8",
+  "source_area_uuid": "ff974629-f3eb-5cc4-b7c5-b7cdb919e9f8",
+  "parent_id": "987547f7-de1b-591f-99e9-37b4393b3eec",
+  "name": "Dungeon, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "City of Rocks Bouldering",
+    "Dungeon, The"
+  ],
+  "child_ids": [
+    "405ddea2-4889-518a-be7b-87881ecdcf0f",
+    "ec252cfa-01c5-5ec3-a162-a33437f54a8b",
+    "15f5fe54-47a7-5827-a1d6-fa80e42066b7"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 8,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 8
+  },
+  "latitude": 42.0674,
+  "longitude": -113.70509333333332,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.70553,
+    42.06698,
+    -113.70434,
+    42.06768
+  ],
+  "depth": 4,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

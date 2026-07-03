@@ -1,0 +1,365 @@
+{
+  "area": {
+    "area_name": "2. Juniper Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "Heavy Metal Thunder",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "041e93fc-4873-5034-a635-57795c9dffff"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "Ph \u2013 Bomb",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "22b13d71-31ed-5a1a-a9fd-f367a34b6694"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "Ms. Smiley",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "265383af-8966-50b3-9345-f033135db189"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "Get Down to Get Up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "27f55a29-7fcb-50b1-bee6-19cbc17d1811"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "Falling Star",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "46b94fa3-36a7-582e-a544-3874dfa6d068"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13-"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "Ex-Punks (Open Project)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5b37b768-3296-5728-8c74-0a70c4227fb5"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "Clay Pigeons",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5e057caf-0bc6-5f7e-bd57-61c0988005e0"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "Thumper",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6e927600-47e1-504f-b510-a83a32a24be4"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "Shed Your Skin",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8eae3e73-731a-5c97-ab95-588cf54ebfaa"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "DB Goes to TBC",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "918a4e4c-d3a1-5d4b-9a0e-de23444ae215"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "It's Getting Better All the Time",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9a8dad01-eae8-5540-9b0a-837f459f4369"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "In the Line of Fire",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a0cfccbd-1377-512c-b08f-8a1cc84647a9"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "Godzilla",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a67da929-f989-5872-9bd8-1d47d6895e84"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "2-Fer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b3d05d35-b6fb-5170-a878-134c96d6f1ed"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "Maker\u2019s Mark",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c84dc2eb-0686-5ade-98a9-5c9983bdacaa"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "Justified",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c9996bab-5cbb-5768-a5ee-0e77d8022111"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "Lip Service",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ed9c792e-cc50-5f32-9e0c-fd1fce6cb46b"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.72254,
+          "lng": -113.0696
+        },
+        "name": "She Fuckin\u2019 Hates It",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f25abb72-0132-5545-a7d2-f81838942e4f"
+      }
+    ],
+    "metadata": {
+      "lat": 42.72254,
+      "lng": -113.0696
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "01. The Pit and Juniper Wall",
+      "2. Juniper Wall"
+    ],
+    "uuid": "4d84ace0-0d37-553c-b28e-7ffb11665462"
+  },
+  "fetched_at": "2026-07-03T19:20:51.057699+00:00",
+  "parent_uuid": "8180562f-abee-596d-9d9d-cad7a5df8c2b"
+}

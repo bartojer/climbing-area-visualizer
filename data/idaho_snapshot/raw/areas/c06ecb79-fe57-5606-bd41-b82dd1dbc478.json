@@ -1,0 +1,30 @@
+{
+  "area": {
+    "area_name": "Morgan Creek",
+    "children": [
+      {
+        "area_name": "Carl Sagan Wall",
+        "uuid": "085eec96-4f32-5fd7-a7d3-e65e910dc62d"
+      },
+      {
+        "area_name": "4 Mile Area",
+        "uuid": "d878e151-85af-52fa-b2ae-6c72379a95cc"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.648245,
+      "lng": -114.20811
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Morgan Creek"
+    ],
+    "uuid": "c06ecb79-fe57-5606-bd41-b82dd1dbc478"
+  },
+  "fetched_at": "2026-07-03T19:19:58.216386+00:00",
+  "parent_uuid": "74992ab8-2456-5299-9b77-355c41f08e90"
+}

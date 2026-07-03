@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Damn Boulders",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2+"
+        },
+        "metadata": {
+          "lat": 47.70385,
+          "lng": -116.95736
+        },
+        "name": "Ankle Breaker",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2204b115-b3ec-5d51-bff1-9ea798e75f3c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 47.70385,
+          "lng": -116.95736
+        },
+        "name": "El Luchador",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3634890e-5376-5030-8bd1-745a37705203"
+      }
+    ],
+    "metadata": {
+      "lat": 47.70385,
+      "lng": -116.95736
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park",
+      "Damn Boulders"
+    ],
+    "uuid": "31a1598e-c7f2-53dd-8c80-edb759921342"
+  },
+  "fetched_at": "2026-07-03T19:20:13.392235+00:00",
+  "parent_uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+}

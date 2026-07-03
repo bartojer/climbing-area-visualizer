@@ -1,0 +1,74 @@
+{
+  "node_id": "affb574c-2ff5-5c55-a839-6c57f943a8bc",
+  "source_area_uuid": "affb574c-2ff5-5c55-a839-6c57f943a8bc",
+  "parent_id": "64354393-7ae4-55da-becb-e4e5b4174030",
+  "name": "Peaches Boulder",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Reynolds Creek",
+    "Peaches Boulder"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 7,
+  "candidate_count": 7,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 7
+  },
+  "exclusions": {
+    "bouldering": 7
+  },
+  "latitude": 43.2616,
+  "longitude": -116.709,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.709,
+    43.2616,
+    -116.709,
+    43.2616
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

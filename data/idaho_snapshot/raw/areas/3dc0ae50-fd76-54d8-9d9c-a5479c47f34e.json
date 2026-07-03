@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "Bitch Magnet Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 45.383,
+          "lng": -116.45447
+        },
+        "name": "Brother Speed",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "041214a9-360c-5b9a-bc96-9b369606f67c"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 45.383,
+          "lng": -116.45447
+        },
+        "name": "Flowers and Bunnies",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "556f038a-7b8a-5e0c-8fc9-815c9c6a53f8"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 45.383,
+          "lng": -116.45447
+        },
+        "name": "Bitch Magnet",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "591ac2ee-58ce-5693-af37-449e5e84daca"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 45.383,
+          "lng": -116.45447
+        },
+        "name": "St. Ides",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7ca30b70-0ac6-552c-8b5c-301928170100"
+      }
+    ],
+    "metadata": {
+      "lat": 45.383,
+      "lng": -116.45447
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Riggins Limestone",
+      "Projects, The",
+      "Bitch Magnet Area"
+    ],
+    "uuid": "3dc0ae50-fd76-54d8-9d9c-a5479c47f34e"
+  },
+  "fetched_at": "2026-07-03T19:20:24.556993+00:00",
+  "parent_uuid": "1513c56c-d3b1-5a01-87f9-34c9a545ee4a"
+}

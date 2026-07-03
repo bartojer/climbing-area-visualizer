@@ -1,0 +1,43 @@
+{
+  "area": {
+    "area_name": "UFO Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 42.07149,
+          "lng": -113.70887
+        },
+        "name": "Unidentified Boulder Problem",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1693fa68-9bef-566f-a3f0-a6656dd184c2"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07149,
+      "lng": -113.70887
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Campground 5-19 Circuit",
+      "UFO Boulder"
+    ],
+    "uuid": "36d3d2e1-a013-54d9-8cdd-fbc2e9618ac9"
+  },
+  "fetched_at": "2026-07-03T19:20:57.460847+00:00",
+  "parent_uuid": "4114cad6-60cb-5d15-936d-0798a862a6ce"
+}

@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Mushroom Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.08528,
+          "lng": -113.7108
+        },
+        "name": "Margin Walker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "636a756d-8174-575c-9099-e7d64fcb16d8"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 42.08528,
+          "lng": -113.7108
+        },
+        "name": "Mixed Mushroom",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6be0c1ab-d8a4-5a8a-8c3e-067489c10792"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 42.08528,
+          "lng": -113.7108
+        },
+        "name": "Sea Biscuit",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7d03322b-ca1b-5ea7-952c-928d293ee6e5"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08528,
+          "lng": -113.7108
+        },
+        "name": "North Face Left",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8eb6e582-2bc9-586d-8c56-14d2de52568d"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08528,
+          "lng": -113.7108
+        },
+        "name": "North Face Right",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9b6af41c-6e4e-5370-9c7a-1745fda542e9"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08528,
+      "lng": -113.7108
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Mushroom Rock"
+    ],
+    "uuid": "ee615814-5fd4-5bc9-8c55-ab05b32f766a"
+  },
+  "fetched_at": "2026-07-03T19:20:08.697244+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

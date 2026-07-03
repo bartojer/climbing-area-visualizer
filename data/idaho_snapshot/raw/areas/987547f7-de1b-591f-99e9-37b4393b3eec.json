@@ -1,0 +1,50 @@
+{
+  "area": {
+    "area_name": "City of Rocks Bouldering",
+    "children": [
+      {
+        "area_name": "Spoon Boulder, The",
+        "uuid": "1480a8b0-7c90-5cb3-b5aa-fdf3d365f82b"
+      },
+      {
+        "area_name": "Marmot Boulder",
+        "uuid": "070f06c3-fd26-52a7-8471-3afbc54959d0"
+      },
+      {
+        "area_name": "Elephant Rock",
+        "uuid": "79ff96fb-854e-5f02-a3a3-0982f648028c"
+      },
+      {
+        "area_name": "Owl Rock Bouldering",
+        "uuid": "117b2d2f-7e70-5b86-866f-70220ad7be81"
+      },
+      {
+        "area_name": "Dungeon, The",
+        "uuid": "ff974629-f3eb-5cc4-b7c5-b7cdb919e9f8"
+      },
+      {
+        "area_name": "Checkered Demon",
+        "uuid": "f5d3a149-5ed9-54c5-b0f2-e24bd8046e18"
+      },
+      {
+        "area_name": "Campground 5-19 Circuit",
+        "uuid": "4114cad6-60cb-5d15-936d-0798a862a6ce"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.06973,
+      "lng": -113.71235607142857
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering"
+    ],
+    "uuid": "987547f7-de1b-591f-99e9-37b4393b3eec"
+  },
+  "fetched_at": "2026-07-03T19:20:11.218448+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

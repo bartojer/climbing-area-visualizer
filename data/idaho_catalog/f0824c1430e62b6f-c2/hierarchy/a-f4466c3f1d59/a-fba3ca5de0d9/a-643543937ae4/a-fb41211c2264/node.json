@@ -1,0 +1,70 @@
+{
+  "node_id": "fb41211c-2264-573c-b17e-15f385264c83",
+  "source_area_uuid": "fb41211c-2264-573c-b17e-15f385264c83",
+  "parent_id": "64354393-7ae4-55da-becb-e4e5b4174030",
+  "name": "Reynolds Creek Route Climbing",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Reynolds Creek",
+    "Reynolds Creek Route Climbing"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 2,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.31371,
+  "longitude": -116.69726,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.69726,
+    43.31371,
+    -116.69726,
+    43.31371
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 17,
+  "icon_id": "chart-0cddb8aad45715cc"
+}

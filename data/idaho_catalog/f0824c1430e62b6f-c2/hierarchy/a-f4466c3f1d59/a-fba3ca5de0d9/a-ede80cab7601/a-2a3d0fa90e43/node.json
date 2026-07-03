@@ -1,0 +1,74 @@
+{
+  "node_id": "2a3d0fa9-0e43-52eb-9440-7069f449ed50",
+  "source_area_uuid": "2a3d0fa9-0e43-52eb-9440-7069f449ed50",
+  "parent_id": "ede80cab-7601-5f2f-801b-6ab48c26d132",
+  "name": "Little Quarry, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Table Rock",
+    "Little Quarry, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 13,
+  "candidate_count": 13,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 13
+  },
+  "exclusions": {
+    "bouldering": 13
+  },
+  "latitude": 43.59538,
+  "longitude": -116.14701,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.14701,
+    43.59538,
+    -116.14701,
+    43.59538
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

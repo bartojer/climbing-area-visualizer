@@ -1,0 +1,116 @@
+{
+  "area": {
+    "area_name": "Connor Columns",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.3365,
+          "lng": -113.48625
+        },
+        "name": "Duck Dodgers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0cbcc4f4-6124-55a4-8304-97684c458442"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.3365,
+          "lng": -113.48625
+        },
+        "name": "Baggy Eyes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "921d7af4-7946-56b4-bb59-e213f029c1f3"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.3365,
+          "lng": -113.48625
+        },
+        "name": "The Crusher",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9ee34874-045b-5098-88fe-56daf1acfb75"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.3365,
+          "lng": -113.48625
+        },
+        "name": "Kill the Wabbit",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c9cf7b17-d1b2-55e8-9148-66fb8b5bbb83"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.3365,
+          "lng": -113.48625
+        },
+        "name": "I'm the little Bunny's Mother",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "db3e1ed0-54d1-5680-8c36-09dca818613b"
+      }
+    ],
+    "metadata": {
+      "lat": 42.3365,
+      "lng": -113.48625
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Connor Columns"
+    ],
+    "uuid": "abc312e1-a83c-55ed-9903-26850c546e2f"
+  },
+  "fetched_at": "2026-07-03T19:19:51.736386+00:00",
+  "parent_uuid": "76021131-7623-5f5b-9efb-5dda911ccca8"
+}

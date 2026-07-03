@@ -1,0 +1,71 @@
+{
+  "node_id": "e8cc4453-8ee8-542c-a782-cff9913c5319",
+  "source_area_uuid": "e8cc4453-8ee8-542c-a782-cff9913c5319",
+  "parent_id": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa",
+  "name": "Egg Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "Castle Rocks",
+    "Egg Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 7
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 7
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 11,
+  "candidate_count": 11,
+  "included_count": 11,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.12447,
+  "longitude": -113.67294,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.67294,
+    42.12447,
+    -113.67294,
+    42.12447
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-4effa4b23311d136"
+}

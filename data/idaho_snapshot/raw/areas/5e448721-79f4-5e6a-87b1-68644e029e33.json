@@ -1,0 +1,287 @@
+{
+  "area": {
+    "area_name": "The. Old sawmill slabs",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 44.26307,
+          "lng": -114.44015
+        },
+        "name": "Tick in the taint",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2594631a-4367-518c-8f68-6a7a33f206e5"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 44.26307,
+          "lng": -114.44015
+        },
+        "name": "You Should See the Horses",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "33f2f4ca-ed4d-504f-8702-ecf8c187b66e"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 44.26307,
+          "lng": -114.44015
+        },
+        "name": "Great wide open",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3b67bf55-52d9-5ed8-91e4-80250d1e7a9f"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 44.26307,
+          "lng": -114.44015
+        },
+        "name": "Chicks and ticks",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "4541d4d4-38cd-538a-a926-d2eb4f51e1da"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 44.26307,
+          "lng": -114.44015
+        },
+        "name": "One eyed trouser snake",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "46cc9a17-0a55-584a-81aa-044cb6840184"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 44.26307,
+          "lng": -114.44015
+        },
+        "name": "[Redacted]",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "59f3f07a-017c-58f2-89f4-f49d40591ce1"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 44.26307,
+          "lng": -114.44015
+        },
+        "name": "Blue steel arete",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "687862b1-4a8e-57a3-9958-ae765c3d2cdb"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 44.26307,
+          "lng": -114.44015
+        },
+        "name": "Slippery snake",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8bdc60af-010e-5643-9c2a-71dab54e2be2"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 44.26307,
+          "lng": -114.44015
+        },
+        "name": "[Redacted]",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "974ef269-39be-5519-93fe-0e43ade66102"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 44.26307,
+          "lng": -114.44015
+        },
+        "name": "Snakes and ladders",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a819d336-f95c-52c0-92a4-d3a9f70efd55"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 44.26307,
+          "lng": -114.44015
+        },
+        "name": "Snake eyes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b5ac1b1a-92d6-568f-8441-69678ffa3317"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 44.26307,
+          "lng": -114.44015
+        },
+        "name": "Big girl panties",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bc739679-73e7-532c-a926-1189c293324a"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 44.26307,
+          "lng": -114.44015
+        },
+        "name": "Magnum face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ca46f454-3f4c-5443-aaae-65da34526bfd"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 44.26307,
+          "lng": -114.44015
+        },
+        "name": "Boys don't cry",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f06c9670-7e3b-5c17-addd-436de63237b1"
+      }
+    ],
+    "metadata": {
+      "lat": 44.26307,
+      "lng": -114.44015
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "The. Old sawmill slabs"
+    ],
+    "uuid": "5e448721-79f4-5e6a-87b1-68644e029e33"
+  },
+  "fetched_at": "2026-07-03T19:19:49.430619+00:00",
+  "parent_uuid": "02ac3e51-11bc-5ac4-a837-7c27e05506b4"
+}

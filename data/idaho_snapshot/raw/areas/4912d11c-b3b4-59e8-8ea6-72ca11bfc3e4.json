@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Finger Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.10229,
+          "lng": -113.74263
+        },
+        "name": "Outland",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3f498f37-c8fe-5021-9e54-2787c93dc3a9"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.10229,
+          "lng": -113.74263
+        },
+        "name": "Unknown Chimney",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6a5a647c-8b3f-5bb5-9f73-0b199c22d0d6"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.10229,
+          "lng": -113.74263
+        },
+        "name": "Salty Dog",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9de96a74-ba07-59b2-bddd-19267d4c4ef1"
+      }
+    ],
+    "metadata": {
+      "lat": 42.10229,
+      "lng": -113.74263
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Finger Rock"
+    ],
+    "uuid": "4912d11c-b3b4-59e8-8ea6-72ca11bfc3e4"
+  },
+  "fetched_at": "2026-07-03T19:20:09.739317+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

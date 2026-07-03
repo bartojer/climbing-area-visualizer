@@ -1,0 +1,76 @@
+{
+  "node_id": "405ddea2-4889-518a-be7b-87881ecdcf0f",
+  "source_area_uuid": "405ddea2-4889-518a-be7b-87881ecdcf0f",
+  "parent_id": "ff974629-f3eb-5cc4-b7c5-b7cdb919e9f8",
+  "name": "Heretic Boulder, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "City of Rocks Bouldering",
+    "Dungeon, The",
+    "Heretic Boulder, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 1
+  },
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 42.06754,
+  "longitude": -113.70541,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.70541,
+    42.06754,
+    -113.70541,
+    42.06754
+  ],
+  "depth": 5,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

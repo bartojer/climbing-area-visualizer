@@ -1,0 +1,76 @@
+{
+  "node_id": "81c3ddf5-7209-5ed7-adc2-3ebddcbc8693",
+  "source_area_uuid": "81c3ddf5-7209-5ed7-adc2-3ebddcbc8693",
+  "parent_id": "86772cd4-58b8-5ce0-ae51-96fb734f8b16",
+  "name": "6. Far South",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Pocatello Area Bouldering",
+    "Tumbleweeds, The",
+    "Main Corridor",
+    "6. Far South"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 3
+  },
+  "exclusions": {
+    "bouldering": 3
+  },
+  "latitude": 42.82818,
+  "longitude": -112.4073,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.4073,
+    42.82818,
+    -112.4073,
+    42.82818
+  ],
+  "depth": 5,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

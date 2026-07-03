@@ -1,0 +1,156 @@
+{
+  "area": {
+    "area_name": "Rail Yard, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4a",
+          "yds": "5.4"
+        },
+        "metadata": {
+          "lat": 48.15665,
+          "lng": -116.79519
+        },
+        "name": "Tree Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "293ee6b6-d4fc-52fe-8360-4e61ad9d8c61"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.15665,
+          "lng": -116.79519
+        },
+        "name": "Do You Feel Lucky?",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "2e5bc5d9-e866-599d-b8a9-87c2e2597166"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 48.15665,
+          "lng": -116.79519
+        },
+        "name": "Teenage Wasteland",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "475af8a0-afca-5f55-92e3-6a90d269ae44"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 48.15665,
+          "lng": -116.79519
+        },
+        "name": "Rail Yard Blues",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "500cb94e-432d-5a0b-8b15-95621ee699cd"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 48.15665,
+          "lng": -116.79519
+        },
+        "name": "Locomotion",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "50884427-d09c-5f9b-a96b-1b2a61a71c72"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 48.15665,
+          "lng": -116.79519
+        },
+        "name": "Chicken Little",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "8697eaae-8890-5390-b75c-3babc29ee4df"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 48.15665,
+          "lng": -116.79519
+        },
+        "name": "The Fiction of Friction",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "b328e25a-cd3d-5933-bc97-6ff01fdd9bb8"
+      }
+    ],
+    "metadata": {
+      "lat": 48.15665,
+      "lng": -116.79519
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Laclede",
+      "East Pull Out",
+      "Rail Yard, The"
+    ],
+    "uuid": "1e9792f7-737d-529d-984a-2154000a80f8"
+  },
+  "fetched_at": "2026-07-03T19:20:50.281399+00:00",
+  "parent_uuid": "bc14a07f-4e44-5df3-b9f9-4d26446db141"
+}

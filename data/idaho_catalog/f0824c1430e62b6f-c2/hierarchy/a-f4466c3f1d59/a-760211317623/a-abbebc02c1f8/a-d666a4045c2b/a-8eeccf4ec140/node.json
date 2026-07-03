@@ -1,0 +1,71 @@
+{
+  "node_id": "8eeccf4e-c140-5515-a8f9-568bca89cccf",
+  "source_area_uuid": "8eeccf4e-c140-5515-a8f9-568bca89cccf",
+  "parent_id": "d666a404-5c2b-5e93-b458-e8e3b80f63ed",
+  "name": "Lower Decadent - Asian Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Breadloaves",
+    "Lower Decadent - Asian Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 5
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 5
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 9,
+  "candidate_count": 9,
+  "included_count": 9,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.0867,
+  "longitude": -113.7292,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.7292,
+    42.0867,
+    -113.7292,
+    42.0867
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-772da310ede590d8"
+}

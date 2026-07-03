@@ -1,0 +1,62 @@
+{
+  "area": {
+    "area_name": "Castle Rocks Bouldering",
+    "children": [
+      {
+        "area_name": "Warm up Boulder",
+        "uuid": "b9333516-dd9e-5fbd-95b1-31d38a31f81a"
+      },
+      {
+        "area_name": "Three Pool Boulders",
+        "uuid": "3f492a11-c624-5d91-89b4-4335988cc34f"
+      },
+      {
+        "area_name": "Taco Cave",
+        "uuid": "4e79b82b-23f7-5824-a77c-cdda4cb712e7"
+      },
+      {
+        "area_name": "Shock and Awe Shelter Area",
+        "uuid": "b1fcd577-636d-5f29-a399-3a189ecb0183"
+      },
+      {
+        "area_name": "Hornet Boulder",
+        "uuid": "389dcf99-bd04-5298-ab6b-8a026c9d52a0"
+      },
+      {
+        "area_name": "Green Wall, The",
+        "uuid": "9be340bb-b546-5f9e-b848-b3735f4ea1f4"
+      },
+      {
+        "area_name": "Global Tetrahedron",
+        "uuid": "cff1f0a7-0b42-5eda-aa93-7224fbcba14d"
+      },
+      {
+        "area_name": "Eagle Grove",
+        "uuid": "4d0911dc-f0bb-5b43-8819-ea02c5cf0a4f"
+      },
+      {
+        "area_name": "Chuck Norris",
+        "uuid": "494ad58c-1e6c-51a0-ab9d-84d3bc9f54f2"
+      },
+      {
+        "area_name": "Pontuffe Boulder",
+        "uuid": "a11fb246-efc3-55b0-b115-723252e67e76"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.128015000000005,
+      "lng": -113.66982599999999
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks Bouldering"
+    ],
+    "uuid": "a55b47ad-8d37-5aba-a8c1-c9a74482c738"
+  },
+  "fetched_at": "2026-07-03T19:20:11.864219+00:00",
+  "parent_uuid": "fa4cb753-db92-5c55-a1c5-a6d400b57edd"
+}

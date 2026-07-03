@@ -1,0 +1,78 @@
+{
+  "node_id": "125b1b94-8367-5d5d-8c24-af7ead7ac83a",
+  "source_area_uuid": "125b1b94-8367-5d5d-8c24-af7ead7ac83a",
+  "parent_id": "f62ab4df-9294-5902-bb83-8ea6a4426af8",
+  "name": "Sunny Side",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Ross Park",
+    "Sunny Side"
+  ],
+  "child_ids": [
+    "47bab989-d2ee-5faa-afa4-4664adf4f24c",
+    "bcab201b-9c3d-5e1b-9faf-99c90429b30f",
+    "59bb5ffe-660d-5024-8352-28ea11adfbd2"
+  ],
+  "runtime_child_ids": [
+    "47bab989-d2ee-5faa-afa4-4664adf4f24c",
+    "bcab201b-9c3d-5e1b-9faf-99c90429b30f",
+    "59bb5ffe-660d-5024-8352-28ea11adfbd2"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 34,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 51,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 85,
+  "included_count": 85,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.837210000000006,
+  "longitude": -112.41810333333335,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.41896,
+    42.837,
+    -112.41759,
+    42.83763
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 16,
+  "icon_id": "chart-3a2ffd48f2fb398c"
+}

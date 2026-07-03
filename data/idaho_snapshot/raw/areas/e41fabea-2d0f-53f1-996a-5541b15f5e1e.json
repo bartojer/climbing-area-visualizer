@@ -1,0 +1,307 @@
+{
+  "area": {
+    "area_name": "Creekside",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.08058,
+          "lng": -113.72115
+        },
+        "name": "Moderna Zeiten",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "15836460-eece-58c4-8f92-109aace8d611"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08058,
+          "lng": -113.72115
+        },
+        "name": "Double Trouble",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "314622b8-06ca-53d9-a44d-6b53fe3564ae"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 42.08058,
+          "lng": -113.72115
+        },
+        "name": "Sail Bait",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "360c7aa0-cd26-512a-a5a2-13279b7a92b3"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.08058,
+          "lng": -113.72115
+        },
+        "name": "Enter the Fold",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3af6f9b7-eedb-5471-a74d-0ac50edf38e1"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.08058,
+          "lng": -113.72115
+        },
+        "name": "RKM",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "43ffbca8-c781-51b4-8b86-f38a01a075d2"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08058,
+          "lng": -113.72115
+        },
+        "name": "Elfworks",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "46e95a69-9aee-52d3-8ef9-f61f197d2110"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08058,
+          "lng": -113.72115
+        },
+        "name": "Tenshun",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4f61ad61-9640-54ec-9c63-d9dcd809321b"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08058,
+          "lng": -113.72115
+        },
+        "name": "The Ramp",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5a4b4f93-7769-51ca-866c-62efb5f712af"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08058,
+          "lng": -113.72115
+        },
+        "name": "Smucker's Jam",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "62d83db1-089b-5177-ae11-27568d758126"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.08058,
+          "lng": -113.72115
+        },
+        "name": "Nairobi",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "77e1e3ff-c62a-547d-bc95-574efdf4e620"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08058,
+          "lng": -113.72115
+        },
+        "name": "Beeline",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a66d47c9-7d08-5cd1-92f8-0474318f9f49"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08058,
+          "lng": -113.72115
+        },
+        "name": "Dire straights",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b9414bec-6488-5947-9e24-8f1f11c4deb4"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.08058,
+          "lng": -113.72115
+        },
+        "name": "Corner Kick",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c62809c2-91f8-5cb9-aed8-89002e85f302"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08058,
+          "lng": -113.72115
+        },
+        "name": "Pogemahone",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d992305b-0cb2-5ecc-bba2-e85ce2f94774"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.08058,
+          "lng": -113.72115
+        },
+        "name": "Totally Clips",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f30a6153-ae02-5ae7-a830-f13b2fa2ef9b"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08058,
+      "lng": -113.72115
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Creekside"
+    ],
+    "uuid": "e41fabea-2d0f-53f1-996a-5541b15f5e1e"
+  },
+  "fetched_at": "2026-07-03T19:20:10.392866+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

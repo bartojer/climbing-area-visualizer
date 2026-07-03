@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "North Face Gunsight Peak",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 48.58549,
+          "lng": -116.69414
+        },
+        "name": "Shields-Lunceford",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "69c1cc14-d6d2-5222-9efc-27fef0b4e81a"
+      }
+    ],
+    "metadata": {
+      "lat": 48.58549,
+      "lng": -116.69414
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Selkirk Crest, The",
+      "Gunsight Peak",
+      "North Face Gunsight Peak"
+    ],
+    "uuid": "c397109e-52de-58df-aada-a433e1754481"
+  },
+  "fetched_at": "2026-07-03T19:20:49.895098+00:00",
+  "parent_uuid": "031e8c58-3e58-576d-b48b-5714c05bfbf4"
+}

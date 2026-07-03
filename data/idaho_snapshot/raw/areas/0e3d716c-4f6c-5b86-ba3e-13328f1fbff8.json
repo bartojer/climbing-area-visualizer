@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "Jackpot Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.59634,
+          "lng": -114.38889
+        },
+        "name": "Halfway to Jackpot",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5acd9bf4-5532-5b07-a29e-ca12328f7cf3"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.59634,
+          "lng": -114.38889
+        },
+        "name": "Cobra Kai",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "63899de7-9f66-5fe0-88cc-7ec5566cc8d3"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.59634,
+          "lng": -114.38889
+        },
+        "name": "Power Scherer",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b7a6a1fc-1d66-5e4e-b3ac-62ddf2061398"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.59634,
+          "lng": -114.38889
+        },
+        "name": "Direct Power",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eca9edd6-5dd1-5339-a789-a70117379e6f"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59634,
+      "lng": -114.38889
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake Bouldering",
+      "Jackpot Area"
+    ],
+    "uuid": "0e3d716c-4f6c-5b86-ba3e-13328f1fbff8"
+  },
+  "fetched_at": "2026-07-03T19:20:25.853028+00:00",
+  "parent_uuid": "17c5670f-1249-5c73-8098-e4965c74a559"
+}

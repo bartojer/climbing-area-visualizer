@@ -1,0 +1,612 @@
+{
+  "area": {
+    "area_name": "Kid Boulder Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Feel the pain",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "19e64269-d7c6-5a1f-b287-e853a947bec3"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Easy Huecos",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1b15d655-5b56-5126-bec9-f9b96fadf251"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "The Bat Cave",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "201cab05-b440-5286-9f8b-968560525ebb"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Cube Descent",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "28d28bee-7613-52b6-a09f-39e4863be599"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Lay the Pipe",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3088fd36-cf1b-519a-9477-4cf584af3ef4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "The Cubicle",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "36115376-c096-5f4e-8766-816b57f5d20c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Holey Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "43fdc4f3-eafe-5529-ae01-4cd82d490a20"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Pipe Load",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "46b3a929-9b67-5ac0-857c-b86c7f1bca83"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Cube Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "48e30439-d53f-5d75-8afe-bdf83168c570"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Pipe Up",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "493b7c46-73e2-5248-99a9-4d057745890a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Painted Downclimb",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "49ea6c5f-ebf9-5dc0-bdaa-04a8fc4d03a5"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Johnny's Country Store",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4ed43cf2-a803-5f92-8ed3-7fb380ca722c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Dimple slab",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4f8d07a1-5100-5331-8f03-cdb2cf12424e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "No Hands Left",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "736b93ac-424b-5ec4-925c-f2ab58f4594f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Kid Seam",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7a40cacd-f10f-554f-95f0-ec1c596fb8dc"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Dihedral Downclimb",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7cef1f4b-da06-5044-ae7d-357df10ed1d7"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Center Crack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "80b9d24f-a1cb-55aa-b464-5f9e143dc489"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Brown Plate Special",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "88e107f8-63da-520e-b348-a305a3bb6830"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Hash Pipe",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8ede555b-8f71-551c-82b1-4125921ca25e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Stump the Chump",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8fd7692d-8f4d-58e3-9f69-1fcbfae70a52"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Cube Corner Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8fdfbb2a-de00-5fd3-9d45-e50cedcf7c9d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Pipe Down",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "965767a6-19bb-5430-835c-f3f6d2be576e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0-1"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Center left and right",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9dc683e8-e5b9-52ce-8fcc-97951c322fee"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Dimple Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bb237cc0-e84b-5b23-87c9-a7ba040c16e9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Rubix",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d52cfbf8-64cd-5c51-b03d-73ea62e2bf96"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Painted Center",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dd89e778-c611-51ea-8d1c-9f39f7641887"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Kid Toprope",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "defa5b67-a643-54af-a8bd-c871bec8abaa"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Peace Pipe",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "df36fe14-0657-5226-af6b-1ea10b8b1fbc"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Painted Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dfcb3064-0df9-50b5-bffc-ca4100c2461a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Painted Corner",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e6eb487f-bdfd-52e3-8580-988939e0f72d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.59625,
+          "lng": -114.39065
+        },
+        "name": "Snapper",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fd43ce0b-2e50-5003-8e32-52613ca82c01"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59625,
+      "lng": -114.39065
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake Bouldering",
+      "Kid Boulder Area"
+    ],
+    "uuid": "a4cadba0-09fd-544f-a350-3d0dafe27f42"
+  },
+  "fetched_at": "2026-07-03T19:20:25.267638+00:00",
+  "parent_uuid": "17c5670f-1249-5c73-8098-e4965c74a559"
+}

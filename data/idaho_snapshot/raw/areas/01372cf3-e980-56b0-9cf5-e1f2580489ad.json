@@ -1,0 +1,268 @@
+{
+  "area": {
+    "area_name": "Ririe Reservoir",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 43.5806,
+          "lng": -111.73988
+        },
+        "name": "Battle Of the Bulge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "02a66485-7041-536b-965d-b32e3c48b287"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.5806,
+          "lng": -111.73988
+        },
+        "name": "Aimless Wanderer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "04039c6d-77d6-5c99-b56f-73b1649c5a0a"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.5806,
+          "lng": -111.73988
+        },
+        "name": "Yellow Jacket Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "2bdf9dff-3d1f-5fdf-b29e-09dfb349056e"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.5806,
+          "lng": -111.73988
+        },
+        "name": "Smooth Transitions",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "3350f087-8e6d-57c5-8d20-5654efaeb2a7"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.5806,
+          "lng": -111.73988
+        },
+        "name": "Hanging By A Tendon",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "39045760-a7ea-583e-bd38-8802ab01b3b7"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.5806,
+          "lng": -111.73988
+        },
+        "name": "Howling Coyotes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "39da2f66-757c-57d4-8f9a-caae60cacadc"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.5806,
+          "lng": -111.73988
+        },
+        "name": "Kings & Queens",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "557c75ad-93e6-56d3-ab6c-2a6c13f5bd1d"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 43.5806,
+          "lng": -111.73988
+        },
+        "name": "Ririe Gully",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "61dc064d-f10f-5500-8c16-1a955c104bdc"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.5806,
+          "lng": -111.73988
+        },
+        "name": "White Dome",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "b212651d-7da9-5126-9558-99f7771cf739"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.5806,
+          "lng": -111.73988
+        },
+        "name": "Dean's Torture",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "bfae4c69-5036-53f4-9af4-ad9c975aefd9"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.5806,
+          "lng": -111.73988
+        },
+        "name": "On the Roof",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "de8d5ef9-1e7b-5bb7-adab-89471ead3107"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.5806,
+          "lng": -111.73988
+        },
+        "name": "Up Against The Wall",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "e16e57c9-908c-56e8-a316-484a50c9d576"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.5806,
+          "lng": -111.73988
+        },
+        "name": "Down On The Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "ebaee180-3047-5304-a0e0-106ed224f7db"
+      }
+    ],
+    "metadata": {
+      "lat": 43.5806,
+      "lng": -111.73988
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Ririe Reservoir"
+    ],
+    "uuid": "01372cf3-e980-56b0-9cf5-e1f2580489ad"
+  },
+  "fetched_at": "2026-07-03T19:19:53.723883+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

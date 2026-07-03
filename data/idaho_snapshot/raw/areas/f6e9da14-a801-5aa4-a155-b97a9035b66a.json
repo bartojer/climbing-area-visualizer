@@ -1,0 +1,327 @@
+{
+  "area": {
+    "area_name": "North Shore",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.59647,
+          "lng": -114.38686
+        },
+        "name": "Overtime",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0dccb46f-13ea-5b6f-ae67-3e7d9795bf99"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.59647,
+          "lng": -114.38686
+        },
+        "name": "Casual Cruise",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "18704929-2cf1-5f84-a6f2-406cb538b466"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.59647,
+          "lng": -114.38686
+        },
+        "name": "Hexology",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "20930d9c-74fa-5d33-9858-700dded6d031"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.59647,
+          "lng": -114.38686
+        },
+        "name": "Unknown Variation to Sport Dog.",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "21578fcb-7b29-51bb-a915-f2740307382b"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.59647,
+          "lng": -114.38686
+        },
+        "name": "Reid's Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3a145429-df71-5b2f-9a8a-339ff8366ba3"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.59647,
+          "lng": -114.38686
+        },
+        "name": "Swing Shift",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4699d060-bd47-51b3-8108-4f24d08a5263"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.59647,
+          "lng": -114.38686
+        },
+        "name": "Cobra Kai",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "4d16c9bc-e74d-5718-8b14-2c2c7b72ff64"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 42.59647,
+          "lng": -114.38686
+        },
+        "name": "Circus Trick",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7fb4ae63-2d73-5eb6-8fd1-ec2c02fcbfff"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.59647,
+          "lng": -114.38686
+        },
+        "name": "Get Wired",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "95209b9e-97d0-55a8-89b2-0f5f6b07d7db"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.59647,
+          "lng": -114.38686
+        },
+        "name": "Birthday Wish",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "98a6ab21-a3c5-588b-af00-41200b9c859d"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.59647,
+          "lng": -114.38686
+        },
+        "name": "Air-ete",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9dec2e98-4290-5800-8c55-c5647c47d5d3"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.59647,
+          "lng": -114.38686
+        },
+        "name": "Anchors Away",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ae152ffc-bc23-5dd4-8126-2937983a13bf"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.59647,
+          "lng": -114.38686
+        },
+        "name": "Sport Dog",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bb726abd-fd24-5ee9-a71a-2770b1fd3d9c"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.59647,
+          "lng": -114.38686
+        },
+        "name": "Ernie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c326a11f-fe01-53bd-b6b6-aea3d8b53afb"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 42.59647,
+          "lng": -114.38686
+        },
+        "name": "Bert",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "da238075-17aa-5b85-91ca-e03496f25f20"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.59647,
+          "lng": -114.38686
+        },
+        "name": "Cookie Monster",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fd42b770-e039-5b4c-8b87-bf8c86bb9ad6"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59647,
+      "lng": -114.38686
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake",
+      "North Shore"
+    ],
+    "uuid": "f6e9da14-a801-5aa4-a155-b97a9035b66a"
+  },
+  "fetched_at": "2026-07-03T19:20:26.458398+00:00",
+  "parent_uuid": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea"
+}

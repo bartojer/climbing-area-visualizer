@@ -1,0 +1,70 @@
+{
+  "node_id": "5c06e295-c18a-58d5-91eb-357154e2bf3e",
+  "source_area_uuid": "5c06e295-c18a-58d5-91eb-357154e2bf3e",
+  "parent_id": "309f11b3-a3b4-5f83-9d1d-74e4f9d650e9",
+  "name": "\"Big\" Cave, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Shoshone Lava Tubes",
+    "\"Big\" Cave, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 7,
+  "candidate_count": 7,
+  "included_count": 7,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.15593,
+  "longitude": -114.32176,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.32176,
+    43.15593,
+    -114.32176,
+    43.15593
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-31e817b2f4fa11ca"
+}

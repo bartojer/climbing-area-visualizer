@@ -1,0 +1,70 @@
+{
+  "node_id": "c59cf384-84dd-58f7-963e-4e0da9c4c3cb",
+  "source_area_uuid": "c59cf384-84dd-58f7-963e-4e0da9c4c3cb",
+  "parent_id": "9798f93d-1928-52cc-8cb6-8426f088411e",
+  "name": "Amphitheater Boulders",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Bloomington Lake",
+    "Amphitheater Boulders"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 0,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.14369,
+  "longitude": -111.57336,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.57336,
+    42.14369,
+    -111.57336,
+    42.14369
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

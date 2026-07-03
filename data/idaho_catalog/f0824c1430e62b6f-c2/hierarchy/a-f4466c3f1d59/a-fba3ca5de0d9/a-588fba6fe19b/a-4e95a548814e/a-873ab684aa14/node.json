@@ -1,0 +1,71 @@
+{
+  "node_id": "873ab684-aa14-510c-b46a-5a5189eb9582",
+  "source_area_uuid": "873ab684-aa14-510c-b46a-5a5189eb9582",
+  "parent_id": "4e95a548-814e-555e-9ad3-174b0f05da4d",
+  "name": "11 Wall, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Hells Canyon",
+    "Big Dry Gulch",
+    "11 Wall, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.1292,
+  "longitude": -116.738,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.738,
+    45.1292,
+    -116.738,
+    45.1292
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-2714894bc418dcbd"
+}

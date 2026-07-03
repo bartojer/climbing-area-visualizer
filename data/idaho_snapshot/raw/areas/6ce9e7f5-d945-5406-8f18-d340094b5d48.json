@@ -1,0 +1,175 @@
+{
+  "area": {
+    "area_name": "Pinocchio",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.67844,
+          "lng": -112.98704
+        },
+        "name": "Honest John",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "09823488-dc01-55e8-ad22-07b753214c15"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.67844,
+          "lng": -112.98704
+        },
+        "name": "Lorenzini's Roof",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "29682228-62a3-5be3-9e7e-ec37f941c21c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.67844,
+          "lng": -112.98704
+        },
+        "name": "Captain Crunch",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2ff72ca4-a38e-5b3b-b02d-9c132cef9b1c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.67844,
+          "lng": -112.98704
+        },
+        "name": "Death Card",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "64f0cfa6-d870-575f-a1c2-777be3935993"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.67844,
+          "lng": -112.98704
+        },
+        "name": "Slap Happy",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "df4044d5-1a93-5ff0-906b-7594f4dee2d9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.67844,
+          "lng": -112.98704
+        },
+        "name": "The Executioner",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e3bf8e6f-7b57-5a09-a41a-66748e2693e0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.67844,
+          "lng": -112.98704
+        },
+        "name": "Dropout",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ed72ed66-c961-53ff-83e5-a3c686bc8440"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7-8"
+        },
+        "metadata": {
+          "lat": 42.67844,
+          "lng": -112.98704
+        },
+        "name": "Death Card (sit)",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f62e6b90-b968-5072-b090-cc5f221ce74a"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67844,
+      "lng": -112.98704
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Pinocchio"
+    ],
+    "uuid": "6ce9e7f5-d945-5406-8f18-d340094b5d48"
+  },
+  "fetched_at": "2026-07-03T19:20:52.212307+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

@@ -1,0 +1,34 @@
+{
+  "area": {
+    "area_name": "Discovery Wall, The",
+    "children": [
+      {
+        "area_name": "Mothership Sector",
+        "uuid": "228dddd2-4006-576d-9cff-6e9dcf1592a4"
+      },
+      {
+        "area_name": "Martini Sector",
+        "uuid": "e04a0b98-94ca-5ed0-8a12-29d214c83b6f"
+      },
+      {
+        "area_name": "Jet A Sector",
+        "uuid": "2295b4fa-b59b-59c2-a777-f446adbd3c1c"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.72720999999999,
+      "lng": -113.08171
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Discovery Wall, The"
+    ],
+    "uuid": "af76c2ce-3961-5581-b998-1bd01df6c5ea"
+  },
+  "fetched_at": "2026-07-03T19:19:57.518343+00:00",
+  "parent_uuid": "fef9ebc1-ba84-53b0-b5ac-b9919207aeb6"
+}

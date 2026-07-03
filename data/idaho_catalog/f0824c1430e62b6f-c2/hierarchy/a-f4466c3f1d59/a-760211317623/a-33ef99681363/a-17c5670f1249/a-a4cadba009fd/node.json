@@ -1,0 +1,75 @@
+{
+  "node_id": "a4cadba0-09fd-544f-a350-3d0dafe27f42",
+  "source_area_uuid": "a4cadba0-09fd-544f-a350-3d0dafe27f42",
+  "parent_id": "17c5670f-1249-5c73-8098-e4965c74a559",
+  "name": "Kid Boulder Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Twin Falls and the Snake River Canyon",
+    "Dierkes Lake Bouldering",
+    "Kid Boulder Area"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 31,
+  "candidate_count": 31,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 31
+  },
+  "exclusions": {
+    "bouldering": 31
+  },
+  "latitude": 42.59625,
+  "longitude": -114.39065,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.39065,
+    42.59625,
+    -114.39065,
+    42.59625
+  ],
+  "depth": 4,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

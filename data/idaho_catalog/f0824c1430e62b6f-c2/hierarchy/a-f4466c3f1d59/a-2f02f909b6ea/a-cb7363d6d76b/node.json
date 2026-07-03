@@ -1,0 +1,69 @@
+{
+  "node_id": "cb7363d6-d76b-565f-8680-1ff5f2e7ce39",
+  "source_area_uuid": "cb7363d6-d76b-565f-8680-1ff5f2e7ce39",
+  "parent_id": "2f02f909-b6ea-50fb-ac23-8155de306359",
+  "name": "Long Mountain (Selkirk Mountains)",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Long Mountain (Selkirk Mountains)"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 2,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.83486,
+  "longitude": -116.61552,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.61552,
+    48.83486,
+    -116.61552,
+    48.83486
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 17,
+  "icon_id": "chart-f21dcbfdecbcef21"
+}

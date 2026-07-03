@@ -1,0 +1,62 @@
+{
+  "area": {
+    "area_name": "Dierkes Lake",
+    "children": [
+      {
+        "area_name": "Tall Cliffs",
+        "uuid": "fecb5d00-f064-525d-b1de-1677b9fece29"
+      },
+      {
+        "area_name": "Skunk Cave",
+        "uuid": "462eb107-f96e-55f4-9818-c22ea1e0f814"
+      },
+      {
+        "area_name": "Short Subject",
+        "uuid": "1faa8fa8-5cb8-5b85-af0c-e94f8abbd27d"
+      },
+      {
+        "area_name": "Roman Wall",
+        "uuid": "9224896c-ae34-50f3-8f60-ecbde5bb7263"
+      },
+      {
+        "area_name": "Prow, The",
+        "uuid": "0f76da40-5b85-5aa3-8115-3accf28ca4fa"
+      },
+      {
+        "area_name": "North Shore",
+        "uuid": "f6e9da14-a801-5aa4-a155-b97a9035b66a"
+      },
+      {
+        "area_name": "Little Italy",
+        "uuid": "ca3f2207-4116-58a6-9f46-f5f951ff4e48"
+      },
+      {
+        "area_name": "Left of the Alcove",
+        "uuid": "5b788696-ff9d-5318-bb7a-fdb3b02be3cf"
+      },
+      {
+        "area_name": "Hidden Cliff",
+        "uuid": "5cd701e0-8cc6-5598-ace0-01ec1951f50a"
+      },
+      {
+        "area_name": "Alcove, The",
+        "uuid": "d2a6b039-19b6-5858-9467-e53bc5dce787"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.596364,
+      "lng": -114.38852899999999
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake"
+    ],
+    "uuid": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea"
+  },
+  "fetched_at": "2026-07-03T19:20:06.553197+00:00",
+  "parent_uuid": "33ef9968-1363-5930-96e6-07b124cace10"
+}

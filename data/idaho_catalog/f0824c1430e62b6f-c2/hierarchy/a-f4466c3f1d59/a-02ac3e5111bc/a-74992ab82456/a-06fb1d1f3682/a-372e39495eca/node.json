@@ -1,0 +1,71 @@
+{
+  "node_id": "372e3949-5eca-5915-879f-0ed25f9e764b",
+  "source_area_uuid": "372e3949-5eca-5915-879f-0ed25f9e764b",
+  "parent_id": "06fb1d1f-3682-592c-afd2-4aaa0fec8135",
+  "name": "Troll Hole (Gray Slab)",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Lost River Range",
+    "Pass Creek Canyon",
+    "Troll Hole (Gray Slab)"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.9603,
+  "longitude": -113.44393,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.44393,
+    43.9603,
+    -113.44393,
+    43.9603
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-78c8b9afcf8284bd"
+}

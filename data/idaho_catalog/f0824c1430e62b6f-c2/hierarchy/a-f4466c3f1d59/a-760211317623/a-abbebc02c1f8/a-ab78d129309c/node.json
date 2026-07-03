@@ -1,0 +1,76 @@
+{
+  "node_id": "ab78d129-309c-5f6d-8085-f9f23df201ae",
+  "source_area_uuid": "ab78d129-309c-5f6d-8085-f9f23df201ae",
+  "parent_id": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2",
+  "name": "Window Rock",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Window Rock"
+  ],
+  "child_ids": [
+    "4ecffed8-2273-5724-9319-2369c79d73f2",
+    "c1d94d8b-67eb-539c-be97-be7ca0bf5fd6"
+  ],
+  "runtime_child_ids": [
+    "4ecffed8-2273-5724-9319-2369c79d73f2",
+    "c1d94d8b-67eb-539c-be97-be7ca0bf5fd6"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 8
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 6,
+      "Trad": 5
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 21,
+  "included_count": 21,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.085679999999996,
+  "longitude": -113.72270499999999,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.72273,
+    42.08533,
+    -113.72268,
+    42.08603
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 16,
+  "icon_id": "chart-f46061ccc9ef6a50"
+}

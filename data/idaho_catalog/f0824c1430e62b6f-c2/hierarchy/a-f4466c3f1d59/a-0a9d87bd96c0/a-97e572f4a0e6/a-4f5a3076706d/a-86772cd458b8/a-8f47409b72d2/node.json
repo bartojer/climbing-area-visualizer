@@ -1,0 +1,76 @@
+{
+  "node_id": "8f47409b-72d2-5657-92a0-6c96dab4f5c3",
+  "source_area_uuid": "8f47409b-72d2-5657-92a0-6c96dab4f5c3",
+  "parent_id": "86772cd4-58b8-5ce0-ae51-96fb734f8b16",
+  "name": "3. Tropical",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Pocatello Area Bouldering",
+    "Tumbleweeds, The",
+    "Main Corridor",
+    "3. Tropical"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 5,
+  "candidate_count": 5,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 5
+  },
+  "exclusions": {
+    "bouldering": 5
+  },
+  "latitude": 42.82867,
+  "longitude": -112.40785,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.40785,
+    42.82867,
+    -112.40785,
+    42.82867
+  ],
+  "depth": 5,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

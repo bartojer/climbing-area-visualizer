@@ -1,0 +1,70 @@
+{
+  "node_id": "41a11eea-e21e-5687-b6e8-f4d3d18121a2",
+  "source_area_uuid": "41a11eea-e21e-5687-b6e8-f4d3d18121a2",
+  "parent_id": "ad2a37f4-8c08-5e60-910d-bfbb1b703748",
+  "name": "Lookout Dome",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Selkirk Crest, The",
+    "Lookout Dome"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 2,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.77317,
+  "longitude": -116.74365,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.74365,
+    48.77317,
+    -116.74365,
+    48.77317
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 9,
+  "max_zoom": 17,
+  "icon_id": "chart-6c17e912cba75dd0"
+}

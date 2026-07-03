@@ -1,0 +1,70 @@
+{
+  "node_id": "4b102cce-e246-5830-9760-70beec754d55",
+  "source_area_uuid": "4b102cce-e246-5830-9760-70beec754d55",
+  "parent_id": "c9b92ca8-27ab-5725-80f5-7c6302875b3c",
+  "name": "James Bond Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Box Canyon",
+    "James Bond Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 5,
+  "candidate_count": 5,
+  "included_count": 5,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.86318,
+  "longitude": -112.91806,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.91806,
+    43.86318,
+    -112.91806,
+    43.86318
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-c8aaad38c040fef0"
+}

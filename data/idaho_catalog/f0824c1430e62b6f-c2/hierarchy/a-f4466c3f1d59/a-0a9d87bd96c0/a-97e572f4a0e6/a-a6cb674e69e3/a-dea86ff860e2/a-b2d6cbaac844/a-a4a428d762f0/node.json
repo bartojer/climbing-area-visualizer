@@ -1,0 +1,77 @@
+{
+  "node_id": "a4a428d7-62f0-57d5-a8a3-567382a66410",
+  "source_area_uuid": "a4a428d7-62f0-57d5-a8a3-567382a66410",
+  "parent_id": "b2d6cbaa-c844-500f-af10-3d97dcbbffe2",
+  "name": "Icarus",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Pocatello Area Bouldering",
+    "Massacre Rocks State Park",
+    "Garden of the Gods",
+    "Olympic Cluster",
+    "Icarus"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 2
+  },
+  "exclusions": {
+    "bouldering": 2
+  },
+  "latitude": 42.68119,
+  "longitude": -112.98637,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.98637,
+    42.68119,
+    -112.98637,
+    42.68119
+  ],
+  "depth": 6,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

@@ -1,0 +1,231 @@
+{
+  "area": {
+    "area_name": "Taj  Mahal, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7-"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Inbred Low Traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "09caa3d3-c39d-5162-8ef4-acf37b7a4238"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0-"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Blues Man",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "197165b3-91ec-559b-a8c5-336a9a1983d6"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Mecca Right",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "19921451-12e3-5b51-ae1b-5c6c7287fad1"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Be like Mike",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1eba04a9-a607-5466-9015-bfb1bdf78df6"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Palm Pilot",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "57bad087-5882-595b-bfd5-283bfa0f9aba"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Mumtaz Mahal",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "708c13e9-10c2-5e2d-b407-3094fe89eb49"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5-6"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Sari Charlie",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "820b093d-571d-5cc6-9180-462e758125d4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Face Mecca",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8b1ac1de-d11f-567f-a835-cd18d5306081"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "High Heels",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a5f453b4-4ce2-5b05-b203-0a3bc918fc89"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2+"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Mecca Traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a98fb7a5-7e7b-5f22-8096-128a7a373b92"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Agra",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "df8ea55d-c24f-5eb1-9c0e-7074a69b8edb"
+      }
+    ],
+    "metadata": {
+      "lat": 43.2494,
+      "lng": -116.3772
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Swan Falls",
+      "Taj  Mahal, The"
+    ],
+    "uuid": "55d27e6a-d7c5-5f6a-85ef-71e29234cb3f"
+  },
+  "fetched_at": "2026-07-03T19:20:01.201823+00:00",
+  "parent_uuid": "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8"
+}

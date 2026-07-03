@@ -1,0 +1,27 @@
+{
+  "area": {
+    "area_name": "4 Mile Area",
+    "children": [
+      {
+        "area_name": "Branz Wall",
+        "uuid": "c4ed8b58-ff13-5775-93c1-2fadb4edd9ba"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.65803,
+      "lng": -114.21525
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Morgan Creek",
+      "4 Mile Area"
+    ],
+    "uuid": "d878e151-85af-52fa-b2ae-6c72379a95cc"
+  },
+  "fetched_at": "2026-07-03T19:20:23.868748+00:00",
+  "parent_uuid": "c06ecb79-fe57-5606-bd41-b82dd1dbc478"
+}

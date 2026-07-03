@@ -1,0 +1,75 @@
+{
+  "node_id": "309f11b3-a3b4-5f83-9d1d-74e4f9d650e9",
+  "source_area_uuid": "309f11b3-a3b4-5f83-9d1d-74e4f9d650e9",
+  "parent_id": "76021131-7623-5f5b-9efb-5dda911ccca8",
+  "name": "Shoshone Lava Tubes",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Shoshone Lava Tubes"
+  ],
+  "child_ids": [
+    "8946bba7-609c-57f6-92d2-a5e08aa94a6d",
+    "5c06e295-c18a-58d5-91eb-357154e2bf3e"
+  ],
+  "runtime_child_ids": [
+    "8946bba7-609c-57f6-92d2-a5e08aa94a6d",
+    "5c06e295-c18a-58d5-91eb-357154e2bf3e"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 16,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 19,
+  "included_count": 19,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.15878,
+  "longitude": -114.32683499999999,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.33191,
+    43.15593,
+    -114.32176,
+    43.16163
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 14,
+  "icon_id": "chart-737496ca729f8d64"
+}

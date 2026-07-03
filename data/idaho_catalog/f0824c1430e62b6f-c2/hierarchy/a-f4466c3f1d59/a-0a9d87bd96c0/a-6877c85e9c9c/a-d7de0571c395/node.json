@@ -1,0 +1,70 @@
+{
+  "node_id": "d7de0571-c395-54bc-9a17-6e39a611a9e4",
+  "source_area_uuid": "d7de0571-c395-54bc-9a17-6e39a611a9e4",
+  "parent_id": "6877c85e-9c9c-5e78-b3ec-97c68c8f8de5",
+  "name": "Harkness Canyon",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Portnuef Range",
+    "Harkness Canyon"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.7521,
+  "longitude": -112.1831,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.1831,
+    42.7521,
+    -112.1831,
+    42.7521
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-a46fa1cc08574d20"
+}

@@ -1,0 +1,29 @@
+{
+  "area": {
+    "area_name": "Arcane",
+    "children": [
+      {
+        "area_name": "Upper Ledge",
+        "uuid": "55361d37-7364-5234-86b4-8bd4aa65bd32"
+      },
+      {
+        "area_name": "Lower Ledge",
+        "uuid": "853a1151-515e-5706-a116-ff4f81c55625"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.61569,
+      "lng": -111.53955
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Arcane"
+    ],
+    "uuid": "e0e049b8-e56d-563d-8f92-5bcb071616b0"
+  },
+  "fetched_at": "2026-07-03T19:19:55.408043+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

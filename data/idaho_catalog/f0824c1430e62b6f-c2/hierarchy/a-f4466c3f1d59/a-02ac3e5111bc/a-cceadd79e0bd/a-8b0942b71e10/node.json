@@ -1,0 +1,74 @@
+{
+  "node_id": "8b0942b7-1e10-5a82-aa24-ec827db988a5",
+  "source_area_uuid": "8b0942b7-1e10-5a82-aa24-ec827db988a5",
+  "parent_id": "cceadd79-e0bd-5647-a0f3-ee4d086ecec0",
+  "name": "Roundabout Boulder",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Redfish Lake Bouldering",
+    "Roundabout Boulder"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 9,
+  "candidate_count": 9,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 9
+  },
+  "exclusions": {
+    "bouldering": 9
+  },
+  "latitude": 44.15405,
+  "longitude": -114.90893,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.90893,
+    44.15405,
+    -114.90893,
+    44.15405
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "Diamond Peak",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.1413,
+      "lng": -113.0827
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lemhi Range",
+      "Diamond Peak"
+    ],
+    "uuid": "fad88c4e-091e-54de-a696-17879ae23a8c"
+  },
+  "fetched_at": "2026-07-03T19:19:56.770388+00:00",
+  "parent_uuid": "adecc309-9c54-5f6e-95a5-3dc8bf795a41"
+}

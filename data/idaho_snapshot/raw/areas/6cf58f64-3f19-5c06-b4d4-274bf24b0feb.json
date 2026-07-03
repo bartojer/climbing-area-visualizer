@@ -1,0 +1,22 @@
+{
+  "area": {
+    "area_name": "Scatology Wall",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 45.383,
+      "lng": -116.45447
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Riggins Limestone",
+      "Projects, The",
+      "Scatology Wall"
+    ],
+    "uuid": "6cf58f64-3f19-5c06-b4d4-274bf24b0feb"
+  },
+  "fetched_at": "2026-07-03T19:20:24.239820+00:00",
+  "parent_uuid": "1513c56c-d3b1-5a01-87f9-34c9a545ee4a"
+}

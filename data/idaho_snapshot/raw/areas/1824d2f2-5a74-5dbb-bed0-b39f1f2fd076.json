@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "Martial Arts Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.67852,
+          "lng": -112.98672
+        },
+        "name": "Foot Fist Way",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7f5ac7e8-850f-5671-9547-6ebd6f489b06"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.67852,
+          "lng": -112.98672
+        },
+        "name": "Bushido Code",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9db6d6db-48a3-58b3-a06f-596b5b1db9b2"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.67852,
+          "lng": -112.98672
+        },
+        "name": "Kung Fu Grip",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b38f4b65-ecd8-51b3-8a5f-4f32b684320c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.67852,
+          "lng": -112.98672
+        },
+        "name": "Arte Suave",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ccb5fbc2-14cc-5b42-a4a4-504ae6cf2aeb"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67852,
+      "lng": -112.98672
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Martial Arts Boulder"
+    ],
+    "uuid": "1824d2f2-5a74-5dbb-bed0-b39f1f2fd076"
+  },
+  "fetched_at": "2026-07-03T19:20:52.587655+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

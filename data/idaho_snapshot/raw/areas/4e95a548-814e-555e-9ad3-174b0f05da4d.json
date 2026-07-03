@@ -1,0 +1,26 @@
+{
+  "area": {
+    "area_name": "Big Dry Gulch",
+    "children": [
+      {
+        "area_name": "11 Wall, The",
+        "uuid": "873ab684-aa14-510c-b46a-5a5189eb9582"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 45.1292,
+      "lng": -116.738
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Hells Canyon",
+      "Big Dry Gulch"
+    ],
+    "uuid": "4e95a548-814e-555e-9ad3-174b0f05da4d"
+  },
+  "fetched_at": "2026-07-03T19:20:04.124893+00:00",
+  "parent_uuid": "588fba6f-e19b-5192-a258-1d7b8c34795a"
+}

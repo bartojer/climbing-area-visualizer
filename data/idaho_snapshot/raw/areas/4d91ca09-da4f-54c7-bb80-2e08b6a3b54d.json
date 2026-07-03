@@ -1,0 +1,212 @@
+{
+  "area": {
+    "area_name": "Big Dam Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.9032,
+          "lng": -111.553
+        },
+        "name": "Slot Shot",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "21e5d208-6984-5896-8348-a975173c40fd"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.9032,
+          "lng": -111.553
+        },
+        "name": "Love Handles",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3aa45d5c-3bf0-576e-aa84-de4801a3d1d4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9032,
+          "lng": -111.553
+        },
+        "name": "Left Side Love Handles",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "63f6e958-5139-5ec5-a929-aaf342a8415c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9032,
+          "lng": -111.553
+        },
+        "name": "Another Dam Sit Start",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6b755da7-e76e-5395-abe8-fea86c2bfd9e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9032,
+          "lng": -111.553
+        },
+        "name": "Love Hate Love",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "76585649-a9fb-5c3f-b6b9-f361bd67ceee"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.9032,
+          "lng": -111.553
+        },
+        "name": "Dam Nation",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "95f069fd-a271-5700-980e-7cd978caac65"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.9032,
+          "lng": -111.553
+        },
+        "name": "The Big Dam Pump",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "be485f1c-0b11-528a-aaeb-4900205292d2"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5-6"
+        },
+        "metadata": {
+          "lat": 43.9032,
+          "lng": -111.553
+        },
+        "name": "Hate Hate Hate",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d56c5397-526d-5ca2-92b7-4aa977d3ba34"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7-"
+        },
+        "metadata": {
+          "lat": 43.9032,
+          "lng": -111.553
+        },
+        "name": "Hell Hooks",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d8178047-74ff-5ffd-82f3-4e4ace360b16"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9032,
+          "lng": -111.553
+        },
+        "name": "Dam the Man",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fdc7cfca-424e-5c46-bf22-6c07052503fb"
+      }
+    ],
+    "metadata": {
+      "lat": 43.9032,
+      "lng": -111.553
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Big Dam Boulder"
+    ],
+    "uuid": "4d91ca09-da4f-54c7-bb80-2e08b6a3b54d"
+  },
+  "fetched_at": "2026-07-03T19:20:16.834514+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

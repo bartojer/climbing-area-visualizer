@@ -1,0 +1,82 @@
+{
+  "area": {
+    "area_name": "Phalanx",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98637
+        },
+        "name": "Lino Thorax",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0cedc70d-ec95-511a-989c-f52b88e2d4f9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98637
+        },
+        "name": "Hoplite",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "71020e3c-af45-563e-9870-76b999942db3"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98637
+        },
+        "name": "Phalanx",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9cd3b52a-c3de-583b-9b7f-3465637be29f"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68119,
+      "lng": -112.98637
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Garden of the Gods",
+      "Underworld Cluster",
+      "Phalanx"
+    ],
+    "uuid": "c318ce7b-d353-513c-960c-466c832131a5"
+  },
+  "fetched_at": "2026-07-03T19:20:59.412559+00:00",
+  "parent_uuid": "cea3240c-a4d6-5ff9-8514-99a707512987"
+}

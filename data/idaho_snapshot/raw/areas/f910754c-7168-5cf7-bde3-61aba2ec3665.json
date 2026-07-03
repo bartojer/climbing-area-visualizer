@@ -1,0 +1,32 @@
+{
+  "area": {
+    "area_name": "Campground 18",
+    "children": [
+      {
+        "area_name": "Snowman Boulder",
+        "uuid": "24684859-515a-5ad1-a95e-22075daaf860"
+      },
+      {
+        "area_name": "No Send No Pee Boulder",
+        "uuid": "5e596ec5-f5b6-5104-afa0-71d0732ffe65"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.07237,
+      "lng": -113.708645
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Campground 5-19 Circuit",
+      "Campground 18"
+    ],
+    "uuid": "f910754c-7168-5cf7-bde3-61aba2ec3665"
+  },
+  "fetched_at": "2026-07-03T19:20:57.761962+00:00",
+  "parent_uuid": "4114cad6-60cb-5d15-936d-0798a862a6ce"
+}

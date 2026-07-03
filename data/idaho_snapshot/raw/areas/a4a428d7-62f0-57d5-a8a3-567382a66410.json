@@ -1,0 +1,63 @@
+{
+  "area": {
+    "area_name": "Icarus",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98637
+        },
+        "name": "Closer to the Sun",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4f350b8f-97ce-53d7-bab1-66bf35aa21a6"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98637
+        },
+        "name": "Icarus",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9ea2405d-e481-58cb-b709-aa5bb0ac8e48"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68119,
+      "lng": -112.98637
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Garden of the Gods",
+      "Olympic Cluster",
+      "Icarus"
+    ],
+    "uuid": "a4a428d7-62f0-57d5-a8a3-567382a66410"
+  },
+  "fetched_at": "2026-07-03T19:20:59.796893+00:00",
+  "parent_uuid": "b2d6cbaa-c844-500f-af10-3d97dcbbffe2"
+}

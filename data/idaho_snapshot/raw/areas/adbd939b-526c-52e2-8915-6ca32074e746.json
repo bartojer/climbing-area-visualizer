@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "King Animal Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.67723,
+          "lng": -112.98874
+        },
+        "name": "King Animal",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9544d8d8-09e0-50a9-a383-460b4e4f61b6"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.67723,
+          "lng": -112.98874
+        },
+        "name": "Natural Element",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bb4e5425-7db6-5378-8188-e390646447fb"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67723,
+      "lng": -112.98874
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "King Animal Boulder"
+    ],
+    "uuid": "adbd939b-526c-52e2-8915-6ca32074e746"
+  },
+  "fetched_at": "2026-07-03T19:20:52.587655+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

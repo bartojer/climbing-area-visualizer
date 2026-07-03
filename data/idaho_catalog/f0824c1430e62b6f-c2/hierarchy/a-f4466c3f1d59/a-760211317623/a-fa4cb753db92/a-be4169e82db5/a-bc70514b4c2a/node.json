@@ -1,0 +1,71 @@
+{
+  "node_id": "bc70514b-4c2a-5c43-8caf-923c2df7d22f",
+  "source_area_uuid": "bc70514b-4c2a-5c43-8caf-923c2df7d22f",
+  "parent_id": "be4169e8-2db5-5891-9c40-c0a04f8399d7",
+  "name": "Sourcerer's Stone - CLOSED TO CLIMBING!!",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "South Hills",
+    "Sourcerer's Stone - CLOSED TO CLIMBING!!"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 2,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.13237,
+  "longitude": -113.67623,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.67623,
+    42.13237,
+    -113.67623,
+    42.13237
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 15,
+  "max_zoom": 17,
+  "icon_id": "chart-abc7ea5976daa95e"
+}

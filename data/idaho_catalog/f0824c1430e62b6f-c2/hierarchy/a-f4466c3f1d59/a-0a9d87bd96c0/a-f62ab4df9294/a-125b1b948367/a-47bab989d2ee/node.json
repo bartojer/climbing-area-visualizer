@@ -1,0 +1,71 @@
+{
+  "node_id": "47bab989-d2ee-5faa-afa4-4664adf4f24c",
+  "source_area_uuid": "47bab989-d2ee-5faa-afa4-4664adf4f24c",
+  "parent_id": "125b1b94-8367-5d5d-8c24-af7ead7ac83a",
+  "name": "Main Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Ross Park",
+    "Sunny Side",
+    "Main Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 21,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 26,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 21,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 26,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 47,
+  "candidate_count": 47,
+  "included_count": 47,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.837,
+  "longitude": -112.41776,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.41776,
+    42.837,
+    -112.41776,
+    42.837
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-471d9d2daf7a7d1c"
+}

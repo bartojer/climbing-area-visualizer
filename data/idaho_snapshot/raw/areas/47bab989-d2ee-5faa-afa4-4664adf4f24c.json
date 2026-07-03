@@ -1,0 +1,916 @@
+{
+  "area": {
+    "area_name": "Main Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "46",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "010b980b-ece8-5a63-b7d4-636610c8ba51"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "26",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "0d242ad8-e448-5566-ac82-040dda0f2c6d"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "45",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "1134acd2-0f54-5464-a06d-02eed36f0ffe"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "21",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "1c9daf97-d7da-5719-a9b2-ca138c6ee6c5"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "33 (Two Fingers)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "1efe11d9-c212-563d-9ca6-318e6499bc63"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "44",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "229bee27-013f-594f-8d35-7fd909b51e0a"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "17A",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "23600b4b-4043-59f7-8188-a96369cfa1da"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "46A",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "29de8b98-1c17-5d49-b94a-8ec41b38fb45"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "17",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "3539f8ad-dab9-586e-b523-16dfd1362747"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "39",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "3d7627de-4799-5187-9b4c-87e1755f1365"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "13",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "3f1e19c2-c704-578a-adba-6f92f8c10779"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "7",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "410758ee-65db-57b9-bcc9-e750471208da"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "28A",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "41c62ca7-cf29-5f23-8aff-d5d49caed596"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "35",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "41db8ffa-b35d-5341-9f80-3847b0be747c"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "30",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "4c517ba5-8a3e-5f8c-a199-94dad7eb5747"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "38",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "4d42e059-8aa5-5265-8dd5-6b571e38cbc9"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "20",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "5103f2ea-450b-51dd-adac-4904bcb91f05"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "18",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "556b719e-1d37-52e7-950d-4a6482654de0"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "32",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "5758b8fa-301e-5669-91f8-99c1c26e757f"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "27",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "612d59d6-505b-5070-8e95-e3e3d0881164"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "15",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "62cc7356-7534-56b2-b23d-a3c4a6853d81"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "16",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "6478949b-2115-501a-9e36-39bac78623a0"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "12 (Baddest)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "6cf3b8a7-d5d1-5725-aa43-248de8a36774"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "23",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "6ddfeaf8-bf3e-564a-8372-a1d811b8b0be"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "9 (Not So Bad)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "70f3e946-2dec-50b5-8452-1bdea2194555"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "11 (Badder)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "8934d6db-9cf8-51aa-b5b3-859c83755136"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "25",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "8b1dcbcf-e214-562c-b4cd-a7f854b8ffd5"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "36",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "8ca5c526-e590-57a9-a973-f915acb7a51c"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "19",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "8e0a8b60-5d18-5ff9-8931-ebf5740dde99"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "22",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "a4e89317-50bd-5db0-9220-1492209a53bb"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "42",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "ae9fb390-ca17-5c41-840e-56128b523efb"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "29A (Ruthlessly Wired)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "b42babad-767e-5075-bbe1-5340ded2904b"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "29 (Silver Bolt)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "ba67bab5-1953-5f79-9c1d-b522413127e6"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "37 (Rubber Arete)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "bf469251-3fa2-5731-9b82-31a5a1a14543"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "11A",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "c0b8f392-d544-5256-b118-97449d6b9d5d"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "24A",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "c2489263-413c-5817-bd0b-1901214d702c"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "8",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "c2a934fc-b96a-58d6-9720-a7df47628d3c"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "13A",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "d3fc5588-90aa-580e-8398-892b4a250b1c"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "41",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "d89f5161-1b46-57dd-8c7e-b1983839d9af"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "10 (Bad)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "dae1d0b2-8e6e-579c-acf8-4b5b328af229"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "24",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "db5df9d6-7ad8-5c74-bbd9-2f75e9f2ebd8"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "14",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "dcedc196-3360-57a5-888c-11473fc6fb69"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "40",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "e1ac3364-d9f2-5d0e-b9b7-83ee716f945d"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "31",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "e201cec4-ade0-5c1f-8c04-f16d72012a0b"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "28",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "e31bd78d-782e-5f74-8fd9-0a7c1aaa6351"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "34",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "fbe2334e-2e4f-5344-a03e-4dd5021b63fd"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.837,
+          "lng": -112.41776
+        },
+        "name": "43",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "fd881308-4870-5679-a421-ff589d18a0d3"
+      }
+    ],
+    "metadata": {
+      "lat": 42.837,
+      "lng": -112.41776
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Ross Park",
+      "Sunny Side",
+      "Main Wall"
+    ],
+    "uuid": "47bab989-d2ee-5faa-afa4-4664adf4f24c"
+  },
+  "fetched_at": "2026-07-03T19:20:51.569343+00:00",
+  "parent_uuid": "125b1b94-8367-5d5d-8c24-af7ead7ac83a"
+}

@@ -1,0 +1,25 @@
+{
+  "area": {
+    "area_name": "Bitterroot Mountains",
+    "children": [
+      {
+        "area_name": "Grave Peak",
+        "uuid": "f75fb731-e4c8-5636-ad80-d30c3d371325"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 46.39596,
+      "lng": -114.73031
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Bitterroot Mountains"
+    ],
+    "uuid": "2ca45daa-bf1a-5c24-8087-4ca55ccfa863"
+  },
+  "fetched_at": "2026-07-03T19:19:53.395086+00:00",
+  "parent_uuid": "2f02f909-b6ea-50fb-ac23-8155de306359"
+}

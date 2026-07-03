@@ -1,0 +1,326 @@
+{
+  "area": {
+    "area_name": "Face Canyon",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 43.53309,
+          "lng": -116.07777
+        },
+        "name": "Your Face Or Mine",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1bf3e1e1-07a5-5d70-9ee9-4a8ecd127bdb"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 43.53309,
+          "lng": -116.07777
+        },
+        "name": "In Your Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2bd6d0e1-df8f-5014-8d09-345cb29700d0"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.53309,
+          "lng": -116.07777
+        },
+        "name": "Lights Out",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "39e283fb-9ad6-5b24-a5a6-7691236ddbf5"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 43.53309,
+          "lng": -116.07777
+        },
+        "name": "Cat Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "448caef5-1926-5252-b5b3-aff00dd59744"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.53309,
+          "lng": -116.07777
+        },
+        "name": "Dog Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4a334fb2-c308-5bda-b489-74fa3d7c7a11"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.53309,
+          "lng": -116.07777
+        },
+        "name": "Saving Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5ab03018-4ded-5cc3-ba5e-2b6325443fa1"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.53309,
+          "lng": -116.07777
+        },
+        "name": "Surf's Up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6b96c449-3fb7-5d49-8268-1f7fb9f4e7e4"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.53309,
+          "lng": -116.07777
+        },
+        "name": "Max V",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6b9931d1-95fa-5626-8585-f4aa5ea575eb"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.53309,
+          "lng": -116.07777
+        },
+        "name": "Bad Dog",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a7d57b09-03ff-58a3-a54e-b2d71488e97d"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.53309,
+          "lng": -116.07777
+        },
+        "name": "Helios",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ac9c20b5-56bc-511c-b1b8-63523a1e3af5"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.53309,
+          "lng": -116.07777
+        },
+        "name": "Pizza Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "af8924e3-ab46-53bd-85e3-86e989779640"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.53309,
+          "lng": -116.07777
+        },
+        "name": "Good Dog",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c62ae3e8-b0fc-5400-b850-d2929c8bc366"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 43.53309,
+          "lng": -116.07777
+        },
+        "name": "Energy Crisis",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cc9167ff-1fe3-5a54-b131-7fe50854ef18"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.53309,
+          "lng": -116.07777
+        },
+        "name": "Buttface",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cef70b61-c95b-5105-bdaa-1b457d71df5f"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.53309,
+          "lng": -116.07777
+        },
+        "name": "Power Failure",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d95763cf-1b65-5922-aa65-694a6dcd6c3f"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 43.53309,
+          "lng": -116.07777
+        },
+        "name": "Loss of Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ef4d6716-1da4-52b1-9cfb-b2e0191938fc"
+      }
+    ],
+    "metadata": {
+      "lat": 43.53309,
+      "lng": -116.07777
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Black Cliffs",
+      "Face Canyon"
+    ],
+    "uuid": "a1289ff3-caee-58cc-a50e-2f5f074195d9"
+  },
+  "fetched_at": "2026-07-03T19:20:05.251157+00:00",
+  "parent_uuid": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c"
+}

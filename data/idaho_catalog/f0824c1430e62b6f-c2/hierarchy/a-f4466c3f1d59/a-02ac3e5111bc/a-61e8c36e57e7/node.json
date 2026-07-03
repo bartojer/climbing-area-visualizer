@@ -1,0 +1,71 @@
+{
+  "node_id": "61e8c36e-57e7-5cf7-a129-f6af07afbb4d",
+  "source_area_uuid": "61e8c36e-57e7-5cf7-a129-f6af07afbb4d",
+  "parent_id": "02ac3e51-11bc-5ac4-a837-7c27e05506b4",
+  "name": "Yellow Pine to Big Creek",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Yellow Pine to Big Creek"
+  ],
+  "child_ids": [
+    "2acb35fd-8774-5e95-b1ee-da8e260483f8"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 2,
+  "included_count": 2,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.04336,
+  "longitude": -115.42408,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -115.42408,
+    45.04336,
+    -115.42408,
+    45.04336
+  ],
+  "depth": 2,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": "chart-8f39191f29442467"
+}

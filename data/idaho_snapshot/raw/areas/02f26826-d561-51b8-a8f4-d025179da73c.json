@@ -1,0 +1,193 @@
+{
+  "area": {
+    "area_name": "Fortress, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1442
+        },
+        "name": "The Crystal",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "370eb743-a4be-5fdc-b675-1b6fb7e3bd8a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0+"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1442
+        },
+        "name": "Fortress Right Corner",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5f2d38c7-c6d7-5797-8617-600965bf2353"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1442
+        },
+        "name": "Fortress Regular Route",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "619e0d0d-952e-588f-aa20-fa197c628a0d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0+"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1442
+        },
+        "name": "Left Hand Start",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "721861be-5fc7-5e99-bfb5-0b0970b4f243"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1442
+        },
+        "name": "Crackerjack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "721aae3a-9622-5344-8775-d7b9a6ec3139"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1442
+        },
+        "name": "Right Hand Start",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b58f977b-930b-5de9-b6ce-c2ff1647a0dd"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1442
+        },
+        "name": "Gastons",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c3217b2a-a847-5ec7-9490-5ccf67e96ec9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1442
+        },
+        "name": "Microman",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dead160c-7d01-5e2d-96af-4e437e48030d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.5932,
+          "lng": -116.1442
+        },
+        "name": "The Crystal Butt Start",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f8ebdad9-46a7-5cd2-98df-4babb763cbaa"
+      }
+    ],
+    "metadata": {
+      "lat": 43.5932,
+      "lng": -116.1442
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Table Rock",
+      "Fortress, The"
+    ],
+    "uuid": "02f26826-d561-51b8-a8f4-d025179da73c"
+  },
+  "fetched_at": "2026-07-03T19:20:00.647152+00:00",
+  "parent_uuid": "ede80cab-7601-5f2f-801b-6ab48c26d132"
+}

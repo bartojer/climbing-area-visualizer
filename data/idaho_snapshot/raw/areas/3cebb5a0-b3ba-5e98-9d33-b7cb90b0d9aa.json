@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Savage Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12+"
+        },
+        "metadata": {
+          "lat": 43.94034,
+          "lng": -113.4412
+        },
+        "name": "Short and Savage",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d4ca668e-db0a-5184-abe7-cd4fd756ed01"
+      }
+    ],
+    "metadata": {
+      "lat": 43.94034,
+      "lng": -113.4412
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Pass Creek Canyon",
+      "Savage Wall"
+    ],
+    "uuid": "3cebb5a0-b3ba-5e98-9d33-b7cb90b0d9aa"
+  },
+  "fetched_at": "2026-07-03T19:20:23.037160+00:00",
+  "parent_uuid": "06fb1d1f-3682-592c-afd2-4aaa0fec8135"
+}

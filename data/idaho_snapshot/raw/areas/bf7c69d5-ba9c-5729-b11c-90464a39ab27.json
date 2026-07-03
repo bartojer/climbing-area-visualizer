@@ -1,0 +1,193 @@
+{
+  "area": {
+    "area_name": "Checkered Demon",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "8a+",
+          "yds": "5.13c"
+        },
+        "metadata": {
+          "lat": 42.06539,
+          "lng": -113.70937
+        },
+        "name": "Gigantor",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1b31eae4-3487-5ec1-aa98-7fae3d756435"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 42.06539,
+          "lng": -113.70937
+        },
+        "name": "Take a Hike",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "43af4c8b-865d-56ee-ad83-b0dd2143433e"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.06539,
+          "lng": -113.70937
+        },
+        "name": "Yonkers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "464ce488-64ab-58bd-b74b-cb4b3d8da93b"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.06539,
+          "lng": -113.70937
+        },
+        "name": "Ruby and the Dykes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5979f0bf-63e5-5e81-9dc1-9a6051f2d83f"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.06539,
+          "lng": -113.70937
+        },
+        "name": "Face Shot",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "61c712d1-8412-5381-b602-881521da8061"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 42.06539,
+          "lng": -113.70937
+        },
+        "name": "Luna 12",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7cdac22d-06c9-5bad-a707-769437a193e0"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.06539,
+          "lng": -113.70937
+        },
+        "name": "Checkered Demon",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "937fa0d4-a387-5727-a327-43acc9c46b6a"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 42.06539,
+          "lng": -113.70937
+        },
+        "name": "Some Assembly Required",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bfc611f7-fb62-5fd3-9f18-3e751019c03c"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.06539,
+          "lng": -113.70937
+        },
+        "name": "Houser Arete",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f8e92059-904f-573d-adb9-da79fc248839"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06539,
+      "lng": -113.70937
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Checkered Demon"
+    ],
+    "uuid": "bf7c69d5-ba9c-5729-b11c-90464a39ab27"
+  },
+  "fetched_at": "2026-07-03T19:20:10.392866+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

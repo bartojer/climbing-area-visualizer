@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "Poultry Pillar - West",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Chicken Slinger",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "262c3fa9-b8dd-52fd-8d58-23fbc79ebd1a"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Chicken Pie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "450d12ea-8ab3-5b59-9f09-96e149a2628b"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Historic Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "55b1f700-e920-5754-9613-67860fa5728b"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12418,
+      "lng": -113.6714
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "Poultry Pillar - West"
+    ],
+    "uuid": "673cffdf-bbf3-5f43-8879-ddf4406bd912"
+  },
+  "fetched_at": "2026-07-03T19:20:48.895854+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

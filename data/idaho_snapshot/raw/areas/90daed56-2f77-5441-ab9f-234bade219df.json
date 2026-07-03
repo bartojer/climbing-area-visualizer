@@ -1,0 +1,49 @@
+{
+  "area": {
+    "area_name": "Teddy Bear Cove",
+    "children": [
+      {
+        "area_name": "04. Send Town",
+        "uuid": "481f1d0f-4893-5686-9a2a-cccfd4dab62e"
+      },
+      {
+        "area_name": "03. JR\u2019s Place",
+        "uuid": "b443c533-a967-5c68-a259-78ded3aaa830"
+      },
+      {
+        "area_name": "02. The Head Wall",
+        "uuid": "03d0b972-4436-55fd-9d43-49b702d1b782"
+      },
+      {
+        "area_name": "07. The Sandbox Area",
+        "uuid": "754aae29-c71b-547b-8422-d5cd47342cec"
+      },
+      {
+        "area_name": "06. Power Line Crag",
+        "uuid": "bf42f162-57a7-5c8a-810e-2aadccaa39ea"
+      },
+      {
+        "area_name": "05. The Nose",
+        "uuid": "701c97fa-9425-5dae-b393-3d0ed881ba85"
+      },
+      {
+        "area_name": "01. The Pit and Juniper Wall",
+        "uuid": "8180562f-abee-596d-9d9d-cad7a5df8c2b"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.72030238095238,
+      "lng": -113.06904761904762
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove"
+    ],
+    "uuid": "90daed56-2f77-5441-ab9f-234bade219df"
+  },
+  "fetched_at": "2026-07-03T19:19:53.395086+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

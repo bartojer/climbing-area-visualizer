@@ -1,0 +1,88 @@
+{
+  "node_id": "7c378e70-5a23-541c-beca-8d6b7977e7aa",
+  "source_area_uuid": "7c378e70-5a23-541c-beca-8d6b7977e7aa",
+  "parent_id": "ee49da5a-2539-54e5-b190-7ad5ece21316",
+  "name": "Main Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Main Wall"
+  ],
+  "child_ids": [
+    "ca6f289f-fde3-5cf5-848c-005b22c98fa8",
+    "c721512b-b630-581e-937e-97393ee1461f",
+    "f83ac1e6-5c4d-5228-aee7-5ef19bfb1516",
+    "32f98e2d-83db-5828-bf81-1ce136b684a1",
+    "f18e1adb-c96a-50ec-8bee-7e01bef23ccd",
+    "65fe9549-b9fe-5484-8e8a-e83ed225ea68",
+    "be1b6270-51b6-519f-a6fc-5d244937dfc1",
+    "04075f03-de07-51a1-bb40-7ef8194fd003"
+  ],
+  "runtime_child_ids": [
+    "ca6f289f-fde3-5cf5-848c-005b22c98fa8",
+    "c721512b-b630-581e-937e-97393ee1461f",
+    "f83ac1e6-5c4d-5228-aee7-5ef19bfb1516",
+    "32f98e2d-83db-5828-bf81-1ce136b684a1",
+    "f18e1adb-c96a-50ec-8bee-7e01bef23ccd",
+    "65fe9549-b9fe-5484-8e8a-e83ed225ea68",
+    "be1b6270-51b6-519f-a6fc-5d244937dfc1",
+    "04075f03-de07-51a1-bb40-7ef8194fd003"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 1,
+      "Trad": 5
+    },
+    "5.10-5.12": {
+      "Top rope": 2,
+      "Sport": 79,
+      "Trad": 23
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 111,
+  "included_count": 111,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.675090000000004,
+  "longitude": -112.99827000000002,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.99827,
+    42.67509,
+    -112.99827,
+    42.67509
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 16,
+  "icon_id": "chart-292de444fe6db2d7"
+}

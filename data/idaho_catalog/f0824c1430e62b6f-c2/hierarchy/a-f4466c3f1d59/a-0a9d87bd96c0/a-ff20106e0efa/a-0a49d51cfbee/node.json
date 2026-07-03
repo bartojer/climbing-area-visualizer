@@ -1,0 +1,70 @@
+{
+  "node_id": "0a49d51c-fbee-563f-9ac9-56c1706800d2",
+  "source_area_uuid": "0a49d51c-fbee-563f-9ac9-56c1706800d2",
+  "parent_id": "ff20106e-0efa-5922-9dba-5a1d85725e96",
+  "name": "Main Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "South Park",
+    "Main Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 7,
+  "candidate_count": 7,
+  "included_count": 7,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.5964,
+  "longitude": -111.63301,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.63301,
+    43.5964,
+    -111.63301,
+    43.5964
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-31e817b2f4fa11ca"
+}

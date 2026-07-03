@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Gold Finger Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 44.73277,
+          "lng": -115.82764
+        },
+        "name": "Odd Job",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8b1d9174-caf7-53b1-a440-bcb99008c2f5"
+      }
+    ],
+    "metadata": {
+      "lat": 44.73277,
+      "lng": -115.82764
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Pins And Needles (McCall Area)",
+      "Needles",
+      "Gold Finger Rock"
+    ],
+    "uuid": "2c010a15-2c21-5c38-86cb-0602949bf3cc"
+  },
+  "fetched_at": "2026-07-03T19:20:24.870463+00:00",
+  "parent_uuid": "c761c6ed-7ff4-5a63-bd1a-c8a41fd882df"
+}

@@ -1,0 +1,73 @@
+{
+  "node_id": "3903bd66-fb2d-556e-8fa6-addea851bb64",
+  "source_area_uuid": "3903bd66-fb2d-556e-8fa6-addea851bb64",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "Darby Canyon",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Darby Canyon"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 13,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 13,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 21,
+  "candidate_count": 21,
+  "included_count": 20,
+  "direct_exclusions": {
+    "bouldering": 1
+  },
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 43.6769,
+  "longitude": -111.0238,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.0238,
+    43.6769,
+    -111.0238,
+    43.6769
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 17,
+  "icon_id": "chart-02190a5618799599"
+}

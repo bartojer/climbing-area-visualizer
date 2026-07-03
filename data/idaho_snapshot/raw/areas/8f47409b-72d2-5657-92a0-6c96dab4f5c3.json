@@ -1,0 +1,119 @@
+{
+  "area": {
+    "area_name": "3. Tropical",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.82867,
+          "lng": -112.40785
+        },
+        "name": "Paradise",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "046e22cb-8d77-5a4e-a080-716d40fcb41a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6-7"
+        },
+        "metadata": {
+          "lat": 42.82867,
+          "lng": -112.40785
+        },
+        "name": "Get on the Boat!",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "28ba86dd-48f5-5e3c-ba3b-9779bf731ca5"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.82867,
+          "lng": -112.40785
+        },
+        "name": "Bell Pepper",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4d428239-7206-5c5a-bc43-8c55afef4201"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.82867,
+          "lng": -112.40785
+        },
+        "name": "Blue Juice",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "62e55180-a9eb-53fa-9f31-ed2f6ca34c48"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.82867,
+          "lng": -112.40785
+        },
+        "name": "Pineapple Dreams",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c24be2ed-a058-552d-8097-70f86747a271"
+      }
+    ],
+    "metadata": {
+      "lat": 42.82867,
+      "lng": -112.40785
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Tumbleweeds, The",
+      "Main Corridor",
+      "3. Tropical"
+    ],
+    "uuid": "8f47409b-72d2-5657-92a0-6c96dab4f5c3"
+  },
+  "fetched_at": "2026-07-03T19:20:59.063649+00:00",
+  "parent_uuid": "86772cd4-58b8-5ce0-ae51-96fb734f8b16"
+}

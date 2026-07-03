@@ -1,0 +1,75 @@
+{
+  "node_id": "a510d9cd-ab5f-5212-8ef2-3aa45911469f",
+  "source_area_uuid": "a510d9cd-ab5f-5212-8ef2-3aa45911469f",
+  "parent_id": "3ff7e3be-4269-568f-bf10-8d2f8a474185",
+  "name": "Scree Boulders (Main Area, The Hideout Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "McCall Area",
+    "Jug Handle Bouldering",
+    "Scree Boulders (Main Area, The Hideout Area"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 4,
+  "candidate_count": 4,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 4
+  },
+  "exclusions": {
+    "bouldering": 4
+  },
+  "latitude": 44.84755,
+  "longitude": -115.9579,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -115.9579,
+    44.84755,
+    -115.9579,
+    44.84755
+  ],
+  "depth": 4,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

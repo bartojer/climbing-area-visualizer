@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "Shark's Fin Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.1344,
+          "lng": -113.6659
+        },
+        "name": "Great White Tuna",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "127725b8-9814-5452-ae87-d50ca7b2671c"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.1344,
+          "lng": -113.6659
+        },
+        "name": "Winking Gargoyle",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "74a5a428-13e3-5b6a-a3a9-9fa51a9bf070"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 42.1344,
+          "lng": -113.6659
+        },
+        "name": "Chumming",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "839efded-a147-5287-81be-8e556e48f364"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.1344,
+          "lng": -113.6659
+        },
+        "name": "Paw Prints",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8dd7f820-b974-51b9-a3f9-127c73501dd0"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.1344,
+          "lng": -113.6659
+        },
+        "name": "D.E.A.",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "983f16aa-da2f-5d52-9838-ad6370a2b63a"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.1344,
+          "lng": -113.6659
+        },
+        "name": "Sorta Handy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "abdd973f-f5e9-5bca-86f5-7cd6903fc5d3"
+      }
+    ],
+    "metadata": {
+      "lat": 42.1344,
+      "lng": -113.6659
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "Shark's Fin Rock"
+    ],
+    "uuid": "85b706a0-d3cf-501c-91c9-e6476835040e"
+  },
+  "fetched_at": "2026-07-03T19:20:32.309121+00:00",
+  "parent_uuid": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611"
+}

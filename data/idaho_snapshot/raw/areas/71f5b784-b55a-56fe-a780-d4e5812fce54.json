@@ -1,0 +1,269 @@
+{
+  "area": {
+    "area_name": "Hairpin Boulders",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.2502,
+          "lng": -116.3779
+        },
+        "name": "Hairpin Arete - Sit Start",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "02a09292-48cc-5ad5-b8b7-8a83270522e4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.2502,
+          "lng": -116.3779
+        },
+        "name": "Rock snob Boulder, north face",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1494274a-7ba3-565b-8574-2189c11532c7"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 43.2502,
+          "lng": -116.3779
+        },
+        "name": "Follicle",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "26178814-4169-5fd4-bd4a-5ff2e450c147"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0-"
+        },
+        "metadata": {
+          "lat": 43.2502,
+          "lng": -116.3779
+        },
+        "name": "Rock snob boulder, north face",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2fa001c6-1547-5e12-98a1-029cac21e08f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 43.2502,
+          "lng": -116.3779
+        },
+        "name": "Rock Snob Boulder group, V easy face",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "708cd8b1-ebfc-514f-9339-64b12d63b05d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.2502,
+          "lng": -116.3779
+        },
+        "name": "Run Away",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "75114179-c22e-5b60-96e3-416584f61cfc"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.2502,
+          "lng": -116.3779
+        },
+        "name": "Rock Snob V1",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "77e18d83-6ac3-534b-be2e-be7fb8cab904"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.2502,
+          "lng": -116.3779
+        },
+        "name": "Slabby Side",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7c4035cf-da02-5e4a-ab0b-eeccf82b9253"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 43.2502,
+          "lng": -116.3779
+        },
+        "name": "Rock Snob Boulder group, V0- route",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9ac47187-f89f-5404-b294-ca4c47d3bd30"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.2502,
+          "lng": -116.3779
+        },
+        "name": "Mystery Box",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a48e46d4-6f3c-5d2f-aeb5-9d9ef0955714"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.2502,
+          "lng": -116.3779
+        },
+        "name": "Hairpin Face",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b4e5e744-06d1-51cc-9281-fc62b96a4374"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.2502,
+          "lng": -116.3779
+        },
+        "name": "Raw Tips",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ceeb4e6e-01aa-5e11-b444-30b50707df02"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3-"
+        },
+        "metadata": {
+          "lat": 43.2502,
+          "lng": -116.3779
+        },
+        "name": "Hairpin Arete - Stand Start",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e4c6fd2a-2040-583a-9b25-9b9e7a84f72b"
+      }
+    ],
+    "metadata": {
+      "lat": 43.2502,
+      "lng": -116.3779
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Swan Falls",
+      "Hairpin Boulders"
+    ],
+    "uuid": "71f5b784-b55a-56fe-a780-d4e5812fce54"
+  },
+  "fetched_at": "2026-07-03T19:20:01.727053+00:00",
+  "parent_uuid": "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8"
+}

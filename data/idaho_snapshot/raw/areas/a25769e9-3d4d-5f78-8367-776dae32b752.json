@@ -1,0 +1,35 @@
+{
+  "area": {
+    "area_name": "North Area",
+    "children": [
+      {
+        "area_name": "West Side",
+        "uuid": "fb19781c-2702-5d22-bfdf-44634d0ca80d"
+      },
+      {
+        "area_name": "East Side",
+        "uuid": "568d191a-553f-5d15-b0d1-daf99b561b1c"
+      },
+      {
+        "area_name": "North",
+        "uuid": "e8202e3b-bdff-560b-86ae-6432561b0d06"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.83006,
+      "lng": -112.40853333333332
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Tumbleweeds, The",
+      "North Area"
+    ],
+    "uuid": "a25769e9-3d4d-5f78-8367-776dae32b752"
+  },
+  "fetched_at": "2026-07-03T19:20:53.995721+00:00",
+  "parent_uuid": "4f5a3076-706d-521b-83c3-58541dca297f"
+}

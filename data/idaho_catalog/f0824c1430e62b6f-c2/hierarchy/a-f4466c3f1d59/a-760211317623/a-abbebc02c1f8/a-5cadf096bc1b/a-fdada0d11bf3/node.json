@@ -1,0 +1,71 @@
+{
+  "node_id": "fdada0d1-1bf3-557d-9d7d-d22de968426e",
+  "source_area_uuid": "fdada0d1-1bf3-557d-9d7d-d22de968426e",
+  "parent_id": "5cadf096-bc1b-5718-9ad2-33d2e79839d9",
+  "name": "Building Blocks - East",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Building Blocks",
+    "Building Blocks - East"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 7,
+  "candidate_count": 7,
+  "included_count": 7,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.08494,
+  "longitude": -113.69766,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.69766,
+    42.08494,
+    -113.69766,
+    42.08494
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-fe636f447fb07dfd"
+}

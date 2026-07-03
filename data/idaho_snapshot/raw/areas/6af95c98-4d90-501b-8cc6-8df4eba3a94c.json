@@ -1,0 +1,82 @@
+{
+  "area": {
+    "area_name": "Prometheus",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98638
+        },
+        "name": "Fuego",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6bbc9143-dcea-5870-814a-b8b55c8170aa"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98638
+        },
+        "name": "Forge from Fire",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "80067c40-26e5-5728-a7ea-e0da462e3c9e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98638
+        },
+        "name": "Torched",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c126ea1b-cfe2-5c6b-a543-5b0b9c9299cd"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68119,
+      "lng": -112.98638
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Garden of the Gods",
+      "Olympic Cluster",
+      "Prometheus"
+    ],
+    "uuid": "6af95c98-4d90-501b-8cc6-8df4eba3a94c"
+  },
+  "fetched_at": "2026-07-03T19:20:59.412559+00:00",
+  "parent_uuid": "b2d6cbaa-c844-500f-af10-3d97dcbbffe2"
+}

@@ -1,0 +1,70 @@
+{
+  "node_id": "4c12fc9b-95f6-5e99-9e43-af61c74626c1",
+  "source_area_uuid": "4c12fc9b-95f6-5e99-9e43-af61c74626c1",
+  "parent_id": "f62ab4df-9294-5902-bb83-8ea6a4426af8",
+  "name": "Shady Side",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Ross Park",
+    "Shady Side"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 31,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 30,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 31,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 30,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 61,
+  "candidate_count": 61,
+  "included_count": 61,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.8449,
+  "longitude": -112.419,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.419,
+    42.8449,
+    -112.419,
+    42.8449
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-2318c392af7826d2"
+}

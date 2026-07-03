@@ -1,0 +1,138 @@
+{
+  "area": {
+    "area_name": "Ghetto Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.06698,
+          "lng": -113.70434
+        },
+        "name": "DBAM Variation",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1d05be39-bd9e-5c1e-86b3-6318bbad14f1"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.06698,
+          "lng": -113.70434
+        },
+        "name": "Don't be a Menace",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5c014ad4-323a-55a6-b56f-49819e380ec9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.06698,
+          "lng": -113.70434
+        },
+        "name": "BIDH Variation",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bf7e025f-b3e0-5e45-8937-c48d7746ce44"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.06698,
+          "lng": -113.70434
+        },
+        "name": "Boyz in da Hood",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c9242763-b31e-5c84-8e20-189459cf4188"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.06698,
+          "lng": -113.70434
+        },
+        "name": "In the Ghetto",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ccf5b95a-a62b-55ab-b5ab-0d4cea7e39fb"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 42.06698,
+          "lng": -113.70434
+        },
+        "name": "Pimps Don't Cry",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ced8e00e-975d-5d88-9042-d000578e0b74"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06698,
+      "lng": -113.70434
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Dungeon, The",
+      "Ghetto Boulder"
+    ],
+    "uuid": "ec252cfa-01c5-5ec3-a162-a33437f54a8b"
+  },
+  "fetched_at": "2026-07-03T19:20:57.174998+00:00",
+  "parent_uuid": "ff974629-f3eb-5cc4-b7c5-b7cdb919e9f8"
+}

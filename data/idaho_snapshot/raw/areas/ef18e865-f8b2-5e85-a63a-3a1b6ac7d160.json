@@ -1,0 +1,34 @@
+{
+  "area": {
+    "area_name": "Funny Business Area",
+    "children": [
+      {
+        "area_name": "Lightning Bolt Wall",
+        "uuid": "137c4cf4-8c50-56c4-bc77-fe68ce81d092"
+      },
+      {
+        "area_name": "Funny Business Wall",
+        "uuid": "123e93a8-20d7-50b9-8c04-bf9173aef66a"
+      },
+      {
+        "area_name": "Disney Wall",
+        "uuid": "b753c004-31b8-5d73-850d-3454e71c52b4"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.68257333333333,
+      "lng": -113.00688666666667
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Funny Business Area"
+    ],
+    "uuid": "ef18e865-f8b2-5e85-a63a-3a1b6ac7d160"
+  },
+  "fetched_at": "2026-07-03T19:20:19.989098+00:00",
+  "parent_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+}

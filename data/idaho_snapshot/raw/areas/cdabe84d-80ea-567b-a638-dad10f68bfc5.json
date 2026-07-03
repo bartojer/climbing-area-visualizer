@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "Cheese Wedge (BDB Cluster)",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "The Little Cheese",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1b8ab891-f86d-544d-a9e6-7ec74b26f017"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "Feta",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1e9fcbfd-3c75-5a9c-8ab0-84e5a3ca30a2"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "Goat Cheese",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "676b98d0-958f-5daa-9eb3-7bb623479e71"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3-4"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "Lactose Intolerance",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7e4c2279-503d-576f-9751-ec7d25165cb5"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "The Big Cheese",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a5c26d7b-80d7-588c-b9ac-9197a223ace1"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-2"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "Sakura",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "face102b-ce43-5e75-8e87-115ca9e5ae69"
+      }
+    ],
+    "metadata": {
+      "lat": 43.9084,
+      "lng": -111.5371
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Cheese Wedge (BDB Cluster)"
+    ],
+    "uuid": "cdabe84d-80ea-567b-a638-dad10f68bfc5"
+  },
+  "fetched_at": "2026-07-03T19:20:16.493041+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

@@ -1,0 +1,175 @@
+{
+  "area": {
+    "area_name": "Elephant Rock - North",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.06716,
+          "lng": -113.7094
+        },
+        "name": "Prepare for Soaring Seagulls",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0b298328-c2fd-5270-8323-2cc084e7c0fa"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.06716,
+          "lng": -113.7094
+        },
+        "name": "Where Egos Sore",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3c2f6f25-c81c-5390-a405-433355ce9596"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.06716,
+          "lng": -113.7094
+        },
+        "name": "Strawberry Jam",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "43ce376e-f7d4-5282-b7c3-6973cea8e60e"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.06716,
+          "lng": -113.7094
+        },
+        "name": "Just Say Go",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5224e2af-34b1-59c6-b59e-96bd432f1e99"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.06716,
+          "lng": -113.7094
+        },
+        "name": "Strawberry Fields",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8a232567-f449-5137-81ce-fd92621e1e17"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.06716,
+          "lng": -113.7094
+        },
+        "name": "New School",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a869b75c-2196-5530-bea0-63befa5f5d50"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.06716,
+          "lng": -113.7094
+        },
+        "name": "Beware of Nesting Egos",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e1e29ff9-dd39-5be5-b808-86834a54a321"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 42.06716,
+          "lng": -113.7094
+        },
+        "name": "Greenwall",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e8299fe6-d9e8-5bf8-b1d9-c35561b1f0bf"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06716,
+      "lng": -113.7094
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Elephant Rock",
+      "Elephant Rock - North"
+    ],
+    "uuid": "7e173fc3-4056-5ca2-a7ce-74398439c9b0"
+  },
+  "fetched_at": "2026-07-03T19:20:28.727204+00:00",
+  "parent_uuid": "76d5c5ba-8b18-5226-85cc-ec15ed04cb89"
+}

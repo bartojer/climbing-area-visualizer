@@ -1,0 +1,307 @@
+{
+  "area": {
+    "area_name": "Black Slabbath Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.26713,
+          "lng": -116.40032
+        },
+        "name": "Backside Break",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "00524715-3cfd-5d20-aee1-9d8a3dc46731"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 43.26713,
+          "lng": -116.40032
+        },
+        "name": "Jesus Wept",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2a4fd2d3-98e1-53ac-9488-7a2c94360d9a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.26713,
+          "lng": -116.40032
+        },
+        "name": "Veto aka hotchaw",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3739e5b9-dc36-552b-8703-9d2943ac2eb7"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.26713,
+          "lng": -116.40032
+        },
+        "name": "The Austrian",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "39f974e2-1676-5d68-aeb4-0374464cfa8f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 43.26713,
+          "lng": -116.40032
+        },
+        "name": "Power Man",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3a95bdab-fa26-5a92-a077-c7c07d7af541"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.26713,
+          "lng": -116.40032
+        },
+        "name": "Manchild",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "510fd7fc-0961-5cae-a6ee-4cf49cfbc3a8"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.26713,
+          "lng": -116.40032
+        },
+        "name": "Flaky Center",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5d90b5d5-4f75-5142-be1d-895099fe2e2d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 43.26713,
+          "lng": -116.40032
+        },
+        "name": "California love",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7a0505c6-0003-5b3d-a144-8e22db9f05a0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.26713,
+          "lng": -116.40032
+        },
+        "name": "Flaky Left",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8ea26d40-08eb-5310-bc8b-403a588777ee"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.26713,
+          "lng": -116.40032
+        },
+        "name": "The Austrian",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "910d2319-1b7d-51a9-b6f8-a4cf9996b290"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 43.26713,
+          "lng": -116.40032
+        },
+        "name": "Kegelmaster",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "98a0935c-cab8-5119-b650-bb6b7b4d721c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.26713,
+          "lng": -116.40032
+        },
+        "name": "Flaky Sidepulls",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b2897fec-e9d6-50d6-a479-c943584a0fe1"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 43.26713,
+          "lng": -116.40032
+        },
+        "name": "Rex Kwan do",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d57aee04-f35e-5181-9690-62438a9defa5"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 43.26713,
+          "lng": -116.40032
+        },
+        "name": "Surgery",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "df4ad7db-121c-5656-a58b-6ef0f0ad11f8"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.26713,
+          "lng": -116.40032
+        },
+        "name": "Black Slabbath",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fb53bc2a-b108-5060-96ed-92f4b6d410ac"
+      }
+    ],
+    "metadata": {
+      "lat": 43.26713,
+      "lng": -116.40032
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Swan Falls",
+      "Black Slabbath Area"
+    ],
+    "uuid": "e1f5c165-3236-516f-a7a6-6d6c1cbdf2d8"
+  },
+  "fetched_at": "2026-07-03T19:20:01.727053+00:00",
+  "parent_uuid": "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8"
+}

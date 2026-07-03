@@ -1,0 +1,213 @@
+{
+  "area": {
+    "area_name": "Lightning Bolt Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.68248,
+          "lng": -113.00823
+        },
+        "name": "Lighten Up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "05f3ab63-dd01-539c-832e-a81093ae6c72"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.68248,
+          "lng": -113.00823
+        },
+        "name": "All 'Lit Up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1d2c7053-4bd3-5ee5-992d-683605626794"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.68248,
+          "lng": -113.00823
+        },
+        "name": "I Saw the Light",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "509bc56d-3f5a-52d2-b7e8-0f342cc28da4"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.68248,
+          "lng": -113.00823
+        },
+        "name": "Light in the Loafers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "709fb370-dd75-5084-ab89-249069c16fc4"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.68248,
+          "lng": -113.00823
+        },
+        "name": "Trippin' the Light Fantastic",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "81ed7098-7795-570f-b1ae-8199f9baa0ba"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.68248,
+          "lng": -113.00823
+        },
+        "name": "Light My Fire",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "86053e4e-4fc3-5f84-bbba-64c229d04034"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.68248,
+          "lng": -113.00823
+        },
+        "name": "Lights Out",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "abd6f9af-7a63-5f11-9cf2-fcacdb8d8d58"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.68248,
+          "lng": -113.00823
+        },
+        "name": "Crack o' Lighting",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bd5646b0-df70-5d65-8cdd-2a354cfd43f5"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.68248,
+          "lng": -113.00823
+        },
+        "name": "Lightning",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f82ee5bc-b4b3-5e1a-bbe0-e854d4b783bc"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.68248,
+          "lng": -113.00823
+        },
+        "name": "Thunder",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fdff3cf0-de15-5036-b30a-d57ab79d7a56"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68248,
+      "lng": -113.00823
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Funny Business Area",
+      "Lightning Bolt Wall"
+    ],
+    "uuid": "137c4cf4-8c50-56c4-bc77-fe68ce81d092"
+  },
+  "fetched_at": "2026-07-03T19:20:55.869952+00:00",
+  "parent_uuid": "ef18e865-f8b2-5e85-a63a-3a1b6ac7d160"
+}

@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Narrows left side, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.8691,
+          "lng": -112.91622
+        },
+        "name": "Canvas of the Sheepeaters",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "aa6a503d-c2a1-5849-aa53-7c07ee08c063"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 43.8691,
+          "lng": -112.91622
+        },
+        "name": "The Thread",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d96de41f-54f0-5382-a783-0ccf84614e07"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.8691,
+          "lng": -112.91622
+        },
+        "name": "Lemhi Winds",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f3506726-d9fd-576e-9edf-adf604019876"
+      }
+    ],
+    "metadata": {
+      "lat": 43.8691,
+      "lng": -112.91622
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Box Canyon",
+      "Narrows left side, The"
+    ],
+    "uuid": "11d1c1ee-02f3-5262-b960-8ba78ef5fb38"
+  },
+  "fetched_at": "2026-07-03T19:19:59.763111+00:00",
+  "parent_uuid": "c9b92ca8-27ab-5725-80f5-7c6302875b3c"
+}

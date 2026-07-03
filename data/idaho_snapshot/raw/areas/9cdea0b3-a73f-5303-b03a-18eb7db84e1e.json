@@ -1,0 +1,118 @@
+{
+  "area": {
+    "area_name": "02. Left Section",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.71789,
+          "lng": -113.0689
+        },
+        "name": "Better Than She Looks",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2032841f-2bdf-576d-aa3c-d394d705a602"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.71789,
+          "lng": -113.0689
+        },
+        "name": "Power Discharge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "94fefebd-453e-569b-8045-079c96b69edb"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.71789,
+          "lng": -113.0689
+        },
+        "name": "Off the Grid",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b831d89d-2a28-5b40-9165-269737a3a595"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.71789,
+          "lng": -113.0689
+        },
+        "name": "Hot Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c6464546-e531-5148-bf31-e1f9f7a3492c"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.71789,
+          "lng": -113.0689
+        },
+        "name": "More Power Needed",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c81ed664-96fd-59e7-b843-8c1f9116df6a"
+      }
+    ],
+    "metadata": {
+      "lat": 42.71789,
+      "lng": -113.0689
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "06. Power Line Crag",
+      "02. Left Section"
+    ],
+    "uuid": "9cdea0b3-a73f-5303-b03a-18eb7db84e1e"
+  },
+  "fetched_at": "2026-07-03T19:20:50.672450+00:00",
+  "parent_uuid": "bf42f162-57a7-5c8a-810e-2aadccaa39ea"
+}

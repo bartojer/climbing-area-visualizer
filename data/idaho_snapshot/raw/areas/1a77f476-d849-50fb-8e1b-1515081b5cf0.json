@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Fiesta Spire",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.10369,
+          "lng": -113.71709
+        },
+        "name": "Tickled Pink",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "721fb7de-eb35-5523-81c3-2a67bf0f5c28"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.10369,
+          "lng": -113.71709
+        },
+        "name": "Dancin' on Diamonds",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9194f832-b30c-561f-b62c-f789140f0bde"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.10369,
+          "lng": -113.71709
+        },
+        "name": "Pi\u00f1ata",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "bb42c8d5-cf3b-5b32-8060-569cd95f6e16"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.10369,
+          "lng": -113.71709
+        },
+        "name": "Fiesta",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ebd59c3d-cd83-5323-90b3-fb80fe57f395"
+      }
+    ],
+    "metadata": {
+      "lat": 42.10369,
+      "lng": -113.71709
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Fiesta Spire"
+    ],
+    "uuid": "1a77f476-d849-50fb-8e1b-1515081b5cf0"
+  },
+  "fetched_at": "2026-07-03T19:20:10.076844+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

@@ -1,0 +1,70 @@
+{
+  "node_id": "362cb3f0-dc3f-5b58-96a3-0a7e7f1c0863",
+  "source_area_uuid": "362cb3f0-dc3f-5b58-96a3-0a7e7f1c0863",
+  "parent_id": "c9b92ca8-27ab-5725-80f5-7c6302875b3c",
+  "name": "Sun Slab",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Box Canyon",
+    "Sun Slab"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.86301,
+  "longitude": -112.92034,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.92034,
+    43.86301,
+    -112.92034,
+    43.86301
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-78c8b9afcf8284bd"
+}

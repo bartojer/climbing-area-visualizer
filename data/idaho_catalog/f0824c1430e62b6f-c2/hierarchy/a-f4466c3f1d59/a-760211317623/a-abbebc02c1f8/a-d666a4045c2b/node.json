@@ -1,0 +1,88 @@
+{
+  "node_id": "d666a404-5c2b-5e93-b458-e8e3b80f63ed",
+  "source_area_uuid": "d666a404-5c2b-5e93-b458-e8e3b80f63ed",
+  "parent_id": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2",
+  "name": "Breadloaves",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Breadloaves"
+  ],
+  "child_ids": [
+    "34306b1a-0019-524f-b971-d3ff62d204df",
+    "ef2362af-af40-5df7-b166-52a554b6a839",
+    "3b911420-bda5-5af2-be4b-3297b23cad4d",
+    "6346cd21-dc9b-574d-8d31-bb9a6a0dd2d0",
+    "8eeccf4e-c140-5515-a8f9-568bca89cccf",
+    "46c60ec0-7f06-530c-885e-21d68dd19d45",
+    "e0737e7a-fa07-5cfd-926c-17d08fcf85f9",
+    "d897b8bf-b46e-527c-8778-172d49f38c3e"
+  ],
+  "runtime_child_ids": [
+    "34306b1a-0019-524f-b971-d3ff62d204df",
+    "ef2362af-af40-5df7-b166-52a554b6a839",
+    "3b911420-bda5-5af2-be4b-3297b23cad4d",
+    "6346cd21-dc9b-574d-8d31-bb9a6a0dd2d0",
+    "8eeccf4e-c140-5515-a8f9-568bca89cccf",
+    "46c60ec0-7f06-530c-885e-21d68dd19d45",
+    "e0737e7a-fa07-5cfd-926c-17d08fcf85f9",
+    "d897b8bf-b46e-527c-8778-172d49f38c3e"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 9,
+      "Trad": 34
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 19,
+      "Trad": 18
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 81,
+  "included_count": 81,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.087255000000006,
+  "longitude": -113.72918624999998,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.72944,
+    42.08612,
+    -113.72878,
+    42.08838
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 16,
+  "icon_id": "chart-b9b4d17c51560206"
+}

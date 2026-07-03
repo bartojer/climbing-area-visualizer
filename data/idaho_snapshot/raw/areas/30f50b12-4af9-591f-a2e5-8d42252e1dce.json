@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Lilly's Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.906,
+          "lng": -111.5426
+        },
+        "name": "Kendra's Crawl",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "21f07801-8e2b-5016-92f8-cceb95adea5d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.906,
+          "lng": -111.5426
+        },
+        "name": "Joel's Traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2e3e6473-f9bb-5af5-a439-1d7fa9b526f4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.906,
+          "lng": -111.5426
+        },
+        "name": "Lilly's Mantle",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "af847e8f-bbb3-56b9-9861-ffb8e9b04de2"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.906,
+          "lng": -111.5426
+        },
+        "name": "Lilly's Manchild",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cc44332c-dd18-55f2-b4de-ded23ab70b3e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.906,
+          "lng": -111.5426
+        },
+        "name": "Simon Says",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fd430ee6-6c74-5606-a10b-6cf0d8c1ca74"
+      }
+    ],
+    "metadata": {
+      "lat": 43.906,
+      "lng": -111.5426
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Lilly's Boulder"
+    ],
+    "uuid": "30f50b12-4af9-591f-a2e5-8d42252e1dce"
+  },
+  "fetched_at": "2026-07-03T19:20:16.151251+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

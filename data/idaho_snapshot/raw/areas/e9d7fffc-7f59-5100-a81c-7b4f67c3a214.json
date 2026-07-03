@@ -1,0 +1,25 @@
+{
+  "area": {
+    "area_name": "High Valley",
+    "children": [
+      {
+        "area_name": "FR 643 Boulders",
+        "uuid": "d93d32ab-72f5-5588-9267-3014213d7777"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.202960000000004,
+      "lng": -116.14758
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "High Valley"
+    ],
+    "uuid": "e9d7fffc-7f59-5100-a81c-7b4f67c3a214"
+  },
+  "fetched_at": "2026-07-03T19:19:51.736386+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

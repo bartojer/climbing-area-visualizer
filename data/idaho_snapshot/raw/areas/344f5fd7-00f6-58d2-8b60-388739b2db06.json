@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Brad's Pit",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.73379,
+          "lng": -116.13685
+        },
+        "name": "Ant Farm",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7e323226-4e60-5ca0-9554-699c7aa67a20"
+      }
+    ],
+    "metadata": {
+      "lat": 43.73379,
+      "lng": -116.13685
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Bogus Boulders",
+      "Playground, The",
+      "Brad's Pit"
+    ],
+    "uuid": "344f5fd7-00f6-58d2-8b60-388739b2db06"
+  },
+  "fetched_at": "2026-07-03T19:20:24.870463+00:00",
+  "parent_uuid": "e8b28eda-0e30-5e27-bc40-960712c4fa33"
+}

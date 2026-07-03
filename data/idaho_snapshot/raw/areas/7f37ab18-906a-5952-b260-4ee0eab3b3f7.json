@@ -1,0 +1,232 @@
+{
+  "area": {
+    "area_name": "Cling/Clang Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.673,
+          "lng": -113.00156
+        },
+        "name": "Spring Spawner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "143b14e7-3158-5c64-8c54-51fbc7dc2619"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.673,
+          "lng": -113.00156
+        },
+        "name": "Bolter's Ed",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "374b7f9f-a84b-5494-a632-37b60fd81ee6"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 42.673,
+          "lng": -113.00156
+        },
+        "name": "The Wild Side",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "473944c0-7f63-5b39-8042-caf5460dec9d"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.673,
+          "lng": -113.00156
+        },
+        "name": "The Vile Side",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4d4bd197-e936-54c0-9e8d-99a783618d2d"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.673,
+          "lng": -113.00156
+        },
+        "name": "Dry Hump",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "858a143e-e628-5ef4-afa4-224215d182de"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 42.673,
+          "lng": -113.00156
+        },
+        "name": "Cling",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a1531bf9-4432-5141-9d10-6a95f36a2b7a"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.673,
+          "lng": -113.00156
+        },
+        "name": "The Mild Side",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a3c52b0d-a5ee-5fb9-b342-195c9afb5a9b"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 42.673,
+          "lng": -113.00156
+        },
+        "name": "Wild Thang",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c802e182-1f46-5cbc-9f2d-7c5f38ebf530"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.673,
+          "lng": -113.00156
+        },
+        "name": "Clang",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d95192db-af01-524a-a3a9-1588280b1b66"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.673,
+          "lng": -113.00156
+        },
+        "name": "Pink Slip",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dd423d12-ee98-5e98-b99a-f95f3a5c65c6"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.673,
+          "lng": -113.00156
+        },
+        "name": "Jabberwocky",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e7c25dd0-69f3-5631-b92f-2799c7a7bd3e"
+      }
+    ],
+    "metadata": {
+      "lat": 42.673,
+      "lng": -113.00156
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Owl Cove Area",
+      "Cling/Clang Wall"
+    ],
+    "uuid": "7f37ab18-906a-5952-b260-4ee0eab3b3f7"
+  },
+  "fetched_at": "2026-07-03T19:20:54.536184+00:00",
+  "parent_uuid": "6cdac8c3-d9cc-5613-898d-8b81f7e499ef"
+}

@@ -1,0 +1,364 @@
+{
+  "area": {
+    "area_name": "Gang Fight Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "The Chump",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "20519101-0362-5576-9dbd-f871db3035e6"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "Zip Gun",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2bf4352e-b55b-57d6-add1-8f7177d338c9"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "Trigger Happy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "32176da9-a5b4-558d-92ce-cc3604e9a49e"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "Mean Streak",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3e7afde1-943d-505c-aeeb-8f6c670fc11f"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "Caught In The Line Of Fire",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "43bf47f2-93de-5b8c-826f-2d14669e7396"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "Graffiti",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4637e1d9-817a-5387-a4f7-1c4fedec9744"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "Cocky Young Men",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "47761ee1-bf97-5233-91c9-2b121fa7318d"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "The Rumble",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "78bbeba1-8795-563d-a116-05e594f1957f"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "Cement Shoes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7bba11cc-93b2-5728-9bbe-d9337ab9270a"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "Do The Right Thing",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "83e00f89-47b4-5d50-9df6-862ece5ee68b"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "The Knife Fight",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9310639c-d5cd-5ee5-93ca-d1cd0570e67a"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "The Switchblade",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "96836adb-e6e5-5035-b67d-218d104569ec"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a1d3a487-e72e-57d8-bd37-bc0bf6226561"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "Gang Fight",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b6c71580-db42-5975-84f3-ea5911f7bf4f"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "West Side Story",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d7f914a8-2aea-5e56-8fce-0f4d1fccb8cf"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "[Redacted]",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e3f1b9ce-d3a3-533b-b5d6-9ce73d92ded7"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "Grumpy Old Men (aka John and Dan)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e65f8994-a68d-5bab-b128-9670920dc5b4"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67583,
+          "lng": -113.01773
+        },
+        "name": "Hit Man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f736fd96-2a90-5034-8e78-8895f2fd49fd"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67583,
+      "lng": -113.01773
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Gang Fight Wall"
+    ],
+    "uuid": "ad562ef9-0fb9-57f4-9f53-a9c930f4f19e"
+  },
+  "fetched_at": "2026-07-03T19:20:19.674579+00:00",
+  "parent_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+}

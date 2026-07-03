@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Dinosaur Egg",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.67488,
+          "lng": -112.98797
+        },
+        "name": "The Thaller Traverse AKA Andrew's Lady Fingers",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9f860c61-ef59-5a67-b9ff-759aa650c65e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.67488,
+          "lng": -112.98797
+        },
+        "name": "Perkins' Slab AKA The Bearded Leslie",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b3c07dc1-bdb7-5449-9ab1-73ab1134e715"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67488,
+      "lng": -112.98797
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Dinosaur Egg"
+    ],
+    "uuid": "e7f5faca-b518-523f-b3da-fac219460f7c"
+  },
+  "fetched_at": "2026-07-03T19:20:53.633434+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

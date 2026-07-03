@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Warm up Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.12655,
+          "lng": -113.66828
+        },
+        "name": "Jared's Problem",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e14e5cee-86eb-5f9e-8876-f8fca5902b05"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12655,
+      "lng": -113.66828
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks Bouldering",
+      "Warm up Boulder"
+    ],
+    "uuid": "b9333516-dd9e-5fbd-95b1-31d38a31f81a"
+  },
+  "fetched_at": "2026-07-03T19:20:33.353673+00:00",
+  "parent_uuid": "a55b47ad-8d37-5aba-a8c1-c9a74482c738"
+}

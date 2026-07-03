@@ -1,0 +1,156 @@
+{
+  "area": {
+    "area_name": "Building Blocks - East",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.08494,
+          "lng": -113.69766
+        },
+        "name": "Latter-Day Saints",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2f7538eb-da1e-5180-9419-ce6dbabdf901"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.08494,
+          "lng": -113.69766
+        },
+        "name": "Pinner Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4402e839-efa8-587c-9189-21e61dc12b12"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08494,
+          "lng": -113.69766
+        },
+        "name": "Zip Drive",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6476dd45-e6d5-57c9-945e-44554c8526fe"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.08494,
+          "lng": -113.69766
+        },
+        "name": "Techno-Weenie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7adbc19d-82cb-5d0e-8877-bc29dba3cff8"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.08494,
+          "lng": -113.69766
+        },
+        "name": "The Mechanic",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d2b2bf18-5d5e-5469-990e-bd371ce09654"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.08494,
+          "lng": -113.69766
+        },
+        "name": "Raingutter",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e6e14f3b-41b8-599d-94b1-e2ae9b93c6e1"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.08494,
+          "lng": -113.69766
+        },
+        "name": "Technicolor",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ff7e9979-09fe-564a-84f2-2d72ba8231fe"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08494,
+      "lng": -113.69766
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Building Blocks",
+      "Building Blocks - East"
+    ],
+    "uuid": "fdada0d1-1bf3-557d-9d7d-d22de968426e"
+  },
+  "fetched_at": "2026-07-03T19:20:30.200134+00:00",
+  "parent_uuid": "5cadf096-bc1b-5718-9ad2-33d2e79839d9"
+}

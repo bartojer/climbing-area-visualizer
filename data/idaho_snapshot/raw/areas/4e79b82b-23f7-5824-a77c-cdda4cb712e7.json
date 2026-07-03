@@ -1,0 +1,156 @@
+{
+  "area": {
+    "area_name": "Taco Cave",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7-8"
+        },
+        "metadata": {
+          "lat": 42.13642,
+          "lng": -113.66735
+        },
+        "name": "The Smell",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "54fac0fe-d276-59b6-b6ab-06fc8627629b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V10-11"
+        },
+        "metadata": {
+          "lat": 42.13642,
+          "lng": -113.66735
+        },
+        "name": "Jared's Roof Sit",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5e19d271-8d0e-56a1-95eb-40d8cd4dc3a7"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V14"
+        },
+        "metadata": {
+          "lat": 42.13642,
+          "lng": -113.66735
+        },
+        "name": "Warpath",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "685c251f-f860-5d62-8378-bb4c11547296"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.13642,
+          "lng": -113.66735
+        },
+        "name": "Jared's Roof Stand",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6f85ba2b-db0f-5d66-98f9-6a83d28a8c7d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V12"
+        },
+        "metadata": {
+          "lat": 42.13642,
+          "lng": -113.66735
+        },
+        "name": "Columbian Bowtie",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "83a12b3c-4013-5eff-b81f-62e4c56847ef"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.13642,
+          "lng": -113.66735
+        },
+        "name": "Taco's for Two AKA Pink Taco",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "84221912-fbfc-5e41-95ce-525d73f21cce"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V10"
+        },
+        "metadata": {
+          "lat": 42.13642,
+          "lng": -113.66735
+        },
+        "name": "Out of Africa",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b893dd16-468e-57d6-825f-4e507677ff97"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13642,
+      "lng": -113.66735
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks Bouldering",
+      "Taco Cave"
+    ],
+    "uuid": "4e79b82b-23f7-5824-a77c-cdda4cb712e7"
+  },
+  "fetched_at": "2026-07-03T19:20:34.140618+00:00",
+  "parent_uuid": "a55b47ad-8d37-5aba-a8c1-c9a74482c738"
+}

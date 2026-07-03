@@ -1,0 +1,70 @@
+{
+  "node_id": "9ce9a6a2-9602-5862-aa3e-f12e4b3d0a9e",
+  "source_area_uuid": "9ce9a6a2-9602-5862-aa3e-f12e4b3d0a9e",
+  "parent_id": "c9b92ca8-27ab-5725-80f5-7c6302875b3c",
+  "name": "Sky Buttress",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Box Canyon",
+    "Sky Buttress"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 2,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.8625,
+  "longitude": -112.91868,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.91868,
+    43.8625,
+    -112.91868,
+    43.8625
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-7cff3223cc47ace0"
+}

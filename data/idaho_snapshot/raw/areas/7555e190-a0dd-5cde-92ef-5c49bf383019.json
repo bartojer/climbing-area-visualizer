@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "Electric Cross Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-"
+        },
+        "metadata": {
+          "lat": 43.5986,
+          "lng": -116.148
+        },
+        "name": "Electric Cross Traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2181ad72-5869-5d70-9f6e-e5855f0869f7"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.5986,
+          "lng": -116.148
+        },
+        "name": "The Mushroom",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "22f1366b-3cde-5ef4-8007-b1e947ac881a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.5986,
+          "lng": -116.148
+        },
+        "name": "Ceiling Crack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5eedfa59-907b-5c3a-b976-0bc236066143"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0+"
+        },
+        "metadata": {
+          "lat": 43.5986,
+          "lng": -116.148
+        },
+        "name": "Headstone Crack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "61049c00-b51e-52f1-a35c-21bd03f6c760"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0+"
+        },
+        "metadata": {
+          "lat": 43.5986,
+          "lng": -116.148
+        },
+        "name": "Below the Roof Traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8ab42e99-5257-5e69-8268-af09b8fb4fd1"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.5986,
+          "lng": -116.148
+        },
+        "name": "Electric Cross Direct",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fe09d95b-2fea-5261-a8da-7feabc43ff58"
+      }
+    ],
+    "metadata": {
+      "lat": 43.5986,
+      "lng": -116.148
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Table Rock",
+      "Electric Cross Area"
+    ],
+    "uuid": "7555e190-a0dd-5cde-92ef-5c49bf383019"
+  },
+  "fetched_at": "2026-07-03T19:20:00.647152+00:00",
+  "parent_uuid": "ede80cab-7601-5f2f-801b-6ab48c26d132"
+}

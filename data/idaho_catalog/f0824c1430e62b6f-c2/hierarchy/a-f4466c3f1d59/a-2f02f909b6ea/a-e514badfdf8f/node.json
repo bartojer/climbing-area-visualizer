@@ -1,0 +1,81 @@
+{
+  "node_id": "e514badf-df8f-53a6-bfb3-917122c37528",
+  "source_area_uuid": "e514badf-df8f-53a6-bfb3-917122c37528",
+  "parent_id": "2f02f909-b6ea-50fb-ac23-8155de306359",
+  "name": "Boundary County Climbing Areas",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Boundary County Climbing Areas"
+  ],
+  "child_ids": [
+    "93ba1ced-2d78-561e-ab8d-2fc55e723e62",
+    "64aa555a-369a-512d-8e02-902e4c1bd40d",
+    "cc522bd7-029b-59a8-9375-8994027d3a4e",
+    "8b853134-54eb-50f8-8d29-cd187ed581aa"
+  ],
+  "runtime_child_ids": [
+    "93ba1ced-2d78-561e-ab8d-2fc55e723e62",
+    "64aa555a-369a-512d-8e02-902e4c1bd40d",
+    "cc522bd7-029b-59a8-9375-8994027d3a4e",
+    "8b853134-54eb-50f8-8d29-cd187ed581aa"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 9,
+      "Sport": 1,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 11,
+      "Sport": 5,
+      "Trad": 9
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 39,
+  "included_count": 38,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 48.7505775,
+  "longitude": -116.471605,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.64845,
+    48.5932,
+    -116.32991,
+    48.89701
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 9,
+  "icon_id": "chart-c9d22f95c86636b5"
+}

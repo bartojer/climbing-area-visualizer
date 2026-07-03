@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Jug Wall - CLOSED TO CLIMBING!!",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13313,
+          "lng": -113.67457
+        },
+        "name": "Ode to Doda - PERMANENTLY CLOSED TO CLIMBING!!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "80af14db-df56-53b4-818c-09e58f7cda0f"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 42.13313,
+          "lng": -113.67457
+        },
+        "name": "Jug Massacre - PERMANENTLY CLOSED TO CLIMBING!!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "db8386c7-4f96-5543-b1d1-2b46038c5d94"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13313,
+      "lng": -113.67457
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "South Hills",
+      "Jug Wall - CLOSED TO CLIMBING!!"
+    ],
+    "uuid": "91540e09-bc5b-5473-a5a8-b75d69c82394"
+  },
+  "fetched_at": "2026-07-03T19:20:31.631304+00:00",
+  "parent_uuid": "be4169e8-2db5-5891-9c40-c0a04f8399d7"
+}

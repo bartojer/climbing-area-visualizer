@@ -1,0 +1,59 @@
+{
+  "area": {
+    "area_name": "Salmon River Road",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 45.40379,
+          "lng": -116.19416
+        },
+        "name": "Unknown",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "6319350c-18bc-5dcc-bd05-30dd0c845f94"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 45.40379,
+          "lng": -116.19416
+        },
+        "name": "Mr. Big Stuff",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cfcdada9-206d-589f-a1e5-f5f66073e001"
+      }
+    ],
+    "metadata": {
+      "lat": 45.40379,
+      "lng": -116.19416
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Salmon River Road"
+    ],
+    "uuid": "99a7a5c0-58aa-54e4-9e16-32caae7f9a52"
+  },
+  "fetched_at": "2026-07-03T19:19:49.892479+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

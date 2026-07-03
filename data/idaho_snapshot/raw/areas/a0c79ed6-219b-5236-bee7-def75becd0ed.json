@@ -1,0 +1,288 @@
+{
+  "area": {
+    "area_name": "Westside",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 46.34293,
+          "lng": -117.03815
+        },
+        "name": "Colossus",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "064576ce-98bb-5c56-a19b-85465439b427"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 46.34293,
+          "lng": -117.03815
+        },
+        "name": "Three Little Devils",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0fd098a9-00a9-5ae6-81a5-7b110b299be1"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 46.34293,
+          "lng": -117.03815
+        },
+        "name": "To Hell with Lewiston",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2db86409-b43f-5b6b-9e65-3ed2c8bfe986"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 46.34293,
+          "lng": -117.03815
+        },
+        "name": "Catchin' Hell",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2e0eaa52-85e1-5f2d-a213-fbeae517cd7d"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 46.34293,
+          "lng": -117.03815
+        },
+        "name": "Deal with the Devil",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "30a4817f-8004-593b-a624-888e8463ecc0"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 46.34293,
+          "lng": -117.03815
+        },
+        "name": "Match Made In Hell",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "334235dc-8ca1-5a6c-8946-8761d9ce672c"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 46.34293,
+          "lng": -117.03815
+        },
+        "name": "Different Kind of Hell",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3824b40c-ba86-5626-89f8-cff81ea9d774"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 46.34293,
+          "lng": -117.03815
+        },
+        "name": "Jenga Jam",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "58c889db-a986-547a-8cac-2b8afb1a412d"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 46.34293,
+          "lng": -117.03815
+        },
+        "name": "Hell to Pay",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "820935d7-5e40-5f30-83f2-de796f39bf50"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 46.34293,
+          "lng": -117.03815
+        },
+        "name": "Hell Bent for Leather",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8a00c84f-77fc-5da5-93e8-f46585b52bdb"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 46.34293,
+          "lng": -117.03815
+        },
+        "name": "UI Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c41a848c-aa21-5d29-a8a0-fce2fdb69e9d"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 46.34293,
+          "lng": -117.03815
+        },
+        "name": "The Robot Devil Plays Jazz",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d6d80c13-4bf4-55e0-8554-81f275fd09ec"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 46.34293,
+          "lng": -117.03815
+        },
+        "name": "Bloody Hell!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f068f364-bdee-551b-a934-3c505ddbd81c"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 46.34293,
+          "lng": -117.03815
+        },
+        "name": "Devil's Jenga",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "feabe5f9-38b3-5e66-9884-cf86e9358b9c"
+      }
+    ],
+    "metadata": {
+      "lat": 46.34293,
+      "lng": -117.03815
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Hells Gate",
+      "Westside"
+    ],
+    "uuid": "a0c79ed6-219b-5236-bee7-def75becd0ed"
+  },
+  "fetched_at": "2026-07-03T19:20:14.293155+00:00",
+  "parent_uuid": "9dd4583d-1bd9-572f-8ece-b46ef26b17d7"
+}

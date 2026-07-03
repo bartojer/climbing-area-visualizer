@@ -1,0 +1,71 @@
+{
+  "node_id": "af6106cc-4474-53dd-8bac-a9deb0529fe0",
+  "source_area_uuid": "af6106cc-4474-53dd-8bac-a9deb0529fe0",
+  "parent_id": "be4169e8-2db5-5891-9c40-c0a04f8399d7",
+  "name": "Sandcastle, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "South Hills",
+    "Sandcastle, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.13317,
+  "longitude": -113.67132,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.67132,
+    42.13317,
+    -113.67132,
+    42.13317
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 15,
+  "max_zoom": 17,
+  "icon_id": "chart-7ce87d028dab7441"
+}

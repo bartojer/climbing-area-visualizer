@@ -1,0 +1,194 @@
+{
+  "area": {
+    "area_name": "Crack House, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Gargoyle Gardens",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0dbfebc9-3f0a-5ca4-b502-87799ac2785e"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Jug-A-Lug",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "253c6f4d-48e9-5c9b-86e7-76e0e678685c"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Snafu",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "57a37e62-734a-5254-933c-08be331f1b35"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "High Desert",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a2d6e79e-93a7-56f2-b14d-44defe723d03"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Bold Yellow",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a5819edc-f729-5a79-b5c7-87636e29ce0b"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "No is a Four Letter Word (aka Ms. Alleneus)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b3a4ff74-5507-53e7-bb15-6d1d20a0ad14"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Stub-a-Chub",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b5c8bc57-18e6-567b-8549-7734e8c85977"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Mountain Mahogany",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ed5ef23e-9c00-5d01-b0c5-156e52b059f7"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "No Is Hard To Say",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f2f704c6-c3bf-5441-8f3d-76841bc41e16"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12418,
+      "lng": -113.6714
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "Crack House, The"
+    ],
+    "uuid": "a3599981-af73-5c5d-b3b9-433008f0ca3a"
+  },
+  "fetched_at": "2026-07-03T19:20:49.539098+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

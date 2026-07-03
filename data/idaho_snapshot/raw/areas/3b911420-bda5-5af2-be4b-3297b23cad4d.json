@@ -1,0 +1,232 @@
+{
+  "area": {
+    "area_name": "Upper Breadloaves - East",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08784,
+          "lng": -113.72878
+        },
+        "name": "East Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "07d9f363-804f-58be-8944-601f7cbb0634"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08784,
+          "lng": -113.72878
+        },
+        "name": "Fred Rassmussen",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "34b0fd03-6d73-559a-9be0-ff542e314425"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.08784,
+          "lng": -113.72878
+        },
+        "name": "Spider Gawd",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3dc78557-f6d7-5ba7-80dc-576512067f38"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08784,
+          "lng": -113.72878
+        },
+        "name": "DaBoyz",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5c40a5b8-86c9-5f2c-9ca8-13efc278b589"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08784,
+          "lng": -113.72878
+        },
+        "name": "No Cash Refunds",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "73137eb4-d2f3-5f81-bafd-8287bc5f3e12"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08784,
+          "lng": -113.72878
+        },
+        "name": "Green Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "83d495e1-5e13-5cf3-a4d4-211fd4ff5b00"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08784,
+          "lng": -113.72878
+        },
+        "name": "Lost Pioneers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b5896cef-d093-5983-b908-a1afcc4c699f"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08784,
+          "lng": -113.72878
+        },
+        "name": "Wind Dance",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b8fd1306-ffba-587c-a086-f62480e726ef"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.08784,
+          "lng": -113.72878
+        },
+        "name": "Two Bits",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c8a95013-2cae-5dae-b5da-ef45daefb09c"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08784,
+          "lng": -113.72878
+        },
+        "name": "The Egyptian (Face)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ce950277-06a4-5418-98cc-43b53a088091"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08784,
+          "lng": -113.72878
+        },
+        "name": "Catwalk",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "eca598e3-f5e1-56ef-b267-68b1321f52ab"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08784,
+      "lng": -113.72878
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Breadloaves",
+      "Upper Breadloaves - East"
+    ],
+    "uuid": "3b911420-bda5-5af2-be4b-3297b23cad4d"
+  },
+  "fetched_at": "2026-07-03T19:20:30.200134+00:00",
+  "parent_uuid": "d666a404-5c2b-5e93-b458-e8e3b80f63ed"
+}

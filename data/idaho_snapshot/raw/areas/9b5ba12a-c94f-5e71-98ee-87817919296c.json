@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "01. Right Section",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.7175,
+          "lng": -113.06882
+        },
+        "name": "Surge Protector",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "044aff99-7687-5794-b881-6b36c78577c1"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.7175,
+          "lng": -113.06882
+        },
+        "name": "Flux Capacitor",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0fbebb23-d629-59d5-a3d8-398a26300dbf"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.7175,
+          "lng": -113.06882
+        },
+        "name": "Sense the Power",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3446dd9d-11a2-554a-bd58-6824e04bd96d"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.7175,
+          "lng": -113.06882
+        },
+        "name": "Watt\u2019s Up?",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "45bd1fd1-3a60-5311-9480-368c69a35c9c"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.7175,
+          "lng": -113.06882
+        },
+        "name": "Coyote Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "83515053-62f7-5683-82c2-dc49b35bfb61"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.7175,
+          "lng": -113.06882
+        },
+        "name": "Static Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fbed01cc-36be-5a1b-a0b3-ab7db4f5bcd9"
+      }
+    ],
+    "metadata": {
+      "lat": 42.7175,
+      "lng": -113.06882
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "06. Power Line Crag",
+      "01. Right Section"
+    ],
+    "uuid": "9b5ba12a-c94f-5e71-98ee-87817919296c"
+  },
+  "fetched_at": "2026-07-03T19:20:50.672450+00:00",
+  "parent_uuid": "bf42f162-57a7-5c8a-810e-2aadccaa39ea"
+}

@@ -1,0 +1,118 @@
+{
+  "area": {
+    "area_name": "Marmot Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-"
+        },
+        "metadata": {
+          "lat": 42.06369,
+          "lng": -113.72113
+        },
+        "name": "Out the Other Side",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "22a274a2-89da-595a-8536-2dbb7837c15f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.06369,
+          "lng": -113.72113
+        },
+        "name": "Gift of Life",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "283b6bf9-5b6d-5622-9747-d05e05c6a5c4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.06369,
+          "lng": -113.72113
+        },
+        "name": "Hole Puch",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5bf24fb2-93ae-510e-b35d-1bfd13d7190c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.06369,
+          "lng": -113.72113
+        },
+        "name": "Spindler",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a3377bb1-337c-572b-9725-434b31bfad4c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.06369,
+          "lng": -113.72113
+        },
+        "name": "Circus Animals",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e4a1f94f-5b7a-5976-aeb3-8f247f26645d"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06369,
+      "lng": -113.72113
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Marmot Boulder"
+    ],
+    "uuid": "070f06c3-fd26-52a7-8471-3afbc54959d0"
+  },
+  "fetched_at": "2026-07-03T19:20:29.252269+00:00",
+  "parent_uuid": "987547f7-de1b-591f-99e9-37b4393b3eec"
+}

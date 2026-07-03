@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Eagle Grove",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.13455,
+          "lng": -113.66403
+        },
+        "name": "Eagle Grove Variations",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "95f8c18e-8385-52ea-b4e6-2a94def5be4e"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13455,
+      "lng": -113.66403
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks Bouldering",
+      "Eagle Grove"
+    ],
+    "uuid": "4d0911dc-f0bb-5b43-8819-ea02c5cf0a4f"
+  },
+  "fetched_at": "2026-07-03T19:20:34.513755+00:00",
+  "parent_uuid": "a55b47ad-8d37-5aba-a8c1-c9a74482c738"
+}

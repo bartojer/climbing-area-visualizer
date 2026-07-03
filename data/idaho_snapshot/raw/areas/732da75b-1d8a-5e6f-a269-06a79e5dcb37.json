@@ -1,0 +1,135 @@
+{
+  "area": {
+    "area_name": "Billy Goat Buttress",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 43.82798,
+          "lng": -114.55591
+        },
+        "name": "The nanny goat",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0b8a50d2-d7e8-50d4-a6db-bd406c51c62c"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 43.82798,
+          "lng": -114.55591
+        },
+        "name": "Goats do roam",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2ea86d5c-ede8-5151-bc4f-60123f553f28"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 43.82798,
+          "lng": -114.55591
+        },
+        "name": "A boy and his goat",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "b056c65c-d1ab-542a-b050-c5e0d95af3d2"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.82798,
+          "lng": -114.55591
+        },
+        "name": "Billy the kid",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d00b232a-f2ea-51ac-9c09-63397aa78788"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.82798,
+          "lng": -114.55591
+        },
+        "name": "Rack of ram",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e193e48b-53f8-5e89-a5a5-2e2efdfe7ead"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.82798,
+          "lng": -114.55591
+        },
+        "name": "The Charles Peterman memorial",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e8028f5f-4aea-5b13-bf95-0c1ea0be4589"
+      }
+    ],
+    "metadata": {
+      "lat": 43.82798,
+      "lng": -114.55591
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Billy Goat Buttress"
+    ],
+    "uuid": "732da75b-1d8a-5e6f-a269-06a79e5dcb37"
+  },
+  "fetched_at": "2026-07-03T19:19:49.430619+00:00",
+  "parent_uuid": "02ac3e51-11bc-5ac4-a837-7c27e05506b4"
+}

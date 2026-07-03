@@ -1,0 +1,70 @@
+{
+  "node_id": "3f9f82c9-6d8e-5c3c-b04f-744b854d7027",
+  "source_area_uuid": "3f9f82c9-6d8e-5c3c-b04f-744b854d7027",
+  "parent_id": "1e77ee73-5196-5665-9dd6-fea631efdec2",
+  "name": "West Face/Chimney Rock",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Chimney Rock",
+    "West Face/Chimney Rock"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 7
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 7
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 8,
+  "candidate_count": 8,
+  "included_count": 8,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.61835,
+  "longitude": -116.69795,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.69795,
+    48.61835,
+    -116.69795,
+    48.61835
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-b88c792cb247deb5"
+}

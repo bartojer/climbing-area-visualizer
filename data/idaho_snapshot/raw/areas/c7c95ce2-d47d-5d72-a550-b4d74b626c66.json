@@ -1,0 +1,100 @@
+{
+  "area": {
+    "area_name": "Black Pine Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Mosquito",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1c4c7b27-d1c2-5aa5-88fa-5e517f00c2fb"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Black Pine Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2d012e81-96b1-5ccf-acce-e846bcd46dec"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Black Pine Chimney",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5208ba37-fd39-51d6-9981-1b43eb5a8060"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Momentary Lapse of Reason",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "881c03e0-7dee-52b2-b43b-72b51b60ad8c"
+      }
+    ],
+    "metadata": {
+      "lat": 45.82036,
+      "lng": -115.85298
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "South Fork of the Clearwater",
+      "Lightning Dome",
+      "Lightning Dome - Left Side",
+      "Black Pine Area"
+    ],
+    "uuid": "c7c95ce2-d47d-5d72-a550-b4d74b626c66"
+  },
+  "fetched_at": "2026-07-03T19:20:56.851278+00:00",
+  "parent_uuid": "05545efe-f26a-561c-9a78-e7cee62e121d"
+}

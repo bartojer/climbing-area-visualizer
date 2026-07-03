@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Pincer, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.79985,
+          "lng": -116.08682
+        },
+        "name": "Stepping Razor",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4c936769-eda4-5533-9c3b-e93f0e3fe809"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.79985,
+          "lng": -116.08682
+        },
+        "name": "Tool Boys",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a607c3b4-64b8-551c-b809-53894931c8c5"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 43.79985,
+          "lng": -116.08682
+        },
+        "name": "Snapper",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a6a66f58-09f7-51bb-a2bb-d72bcd9ae20e"
+      }
+    ],
+    "metadata": {
+      "lat": 43.79985,
+      "lng": -116.08682
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Mores Mountain",
+      "Pincer, The"
+    ],
+    "uuid": "06eb5e93-f9be-5a4b-a76b-4caba652d4bf"
+  },
+  "fetched_at": "2026-07-03T19:20:02.885964+00:00",
+  "parent_uuid": "7b3f8a11-d169-5cfe-acf8-877c731ab11a"
+}

@@ -1,0 +1,287 @@
+{
+  "area": {
+    "area_name": "Crank Cave",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 43.25773,
+          "lng": -112.03624
+        },
+        "name": "love to burn",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0e0298a5-00ba-5df9-bc76-efd663f1cb5e"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.25773,
+          "lng": -112.03624
+        },
+        "name": "Bride of Crankenstein",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "12d9ba18-77bd-5e8e-9800-866bb1797e3e"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.25773,
+          "lng": -112.03624
+        },
+        "name": "Supernaut",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "16132def-4f99-55f7-a62a-2f45f28dafa6"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.25773,
+          "lng": -112.03624
+        },
+        "name": "El Jefe",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "17f88fb5-fba7-5b1e-aeaa-7e73bcfd9fb7"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 43.25773,
+          "lng": -112.03624
+        },
+        "name": "The Hive",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1ed324ac-0299-5d86-8e0f-24fbda7c7868"
+      },
+      {
+        "grades": {
+          "french": "8a+",
+          "yds": "5.13c"
+        },
+        "metadata": {
+          "lat": 43.25773,
+          "lng": -112.03624
+        },
+        "name": "los adalberto's especial",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "218999f1-d942-5d79-bde2-1ce38a235af8"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13b"
+        },
+        "metadata": {
+          "lat": 43.25773,
+          "lng": -112.03624
+        },
+        "name": "karma police",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "372ef152-dbc0-5a72-82d1-0d1b2258e7dc"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 43.25773,
+          "lng": -112.03624
+        },
+        "name": "wave of mutilation",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4ed68d73-e04d-52bc-8f9f-82e564d84c1e"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13"
+        },
+        "metadata": {
+          "lat": 43.25773,
+          "lng": -112.03624
+        },
+        "name": "subterranean homesick alien",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6e00ae5f-bf9c-5376-b213-c220bc7ca17e"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.25773,
+          "lng": -112.03624
+        },
+        "name": "Drug Train",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6ed16a30-f92a-55e1-b155-321180a92a1e"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 43.25773,
+          "lng": -112.03624
+        },
+        "name": "riff raff",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "932119e8-9f26-5952-8fb8-5537888264ab"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.25773,
+          "lng": -112.03624
+        },
+        "name": "Powder Finger",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9a45de5b-e8f4-55af-9f87-e218c9c001fd"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 43.25773,
+          "lng": -112.03624
+        },
+        "name": "soul power",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b738b4f8-da71-53a1-8a40-25eba79b96e5"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.25773,
+          "lng": -112.03624
+        },
+        "name": "free fallin'",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fb720df9-9d21-552b-9b65-2769274b025a"
+      }
+    ],
+    "metadata": {
+      "lat": 43.25773,
+      "lng": -112.03624
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Crank Cave"
+    ],
+    "uuid": "eb1011fc-fc19-51ad-bfdc-6e7491c5bd1a"
+  },
+  "fetched_at": "2026-07-03T19:19:55.082007+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

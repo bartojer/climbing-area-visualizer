@@ -1,0 +1,232 @@
+{
+  "area": {
+    "area_name": "Parking Lot Boulders",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.67798,
+          "lng": -112.9869
+        },
+        "name": "Mile High Club Stand AKA The Half Mile",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "041bdc12-026a-5dbb-9d4e-c3155e1381c0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.67798,
+          "lng": -112.9869
+        },
+        "name": "Flow",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0788c972-1c83-5ee8-9a96-0f2b53cb1770"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.67798,
+          "lng": -112.9869
+        },
+        "name": "Red Eye Flight",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "40253456-7daa-5e2c-b6f2-23c25dee2a46"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.67798,
+          "lng": -112.9869
+        },
+        "name": "Pain and Gain",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7764041c-d6bf-5b45-8900-7d02d99075f1"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.67798,
+          "lng": -112.9869
+        },
+        "name": "Skittles",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "94a61ed2-a2a8-5f7e-a8ae-56b3c9419d75"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.67798,
+          "lng": -112.9869
+        },
+        "name": "That's Compressive",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a2a323e1-dfaf-5088-931d-0f67dbe92d27"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.67798,
+          "lng": -112.9869
+        },
+        "name": "Chub",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c00071da-225c-5709-8f72-3ccebf6b07d2"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.67798,
+          "lng": -112.9869
+        },
+        "name": "Sage",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d1bea4eb-d8e2-57bf-a7f6-9f24bd2b7f2b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 42.67798,
+          "lng": -112.9869
+        },
+        "name": "2 minute man",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e03a8a85-c1b0-574f-9876-5a1851cd32d2"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V10"
+        },
+        "metadata": {
+          "lat": 42.67798,
+          "lng": -112.9869
+        },
+        "name": "Mile High Club (MHC)",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e585753f-afb9-500c-b4c6-36132c65dd48"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.67798,
+          "lng": -112.9869
+        },
+        "name": "Capital Punishment",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f0cd18fc-f724-5318-84b1-6e9c3c7fc3d8"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67798,
+      "lng": -112.9869
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Parking Lot Boulders"
+    ],
+    "uuid": "7f3a4305-3c3d-5779-962e-79fbda61844f"
+  },
+  "fetched_at": "2026-07-03T19:20:52.212307+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

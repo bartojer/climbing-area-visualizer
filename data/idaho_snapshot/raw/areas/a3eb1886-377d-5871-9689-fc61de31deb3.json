@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Road Warrior Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Beyond Thunderdome",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7e73717c-8081-55ff-a79c-fb1a8f5804d3"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Mad Max",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a8a9e829-bb3e-5a03-b8fd-a97a0f945c4d"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "The Road Warrior",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d035ebb1-7c1a-52a6-b498-66b9571e732e"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Toecutter",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "fd059fcc-bec4-5758-a72b-cdd1536539cc"
+      }
+    ],
+    "metadata": {
+      "lat": 45.82036,
+      "lng": -115.85298
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "South Fork of the Clearwater",
+      "Road Warrior Wall"
+    ],
+    "uuid": "a3eb1886-377d-5871-9689-fc61de31deb3"
+  },
+  "fetched_at": "2026-07-03T19:20:02.315564+00:00",
+  "parent_uuid": "f956d297-58e8-5dcd-86e2-1c544d110fad"
+}

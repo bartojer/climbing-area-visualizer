@@ -1,0 +1,80 @@
+{
+  "node_id": "ef18e865-f8b2-5e85-a63a-3a1b6ac7d160",
+  "source_area_uuid": "ef18e865-f8b2-5e85-a63a-3a1b6ac7d160",
+  "parent_id": "ee49da5a-2539-54e5-b190-7ad5ece21316",
+  "name": "Funny Business Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Funny Business Area"
+  ],
+  "child_ids": [
+    "137c4cf4-8c50-56c4-bc77-fe68ce81d092",
+    "123e93a8-20d7-50b9-8c04-bf9173aef66a",
+    "b753c004-31b8-5d73-850d-3454e71c52b4"
+  ],
+  "runtime_child_ids": [
+    "137c4cf4-8c50-56c4-bc77-fe68ce81d092",
+    "123e93a8-20d7-50b9-8c04-bf9173aef66a",
+    "b753c004-31b8-5d73-850d-3454e71c52b4"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 3,
+      "Sport": 26,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 35,
+  "included_count": 34,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 42.68257333333333,
+  "longitude": -113.00688666666667,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.00823,
+    42.68248,
+    -113.00584,
+    42.6827
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 16,
+  "icon_id": "chart-2e67c0a655da3618"
+}

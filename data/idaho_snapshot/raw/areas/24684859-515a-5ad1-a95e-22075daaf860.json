@@ -1,0 +1,44 @@
+{
+  "area": {
+    "area_name": "Snowman Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 42.07233,
+          "lng": -113.70869
+        },
+        "name": "Easy Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "28f319c8-acaf-581f-adae-a1c97f723cc2"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07233,
+      "lng": -113.70869
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Campground 5-19 Circuit",
+      "Campground 18",
+      "Snowman Boulder"
+    ],
+    "uuid": "24684859-515a-5ad1-a95e-22075daaf860"
+  },
+  "fetched_at": "2026-07-03T19:20:59.063649+00:00",
+  "parent_uuid": "f910754c-7168-5cf7-bde3-61aba2ec3665"
+}

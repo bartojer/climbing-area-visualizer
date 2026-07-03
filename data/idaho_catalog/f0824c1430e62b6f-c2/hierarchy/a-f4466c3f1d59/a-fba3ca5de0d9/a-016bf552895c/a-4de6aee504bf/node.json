@@ -1,0 +1,70 @@
+{
+  "node_id": "4de6aee5-04bf-5395-9e6f-fd24bf3b3603",
+  "source_area_uuid": "4de6aee5-04bf-5395-9e6f-fd24bf3b3603",
+  "parent_id": "016bf552-895c-5457-baee-c47b6382ae93",
+  "name": "Farewell Lake Fork Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "McCall Area",
+    "Farewell Lake Fork Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 44.9169,
+  "longitude": -116.00441,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.00441,
+    44.9169,
+    -116.00441,
+    44.9169
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 17,
+  "icon_id": "chart-e79f75ea5d394832"
+}

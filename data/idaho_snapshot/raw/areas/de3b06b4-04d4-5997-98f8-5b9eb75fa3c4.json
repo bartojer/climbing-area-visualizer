@@ -1,0 +1,193 @@
+{
+  "area": {
+    "area_name": "Bumblie Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.07848,
+          "lng": -113.7135
+        },
+        "name": "Fifty Feet of Fun",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1f3db004-51ca-5341-901b-91a3d5bddc3b"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.07848,
+          "lng": -113.7135
+        },
+        "name": "New York Is Not The City",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2ac28cc4-a6f0-5604-bde2-b47b8fc60e20"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.07848,
+          "lng": -113.7135
+        },
+        "name": "Brass Monkey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4e20297c-620a-5de9-a7b9-ae30d701be48"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.07848,
+          "lng": -113.7135
+        },
+        "name": "Bumblie Takes a Tumblie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7667105d-6d4f-5de0-b28b-4ebe269133da"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.07848,
+          "lng": -113.7135
+        },
+        "name": "Miki's Six",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9add3672-a278-58cc-a69c-937366b64cb0"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.07848,
+          "lng": -113.7135
+        },
+        "name": "Bumble Pie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bfb59380-8cc0-55a7-9fa4-f78a9e8ecfd3"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.07848,
+          "lng": -113.7135
+        },
+        "name": "Return of the Bumblie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cc1950ab-9ac4-5328-9ddb-4060b2f928ef"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.07848,
+          "lng": -113.7135
+        },
+        "name": "Flight of the Bumblie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e4aa6418-b42d-56f4-9bba-813e50c535a0"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.07848,
+          "lng": -113.7135
+        },
+        "name": "Too Much Fun",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "edd4d027-d0b1-56d3-9345-2732d97260e3"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07848,
+      "lng": -113.7135
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Bumblie Rock"
+    ],
+    "uuid": "de3b06b4-04d4-5997-98f8-5b9eb75fa3c4"
+  },
+  "fetched_at": "2026-07-03T19:20:10.676579+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

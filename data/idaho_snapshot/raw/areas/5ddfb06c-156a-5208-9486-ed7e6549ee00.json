@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Catacombs and the Crypt (BDB cluster)",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.9031,
+          "lng": -111.5529
+        },
+        "name": "Scream Dracula Scream",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "023ba3bd-1c51-59ad-a0b5-b86b30a8fa48"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.9031,
+          "lng": -111.5529
+        },
+        "name": "The Coffin Lid",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2f6118d7-a497-5963-9a7b-8e217cf9b3ef"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V9-"
+        },
+        "metadata": {
+          "lat": 43.9031,
+          "lng": -111.5529
+        },
+        "name": "San Callisto",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "538a9b80-5ca6-5266-8c2e-26d8a47939cc"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9031,
+          "lng": -111.5529
+        },
+        "name": "Rocket from the Crypt",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "68c8193a-1a6c-5f60-94e0-8fe2c6f3d2df"
+      }
+    ],
+    "metadata": {
+      "lat": 43.9031,
+      "lng": -111.5529
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Catacombs and the Crypt (BDB cluster)"
+    ],
+    "uuid": "5ddfb06c-156a-5208-9486-ed7e6549ee00"
+  },
+  "fetched_at": "2026-07-03T19:20:16.834514+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

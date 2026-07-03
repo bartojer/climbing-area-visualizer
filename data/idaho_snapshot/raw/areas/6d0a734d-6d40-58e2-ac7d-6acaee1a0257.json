@@ -1,0 +1,155 @@
+{
+  "area": {
+    "area_name": "Power Box Boulders",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.9074,
+          "lng": -111.5413
+        },
+        "name": "Tweedle-dee",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1412cec0-a56c-510e-81e1-6a689762aa03"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3+"
+        },
+        "metadata": {
+          "lat": 43.9074,
+          "lng": -111.5413
+        },
+        "name": "Smallest is Best",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5f265c5a-bd23-59e0-b40d-5a360470b3e1"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.9074,
+          "lng": -111.5413
+        },
+        "name": "Switcheroo",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7f906dd3-1f66-56dc-9d85-2951a43c83f6"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9074,
+          "lng": -111.5413
+        },
+        "name": "Tweedle-Dumb",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "95026c81-5fa7-5f35-9476-710eedd241ee"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.9074,
+          "lng": -111.5413
+        },
+        "name": "Switcheroo Sit Start",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9c6281ca-5b53-5752-9064-599f37251c3c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.9074,
+          "lng": -111.5413
+        },
+        "name": "Smith",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9cc3c01c-1f75-5478-b59d-aa18ac768e1c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.9074,
+          "lng": -111.5413
+        },
+        "name": "Hairdresser on Fire",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eda1dcfb-8784-54f1-86d2-b7beed79980d"
+      }
+    ],
+    "metadata": {
+      "lat": 43.9074,
+      "lng": -111.5413
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Power Box Boulders"
+    ],
+    "uuid": "6d0a734d-6d40-58e2-ac7d-6acaee1a0257"
+  },
+  "fetched_at": "2026-07-03T19:20:16.151251+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

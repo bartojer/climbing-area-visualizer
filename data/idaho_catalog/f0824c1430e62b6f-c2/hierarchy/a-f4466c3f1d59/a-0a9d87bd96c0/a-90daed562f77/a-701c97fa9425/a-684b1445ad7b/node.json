@@ -1,0 +1,71 @@
+{
+  "node_id": "684b1445-ad7b-50a0-9696-10c7fd4741a0",
+  "source_area_uuid": "684b1445-ad7b-50a0-9696-10c7fd4741a0",
+  "parent_id": "701c97fa-9425-5dae-b393-3d0ed881ba85",
+  "name": "02. The Snort",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Teddy Bear Cove",
+    "05. The Nose",
+    "02. The Snort"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 5,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 5,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 5,
+  "candidate_count": 5,
+  "included_count": 5,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.72035,
+  "longitude": -113.06523,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.06523,
+    42.72035,
+    -113.06523,
+    42.72035
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-f60d57d05b646156"
+}

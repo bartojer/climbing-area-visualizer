@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Pines, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 43.38883,
+          "lng": -111.22179
+        },
+        "name": "Toys in the Attic",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "65ccda15-7db6-5d0d-8bdb-7d7e90f75c09"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.38883,
+          "lng": -111.22179
+        },
+        "name": "King of the Road",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8c734876-50ef-58e3-a772-b78be549d3b5"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 43.38883,
+          "lng": -111.22179
+        },
+        "name": "Ages of You",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dd610f28-0565-5cff-9c6a-fbb4b2bfe5fb"
+      }
+    ],
+    "metadata": {
+      "lat": 43.38883,
+      "lng": -111.22179
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Palisades Creek",
+      "Pines, The"
+    ],
+    "uuid": "0f716076-9cc5-5761-846d-f1eae7a72c7f"
+  },
+  "fetched_at": "2026-07-03T19:20:19.014275+00:00",
+  "parent_uuid": "eabc5227-465a-5c94-8c8b-3aabd90517d1"
+}

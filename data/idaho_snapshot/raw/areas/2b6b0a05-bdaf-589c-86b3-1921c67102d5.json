@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Mt. Ne'er-do-well",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 44.1487,
+          "lng": -114.9184
+        },
+        "name": "Bum Rush",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "747e2603-9d03-5930-b291-b4b045aae3f5"
+      }
+    ],
+    "metadata": {
+      "lat": 44.1487,
+      "lng": -114.9184
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Sawtooth Range, The",
+      "Mt. Ne'er-do-well"
+    ],
+    "uuid": "2b6b0a05-bdaf-589c-86b3-1921c67102d5"
+  },
+  "fetched_at": "2026-07-03T19:19:58.523679+00:00",
+  "parent_uuid": "8266fe69-367d-5b54-85ff-1179675b468e"
+}

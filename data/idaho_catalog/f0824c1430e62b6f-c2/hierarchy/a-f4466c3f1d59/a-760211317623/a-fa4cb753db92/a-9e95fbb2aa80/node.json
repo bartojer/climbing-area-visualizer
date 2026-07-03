@@ -1,0 +1,94 @@
+{
+  "node_id": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611",
+  "source_area_uuid": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611",
+  "parent_id": "fa4cb753-db92-5c55-a1c5-a6d400b57edd",
+  "name": "East Sector",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "East Sector"
+  ],
+  "child_ids": [
+    "0105d7d3-fd3b-5021-918f-be7dfc4d69fa",
+    "702a100e-802c-5843-83fa-8f6f1b78be4a",
+    "7fd3aa1b-5f50-561d-a980-63eea0e80900",
+    "85b706a0-d3cf-501c-91c9-e6476835040e",
+    "b7129142-464f-5225-9586-44e0b48cc1dd",
+    "6afe1169-f0ea-5bcd-889f-4847bc47d064",
+    "98541330-f2bd-5d53-a7e7-5c3e8225ceeb",
+    "22adad73-d8e9-5e9c-9444-fb1f5e4584b2",
+    "4ceeb3ef-be75-5de9-bf23-b48d8af6b40e",
+    "02af286a-7e6f-55e6-a4fd-4b875721150b",
+    "17364357-af19-5c53-9397-9f4f8da25523"
+  ],
+  "runtime_child_ids": [
+    "0105d7d3-fd3b-5021-918f-be7dfc4d69fa",
+    "702a100e-802c-5843-83fa-8f6f1b78be4a",
+    "7fd3aa1b-5f50-561d-a980-63eea0e80900",
+    "85b706a0-d3cf-501c-91c9-e6476835040e",
+    "b7129142-464f-5225-9586-44e0b48cc1dd",
+    "6afe1169-f0ea-5bcd-889f-4847bc47d064",
+    "98541330-f2bd-5d53-a7e7-5c3e8225ceeb",
+    "22adad73-d8e9-5e9c-9444-fb1f5e4584b2",
+    "4ceeb3ef-be75-5de9-bf23-b48d8af6b40e",
+    "02af286a-7e6f-55e6-a4fd-4b875721150b",
+    "17364357-af19-5c53-9397-9f4f8da25523"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 27,
+      "Trad": 33
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 27,
+      "Trad": 12
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 1
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 102,
+  "included_count": 102,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.137173090909094,
+  "longitude": -113.66679327272726,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.6706,
+    42.1344,
+    -113.66251,
+    42.1457
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 14,
+  "icon_id": "chart-3d27ede8cf45ad6a"
+}

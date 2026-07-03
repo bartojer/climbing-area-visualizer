@@ -1,0 +1,23 @@
+{
+  "area": {
+    "area_name": "Rawl Wall",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 45.82036,
+      "lng": -115.85298
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "South Fork of the Clearwater",
+      "Lightning Dome",
+      "Lightning Dome - Left Side",
+      "Rawl Wall"
+    ],
+    "uuid": "ad61fc14-29a6-547d-a04c-f865a697a6e5"
+  },
+  "fetched_at": "2026-07-03T19:20:56.568285+00:00",
+  "parent_uuid": "05545efe-f26a-561c-9a78-e7cee62e121d"
+}

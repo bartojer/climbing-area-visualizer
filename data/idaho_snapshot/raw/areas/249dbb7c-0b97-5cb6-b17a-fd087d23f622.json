@@ -1,0 +1,212 @@
+{
+  "area": {
+    "area_name": "In the trees",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 43.59625,
+          "lng": -111.63271
+        },
+        "name": "Scuzzlebutt",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "041d58c8-c7ad-5af2-a6ef-b14a421aeaaa"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 43.59625,
+          "lng": -111.63271
+        },
+        "name": "In Between Days",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0c03c275-6bb6-53fc-9df4-779ee49613a6"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.59625,
+          "lng": -111.63271
+        },
+        "name": "Drive-by Trucker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "10db25ad-b64f-51db-8ec3-967e68a23063"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 43.59625,
+          "lng": -111.63271
+        },
+        "name": "Temptation",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "27c2cbc3-3b58-5aa1-b6ae-a5b1911d3ec3"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.59625,
+          "lng": -111.63271
+        },
+        "name": "Chef's Meatballs",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5706010f-6cb4-5826-b33d-ef837bc86332"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 43.59625,
+          "lng": -111.63271
+        },
+        "name": "Government Shutdown",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6e2262f2-1d1f-5d0b-acbe-ff8c9bc10496"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 43.59625,
+          "lng": -111.63271
+        },
+        "name": "Ricardo Gets an Anal Probe",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9726a695-770b-57bb-88af-a0c71364d0aa"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 43.59625,
+          "lng": -111.63271
+        },
+        "name": "EDS",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9ced68d4-4f88-5fe8-a836-55d29c8f6584"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.59625,
+          "lng": -111.63271
+        },
+        "name": "Mr Hankey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c407489c-5a7d-5ad0-bf2b-006d386e570f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.59625,
+          "lng": -111.63271
+        },
+        "name": "Don't Forget to Bring a Towel (or Harness)",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d9df0d0a-7ae8-50cd-a4fd-a51755b9a613"
+      }
+    ],
+    "metadata": {
+      "lat": 43.59625,
+      "lng": -111.63271
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "South Park",
+      "In the trees"
+    ],
+    "uuid": "249dbb7c-0b97-5cb6-b17a-fd087d23f622"
+  },
+  "fetched_at": "2026-07-03T19:20:17.947229+00:00",
+  "parent_uuid": "ff20106e-0efa-5922-9dba-5a1d85725e96"
+}

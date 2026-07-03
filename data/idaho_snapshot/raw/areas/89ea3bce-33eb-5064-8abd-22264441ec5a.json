@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Suncup Slab",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.04329,
+          "lng": -113.7191
+        },
+        "name": "Easy Movements",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "052d3575-c365-504a-b993-7e65144c6be7"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.04329,
+          "lng": -113.7191
+        },
+        "name": "Suncup Slab aka Outhouse Slab",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "78e20247-427d-5975-8fab-97f306529ff1"
+      }
+    ],
+    "metadata": {
+      "lat": 42.04329,
+      "lng": -113.7191
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Suncup Slab"
+    ],
+    "uuid": "89ea3bce-33eb-5064-8abd-22264441ec5a"
+  },
+  "fetched_at": "2026-07-03T19:20:07.473937+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

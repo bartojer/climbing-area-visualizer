@@ -1,0 +1,346 @@
+{
+  "area": {
+    "area_name": "Castle Rock - South Face",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Big Time",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "098ce78e-aa50-5920-ab0e-9077d2f07bd9"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Little Time",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2211b25d-fc47-5a71-b990-9588e7ef5735"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Corrin's Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6074707b-5b33-5c6e-92ba-3cbd3a0c2c38"
+      },
+      {
+        "grades": {
+          "french": "4a",
+          "yds": "5.4"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Tiny Time",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "617c68a5-b8f2-53f1-83d0-f837ba64df88"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Wedding Gift",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "66fa8c83-6ac3-5c45-aaba-426f585cdc88"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "No Pack Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6b953256-3941-549f-a5e0-cc88022f6e51"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Castle Keep",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6bc0f177-205a-5887-a531-d5036b13351c"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Pollo Negro",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9f2eaa79-f85d-5a44-82e1-92acfac954dc"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Bellissimo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ac324b71-a4b2-5011-88ba-fe8ace033258"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Big Time Direct",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b166424b-b9fa-592d-b8f2-46a359265b38"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Carpe Spot",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c48e0607-63cb-58d6-87a4-b4536cf908c6"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Oh My Gosh",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c4e55241-4461-5782-8306-857b806e3400"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Diamond in the Rough",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cbdca816-17df-593f-b65a-159c45939ee5"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12+"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Imagine Wagons",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "db5f3804-63c3-53a7-8254-72091a3156b4"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "High Times",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e5d8e63f-4e27-5e19-8dbc-f642faad2eab"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "Poster Chicken",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f3852297-1158-5141-b6b0-4f52fa5064b5"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.12418,
+          "lng": -113.6714
+        },
+        "name": "High Road",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f46af8c0-43fe-582f-a4fa-33e0ec5be6eb"
+      }
+    ],
+    "metadata": {
+      "lat": 42.12418,
+      "lng": -113.6714
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "Castle Rock - South Face"
+    ],
+    "uuid": "4adc957a-1f48-5ce7-a8fd-b8c0808aba86"
+  },
+  "fetched_at": "2026-07-03T19:20:49.895098+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

@@ -1,0 +1,194 @@
+{
+  "area": {
+    "area_name": "Lower Decadent - Asian Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 42.0867,
+          "lng": -113.7292
+        },
+        "name": "Red Headed Steppe Child",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2a0224b3-ae70-5205-969f-5ada5e3720ae"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.0867,
+          "lng": -113.7292
+        },
+        "name": "Box Lunch",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3976d4fc-f7b9-54cc-9a34-312f8ea8f0bb"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.0867,
+          "lng": -113.7292
+        },
+        "name": "Just Hold Still",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "404f4c8c-26c2-52e5-8cf7-7c96b525cad2"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.0867,
+          "lng": -113.7292
+        },
+        "name": "Trip to Iraq",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4eb3b1bf-c6ae-524d-80f0-7dd9f0f9f624"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.0867,
+          "lng": -113.7292
+        },
+        "name": "Passion for a Thrashin'",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "53bc02d6-4e3a-5e94-9aa9-189c8fcb95cf"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.0867,
+          "lng": -113.7292
+        },
+        "name": "Just for Funzies",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "826f6826-1d29-5d63-85e8-da4f3e30be97"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.0867,
+          "lng": -113.7292
+        },
+        "name": "Sportin' A Woody",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "883fd688-5a5d-5801-b1fc-db978e5e7a18"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.0867,
+          "lng": -113.7292
+        },
+        "name": "Steppes of Central Asia",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a81717d3-3571-503c-9c73-798e31b29840"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.0867,
+          "lng": -113.7292
+        },
+        "name": "Self Abuse",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cf08dfd9-07db-51ec-b8a1-8cdb5e729015"
+      }
+    ],
+    "metadata": {
+      "lat": 42.0867,
+      "lng": -113.7292
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Breadloaves",
+      "Lower Decadent - Asian Wall"
+    ],
+    "uuid": "8eeccf4e-c140-5515-a8f9-568bca89cccf"
+  },
+  "fetched_at": "2026-07-03T19:20:30.603431+00:00",
+  "parent_uuid": "d666a404-5c2b-5e93-b458-e8e3b80f63ed"
+}

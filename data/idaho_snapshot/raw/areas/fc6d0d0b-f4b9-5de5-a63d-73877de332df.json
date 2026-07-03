@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Eagle Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.04009,
+          "lng": -113.71336
+        },
+        "name": "Fly Like an Eagle",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2eb0ca2d-da09-5008-9b52-564d64ff554a"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.04009,
+          "lng": -113.71336
+        },
+        "name": "Wide Cracks",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6b13a927-21b6-5d65-9067-2fcedb66eaac"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.04009,
+          "lng": -113.71336
+        },
+        "name": "Eagle Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "fa6289c2-27bb-50e1-9c63-24c4a561719c"
+      }
+    ],
+    "metadata": {
+      "lat": 42.04009,
+      "lng": -113.71336
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Eagle Rock"
+    ],
+    "uuid": "fc6d0d0b-f4b9-5de5-a63d-73877de332df"
+  },
+  "fetched_at": "2026-07-03T19:20:06.887517+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

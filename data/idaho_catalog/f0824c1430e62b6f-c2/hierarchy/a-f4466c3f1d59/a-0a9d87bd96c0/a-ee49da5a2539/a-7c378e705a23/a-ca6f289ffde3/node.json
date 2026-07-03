@@ -1,0 +1,71 @@
+{
+  "node_id": "ca6f289f-fde3-5cf5-848c-005b22c98fa8",
+  "source_area_uuid": "ca6f289f-fde3-5cf5-848c-005b22c98fa8",
+  "parent_id": "7c378e70-5a23-541c-beca-8d6b7977e7aa",
+  "name": "8 The Wild Life Preserve",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Main Wall",
+    "8 The Wild Life Preserve"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 5,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 5,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 6,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.67509,
+  "longitude": -112.99827,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.99827,
+    42.67509,
+    -112.99827,
+    42.67509
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-56b3ffcc57ab38cc"
+}

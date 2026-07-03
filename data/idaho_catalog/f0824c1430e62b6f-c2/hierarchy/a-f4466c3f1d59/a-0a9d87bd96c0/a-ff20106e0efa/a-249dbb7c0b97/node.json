@@ -1,0 +1,74 @@
+{
+  "node_id": "249dbb7c-0b97-5cb6-b17a-fd087d23f622",
+  "source_area_uuid": "249dbb7c-0b97-5cb6-b17a-fd087d23f622",
+  "parent_id": "ff20106e-0efa-5922-9dba-5a1d85725e96",
+  "name": "In the trees",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "South Park",
+    "In the trees"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 8,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 8,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 10,
+  "candidate_count": 10,
+  "included_count": 9,
+  "direct_exclusions": {
+    "bouldering": 1
+  },
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 43.59625,
+  "longitude": -111.63271,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.63271,
+    43.59625,
+    -111.63271,
+    43.59625
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-75d3b475626c302b"
+}

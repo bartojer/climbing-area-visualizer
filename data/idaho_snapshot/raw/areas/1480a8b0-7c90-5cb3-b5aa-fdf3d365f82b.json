@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "Spoon Boulder, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0-1"
+        },
+        "metadata": {
+          "lat": 42.06669,
+          "lng": -113.70383
+        },
+        "name": "Cow Jumps Over the Moon",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "569aea3d-c012-59e0-809c-96031c8b48ae"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.06669,
+          "lng": -113.70383
+        },
+        "name": "The Spoon",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5d854a3e-d834-5c8c-b99f-32b63b103b77"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.06669,
+          "lng": -113.70383
+        },
+        "name": "Jump Start Left",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7c2a1511-fcfd-5545-a20b-d2e2620a462d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8-9"
+        },
+        "metadata": {
+          "lat": 42.06669,
+          "lng": -113.70383
+        },
+        "name": "Spoon Project",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b80d641c-2a4d-500a-8719-d2770437a70b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.06669,
+          "lng": -113.70383
+        },
+        "name": "El Muerte",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b9fbd0d8-3dfd-51a7-8e1c-d1bc38d91aa6"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 42.06669,
+          "lng": -113.70383
+        },
+        "name": "Jump Start",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bc23a242-8dc5-54e0-863a-151d170ac2bf"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06669,
+      "lng": -113.70383
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Spoon Boulder, The"
+    ],
+    "uuid": "1480a8b0-7c90-5cb3-b5aa-fdf3d365f82b"
+  },
+  "fetched_at": "2026-07-03T19:20:29.252269+00:00",
+  "parent_uuid": "987547f7-de1b-591f-99e9-37b4393b3eec"
+}

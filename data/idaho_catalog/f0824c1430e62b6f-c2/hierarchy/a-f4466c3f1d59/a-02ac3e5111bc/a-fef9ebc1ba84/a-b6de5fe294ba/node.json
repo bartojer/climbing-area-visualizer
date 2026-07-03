@@ -1,0 +1,70 @@
+{
+  "node_id": "b6de5fe2-94ba-5d86-97d5-339d934106eb",
+  "source_area_uuid": "b6de5fe2-94ba-5d86-97d5-339d934106eb",
+  "parent_id": "fef9ebc1-ba84-53b0-b5ac-b9919207aeb6",
+  "name": "Yellow Cake",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Fins, The",
+    "Yellow Cake"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 6,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.73145,
+  "longitude": -113.08445,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.08445,
+    43.73145,
+    -113.08445,
+    43.73145
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-b26c40902b7b7419"
+}

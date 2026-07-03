@@ -1,0 +1,194 @@
+{
+  "area": {
+    "area_name": "Lower Tier",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 43.98784,
+          "lng": -113.49369
+        },
+        "name": "Rte 1",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "12373d50-b7e1-5480-ac71-4e0ad262fb2b"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 43.98784,
+          "lng": -113.49369
+        },
+        "name": "Rte 3",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1faf90f4-e5a9-5714-a0f6-25c9d16d154a"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.98784,
+          "lng": -113.49369
+        },
+        "name": "Check Yr Chert At The Door",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2553a87a-715a-52ba-b481-7ab7c8019cbf"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.98784,
+          "lng": -113.49369
+        },
+        "name": "Rte 2",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "33cb7a9f-e49d-5771-96b4-cd38f8ba2cf6"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.98784,
+          "lng": -113.49369
+        },
+        "name": "Professor Fuckwit",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "45f6096a-b441-5ce4-8e7b-0507ff89cac9"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 43.98784,
+          "lng": -113.49369
+        },
+        "name": "The Chert Off My Back",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d231ff16-edc4-5778-a3c4-80f2b3690428"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 43.98784,
+          "lng": -113.49369
+        },
+        "name": "The Prince Of Jerks",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eda03aa1-4dc6-56ba-83fe-f0f3d51b8fac"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.98784,
+          "lng": -113.49369
+        },
+        "name": "Obstinacy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ede01fbb-48de-57f0-b9b5-195c6bbbfd87"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.98784,
+          "lng": -113.49369
+        },
+        "name": "Rte 4",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f0c44531-8e4b-505c-b45f-455e0ad97e44"
+      }
+    ],
+    "metadata": {
+      "lat": 43.98784,
+      "lng": -113.49369
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Bear Creek Wall",
+      "Lower Tier"
+    ],
+    "uuid": "11f19dd9-c5bc-59c7-8ed7-d3750e6895aa"
+  },
+  "fetched_at": "2026-07-03T19:20:23.606753+00:00",
+  "parent_uuid": "7498becc-451e-5984-b08b-2d04a9d5f36f"
+}

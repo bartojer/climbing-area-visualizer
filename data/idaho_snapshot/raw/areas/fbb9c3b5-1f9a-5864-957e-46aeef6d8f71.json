@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "Sacajawea Peak (North Face Routes)",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.12573,
+      "lng": -113.7758
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Sacajawea Peak (North Face Routes)"
+    ],
+    "uuid": "fbb9c3b5-1f9a-5864-957e-46aeef6d8f71"
+  },
+  "fetched_at": "2026-07-03T19:19:57.518343+00:00",
+  "parent_uuid": "74992ab8-2456-5299-9b77-355c41f08e90"
+}

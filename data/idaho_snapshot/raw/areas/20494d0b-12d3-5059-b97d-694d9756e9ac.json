@@ -1,0 +1,26 @@
+{
+  "area": {
+    "area_name": "Twin Sisters",
+    "children": [
+      {
+        "area_name": "North Twin Sister",
+        "uuid": "485aa1c2-fef3-537c-8b0b-224c9d7706d2"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.04346,
+      "lng": -113.72077
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Twin Sisters"
+    ],
+    "uuid": "20494d0b-12d3-5059-b97d-694d9756e9ac"
+  },
+  "fetched_at": "2026-07-03T19:20:08.044247+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

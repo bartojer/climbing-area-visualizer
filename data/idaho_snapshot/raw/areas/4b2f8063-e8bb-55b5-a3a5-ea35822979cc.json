@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Brad Pit Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-2"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "Jennifer Aniston",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1326dc8a-4b47-5449-8c78-79800f7655e7"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "Angelina Jolie",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4039e4a8-0922-5f83-b45a-7b0b1245ad64"
+      }
+    ],
+    "metadata": {
+      "lat": 43.9084,
+      "lng": -111.5371
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Brad Pit Boulder"
+    ],
+    "uuid": "4b2f8063-e8bb-55b5-a3a5-ea35822979cc"
+  },
+  "fetched_at": "2026-07-03T19:20:16.834514+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

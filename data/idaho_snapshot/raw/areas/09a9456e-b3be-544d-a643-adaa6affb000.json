@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "Roadside Slabs",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 45.82036,
+      "lng": -115.85298
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "South Fork of the Clearwater",
+      "Roadside Slabs"
+    ],
+    "uuid": "09a9456e-b3be-544d-a643-adaa6affb000"
+  },
+  "fetched_at": "2026-07-03T19:20:01.998814+00:00",
+  "parent_uuid": "f956d297-58e8-5dcd-86e2-1c544d110fad"
+}

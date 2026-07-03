@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Clamshell, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.0864,
+          "lng": -113.71963
+        },
+        "name": "Finite",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1410e1c8-c057-5f06-9ee6-389f8a95a9b7"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 42.0864,
+          "lng": -113.71963
+        },
+        "name": "Infinite",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "18ae8fc6-27e5-5959-91d8-2b18f2538ad8"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.0864,
+          "lng": -113.71963
+        },
+        "name": "Rock Pedophile",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "89e4ff5d-47f5-54a3-9136-65471ecaf9d6"
+      }
+    ],
+    "metadata": {
+      "lat": 42.0864,
+      "lng": -113.71963
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Clamshell, The"
+    ],
+    "uuid": "364138e6-ab56-5993-ad58-743ffe6a6e76"
+  },
+  "fetched_at": "2026-07-03T19:20:10.392866+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

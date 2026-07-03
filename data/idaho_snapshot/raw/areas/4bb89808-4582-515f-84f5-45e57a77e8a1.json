@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Hummingbird Corridor",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.07806,
+          "lng": -113.71077
+        },
+        "name": "Magic Journey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1eaa4f5e-4490-5531-9a2d-20814086c23c"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.07806,
+          "lng": -113.71077
+        },
+        "name": "No Self Control",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5c8a529b-2195-5e2b-b2e4-eadc0f7b7e47"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.07806,
+          "lng": -113.71077
+        },
+        "name": "Lunar",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "736cd93f-7b0c-57d6-af13-5e6125a282e5"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.07806,
+          "lng": -113.71077
+        },
+        "name": "Black Magic",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "76068908-abac-5dca-ab4c-edddc2491996"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.07806,
+          "lng": -113.71077
+        },
+        "name": "Moon-Eyed Horse",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e277574d-a78d-5b68-92a0-84b164b0c18f"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07806,
+      "lng": -113.71077
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Hummingbird Corridor"
+    ],
+    "uuid": "4bb89808-4582-515f-84f5-45e57a77e8a1"
+  },
+  "fetched_at": "2026-07-03T19:20:09.366866+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

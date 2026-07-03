@@ -1,0 +1,71 @@
+{
+  "node_id": "d6399a9f-c758-5955-9ef4-c812787eca83",
+  "source_area_uuid": "d6399a9f-c758-5955-9ef4-c812787eca83",
+  "parent_id": "40b9201e-c77a-5f36-8f31-31a644afd84e",
+  "name": "South of the Border Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "All American Area",
+    "South of the Border Area"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 5,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 19,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 5,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 19,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 27,
+  "candidate_count": 27,
+  "included_count": 27,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.67658,
+  "longitude": -113.00426,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.00426,
+    42.67658,
+    -113.00426,
+    42.67658
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-e66fba563272374f"
+}

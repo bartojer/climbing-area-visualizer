@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "Runt Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67745,
+          "lng": -113.00336
+        },
+        "name": "Half Pint",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "03757fae-b57d-51ea-a929-f1415edfa4a9"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67745,
+          "lng": -113.00336
+        },
+        "name": "Pee Wee",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "1fbe46e8-947f-5a01-81fa-7f33bbf0dd30"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67745,
+          "lng": -113.00336
+        },
+        "name": "Small Fry",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "c2a296f9-e750-549f-ade2-3de12e53b3ad"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67745,
+      "lng": -113.00336
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Le Petite Covette",
+      "Runt Wall"
+    ],
+    "uuid": "f78ed223-5e0e-5fde-b4dc-58d748a64c3b"
+  },
+  "fetched_at": "2026-07-03T19:20:55.531711+00:00",
+  "parent_uuid": "86f60d04-5764-5d82-bc26-b2c2c33ea2a0"
+}

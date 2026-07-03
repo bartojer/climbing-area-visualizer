@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "West Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 43.6361,
+          "lng": -111.6744
+        },
+        "name": "Unknown",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "37a998f8-226c-5ebf-972b-9052ff647766"
+      }
+    ],
+    "metadata": {
+      "lat": 43.6361,
+      "lng": -111.6744
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Heise Rock",
+      "West Wall"
+    ],
+    "uuid": "41239c9d-0bd4-5952-9ae6-f97a657a6dd6"
+  },
+  "fetched_at": "2026-07-03T19:20:20.358990+00:00",
+  "parent_uuid": "f039be0b-9033-5b46-b8cf-89a0b2ef84c2"
+}

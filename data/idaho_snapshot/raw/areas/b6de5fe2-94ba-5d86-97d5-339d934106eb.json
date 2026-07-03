@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "Yellow Cake",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 43.73145,
+          "lng": -113.08445
+        },
+        "name": "Fifty One",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "20edf97b-8be8-5043-b2f8-5c494dce7938"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.73145,
+          "lng": -113.08445
+        },
+        "name": "Yellow Cake",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2c5e8645-03c0-5b92-b7ea-a5682b8bdebc"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13-"
+        },
+        "metadata": {
+          "lat": 43.73145,
+          "lng": -113.08445
+        },
+        "name": "No Country For Old Men",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "926abf44-ac47-5e97-a72d-a49d331929bb"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.73145,
+          "lng": -113.08445
+        },
+        "name": "Avatar",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ac5e3292-1a75-5849-ab29-35a53b38f964"
+      },
+      {
+        "grades": {
+          "french": "8b",
+          "yds": "5.13d"
+        },
+        "metadata": {
+          "lat": 43.73145,
+          "lng": -113.08445
+        },
+        "name": "Antidote",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ce3e4fc4-31e7-53b0-a5f5-a908a8ec9db5"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 43.73145,
+          "lng": -113.08445
+        },
+        "name": "Separation of Church and Skate",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f1ccd0b6-1069-552f-8dce-0a59093160d7"
+      }
+    ],
+    "metadata": {
+      "lat": 43.73145,
+      "lng": -113.08445
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Yellow Cake"
+    ],
+    "uuid": "b6de5fe2-94ba-5d86-97d5-339d934106eb"
+  },
+  "fetched_at": "2026-07-03T19:19:56.770388+00:00",
+  "parent_uuid": "fef9ebc1-ba84-53b0-b5ac-b9919207aeb6"
+}

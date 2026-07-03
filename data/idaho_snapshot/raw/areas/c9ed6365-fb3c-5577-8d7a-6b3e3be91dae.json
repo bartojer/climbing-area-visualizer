@@ -1,0 +1,156 @@
+{
+  "area": {
+    "area_name": "Greenroom Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.59619,
+          "lng": -114.38964
+        },
+        "name": "Greenroom Left",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0b569181-11d2-530c-855b-e543146822c8"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59619,
+          "lng": -114.38964
+        },
+        "name": "Stoner Hueco Route",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5ea00e48-2bbc-5e8b-b6c2-c509077af326"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.59619,
+          "lng": -114.38964
+        },
+        "name": "Holiday in costco",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "63573b40-f38c-5f88-aad1-4c83301b0c4c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.59619,
+          "lng": -114.38964
+        },
+        "name": "Tedd's",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "77585cbd-0eb0-5364-81aa-b3b743b6da93"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59619,
+          "lng": -114.38964
+        },
+        "name": "Easy Cleaver",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "79cd7bc4-1295-53f4-82c6-cc1a8e60f190"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.59619,
+          "lng": -114.38964
+        },
+        "name": "Tony's",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b59118e6-8534-5a12-8b37-1f47a4b01001"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.59619,
+          "lng": -114.38964
+        },
+        "name": "Greenroom",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c40a5419-9b06-5d9f-b1dd-c8524631a9cc"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59619,
+      "lng": -114.38964
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake Bouldering",
+      "Greenroom Area"
+    ],
+    "uuid": "c9ed6365-fb3c-5577-8d7a-6b3e3be91dae"
+  },
+  "fetched_at": "2026-07-03T19:20:25.853028+00:00",
+  "parent_uuid": "17c5670f-1249-5c73-8098-e4965c74a559"
+}

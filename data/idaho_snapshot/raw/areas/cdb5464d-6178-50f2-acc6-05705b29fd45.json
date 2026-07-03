@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "West crag",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.46235,
+      "lng": -114.34954
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Rock Creek (Croy) Bouldering",
+      "West crag"
+    ],
+    "uuid": "cdb5464d-6178-50f2-acc6-05705b29fd45"
+  },
+  "fetched_at": "2026-07-03T19:19:55.408043+00:00",
+  "parent_uuid": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3"
+}

@@ -1,0 +1,83 @@
+{
+  "node_id": "17364357-af19-5c53-9397-9f4f8da25523",
+  "source_area_uuid": "17364357-af19-5c53-9397-9f4f8da25523",
+  "parent_id": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611",
+  "name": "Comp Rock",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "East Sector",
+    "Comp Rock"
+  ],
+  "child_ids": [
+    "4d65bba2-5a84-5b3e-9753-800a963e5342",
+    "a45eacb4-e430-5079-aa15-ea02d767066e",
+    "dd008ca6-ad59-51c9-b54f-16dca536dac0",
+    "d8c9d2a5-871d-50c8-9187-5735603f0b9c",
+    "a76fc430-476a-5d92-8d02-f864627bf367"
+  ],
+  "runtime_child_ids": [
+    "4d65bba2-5a84-5b3e-9753-800a963e5342",
+    "a45eacb4-e430-5079-aa15-ea02d767066e",
+    "dd008ca6-ad59-51c9-b54f-16dca536dac0",
+    "d8c9d2a5-871d-50c8-9187-5735603f0b9c",
+    "a76fc430-476a-5d92-8d02-f864627bf367"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 5
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 12,
+      "Trad": 6
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 25,
+  "included_count": 25,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.135754,
+  "longitude": -113.669066,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.66962,
+    42.13546,
+    -113.6689,
+    42.1359
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 16,
+  "icon_id": "chart-47f3a716eb4e0e92"
+}

@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Split Boulder Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 43.24933,
+          "lng": -116.37941
+        },
+        "name": "Chris' Loss",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5a90a02c-911d-5151-baab-3e9b05d6b0da"
+      }
+    ],
+    "metadata": {
+      "lat": 43.24933,
+      "lng": -116.37941
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Swan Falls",
+      "Split Boulder Area"
+    ],
+    "uuid": "f32fc9c1-95e7-54b1-9e7c-9b946debf42f"
+  },
+  "fetched_at": "2026-07-03T19:20:01.201823+00:00",
+  "parent_uuid": "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8"
+}

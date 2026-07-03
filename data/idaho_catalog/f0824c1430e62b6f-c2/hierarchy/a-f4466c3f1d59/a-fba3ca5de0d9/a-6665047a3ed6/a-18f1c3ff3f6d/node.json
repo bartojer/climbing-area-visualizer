@@ -1,0 +1,74 @@
+{
+  "node_id": "18f1c3ff-3f6d-5e93-9c27-4a6e2de4e406",
+  "source_area_uuid": "18f1c3ff-3f6d-5e93-9c27-4a6e2de4e406",
+  "parent_id": "6665047a-3ed6-58fc-9176-5988f33ac730",
+  "name": "Bee Block",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Rocky Canyon",
+    "Bee Block"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 4,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 4,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 5,
+  "direct_exclusions": {
+    "bouldering": 1
+  },
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 43.62876,
+  "longitude": -116.13042,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.13042,
+    43.62876,
+    -116.13042,
+    43.62876
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 14,
+  "max_zoom": 17,
+  "icon_id": "chart-ece1a50781d146ec"
+}

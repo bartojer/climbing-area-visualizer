@@ -1,0 +1,30 @@
+{
+  "area": {
+    "area_name": "Tumbleweeds, The",
+    "children": [
+      {
+        "area_name": "North Area",
+        "uuid": "a25769e9-3d4d-5f78-8367-776dae32b752"
+      },
+      {
+        "area_name": "Main Corridor",
+        "uuid": "86772cd4-58b8-5ce0-ae51-96fb734f8b16"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.829323333333335,
+      "lng": -112.40813916666666
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Tumbleweeds, The"
+    ],
+    "uuid": "4f5a3076-706d-521b-83c3-58541dca297f"
+  },
+  "fetched_at": "2026-07-03T19:20:18.705095+00:00",
+  "parent_uuid": "97e572f4-a0e6-55fa-aa4d-4aedf4dee8a6"
+}

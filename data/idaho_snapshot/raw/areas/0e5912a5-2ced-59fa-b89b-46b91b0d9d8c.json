@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Chick Rock (BDB cluster)",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "Right Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5a7306e9-8db8-5223-96cf-d92729b213df"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "Left Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5ada0068-1388-5098-8432-9693f67b264f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V-easy"
+        },
+        "metadata": {
+          "lat": 43.9084,
+          "lng": -111.5371
+        },
+        "name": "Center Route",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bfaf57ad-5e4c-59ab-87d1-9bc5dd9eddef"
+      }
+    ],
+    "metadata": {
+      "lat": 43.9084,
+      "lng": -111.5371
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Chick Rock (BDB cluster)"
+    ],
+    "uuid": "0e5912a5-2ced-59fa-b89b-46b91b0d9d8c"
+  },
+  "fetched_at": "2026-07-03T19:20:16.493041+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

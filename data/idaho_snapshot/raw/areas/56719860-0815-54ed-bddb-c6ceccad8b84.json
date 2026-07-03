@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Promised Land",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V9"
+        },
+        "metadata": {
+          "lat": 43.25635,
+          "lng": -116.38691
+        },
+        "name": "Death Proof",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bf1ea4d0-e9c3-5327-ae67-414b7f69a6e6"
+      }
+    ],
+    "metadata": {
+      "lat": 43.25635,
+      "lng": -116.38691
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Swan Falls",
+      "Promised Land"
+    ],
+    "uuid": "56719860-0815-54ed-bddb-c6ceccad8b84"
+  },
+  "fetched_at": "2026-07-03T19:20:01.727053+00:00",
+  "parent_uuid": "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8"
+}

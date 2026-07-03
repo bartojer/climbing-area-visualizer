@@ -1,0 +1,71 @@
+{
+  "node_id": "3cebb5a0-b3ba-5e98-9d33-b7cb90b0d9aa",
+  "source_area_uuid": "3cebb5a0-b3ba-5e98-9d33-b7cb90b0d9aa",
+  "parent_id": "06fb1d1f-3682-592c-afd2-4aaa0fec8135",
+  "name": "Savage Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Lost River Range",
+    "Pass Creek Canyon",
+    "Savage Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.94034,
+  "longitude": -113.4412,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.4412,
+    43.94034,
+    -113.4412,
+    43.94034
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-2714894bc418dcbd"
+}

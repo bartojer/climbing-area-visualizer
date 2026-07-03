@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "Castle Rock - North Spur",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.1252,
+          "lng": -113.67113
+        },
+        "name": "Hairstyles and Attitudes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1aa5b0d6-015c-5032-a140-349e80afeacc"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.1252,
+          "lng": -113.67113
+        },
+        "name": "Absence of Authority",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "69b026a6-cd53-5cdd-82e0-e836bf6067fe"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.1252,
+          "lng": -113.67113
+        },
+        "name": "Jesus and Einstein",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a59017de-90f3-5ec2-9389-b08a8c2fd35e"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.1252,
+          "lng": -113.67113
+        },
+        "name": "North Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a6423ee3-dc32-53b0-bad8-5905b0c2d471"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.1252,
+          "lng": -113.67113
+        },
+        "name": "Milk Toast",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b9fefc7c-956f-5e5f-94cb-fe3a568a6746"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 42.1252,
+          "lng": -113.67113
+        },
+        "name": "No Climb for Old Men",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d3e45f6a-8cff-554f-af0b-f76d6df5434b"
+      }
+    ],
+    "metadata": {
+      "lat": 42.1252,
+      "lng": -113.67113
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "Castle Rock - North Spur"
+    ],
+    "uuid": "d15e1237-7caf-5bf7-8c9a-d88c0ed45d3b"
+  },
+  "fetched_at": "2026-07-03T19:20:49.895098+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

@@ -1,0 +1,193 @@
+{
+  "area": {
+    "area_name": "Boxtop, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.0809,
+          "lng": -113.70743
+        },
+        "name": "Routine Expedition",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "06369b19-45a3-51fc-b914-467b74362cca"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.0809,
+          "lng": -113.70743
+        },
+        "name": "Gravy on the Cake",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3b4af874-577e-5687-a700-89809e9f1a2b"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.0809,
+          "lng": -113.70743
+        },
+        "name": "Land of the Lost",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "424cb1a3-f93a-572d-bd35-68184289ff5d"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.0809,
+          "lng": -113.70743
+        },
+        "name": "Master Mechanic",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "66f28ac9-ac3e-5828-ba3a-95ca896c186f"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.0809,
+          "lng": -113.70743
+        },
+        "name": "Corridor Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7c7abee9-a18a-5fd5-9e08-0a7c53276f23"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.0809,
+          "lng": -113.70743
+        },
+        "name": "Boxtop Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b773760f-0800-5e72-b0f4-0b45a0bfa29d"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.0809,
+          "lng": -113.70743
+        },
+        "name": "Nickle Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cf488005-bf2e-577b-b9c8-1f75ff67f33d"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.0809,
+          "lng": -113.70743
+        },
+        "name": "Boxtop Traverse",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d6fea1df-e0f6-5588-b6a8-f2b87cc7ae4e"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.0809,
+          "lng": -113.70743
+        },
+        "name": "Summit Block",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f2155dcb-a287-5be8-be3e-3c29bd541262"
+      }
+    ],
+    "metadata": {
+      "lat": 42.0809,
+      "lng": -113.70743
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Boxtop, The"
+    ],
+    "uuid": "700b43d5-b512-52a1-8bc0-4454daa6bc7d"
+  },
+  "fetched_at": "2026-07-03T19:20:10.676579+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

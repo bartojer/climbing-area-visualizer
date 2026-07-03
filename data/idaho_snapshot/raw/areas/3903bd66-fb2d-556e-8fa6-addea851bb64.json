@@ -1,0 +1,420 @@
+{
+  "area": {
+    "area_name": "Darby Canyon",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Skyler's Butt",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "155d363d-7783-5f0f-8f50-a645d8546554"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Red Headed Step Child",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "16ed915e-e676-5e0b-857b-7d8886df7406"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Wango Tango",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1f951120-31f1-5d1e-bc17-720709152de8"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Hippies",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "20c8b83c-5ec5-55f7-8569-40fea18e8d00"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Look Ma, No Hands",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "36cefcf5-2a74-5906-ae69-14fea24a733a"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Velvet Elvis",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3881d58f-014d-5806-bd63-86814a4488ce"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Rexquando",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3bfa68b1-76a4-5afa-8d73-6efbcf910c46"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Gizmo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "47ac16f3-12a2-5a56-b0f4-e5b4e2aab03b"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Might As Well Jump",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4c439ae3-650e-5fd3-8150-1851780d3a80"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "American Idle",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "543f20d9-e8ca-55f5-b64d-ad7261864eb9"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Stemming for Dollars",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7accabab-86e8-516c-b85b-b7f46fc29013"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Natural Born Swillers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "88c01c75-5325-57a6-890a-e437858afcc8"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Deep Dark Hole",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8a639560-ef74-5419-be0e-7a838a0ba655"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Stripe",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8c69b0e3-9dba-59dc-8161-8e6dcf018771"
+      },
+      {
+        "grades": {
+          "french": "8a+",
+          "yds": "5.13b/c"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Druid Stone",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "8f2f0e20-418f-542f-b151-09d2210459b5"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Duck, Duck, Weird Duck",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ba15f36d-853f-51b9-9d10-32e964f3c749"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Five Seven",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c3a981ea-bbc3-514c-b454-3c5a7394e81b"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Swedish Chest Thrust",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c74bea47-8c2c-56f7-80c0-540e27802d85"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Samsonite",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c7f885e0-ff9d-5884-a35b-a0d8526f82ed"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Happy, Happy, Happy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cf9dc202-58eb-5b07-8cd6-431d97e3b0a2"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.6769,
+          "lng": -111.0238
+        },
+        "name": "Chubby Rain",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e310f59a-3375-527f-9be9-b0929891e6d1"
+      }
+    ],
+    "metadata": {
+      "lat": 43.6769,
+      "lng": -111.0238
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Darby Canyon"
+    ],
+    "uuid": "3903bd66-fb2d-556e-8fa6-addea851bb64"
+  },
+  "fetched_at": "2026-07-03T19:19:55.082007+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

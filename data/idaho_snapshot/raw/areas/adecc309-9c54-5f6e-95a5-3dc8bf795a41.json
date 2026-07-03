@@ -1,0 +1,37 @@
+{
+  "area": {
+    "area_name": "Lemhi Range",
+    "children": [
+      {
+        "area_name": "Saddle's Horn, The",
+        "uuid": "16c8a9b4-defc-546f-ae7d-c220daafb583"
+      },
+      {
+        "area_name": "Saddle Mountain",
+        "uuid": "83af738a-46a0-5fa7-b45a-934840fb947e"
+      },
+      {
+        "area_name": "Diamond Peak",
+        "uuid": "fad88c4e-091e-54de-a696-17879ae23a8c"
+      },
+      {
+        "area_name": "Bell Mountain",
+        "uuid": "3f6919a4-82c0-588d-ac50-01fe837ab692"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.12945,
+      "lng": -113.1011825
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lemhi Range"
+    ],
+    "uuid": "adecc309-9c54-5f6e-95a5-3dc8bf795a41"
+  },
+  "fetched_at": "2026-07-03T19:19:48.710358+00:00",
+  "parent_uuid": "02ac3e51-11bc-5ac4-a837-7c27e05506b4"
+}

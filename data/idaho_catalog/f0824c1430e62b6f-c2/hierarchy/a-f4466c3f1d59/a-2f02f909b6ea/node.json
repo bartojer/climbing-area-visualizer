@@ -1,0 +1,99 @@
+{
+  "node_id": "2f02f909-b6ea-50fb-ac23-8155de306359",
+  "source_area_uuid": "2f02f909-b6ea-50fb-ac23-8155de306359",
+  "parent_id": "f4466c3f-1d59-56da-9fa9-8ef51d12d53e",
+  "name": "North Idaho",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho"
+  ],
+  "child_ids": [
+    "ad2a37f4-8c08-5e60-910d-bfbb1b703748",
+    "cb7363d6-d76b-565f-8680-1ff5f2e7ce39",
+    "89135988-df5f-584a-bb09-74b24cebe5a4",
+    "0dad1b67-0297-5c55-89e2-4a1212260d77",
+    "169e4e54-525e-52e6-a353-c04110875bfb",
+    "f1fafff0-7875-5db5-819d-28f9fd41d37b",
+    "7e1daa1b-a808-51b0-aa7f-12b53cfd267b",
+    "0eb2935c-6456-5c96-ac08-c44bd9a9f1b6",
+    "948ebe41-ebb2-591c-af7c-9714e770e94f",
+    "05045982-a97d-5e4d-a227-507e9f26aed7",
+    "9dd4583d-1bd9-572f-8ece-b46ef26b17d7",
+    "c6fa057d-350e-584e-8788-b61dac797d9b",
+    "1e77ee73-5196-5665-9dd6-fea631efdec2",
+    "e514badf-df8f-53a6-bfb3-917122c37528",
+    "2ca45daa-bf1a-5c24-8087-4ca55ccfa863"
+  ],
+  "runtime_child_ids": [
+    "ad2a37f4-8c08-5e60-910d-bfbb1b703748",
+    "cb7363d6-d76b-565f-8680-1ff5f2e7ce39",
+    "0dad1b67-0297-5c55-89e2-4a1212260d77",
+    "169e4e54-525e-52e6-a353-c04110875bfb",
+    "7e1daa1b-a808-51b0-aa7f-12b53cfd267b",
+    "496f27e2-fd83-5810-962b-d13a9d031a8e",
+    "948ebe41-ebb2-591c-af7c-9714e770e94f",
+    "05045982-a97d-5e4d-a227-507e9f26aed7",
+    "9dd4583d-1bd9-572f-8ece-b46ef26b17d7",
+    "1e77ee73-5196-5665-9dd6-fea631efdec2",
+    "e514badf-df8f-53a6-bfb3-917122c37528",
+    "f75fb731-e4c8-5636-ad80-d30c3d371325"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 57,
+      "Sport": 27,
+      "Trad": 52
+    },
+    "5.10-5.12": {
+      "Top rope": 41,
+      "Sport": 65,
+      "Trad": 31
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 308,
+  "included_count": 274,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 34
+  },
+  "latitude": 47.816073983333325,
+  "longitude": -116.50665606111109,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -117.04101,
+    46.3428,
+    -114.73031,
+    48.97132
+  ],
+  "depth": 1,
+  "display": true,
+  "min_zoom": 5,
+  "max_zoom": 6,
+  "icon_id": "chart-8cae8108aede7e41"
+}

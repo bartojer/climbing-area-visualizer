@@ -1,0 +1,232 @@
+{
+  "area": {
+    "area_name": "T & L Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.67668,
+          "lng": -113.00457
+        },
+        "name": "Border Town",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "138fdfe2-eb36-52f4-8843-2211ac1e153f"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 42.67668,
+          "lng": -113.00457
+        },
+        "name": "Dream On",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "21824d4b-1ecb-5041-94f4-d3b7f1faf638"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.67668,
+          "lng": -113.00457
+        },
+        "name": "Thelma",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3614e5ed-d8a7-5622-a0a6-5aac8b8ebd48"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67668,
+          "lng": -113.00457
+        },
+        "name": "Caboose",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6164bb0b-e43c-55b4-aebc-293e6138c383"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.67668,
+          "lng": -113.00457
+        },
+        "name": "Kitty's Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "61690d8f-d4a2-58da-a3eb-1ac45ba85483"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.67668,
+          "lng": -113.00457
+        },
+        "name": "The Terminator",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "62763076-9f1e-5df0-8229-e04577dfae9b"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.67668,
+          "lng": -113.00457
+        },
+        "name": "Derailed",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bd2e91f7-7b10-55f7-89eb-f4633635123f"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67668,
+          "lng": -113.00457
+        },
+        "name": "Women on the Loose",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c33eb409-3b11-50f4-be1f-ab9fba8efc65"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67668,
+          "lng": -113.00457
+        },
+        "name": "Loco-Motive",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d304fe72-ca8d-55f3-beb4-3a17129fdc6f"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67668,
+          "lng": -113.00457
+        },
+        "name": "Louise",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "efd553e9-c0fb-5adb-a33b-3d1409e870cf"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67668,
+          "lng": -113.00457
+        },
+        "name": "And",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f2deb2d8-19c7-51de-976e-f47d9438ec36"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67668,
+      "lng": -113.00457
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "All American Area",
+      "T & L Area"
+    ],
+    "uuid": "4167021b-2b1d-5416-b7f9-5e09e5bef5b3"
+  },
+  "fetched_at": "2026-07-03T19:20:56.272861+00:00",
+  "parent_uuid": "40b9201e-c77a-5f36-8f31-31a644afd84e"
+}

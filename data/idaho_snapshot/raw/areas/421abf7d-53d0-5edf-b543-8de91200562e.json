@@ -1,0 +1,62 @@
+{
+  "area": {
+    "area_name": "Backside Band",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.07147,
+          "lng": -113.709
+        },
+        "name": "Practice Offwidth",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1bbf96bd-f7b4-5a04-bc9f-b07b94e0f682"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.07147,
+          "lng": -113.709
+        },
+        "name": "Hint of Lime",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e25d6216-7e08-5c16-a5d4-d60a71928804"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07147,
+      "lng": -113.709
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Campground 5-19 Circuit",
+      "Backside Band"
+    ],
+    "uuid": "421abf7d-53d0-5edf-b543-8de91200562e"
+  },
+  "fetched_at": "2026-07-03T19:20:57.761962+00:00",
+  "parent_uuid": "4114cad6-60cb-5d15-936d-0798a862a6ce"
+}

@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Liberator of Baghdad Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12c/d"
+        },
+        "metadata": {
+          "lat": 42.34381,
+          "lng": -112.64555
+        },
+        "name": "Liberator of Baghdad",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "196ceba5-3c21-59b8-83b8-344cd3f4d640"
+      }
+    ],
+    "metadata": {
+      "lat": 42.34381,
+      "lng": -112.64555
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "Liberator of Baghdad Rock"
+    ],
+    "uuid": "30fdfcf9-26f3-55eb-bae3-66cd9dbabb0f"
+  },
+  "fetched_at": "2026-07-03T19:20:48.895854+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

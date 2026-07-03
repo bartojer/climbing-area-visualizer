@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Skinner's Roof",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.04466,
+          "lng": -113.72208
+        },
+        "name": "Skinner's Roof",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4fcf4a04-c995-58b9-b58e-3dfd48b63322"
+      }
+    ],
+    "metadata": {
+      "lat": 42.04466,
+      "lng": -113.72208
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Skinner's Roof"
+    ],
+    "uuid": "3a402de6-df4b-53f2-8430-7d2c1a611dfe"
+  },
+  "fetched_at": "2026-07-03T19:20:07.473937+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

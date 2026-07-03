@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "GFC Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 44.1227,
+          "lng": -113.80916
+        },
+        "name": "Pizza Boy's Revenge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1e2b0d3d-e275-5435-a9a0-4e0ca39053ca"
+      }
+    ],
+    "metadata": {
+      "lat": 44.1227,
+      "lng": -113.80916
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Cedar Creek",
+      "GFC Wall"
+    ],
+    "uuid": "9c27fd46-63a1-5cd9-9538-9b6d7d4e1c2c"
+  },
+  "fetched_at": "2026-07-03T19:20:23.331217+00:00",
+  "parent_uuid": "204e9db8-1bac-50d1-a0fa-1f105adc9eed"
+}

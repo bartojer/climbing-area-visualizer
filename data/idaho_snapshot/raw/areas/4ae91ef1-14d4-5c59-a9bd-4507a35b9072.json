@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Dog Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12+"
+        },
+        "metadata": {
+          "lat": 43.59333,
+          "lng": -116.14713
+        },
+        "name": "Beef Man",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3268f9cb-9c97-51b1-98ca-0bd39cab4869"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 43.59333,
+          "lng": -116.14713
+        },
+        "name": "Blodo Manfreak",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a5c3d269-2641-5343-b069-894a5f9a2c90"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 43.59333,
+          "lng": -116.14713
+        },
+        "name": "Too Easy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "f98a3583-ba63-5c0f-8b0c-47736da21c53"
+      }
+    ],
+    "metadata": {
+      "lat": 43.59333,
+      "lng": -116.14713
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Table Rock",
+      "Dog Wall"
+    ],
+    "uuid": "4ae91ef1-14d4-5c59-a9bd-4507a35b9072"
+  },
+  "fetched_at": "2026-07-03T19:20:00.647152+00:00",
+  "parent_uuid": "ede80cab-7601-5f2f-801b-6ab48c26d132"
+}

@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Failed/transient build outputs; retain the validated c2 catalog.
+data/idaho_catalog/f0824c1430e62b6f-c1/
+outputs/refactor-check*

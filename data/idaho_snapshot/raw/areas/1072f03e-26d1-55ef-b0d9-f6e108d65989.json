@@ -1,0 +1,175 @@
+{
+  "area": {
+    "area_name": "Rabbit Rock - Southwest",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Go Spud Go!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "01fbb4f7-5832-50d6-a6b5-5d46cd23002a"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Roughleg",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2005accc-c2ae-5259-9755-f5ddd6249414"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Seasonal Employment",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "55049374-e89a-5938-b80f-81485361f595"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Sudden Pleasure",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5d66686c-2d95-50e4-b706-aa83a5a9e42d"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Spuds in the Gym",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6516bfe5-bc65-5f01-9421-9289127d5478"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Redtail",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b9767d16-f6cf-5387-90e8-6d378cac23da"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "Hyperspuds",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e379d9d7-4f6b-525b-999a-e61caa5d6d0c"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08358,
+          "lng": -113.72075
+        },
+        "name": "No Satisfaction",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f989d08e-b053-5e96-b406-9e22c1b4dafa"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08358,
+      "lng": -113.72075
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Rabbit Rock",
+      "Rabbit Rock - Southwest"
+    ],
+    "uuid": "1072f03e-26d1-55ef-b0d9-f6e108d65989"
+  },
+  "fetched_at": "2026-07-03T19:20:27.945535+00:00",
+  "parent_uuid": "52463b99-18c4-5cdb-bcec-8fade08baf21"
+}

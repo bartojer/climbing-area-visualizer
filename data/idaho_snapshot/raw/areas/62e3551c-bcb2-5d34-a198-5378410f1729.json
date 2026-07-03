@@ -1,0 +1,176 @@
+{
+  "area": {
+    "area_name": "5. South",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.82838,
+          "lng": -112.40758
+        },
+        "name": "Snake Bite",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "04377ead-943a-5848-af1e-439dd793dc3b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.82838,
+          "lng": -112.40758
+        },
+        "name": "Flying Blind",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "364edcda-5684-59c6-913e-27d807180a89"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.82838,
+          "lng": -112.40758
+        },
+        "name": "The Bandolier",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "426a66b8-64c1-5212-96f1-39ec3eab95a0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.82838,
+          "lng": -112.40758
+        },
+        "name": "Indian Summer",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "780af355-ee73-5e93-ae33-0b500e51e4ac"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.82838,
+          "lng": -112.40758
+        },
+        "name": "The X rated",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9756876f-76f3-5a06-ba2b-7609f4db94fc"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.82838,
+          "lng": -112.40758
+        },
+        "name": "Cherry",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ab5addd0-7095-531b-99c3-6e4adc21be5f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.82838,
+          "lng": -112.40758
+        },
+        "name": "Barefoot Ballerina",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cd39bd06-bdf0-531b-9e5b-55a947a8115c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.82838,
+          "lng": -112.40758
+        },
+        "name": "Dancing Shoes",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d54b1a3b-dc65-5eb2-8ca3-c0829ce488a8"
+      }
+    ],
+    "metadata": {
+      "lat": 42.82838,
+      "lng": -112.40758
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Tumbleweeds, The",
+      "Main Corridor",
+      "5. South"
+    ],
+    "uuid": "62e3551c-bcb2-5d34-a198-5378410f1729"
+  },
+  "fetched_at": "2026-07-03T19:20:58.781400+00:00",
+  "parent_uuid": "86772cd4-58b8-5ce0-ae51-96fb734f8b16"
+}

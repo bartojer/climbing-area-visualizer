@@ -1,0 +1,71 @@
+{
+  "node_id": "4167021b-2b1d-5416-b7f9-5e09e5bef5b3",
+  "source_area_uuid": "4167021b-2b1d-5416-b7f9-5e09e5bef5b3",
+  "parent_id": "40b9201e-c77a-5f36-8f31-31a644afd84e",
+  "name": "T & L Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "All American Area",
+    "T & L Area"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 10,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 10,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 11,
+  "candidate_count": 11,
+  "included_count": 11,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.67668,
+  "longitude": -113.00457,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.00457,
+    42.67668,
+    -113.00457,
+    42.67668
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-9fe6cd2091d1f07c"
+}

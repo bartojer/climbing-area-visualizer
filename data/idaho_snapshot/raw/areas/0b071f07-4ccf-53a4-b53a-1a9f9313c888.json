@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "Payette Lake Boulder Circuit",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.9176,
+      "lng": -116.0981
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "McCall Area",
+      "Payette Lake Boulder Circuit"
+    ],
+    "uuid": "0b071f07-4ccf-53a4-b53a-1a9f9313c888"
+  },
+  "fetched_at": "2026-07-03T19:20:03.182648+00:00",
+  "parent_uuid": "016bf552-895c-5457-baee-c47b6382ae93"
+}

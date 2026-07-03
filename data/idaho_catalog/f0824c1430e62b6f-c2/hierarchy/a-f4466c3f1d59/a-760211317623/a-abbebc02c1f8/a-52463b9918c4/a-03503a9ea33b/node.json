@@ -1,0 +1,71 @@
+{
+  "node_id": "03503a9e-a33b-573e-96a8-e83bb8ea91ae",
+  "source_area_uuid": "03503a9e-a33b-573e-96a8-e83bb8ea91ae",
+  "parent_id": "52463b99-18c4-5cdb-bcec-8fade08baf21",
+  "name": "Rabbit Rock - Northeast",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Rabbit Rock",
+    "Rabbit Rock - Northeast"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 6,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.08358,
+  "longitude": -113.72075,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.72075,
+    42.08358,
+    -113.72075,
+    42.08358
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-8cdf234e15080ddc"
+}

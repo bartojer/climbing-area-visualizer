@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "Hell",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.67717,
+          "lng": -112.98797
+        },
+        "name": "Devil in the Details",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4707efbd-256e-55fb-a515-41b8cd11e512"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.67717,
+          "lng": -112.98797
+        },
+        "name": "Pit of Hell",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a552c09f-bca8-5d74-920b-6d752152ce37"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.67717,
+          "lng": -112.98797
+        },
+        "name": "Satan's Alley",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f11b71f7-cb6b-539b-8236-7cf0c0ee0b06"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67717,
+      "lng": -112.98797
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Hell"
+    ],
+    "uuid": "989b5857-09a3-519b-bbd5-64758b40f3d9"
+  },
+  "fetched_at": "2026-07-03T19:20:52.918207+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

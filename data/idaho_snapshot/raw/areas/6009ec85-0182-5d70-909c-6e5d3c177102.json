@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "07. The Watchtower",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.7208,
+          "lng": -113.07735
+        },
+        "name": "All Along the Watchtower",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5c520e72-9529-5dcf-9eb4-d39bf021656f"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.7208,
+          "lng": -113.07735
+        },
+        "name": "Hold the Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b56c382e-8b76-552e-86b8-6cef596addea"
+      }
+    ],
+    "metadata": {
+      "lat": 43.7208,
+      "lng": -113.07735
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Mortal Earth",
+      "07. The Watchtower"
+    ],
+    "uuid": "6009ec85-0182-5d70-909c-6e5d3c177102"
+  },
+  "fetched_at": "2026-07-03T19:20:22.157646+00:00",
+  "parent_uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+}

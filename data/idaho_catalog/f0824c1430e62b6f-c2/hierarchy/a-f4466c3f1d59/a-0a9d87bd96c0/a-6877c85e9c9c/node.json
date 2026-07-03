@@ -1,0 +1,75 @@
+{
+  "node_id": "6877c85e-9c9c-5e78-b3ec-97c68c8f8de5",
+  "source_area_uuid": "6877c85e-9c9c-5e78-b3ec-97c68c8f8de5",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "Portnuef Range",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Portnuef Range"
+  ],
+  "child_ids": [
+    "3fdf0ea2-189b-5949-87de-0ab2cd063e91",
+    "d7de0571-c395-54bc-9a17-6e39a611a9e4"
+  ],
+  "runtime_child_ids": [
+    "3fdf0ea2-189b-5949-87de-0ab2cd063e91",
+    "d7de0571-c395-54bc-9a17-6e39a611a9e4"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 4,
+  "included_count": 4,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.7521,
+  "longitude": -112.1831,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.1831,
+    42.7521,
+    -112.1831,
+    42.7521
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 16,
+  "icon_id": "chart-d569102d8ebea428"
+}

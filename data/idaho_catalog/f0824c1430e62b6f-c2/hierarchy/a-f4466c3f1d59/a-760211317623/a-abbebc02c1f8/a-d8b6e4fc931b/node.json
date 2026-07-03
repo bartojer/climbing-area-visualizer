@@ -1,0 +1,70 @@
+{
+  "node_id": "d8b6e4fc-931b-5973-b2cb-751f888f2657",
+  "source_area_uuid": "d8b6e4fc-931b-5973-b2cb-751f888f2657",
+  "parent_id": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2",
+  "name": "Flaming Rock",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Flaming Rock"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 7,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 7,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 12,
+  "candidate_count": 12,
+  "included_count": 12,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.07673,
+  "longitude": -113.7137,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.7137,
+    42.07673,
+    -113.7137,
+    42.07673
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 17,
+  "icon_id": "chart-1cb584d48b3a618e"
+}

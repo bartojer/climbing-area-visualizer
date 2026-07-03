@@ -1,0 +1,269 @@
+{
+  "area": {
+    "area_name": "Morning Glory Spire",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.08282,
+          "lng": -113.72147
+        },
+        "name": "Crack of Doom",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0b70fc8c-32fe-5533-ac2d-f174b63d900c"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.08282,
+          "lng": -113.72147
+        },
+        "name": "Reach for the Sky",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1d7b5146-ae33-5247-8ef5-5556986b6f3b"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08282,
+          "lng": -113.72147
+        },
+        "name": "Chimney",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "29889091-4661-5b3f-82d7-41caaffdb8b9"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.08282,
+          "lng": -113.72147
+        },
+        "name": "Brown Flake",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "40ab5650-2458-5526-bb8b-c76ba2106bca"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08282,
+          "lng": -113.72147
+        },
+        "name": "Book of Dissent",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "41bcf047-9f80-5f35-8612-48eef888c8dd"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08282,
+          "lng": -113.72147
+        },
+        "name": "Skyline",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5c6407b0-11e9-5129-b01e-15168a5e2174"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.08282,
+          "lng": -113.72147
+        },
+        "name": "Easiest Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6d4ab11b-ce74-57c3-a8b3-3df17b8a2025"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10c/d"
+        },
+        "metadata": {
+          "lat": 42.08282,
+          "lng": -113.72147
+        },
+        "name": "Morning Glory",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "719ef37a-2222-5adf-9d05-d9e57e8a1303"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.08282,
+          "lng": -113.72147
+        },
+        "name": "Siesta",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "96b0d795-fe95-5721-8307-0f6ec40efa49"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 42.08282,
+          "lng": -113.72147
+        },
+        "name": "Veal Cage",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "97abf4ab-6332-5d4e-97a7-7c03a35c2410"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 42.08282,
+          "lng": -113.72147
+        },
+        "name": "Power Tools",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b6dda684-94fa-59ce-9c38-6c1df4575791"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.08282,
+          "lng": -113.72147
+        },
+        "name": "Fall Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b81272d5-f879-579a-91aa-5040c144a659"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 42.08282,
+          "lng": -113.72147
+        },
+        "name": "Strategic Defense",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d70e905b-5854-5886-9abf-daaf0ddff717"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08282,
+      "lng": -113.72147
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Morning Glory Spire"
+    ],
+    "uuid": "6d02cf81-75b9-516c-9b3b-25661668e126"
+  },
+  "fetched_at": "2026-07-03T19:20:08.697244+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

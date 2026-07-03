@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Third Dimension",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1+"
+        },
+        "metadata": {
+          "lat": 45.28173,
+          "lng": -113.94772
+        },
+        "name": "Crash'N Crunch",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "12e0faa1-b351-5e2b-a08c-4a2cb3f2460e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3+"
+        },
+        "metadata": {
+          "lat": 45.28173,
+          "lng": -113.94772
+        },
+        "name": "Wobble Rock",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "80c89f52-a885-5b6e-ab23-ac089101939c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-2"
+        },
+        "metadata": {
+          "lat": 45.28173,
+          "lng": -113.94772
+        },
+        "name": "Loose Ledge",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ad9c7db9-20b4-5ceb-907e-adf3b4034f3a"
+      }
+    ],
+    "metadata": {
+      "lat": 45.28173,
+      "lng": -113.94772
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Salmon Idaho Bouldering",
+      "Third Dimension"
+    ],
+    "uuid": "b7e72f7f-fd1e-5bce-bea4-51bf30590360"
+  },
+  "fetched_at": "2026-07-03T19:19:59.763111+00:00",
+  "parent_uuid": "1ac30e92-c6eb-577d-aea3-56bc61879d8a"
+}

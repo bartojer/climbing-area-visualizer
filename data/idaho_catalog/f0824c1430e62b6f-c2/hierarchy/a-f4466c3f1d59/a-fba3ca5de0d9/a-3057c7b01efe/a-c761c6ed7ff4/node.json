@@ -1,0 +1,72 @@
+{
+  "node_id": "c761c6ed-7ff4-5a63-bd1a-c8a41fd882df",
+  "source_area_uuid": "c761c6ed-7ff4-5a63-bd1a-c8a41fd882df",
+  "parent_id": "3057c7b0-1efe-5f0c-a2fb-44322d73a358",
+  "name": "Needles",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Pins And Needles (McCall Area)",
+    "Needles"
+  ],
+  "child_ids": [
+    "2c010a15-2c21-5c38-86cb-0602949bf3cc"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 44.73277,
+  "longitude": -115.82764,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -115.82764,
+    44.73277,
+    -115.82764,
+    44.73277
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": "chart-e79f75ea5d394832"
+}

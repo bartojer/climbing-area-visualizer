@@ -1,0 +1,460 @@
+{
+  "area": {
+    "area_name": "01. The Sandbox",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Feeling Frisky",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "16984568-4cd3-5247-a11d-db854cd86df8"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Enticement (aka Forgot to Remember)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "206f837b-baa8-5a34-8441-da568759c713"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Prophet of Dune",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "26929f43-1457-55c3-a4d3-2709d55bcd09"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Sandman",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2eb16d7e-2705-5567-a254-56a8b4cf5209"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Sand Blasted",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "33ab814a-ed7e-5f16-9d32-aec3beeb25aa"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "No More Mr. Nice Guy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "33b05f08-5d37-54e2-909f-efdd6fa45583"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Your Own Private Idaho",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4ceddf16-5bf2-57ea-b41d-365006ce8ba4"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Ghost Rider",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "590feb4e-a00e-5e5e-969a-89ae5f7c1ae1"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Cherokee Social",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5eb45f8f-9ee6-544c-a064-a4db1ad038de"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Palm Tree Garage",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "62688f75-ec76-5cc9-9ffb-e98d3f00a203"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Sand Surfer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "686d4193-6452-5d00-a9c1-6b8931e622eb"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Sand in Your Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "747f6b37-eeb0-557a-b1f4-95b23530a248"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "The Bat",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "868b0b94-3897-5d15-afaf-a0884c436292"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Enter Sandman",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8db8efeb-8e8c-5831-a2cd-6af7d8ed7409"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Interstellar",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "95e710c5-2e70-566c-9eec-1f80ef78001a"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Mirage",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c463573b-44be-5d49-b95d-ca3a3b785d12"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Chu WannaGunks (aka CB\u2019s Roof)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c4efdd29-74c5-5c4e-ab98-8f889247d4d8"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Monkey Woman",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c614779d-95e3-519e-abc4-34c1547d5937"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Nice Guys Finish Last",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d1a7de18-1685-58af-b3d2-3327506c95df"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Sands of Time",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e770cd2e-02af-5250-95ae-b84812de4847"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Needing Whiskey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eac65ea4-3647-520e-9fa6-1ed1fd1ff486"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Lady Love",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f8c8ccd8-f556-560d-8ac4-0d5ba5d57bd8"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.71538,
+          "lng": -113.07421
+        },
+        "name": "Pillar Talk",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ffdc3ee1-47fc-5cee-a005-82d1f8346a54"
+      }
+    ],
+    "metadata": {
+      "lat": 42.71538,
+      "lng": -113.07421
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "07. The Sandbox Area",
+      "01. The Sandbox"
+    ],
+    "uuid": "404b01d4-5c7b-56bd-8b08-aa47fa563fe9"
+  },
+  "fetched_at": "2026-07-03T19:20:50.672450+00:00",
+  "parent_uuid": "754aae29-c71b-547b-8422-d5cd47342cec"
+}

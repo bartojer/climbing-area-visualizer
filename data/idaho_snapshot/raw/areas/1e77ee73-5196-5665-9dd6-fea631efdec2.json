@@ -1,0 +1,33 @@
+{
+  "area": {
+    "area_name": "Chimney Rock",
+    "children": [
+      {
+        "area_name": "West Face/Chimney Rock",
+        "uuid": "3f9f82c9-6d8e-5c3c-b04f-744b854d7027"
+      },
+      {
+        "area_name": "East Face/Chimney Rock",
+        "uuid": "5e821d0d-f5c1-5f55-99bd-ad707c35ba9a"
+      },
+      {
+        "area_name": "Chimney Rock Area Bouldering",
+        "uuid": "347a6f4b-226c-516a-a8b8-22f31e19815f"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 48.61784,
+      "lng": -116.69933333333334
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Chimney Rock"
+    ],
+    "uuid": "1e77ee73-5196-5665-9dd6-fea631efdec2"
+  },
+  "fetched_at": "2026-07-03T19:19:53.072066+00:00",
+  "parent_uuid": "2f02f909-b6ea-50fb-ac23-8155de306359"
+}

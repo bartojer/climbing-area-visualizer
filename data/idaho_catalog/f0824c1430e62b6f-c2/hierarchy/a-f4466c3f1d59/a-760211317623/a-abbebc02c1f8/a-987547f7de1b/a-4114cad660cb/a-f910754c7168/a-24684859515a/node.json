@@ -1,0 +1,77 @@
+{
+  "node_id": "24684859-515a-5ad1-a95e-22075daaf860",
+  "source_area_uuid": "24684859-515a-5ad1-a95e-22075daaf860",
+  "parent_id": "f910754c-7168-5cf7-bde3-61aba2ec3665",
+  "name": "Snowman Boulder",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "City of Rocks Bouldering",
+    "Campground 5-19 Circuit",
+    "Campground 18",
+    "Snowman Boulder"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 1
+  },
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 42.07233,
+  "longitude": -113.70869,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.70869,
+    42.07233,
+    -113.70869,
+    42.07233
+  ],
+  "depth": 6,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

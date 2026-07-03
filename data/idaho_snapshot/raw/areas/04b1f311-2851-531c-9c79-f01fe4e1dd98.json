@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "Tiny Town",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.127,
+          "lng": -113.6701
+        },
+        "name": "Short Sport",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "084a538c-d615-5315-a308-44b1f6b78798"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.127,
+          "lng": -113.6701
+        },
+        "name": "Alcove Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5442d3e7-2d65-5482-a1a6-833a9e4032f8"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.127,
+          "lng": -113.6701
+        },
+        "name": "Six Feet Over",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "60ad079c-c728-52cf-9680-6e6344cbf575"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.127,
+          "lng": -113.6701
+        },
+        "name": "Ray of Heaven",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b4f86b32-f538-577b-bbaa-4f3e8b70b7e4"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.127,
+          "lng": -113.6701
+        },
+        "name": "Tiny Town Pillar",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d7251631-5edb-5982-8118-9f9c8b951b13"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.127,
+          "lng": -113.6701
+        },
+        "name": "Tiny Town Alcove Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "dc4a2420-0018-5a34-aac1-437ad9a926f1"
+      }
+    ],
+    "metadata": {
+      "lat": 42.127,
+      "lng": -113.6701
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Castle Rocks",
+      "Tiny Town"
+    ],
+    "uuid": "04b1f311-2851-531c-9c79-f01fe4e1dd98"
+  },
+  "fetched_at": "2026-07-03T19:20:44.086959+00:00",
+  "parent_uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+}

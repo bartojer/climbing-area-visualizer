@@ -1,0 +1,26 @@
+{
+  "area": {
+    "area_name": "Johnson Creek Trail",
+    "children": [
+      {
+        "area_name": "Squish Rock",
+        "uuid": "8b8def78-88ec-5d85-87eb-38ba4dc77730"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.13416,
+      "lng": -113.67806
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Johnson Creek Trail"
+    ],
+    "uuid": "a3eb93ca-a520-5278-8e1d-c8cb48a9bbde"
+  },
+  "fetched_at": "2026-07-03T19:20:11.864219+00:00",
+  "parent_uuid": "fa4cb753-db92-5c55-a1c5-a6d400b57edd"
+}

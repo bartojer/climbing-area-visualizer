@@ -1,0 +1,43 @@
+{
+  "area": {
+    "area_name": "Giant Cube Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.06528,
+          "lng": -113.70985
+        },
+        "name": "Center North Face of Giant Cube",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6b19690b-138b-5066-aabf-593c815d72ab"
+      }
+    ],
+    "metadata": {
+      "lat": 42.06528,
+      "lng": -113.70985
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Checkered Demon",
+      "Giant Cube Boulder"
+    ],
+    "uuid": "6b0cb784-da65-5066-b4a7-9694b69200f7"
+  },
+  "fetched_at": "2026-07-03T19:20:57.174998+00:00",
+  "parent_uuid": "f5d3a149-5ed9-54c5-b0f2-e24bd8046e18"
+}

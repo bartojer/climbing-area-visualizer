@@ -1,0 +1,83 @@
+{
+  "node_id": "a55b47ad-8d37-5aba-a8c1-c9a74482c738",
+  "source_area_uuid": "a55b47ad-8d37-5aba-a8c1-c9a74482c738",
+  "parent_id": "fa4cb753-db92-5c55-a1c5-a6d400b57edd",
+  "name": "Castle Rocks Bouldering",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "Castle Rocks Bouldering"
+  ],
+  "child_ids": [
+    "b9333516-dd9e-5fbd-95b1-31d38a31f81a",
+    "3f492a11-c624-5d91-89b4-4335988cc34f",
+    "4e79b82b-23f7-5824-a77c-cdda4cb712e7",
+    "b1fcd577-636d-5f29-a399-3a189ecb0183",
+    "389dcf99-bd04-5298-ab6b-8a026c9d52a0",
+    "9be340bb-b546-5f9e-b848-b3735f4ea1f4",
+    "cff1f0a7-0b42-5eda-aa93-7224fbcba14d",
+    "4d0911dc-f0bb-5b43-8819-ea02c5cf0a4f",
+    "494ad58c-1e6c-51a0-ab9d-84d3bc9f54f2",
+    "a11fb246-efc3-55b0-b115-723252e67e76"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 32,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 32
+  },
+  "latitude": 42.128015000000005,
+  "longitude": -113.66982599999999,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.67635,
+    42.12289,
+    -113.66403,
+    42.13758
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

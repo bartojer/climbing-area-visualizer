@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Harkness Canyon",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.7521,
+          "lng": -112.1831
+        },
+        "name": "Separation Anxiety",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "80aadd28-296a-54bf-9ab8-fc149816a24f"
+      },
+      {
+        "grades": {
+          "french": "8b+",
+          "yds": "5.14a"
+        },
+        "metadata": {
+          "lat": 42.7521,
+          "lng": -112.1831
+        },
+        "name": "Chuck Chuck, word to your mother",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8c5330c3-c71a-5620-b409-f37bbd13e7ed"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.7521,
+          "lng": -112.1831
+        },
+        "name": "Mar-Kiss of Death",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bc0848b1-655b-5ad6-ac59-2f9e01d971f2"
+      }
+    ],
+    "metadata": {
+      "lat": 42.7521,
+      "lng": -112.1831
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Portnuef Range",
+      "Harkness Canyon"
+    ],
+    "uuid": "d7de0571-c395-54bc-9a17-6e39a611a9e4"
+  },
+  "fetched_at": "2026-07-03T19:20:18.315341+00:00",
+  "parent_uuid": "6877c85e-9c9c-5e78-b3ec-97c68c8f8de5"
+}

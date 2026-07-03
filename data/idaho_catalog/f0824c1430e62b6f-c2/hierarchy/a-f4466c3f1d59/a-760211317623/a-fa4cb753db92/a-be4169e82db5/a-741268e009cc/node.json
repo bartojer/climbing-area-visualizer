@@ -1,0 +1,71 @@
+{
+  "node_id": "741268e0-09cc-5a73-b56c-4d371f7ed55b",
+  "source_area_uuid": "741268e0-09cc-5a73-b56c-4d371f7ed55b",
+  "parent_id": "be4169e8-2db5-5891-9c40-c0a04f8399d7",
+  "name": "Bracksiek's Pillar",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "South Hills",
+    "Bracksiek's Pillar"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 4
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 4
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 14,
+  "candidate_count": 14,
+  "included_count": 14,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.13496,
+  "longitude": -113.67163,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.67163,
+    42.13496,
+    -113.67163,
+    42.13496
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 15,
+  "max_zoom": 17,
+  "icon_id": "chart-9fb01e454d24f278"
+}

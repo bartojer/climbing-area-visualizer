@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "Serpent Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.67646,
+          "lng": -112.98913
+        },
+        "name": "New Fang",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "23349023-a657-5f05-a65f-bf6a65f4816e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-2"
+        },
+        "metadata": {
+          "lat": 42.67646,
+          "lng": -112.98913
+        },
+        "name": "Dragon Skin",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7be7c150-b5c9-57c8-b01e-243d28a9f99b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.67646,
+          "lng": -112.98913
+        },
+        "name": "Green Mamba",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b575849b-89d4-5ed2-ba68-70a6034782be"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.67646,
+          "lng": -112.98913
+        },
+        "name": "Ophis",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bfc0779b-b098-52cf-a0a5-95224202229d"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67646,
+      "lng": -112.98913
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Serpent Boulder"
+    ],
+    "uuid": "3959ccdc-5ddc-507b-8e2a-ee0128a383d0"
+  },
+  "fetched_at": "2026-07-03T19:20:51.866626+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

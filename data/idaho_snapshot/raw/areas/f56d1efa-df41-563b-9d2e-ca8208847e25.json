@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Baby Problems",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "3+",
+          "yds": "5.3"
+        },
+        "metadata": {
+          "lat": 44.91724,
+          "lng": -115.96948
+        },
+        "name": "Trainers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "179ae8ee-7081-54ed-ae11-ed76f657c848"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 44.91724,
+          "lng": -115.96948
+        },
+        "name": "Growing Pains",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "871f77dd-d043-52b8-bc2d-b3c29b4d19f6"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 44.91724,
+          "lng": -115.96948
+        },
+        "name": "Teething",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "a04937e8-4b12-5d74-9387-e572d8ea9be6"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 44.91724,
+          "lng": -115.96948
+        },
+        "name": "If it wasn't for Indie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "d7fe0892-7f53-551c-9838-09e075f88a48"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 44.91724,
+          "lng": -115.96948
+        },
+        "name": "Baby Steps",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "f1dd2ab0-52e7-564c-9242-ccca001d16c5"
+      }
+    ],
+    "metadata": {
+      "lat": 44.91724,
+      "lng": -115.96948
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "McCall Area",
+      "Baby Problems"
+    ],
+    "uuid": "f56d1efa-df41-563b-9d2e-ca8208847e25"
+  },
+  "fetched_at": "2026-07-03T19:20:03.182648+00:00",
+  "parent_uuid": "016bf552-895c-5457-baee-c47b6382ae93"
+}

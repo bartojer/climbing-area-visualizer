@@ -1,0 +1,81 @@
+{
+  "area": {
+    "area_name": "Site C",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 42.07132,
+          "lng": -113.70888
+        },
+        "name": "Site C center",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "13f9edd2-45ec-5dab-b6df-6081233948da"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.07132,
+          "lng": -113.70888
+        },
+        "name": "Site C right",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4117762f-070c-5e51-81b1-9a6b126baca9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.07132,
+          "lng": -113.70888
+        },
+        "name": "Site C left",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f1fcf7be-b11f-5cab-8be6-0531d87c43fe"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07132,
+      "lng": -113.70888
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Campground 5-19 Circuit",
+      "Site C"
+    ],
+    "uuid": "19d17911-c460-5f37-9639-5f83c23def9b"
+  },
+  "fetched_at": "2026-07-03T19:20:57.460847+00:00",
+  "parent_uuid": "4114cad6-60cb-5d15-936d-0798a862a6ce"
+}

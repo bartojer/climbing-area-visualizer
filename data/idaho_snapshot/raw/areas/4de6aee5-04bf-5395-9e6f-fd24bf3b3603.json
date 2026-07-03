@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Farewell Lake Fork Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 44.9169,
+          "lng": -116.00441
+        },
+        "name": "Booyakasha",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "11a79329-920d-55dd-84ab-b525bb7e0816"
+      }
+    ],
+    "metadata": {
+      "lat": 44.9169,
+      "lng": -116.00441
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "McCall Area",
+      "Farewell Lake Fork Wall"
+    ],
+    "uuid": "4de6aee5-04bf-5395-9e6f-fd24bf3b3603"
+  },
+  "fetched_at": "2026-07-03T19:20:03.182648+00:00",
+  "parent_uuid": "016bf552-895c-5457-baee-c47b6382ae93"
+}

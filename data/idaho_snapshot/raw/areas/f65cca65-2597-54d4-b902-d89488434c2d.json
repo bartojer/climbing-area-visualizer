@@ -1,0 +1,118 @@
+{
+  "area": {
+    "area_name": "Rubble Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.67265,
+          "lng": -113.0006
+        },
+        "name": "Red Shank",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "215e411b-0125-553c-bebf-cf1f9a793f9d"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67265,
+          "lng": -113.0006
+        },
+        "name": "Lone Ranger",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "517586a1-5af9-5477-a924-1f7818396036"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.67265,
+          "lng": -113.0006
+        },
+        "name": "Double Dog Dare",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7890d3b6-8b30-5b95-b8e4-551a226db896"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.67265,
+          "lng": -113.0006
+        },
+        "name": "Barn Stormer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8a8b9fd8-0576-5fc0-8fb9-e1fe80190e6e"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67265,
+          "lng": -113.0006
+        },
+        "name": "Puppy Chow",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "94fbe02d-9712-5954-94e7-f44843dd2063"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67265,
+      "lng": -113.0006
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Owl Cove Area",
+      "Rubble Wall"
+    ],
+    "uuid": "f65cca65-2597-54d4-b902-d89488434c2d"
+  },
+  "fetched_at": "2026-07-03T19:20:53.995721+00:00",
+  "parent_uuid": "6cdac8c3-d9cc-5613-898d-8b81f7e499ef"
+}

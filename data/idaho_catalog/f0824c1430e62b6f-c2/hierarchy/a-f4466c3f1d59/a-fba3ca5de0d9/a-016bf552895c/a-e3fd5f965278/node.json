@@ -1,0 +1,70 @@
+{
+  "node_id": "e3fd5f96-5278-5cf1-bd6b-e41c3bbf5145",
+  "source_area_uuid": "e3fd5f96-5278-5cf1-bd6b-e41c3bbf5145",
+  "parent_id": "016bf552-895c-5457-baee-c47b6382ae93",
+  "name": "Thinking Spot, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "McCall Area",
+    "Thinking Spot, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 14,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 14,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 23,
+  "candidate_count": 23,
+  "included_count": 23,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.00345,
+  "longitude": -116.05926,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.05926,
+    45.00345,
+    -116.05926,
+    45.00345
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 17,
+  "icon_id": "chart-8c6a8627a27df9eb"
+}

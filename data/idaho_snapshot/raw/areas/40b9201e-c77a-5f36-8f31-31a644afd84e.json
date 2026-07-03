@@ -1,0 +1,38 @@
+{
+  "area": {
+    "area_name": "All American Area",
+    "children": [
+      {
+        "area_name": "T & L Area",
+        "uuid": "4167021b-2b1d-5416-b7f9-5e09e5bef5b3"
+      },
+      {
+        "area_name": "South of the Border Area",
+        "uuid": "d6399a9f-c758-5955-9ef4-c812787eca83"
+      },
+      {
+        "area_name": "Rural Wall",
+        "uuid": "83efa4bd-4762-5043-8904-ea2d9b9b34b2"
+      },
+      {
+        "area_name": "All American Wall",
+        "uuid": "77071360-c990-5166-87f6-d7b844923da5"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.6766925,
+      "lng": -113.00527
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "All American Area"
+    ],
+    "uuid": "40b9201e-c77a-5f36-8f31-31a644afd84e"
+  },
+  "fetched_at": "2026-07-03T19:20:20.358990+00:00",
+  "parent_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+}

@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Stonehenge -CLOSED TO CLIMBING!!",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.13337,
+          "lng": -113.67529
+        },
+        "name": "Where The Banshees Lie - PERMANENTLY CLOSED TO CLIMBING!!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6e367c6a-9920-5628-a37a-24558d577f69"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.13337,
+          "lng": -113.67529
+        },
+        "name": "Pipes of Pan - PERMANENTLY CLOSED TO CLIMBING!!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7f616d03-09b2-5d18-8f13-4df85859f703"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13337,
+      "lng": -113.67529
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "South Hills",
+      "Stonehenge -CLOSED TO CLIMBING!!"
+    ],
+    "uuid": "53a51618-f378-5391-909b-267421f64227"
+  },
+  "fetched_at": "2026-07-03T19:20:31.259019+00:00",
+  "parent_uuid": "be4169e8-2db5-5891-9c40-c0a04f8399d7"
+}

@@ -1,0 +1,29 @@
+{
+  "area": {
+    "area_name": "Portnuef Range",
+    "children": [
+      {
+        "area_name": "Upper Rock Creek Drainage",
+        "uuid": "3fdf0ea2-189b-5949-87de-0ab2cd063e91"
+      },
+      {
+        "area_name": "Harkness Canyon",
+        "uuid": "d7de0571-c395-54bc-9a17-6e39a611a9e4"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.7521,
+      "lng": -112.1831
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Portnuef Range"
+    ],
+    "uuid": "6877c85e-9c9c-5e78-b3ec-97c68c8f8de5"
+  },
+  "fetched_at": "2026-07-03T19:19:54.670321+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

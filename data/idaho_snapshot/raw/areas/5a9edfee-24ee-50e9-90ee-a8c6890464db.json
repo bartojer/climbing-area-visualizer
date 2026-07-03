@@ -1,0 +1,270 @@
+{
+  "area": {
+    "area_name": "Drilling Fields - Lost World",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.0823,
+          "lng": -113.7177
+        },
+        "name": "Last of the Lost",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "01c097ab-4816-5320-b9d9-f5b027006452"
+      },
+      {
+        "grades": {
+          "french": "4a",
+          "yds": "5.4"
+        },
+        "metadata": {
+          "lat": 42.0823,
+          "lng": -113.7177
+        },
+        "name": "Time After Time",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "01da8131-79c9-5ce1-b0de-1843306744f7"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.0823,
+          "lng": -113.7177
+        },
+        "name": "City Slicker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0613f5cd-df09-5104-a6ba-3af512118562"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.0823,
+          "lng": -113.7177
+        },
+        "name": "Chimney to the Sky",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0c2e6109-347b-5325-915b-2dd3bd143c2e"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.0823,
+          "lng": -113.7177
+        },
+        "name": "End Game",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "104b8413-8f51-5ea1-ab0e-f09793d80005"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10c/d"
+        },
+        "metadata": {
+          "lat": 42.0823,
+          "lng": -113.7177
+        },
+        "name": "Lost Soles",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "66d048e5-8ca0-5e56-b717-bf1835f5ba05"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.0823,
+          "lng": -113.7177
+        },
+        "name": "Truth is Stranger than Friction",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "73109f1d-37f9-5c33-9002-f31f462e742e"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.0823,
+          "lng": -113.7177
+        },
+        "name": "Science Friction",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "776e293a-8576-54e3-8d37-7a324713e1f9"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.0823,
+          "lng": -113.7177
+        },
+        "name": "Tourist Season",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8cd4ea93-04e1-5cd5-b829-cd1116ef3e40"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.0823,
+          "lng": -113.7177
+        },
+        "name": "Contra Friction",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9337fa27-29b5-5bf6-8f80-d50a52ef9329"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.0823,
+          "lng": -113.7177
+        },
+        "name": "True Spirit",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "96c2d94a-9658-5dbd-9340-fcf8a431c65d"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.0823,
+          "lng": -113.7177
+        },
+        "name": "There's Friction Afoot",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ab166e61-454b-5f65-943a-8104fc1e809e"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.0823,
+          "lng": -113.7177
+        },
+        "name": "Yankee Clipper",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "da7c82a7-ad8d-52a6-a760-0c1972a60847"
+      }
+    ],
+    "metadata": {
+      "lat": 42.0823,
+      "lng": -113.7177
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Drilling Fields",
+      "Drilling Fields - Lost World"
+    ],
+    "uuid": "5a9edfee-24ee-50e9-90ee-a8c6890464db"
+  },
+  "fetched_at": "2026-07-03T19:20:29.252269+00:00",
+  "parent_uuid": "d3183e5a-b6bc-5168-8b9b-512c68f16a6f"
+}

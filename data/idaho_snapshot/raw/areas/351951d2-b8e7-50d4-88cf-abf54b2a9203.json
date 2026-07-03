@@ -1,0 +1,174 @@
+{
+  "area": {
+    "area_name": "Bad Ass Boulder Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5-6"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Coco the Junkie Pimp",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4f4c24c3-1e19-5ed1-ad9b-062793c3e763"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Red Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "594a2ddc-06f6-5ff2-8123-5d73d9f20f82"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0-"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Bad Ass Slab",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5b6a601f-1cb3-559b-8679-800a1422c9f4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7-"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Ape Man",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6af340e4-8f5d-5537-bf37-49c72e692dd0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Split",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "870662fa-1afc-5318-aba9-7b32c8eab806"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Break Down",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8843fc56-3730-5c38-a0f8-dd60952d96dc"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8-"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "The Goodies",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b264aee9-5253-56f7-ad9a-7cde9a296f70"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Pig Face",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e5f3f584-b492-549d-b06e-e8c283c5e167"
+      }
+    ],
+    "metadata": {
+      "lat": 43.2494,
+      "lng": -116.3772
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Swan Falls",
+      "Bad Ass Boulder Area"
+    ],
+    "uuid": "351951d2-b8e7-50d4-88cf-abf54b2a9203"
+  },
+  "fetched_at": "2026-07-03T19:20:01.998814+00:00",
+  "parent_uuid": "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8"
+}

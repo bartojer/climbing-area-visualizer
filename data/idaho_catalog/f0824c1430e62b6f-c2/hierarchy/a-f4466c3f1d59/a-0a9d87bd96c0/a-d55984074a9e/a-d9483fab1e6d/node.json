@@ -1,0 +1,70 @@
+{
+  "node_id": "d9483fab-1e6d-545f-b63e-348097a9dcfa",
+  "source_area_uuid": "d9483fab-1e6d-545f-b63e-348097a9dcfa",
+  "parent_id": "d5598407-4a9e-5e5c-b1fd-d3f7f0aea680",
+  "name": "Tower, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Badger Creek Boulders",
+    "Tower, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 0,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.8638,
+  "longitude": -111.15028,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.15028,
+    43.8638,
+    -111.15028,
+    43.8638
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

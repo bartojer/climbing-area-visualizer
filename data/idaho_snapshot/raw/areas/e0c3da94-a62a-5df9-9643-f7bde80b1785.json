@@ -1,0 +1,100 @@
+{
+  "area": {
+    "area_name": "Pantheon",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98639
+        },
+        "name": "Aphrodite",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "46a2a45d-9b17-515d-847f-4c64b9717e35"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98639
+        },
+        "name": "Triumvirate",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "77c0f22d-61d1-5edf-8e65-e18763ca2ccb"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98639
+        },
+        "name": "Julius Seizure",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d170fa64-e5f3-5040-bcef-33e1b99f4b79"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.68119,
+          "lng": -112.98639
+        },
+        "name": "When in Rome",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dcd05e77-5dd8-5024-a5e9-61d7736961de"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68119,
+      "lng": -112.98639
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Garden of the Gods",
+      "Pantheon"
+    ],
+    "uuid": "e0c3da94-a62a-5df9-9643-f7bde80b1785"
+  },
+  "fetched_at": "2026-07-03T19:20:58.467935+00:00",
+  "parent_uuid": "dea86ff8-60e2-5126-b294-acab312f80b3"
+}

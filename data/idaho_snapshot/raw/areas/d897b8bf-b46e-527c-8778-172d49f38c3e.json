@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "Bloody Fingers Corridor",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08751,
+          "lng": -113.7293
+        },
+        "name": "Hough's Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "02c28ef4-2842-54a9-9565-1498ffe4a896"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08751,
+          "lng": -113.7293
+        },
+        "name": "Intruding Dike",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1f53128e-f739-5c8b-86ba-afa8aea62b5e"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.08751,
+          "lng": -113.7293
+        },
+        "name": "Breezeway",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "579e2ee8-07f8-5ffc-bb94-560813fbe3e3"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08751,
+          "lng": -113.7293
+        },
+        "name": "Featured Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ffeafce8-720f-5e4c-838e-8ecade4b1d20"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08751,
+      "lng": -113.7293
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Breadloaves",
+      "Bloody Fingers Corridor"
+    ],
+    "uuid": "d897b8bf-b46e-527c-8778-172d49f38c3e"
+  },
+  "fetched_at": "2026-07-03T19:20:30.603431+00:00",
+  "parent_uuid": "d666a404-5c2b-5e93-b458-e8e3b80f63ed"
+}

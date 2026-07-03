@@ -1,0 +1,306 @@
+{
+  "area": {
+    "area_name": "Paramount Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.6379,
+          "lng": -111.6543
+        },
+        "name": "Wild Thing",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "033a1c01-9113-52ba-a65b-8e877d7655c0"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 43.6379,
+          "lng": -111.6543
+        },
+        "name": "Chuck & Jed's Excellent Adventure",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "079f8350-fced-50c9-8bf1-9af56819ae47"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.6379,
+          "lng": -111.6543
+        },
+        "name": "Fantasy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1ae508a5-a1cd-523c-9c86-b3950083e9b6"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.6379,
+          "lng": -111.6543
+        },
+        "name": "Positively Negative",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1e5bd7c7-82d0-5055-8548-576ecc2ce048"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.6379,
+          "lng": -111.6543
+        },
+        "name": "Dark Side",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "33bb897e-bdda-5da3-83ff-cb22fd38cd3e"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.6379,
+          "lng": -111.6543
+        },
+        "name": "Thin Red Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4f3d1951-f44d-58b0-9d14-ae9d0a1106bc"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.6379,
+          "lng": -111.6543
+        },
+        "name": "Lower Rainbow",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5677502b-c9fb-5202-8d41-aab9ad75fbdc"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.6379,
+          "lng": -111.6543
+        },
+        "name": "Aerial-Fantasy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "567ae2b0-d0c4-557d-9309-e95bcc912d34"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.6379,
+          "lng": -111.6543
+        },
+        "name": "Arial Boundaries",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8bc11427-7353-55d6-9720-45fd3e0dc792"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.6379,
+          "lng": -111.6543
+        },
+        "name": "Fly By Night",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "98d0f44e-e487-5a4a-a591-370eae59079c"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.6379,
+          "lng": -111.6543
+        },
+        "name": "Take the Heise Plunge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b9d3207d-22f2-519f-b537-be921e3c6e54"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.6379,
+          "lng": -111.6543
+        },
+        "name": "Excitations",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c72bb0b4-e743-5fe1-953a-17c91943750e"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.6379,
+          "lng": -111.6543
+        },
+        "name": "Spraypaint",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e39d3a0b-f27f-546d-9a71-7d206781e50b"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.6379,
+          "lng": -111.6543
+        },
+        "name": "Mr. Rodger's Neighborhood",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e5f8acd6-45f2-56a2-9e73-d02595964556"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.6379,
+          "lng": -111.6543
+        },
+        "name": "Farr Side",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ff591e54-c03f-56c7-af22-724a72aae891"
+      }
+    ],
+    "metadata": {
+      "lat": 43.6379,
+      "lng": -111.6543
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Paramount Rock"
+    ],
+    "uuid": "ae67b236-74f6-5bc0-8f2c-72702f3e4a37"
+  },
+  "fetched_at": "2026-07-03T19:19:54.128761+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

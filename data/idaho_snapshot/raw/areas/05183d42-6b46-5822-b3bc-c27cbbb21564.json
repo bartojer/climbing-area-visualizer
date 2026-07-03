@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Dry Gulch",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 45.1411,
+          "lng": -116.72292
+        },
+        "name": "The Holy Grail",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d3758eaf-e84c-5bb6-a583-4302ea88e591"
+      }
+    ],
+    "metadata": {
+      "lat": 45.1411,
+      "lng": -116.72292
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Hells Canyon",
+      "Dry Gulch"
+    ],
+    "uuid": "05183d42-6b46-5822-b3bc-c27cbbb21564"
+  },
+  "fetched_at": "2026-07-03T19:20:04.124893+00:00",
+  "parent_uuid": "588fba6f-e19b-5192-a258-1d7b8c34795a"
+}

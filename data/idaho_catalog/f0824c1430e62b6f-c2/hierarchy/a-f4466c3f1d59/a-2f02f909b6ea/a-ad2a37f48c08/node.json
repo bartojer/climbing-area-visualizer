@@ -1,0 +1,81 @@
+{
+  "node_id": "ad2a37f4-8c08-5e60-910d-bfbb1b703748",
+  "source_area_uuid": "ad2a37f4-8c08-5e60-910d-bfbb1b703748",
+  "parent_id": "2f02f909-b6ea-50fb-ac23-8155de306359",
+  "name": "Selkirk Crest, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Selkirk Crest, The"
+  ],
+  "child_ids": [
+    "d45cfbe1-9a2b-599b-91d7-c1bd42c75466",
+    "41a11eea-e21e-5687-b6e8-f4d3d18121a2",
+    "2befd812-712e-5262-b250-e541d030e320",
+    "d0ef304d-0888-5574-8b9d-c95d36549b8f",
+    "031e8c58-3e58-576d-b48b-5714c05bfbf4"
+  ],
+  "runtime_child_ids": [
+    "d45cfbe1-9a2b-599b-91d7-c1bd42c75466",
+    "41a11eea-e21e-5687-b6e8-f4d3d18121a2",
+    "2befd812-712e-5262-b250-e541d030e320",
+    "d0ef304d-0888-5574-8b9d-c95d36549b8f",
+    "031e8c58-3e58-576d-b48b-5714c05bfbf4"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 11
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 15,
+  "included_count": 15,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.687214,
+  "longitude": -116.69759700000002,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.74365,
+    48.58419,
+    -116.64632,
+    48.77317
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 9,
+  "icon_id": "chart-4f93a5189c013169"
+}

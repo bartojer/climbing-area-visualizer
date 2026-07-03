@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Ron Swanson Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-"
+        },
+        "metadata": {
+          "lat": 42.67725,
+          "lng": -113.01019
+        },
+        "name": "Flute Cop",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3b41acfb-8304-5c3e-be8f-093c9bc683f5"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.67725,
+          "lng": -113.01019
+        },
+        "name": "Axe Cop",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7e80d515-0df1-5169-ab37-355d7ac6144b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.67725,
+          "lng": -113.01019
+        },
+        "name": "Sockarang",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "99dfc2f8-3db9-5c69-811a-e08f7071296e"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67725,
+      "lng": -113.01019
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Ron Swanson Boulder"
+    ],
+    "uuid": "5d0f0910-de49-58fd-b288-601102627f0b"
+  },
+  "fetched_at": "2026-07-03T19:20:19.335120+00:00",
+  "parent_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+}

@@ -1,0 +1,345 @@
+{
+  "area": {
+    "area_name": "WaveWall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "Josh's Problem",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0d8f8d01-1276-59da-99d0-2c1f24ebf390"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "Classic (Black Beard)",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "48476a2e-4d81-51ee-b7e2-f7db06775d21"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V9-10"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "The Vulcan",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4c958059-32b5-5f94-945b-b499b3bb1e55"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "Small Dyno in a Big World",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "50bcc034-6dbc-5c2b-999b-16928a4f063d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V11-12"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "Project...",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "62605ecf-eba5-5725-8c65-61837d08ab43"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "T.E.L.P",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "72e65aef-599b-51f5-baab-7108ab9fbf10"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "You've Got Mail",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "80def6f3-9437-5129-92c4-8019bece5a9e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "Pinky Pain",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "83e41e3d-24c1-5cfd-9cd2-f2d668188dae"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "Your Answer, My Answer, and the Truth",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "881e550d-fd7d-5d61-ad61-b1ee0295b673"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "Bull Snake",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "90b22d77-29c1-56ef-b093-e2cc0115f75a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2+"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "Jug-A-Haulic",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "97addf87-6a62-5abe-b3a7-89414b78a554"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "The Angle",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a2219759-9b54-5d93-83f9-07d0aed6bb02"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4+"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "Pot Belly",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b4b2f571-260b-5ce9-b63e-884707798ef7"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V9-10"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "Zoro",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c4d5a052-0910-5579-bb75-234a333f7a14"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V9"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "Detox Simulator",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cc09f074-2c19-59bb-bbc4-6e0eab184d01"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "Drop Knee Gorgeous",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ce80bec3-7840-50ea-80e1-5131bf3944c6"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8+"
+        },
+        "metadata": {
+          "lat": 42.80072,
+          "lng": -112.36493
+        },
+        "name": "The Flight",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d51e97fa-1606-59e8-8bc6-1751af6c3350"
+      }
+    ],
+    "metadata": {
+      "lat": 42.80072,
+      "lng": -112.36493
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "WaveWall"
+    ],
+    "uuid": "af350baf-e4d4-5358-8976-b5e834602958"
+  },
+  "fetched_at": "2026-07-03T19:20:18.315341+00:00",
+  "parent_uuid": "97e572f4-a0e6-55fa-aa4d-4aedf4dee8a6"
+}

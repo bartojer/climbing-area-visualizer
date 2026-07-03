@@ -1,0 +1,71 @@
+{
+  "node_id": "46c60ec0-7f06-530c-885e-21d68dd19d45",
+  "source_area_uuid": "46c60ec0-7f06-530c-885e-21d68dd19d45",
+  "parent_id": "d666a404-5c2b-5e93-b458-e8e3b80f63ed",
+  "name": "Lower Breadloaves - Provo Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Breadloaves",
+    "Lower Breadloaves - Provo Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 5
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 5
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 16,
+  "candidate_count": 16,
+  "included_count": 16,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.08624,
+  "longitude": -113.72903,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.72903,
+    42.08624,
+    -113.72903,
+    42.08624
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-01d9b5c27807707c"
+}

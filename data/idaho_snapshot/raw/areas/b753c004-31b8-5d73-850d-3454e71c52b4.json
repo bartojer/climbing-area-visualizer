@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "Disney Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.68254,
+          "lng": -113.00659
+        },
+        "name": "Mickey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "13c8d277-1b99-51ac-b12d-b3dbdd27df88"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 42.68254,
+          "lng": -113.00659
+        },
+        "name": "Samurai Warrior",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "17cdf8bf-0667-542e-ad13-97372c355b84"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.68254,
+          "lng": -113.00659
+        },
+        "name": "Minnie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "2f630fa0-9d1f-5035-a2c6-02025fa582ae"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.68254,
+          "lng": -113.00659
+        },
+        "name": "Goofy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "66a393c9-106d-58b5-bc3d-85d6d6aa696a"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.68254,
+          "lng": -113.00659
+        },
+        "name": "Daffy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a26a538c-da7f-5027-a0e3-ff7fab07165b"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.68254,
+          "lng": -113.00659
+        },
+        "name": "Legends of the Fall",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cb8af6f3-2e42-5cce-9b86-ce678f609aa2"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68254,
+      "lng": -113.00659
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Funny Business Area",
+      "Disney Wall"
+    ],
+    "uuid": "b753c004-31b8-5d73-850d-3454e71c52b4"
+  },
+  "fetched_at": "2026-07-03T19:20:55.869952+00:00",
+  "parent_uuid": "ef18e865-f8b2-5e85-a63a-3a1b6ac7d160"
+}

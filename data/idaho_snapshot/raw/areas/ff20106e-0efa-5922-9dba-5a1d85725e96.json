@@ -1,0 +1,29 @@
+{
+  "area": {
+    "area_name": "South Park",
+    "children": [
+      {
+        "area_name": "Main Wall",
+        "uuid": "0a49d51c-fbee-563f-9ac9-56c1706800d2"
+      },
+      {
+        "area_name": "In the trees",
+        "uuid": "249dbb7c-0b97-5cb6-b17a-fd087d23f622"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.596325,
+      "lng": -111.63286
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "South Park"
+    ],
+    "uuid": "ff20106e-0efa-5922-9dba-5a1d85725e96"
+  },
+  "fetched_at": "2026-07-03T19:19:53.723883+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

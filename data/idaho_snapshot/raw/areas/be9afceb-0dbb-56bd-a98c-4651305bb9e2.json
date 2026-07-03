@@ -1,0 +1,44 @@
+{
+  "area": {
+    "area_name": "Ancient Cluster",
+    "children": [
+      {
+        "area_name": "Nordic Boulder",
+        "uuid": "d9df71db-c373-5ac0-9cd7-5fe34b0c7f36"
+      },
+      {
+        "area_name": "Hindu",
+        "uuid": "2a3028cf-cfaa-523b-979e-924d0bd5fbf7"
+      },
+      {
+        "area_name": "Gemini",
+        "uuid": "3b46621d-1297-51dd-b1c0-8368a0a3aeef"
+      },
+      {
+        "area_name": "Egyptian",
+        "uuid": "71dfef2e-a77e-5cb9-b84a-6a1a347b4dcd"
+      },
+      {
+        "area_name": "Aztec",
+        "uuid": "c33cc929-882f-507f-8a95-74d604d9c598"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.681653999999995,
+      "lng": -112.98592799999999
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Garden of the Gods",
+      "Ancient Cluster"
+    ],
+    "uuid": "be9afceb-0dbb-56bd-a98c-4651305bb9e2"
+  },
+  "fetched_at": "2026-07-03T19:20:58.467935+00:00",
+  "parent_uuid": "dea86ff8-60e2-5126-b294-acab312f80b3"
+}

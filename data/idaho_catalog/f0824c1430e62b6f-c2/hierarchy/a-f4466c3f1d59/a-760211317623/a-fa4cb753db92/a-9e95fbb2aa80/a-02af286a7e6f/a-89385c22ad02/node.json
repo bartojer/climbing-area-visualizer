@@ -1,0 +1,72 @@
+{
+  "node_id": "89385c22-ad02-563b-bc60-9c147a61fffc",
+  "source_area_uuid": "89385c22-ad02-563b-bc60-9c147a61fffc",
+  "parent_id": "02af286a-7e6f-55e6-a4fd-4b875721150b",
+  "name": "West Side",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Castle Rocks",
+    "East Sector",
+    "Sweet 17",
+    "West Side"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 3,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.1362,
+  "longitude": -113.6683,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.6683,
+    42.1362,
+    -113.6683,
+    42.1362
+  ],
+  "depth": 5,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-826cada040c6a288"
+}

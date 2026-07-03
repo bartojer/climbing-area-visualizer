@@ -1,0 +1,69 @@
+{
+  "node_id": "37b9829a-aa9e-5b36-aae5-5161038bb0f0",
+  "source_area_uuid": "37b9829a-aa9e-5b36-aae5-5161038bb0f0",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "Playground, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Playground, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 2,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 5,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 2,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 5,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 12,
+  "candidate_count": 12,
+  "included_count": 12,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.2631,
+  "longitude": -112.0439,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.0439,
+    43.2631,
+    -112.0439,
+    43.2631
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 17,
+  "icon_id": "chart-a502e68db7c0f4aa"
+}

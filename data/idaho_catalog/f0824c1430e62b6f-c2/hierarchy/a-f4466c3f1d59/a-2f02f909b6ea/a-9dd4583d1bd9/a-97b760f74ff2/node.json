@@ -1,0 +1,70 @@
+{
+  "node_id": "97b760f7-4ff2-5b57-83a6-bc0a332fc020",
+  "source_area_uuid": "97b760f7-4ff2-5b57-83a6-bc0a332fc020",
+  "parent_id": "9dd4583d-1bd9-572f-8ece-b46ef26b17d7",
+  "name": "Eastside",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Hells Gate",
+    "Eastside"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 8
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 8
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 18,
+  "candidate_count": 18,
+  "included_count": 18,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 46.3428,
+  "longitude": -117.03729,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -117.03729,
+    46.3428,
+    -117.03729,
+    46.3428
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-337b74285c3e6380"
+}

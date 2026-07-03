@@ -1,0 +1,270 @@
+{
+  "area": {
+    "area_name": "Eagle Wall - Right",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.68112,
+          "lng": -113.0045
+        },
+        "name": "Prairie Dog",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "02c93009-3d34-5a92-8fff-bf60ad352c99"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.68112,
+          "lng": -113.0045
+        },
+        "name": "Overseer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0554a612-d255-592f-9374-9e1ec5bf710e"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12c/d"
+        },
+        "metadata": {
+          "lat": 42.68112,
+          "lng": -113.0045
+        },
+        "name": "Blood, Sweat, and Beers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "298eb788-587a-5279-b4bb-1dd968d99a69"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.68112,
+          "lng": -113.0045
+        },
+        "name": "Daydream Believer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3447583c-ac43-558a-99cc-276a96b4ad79"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.68112,
+          "lng": -113.0045
+        },
+        "name": "Good and Plenty",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3c5358eb-0e07-5ed6-b675-6e6079143d77"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.68112,
+          "lng": -113.0045
+        },
+        "name": "Father Time",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3d9a289d-26e3-5e2e-9fb8-5cae0098febc"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.68112,
+          "lng": -113.0045
+        },
+        "name": "The Disease",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5e80cb01-28ba-5dc5-bff7-ff9ce08dad53"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.68112,
+          "lng": -113.0045
+        },
+        "name": "Zippity-Do-Da",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7efb9888-a207-5e6e-ac62-ac512da61a6d"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.68112,
+          "lng": -113.0045
+        },
+        "name": "Bird of Prey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "85b2c398-de9d-5689-93c3-76a5513e965e"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 42.68112,
+          "lng": -113.0045
+        },
+        "name": "[Redacted]",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9f40f572-2fda-5dbf-b024-b063559bfd1f"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.68112,
+          "lng": -113.0045
+        },
+        "name": "Happy  Happy Joy Joy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ae9e8dc9-308d-5f16-a5d2-96098e31264d"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.68112,
+          "lng": -113.0045
+        },
+        "name": "Bladerunner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "db6ff908-4235-591f-91bf-dcdb3fff305a"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.68112,
+          "lng": -113.0045
+        },
+        "name": "Barney Rubble",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ec8f77a5-c785-5a9d-b013-483f685c4065"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68112,
+      "lng": -113.0045
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Eagle Wall",
+      "Eagle Wall - Right"
+    ],
+    "uuid": "8edc3c75-27e3-5f3b-aac9-fb57a83ab547"
+  },
+  "fetched_at": "2026-07-03T19:20:55.869952+00:00",
+  "parent_uuid": "fd25b180-b70e-5fc8-bd33-6bbc1a00e1a2"
+}

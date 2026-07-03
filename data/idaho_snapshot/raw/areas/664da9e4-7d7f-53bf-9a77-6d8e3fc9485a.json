@@ -1,0 +1,27 @@
+{
+  "area": {
+    "area_name": "Creekside Boulders",
+    "children": [
+      {
+        "area_name": "Creekside Bottom",
+        "uuid": "dda5828a-061a-59cf-8016-325c2533f777"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.20139,
+      "lng": -116.14969
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "High Valley",
+      "FR 643 Boulders",
+      "Creekside Boulders"
+    ],
+    "uuid": "664da9e4-7d7f-53bf-9a77-6d8e3fc9485a"
+  },
+  "fetched_at": "2026-07-03T19:20:25.267638+00:00",
+  "parent_uuid": "d93d32ab-72f5-5588-9267-3014213d7777"
+}

@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "Lakeside Boulders (The Rim Boulder)",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 44.85035,
+          "lng": -115.96186
+        },
+        "name": "Tantric Turmeric",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "226a64c4-50e9-59e5-8ba2-27b1d7f30a62"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 44.85035,
+          "lng": -115.96186
+        },
+        "name": "Jugless",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b58c00e1-433f-5cc2-81d2-76694c74d5db"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 44.85035,
+          "lng": -115.96186
+        },
+        "name": "Sex Move",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ce3af1c2-af9d-5f80-908d-bd3bd6286058"
+      }
+    ],
+    "metadata": {
+      "lat": 44.85035,
+      "lng": -115.96186
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "McCall Area",
+      "Jug Handle Bouldering",
+      "Lakeside Boulders (The Rim Boulder)"
+    ],
+    "uuid": "18d8686e-5cac-525f-99e2-e917e113997d"
+  },
+  "fetched_at": "2026-07-03T19:20:24.239820+00:00",
+  "parent_uuid": "3ff7e3be-4269-568f-bf10-8d2f8a474185"
+}

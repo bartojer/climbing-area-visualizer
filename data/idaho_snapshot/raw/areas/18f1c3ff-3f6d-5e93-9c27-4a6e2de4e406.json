@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "Bee Block",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 43.62876,
+          "lng": -116.13042
+        },
+        "name": "V is for Bee Venom",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "5983eb73-f0b8-52d2-b3c4-9f08ca7cc2c3"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 43.62876,
+          "lng": -116.13042
+        },
+        "name": "Hive Mind",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6211e02f-3cad-592e-9ad2-20bd4389448e"
+      },
+      {
+        "grades": {
+          "french": "4a",
+          "yds": "5.4"
+        },
+        "metadata": {
+          "lat": 43.62876,
+          "lng": -116.13042
+        },
+        "name": "Itty Bitty Wings",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "b0fa3f26-19d6-50bd-9912-bab32be80e06"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 43.62876,
+          "lng": -116.13042
+        },
+        "name": "Bee Block Direttissima",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "b2165186-d015-5764-ab11-10b6b3aa8d85"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-2"
+        },
+        "metadata": {
+          "lat": 43.62876,
+          "lng": -116.13042
+        },
+        "name": "Amber Alert",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cb9e5438-b0cb-5912-9826-cd5e76bac9c3"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 43.62876,
+          "lng": -116.13042
+        },
+        "name": "Bombus",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "ebe3e9f2-5623-5d77-a778-9190869a9180"
+      }
+    ],
+    "metadata": {
+      "lat": 43.62876,
+      "lng": -116.13042
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Rocky Canyon",
+      "Bee Block"
+    ],
+    "uuid": "18f1c3ff-3f6d-5e93-9c27-4a6e2de4e406"
+  },
+  "fetched_at": "2026-07-03T19:20:02.612547+00:00",
+  "parent_uuid": "6665047a-3ed6-58fc-9176-5988f33ac730"
+}

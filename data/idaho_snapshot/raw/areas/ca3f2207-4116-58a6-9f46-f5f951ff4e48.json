@@ -1,0 +1,118 @@
+{
+  "area": {
+    "area_name": "Little Italy",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.59653,
+          "lng": -114.38898
+        },
+        "name": "Little Italy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "10f73f2f-6a27-5d1d-b8ed-c5b6c7442284"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 42.59653,
+          "lng": -114.38898
+        },
+        "name": "Cheeks",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6a7bd78e-cadd-5bd0-99d7-66419fee287c"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.59653,
+          "lng": -114.38898
+        },
+        "name": "Olive Oil",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "80054407-23ff-5a03-b84c-816d854bb9e5"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 42.59653,
+          "lng": -114.38898
+        },
+        "name": "Mistral",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a1c480c3-e0a6-5750-a1ad-1a5d31466fd1"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 42.59653,
+          "lng": -114.38898
+        },
+        "name": "La Figa",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e173e284-d10f-5bf0-bf02-7cad92897791"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59653,
+      "lng": -114.38898
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake",
+      "Little Italy"
+    ],
+    "uuid": "ca3f2207-4116-58a6-9f46-f5f951ff4e48"
+  },
+  "fetched_at": "2026-07-03T19:20:26.948638+00:00",
+  "parent_uuid": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea"
+}

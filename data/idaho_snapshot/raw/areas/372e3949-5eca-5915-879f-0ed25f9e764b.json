@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "Troll Hole (Gray Slab)",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.9603,
+          "lng": -113.44393
+        },
+        "name": "Little Tickler",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "17b542cf-3d6d-5436-a1d2-1bf7e2d37b49"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 43.9603,
+          "lng": -113.44393
+        },
+        "name": "Unnamed Middle",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5d0aef07-200a-5801-9338-1bc1b4a139df"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.9603,
+          "lng": -113.44393
+        },
+        "name": "Unnamed left",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f2075b4a-ae72-583d-93f9-21d5eae6cf36"
+      }
+    ],
+    "metadata": {
+      "lat": 43.9603,
+      "lng": -113.44393
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Pass Creek Canyon",
+      "Troll Hole (Gray Slab)"
+    ],
+    "uuid": "372e3949-5eca-5915-879f-0ed25f9e764b"
+  },
+  "fetched_at": "2026-07-03T19:20:23.037160+00:00",
+  "parent_uuid": "06fb1d1f-3682-592c-afd2-4aaa0fec8135"
+}

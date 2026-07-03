@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Ramshorn Canyon",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 43.83661,
+          "lng": -113.28541
+        },
+        "name": "The High Lonesome",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ef873cd5-5ccc-571a-9fa4-c1716b48b6ea"
+      }
+    ],
+    "metadata": {
+      "lat": 43.83661,
+      "lng": -113.28541
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Ramshorn Canyon"
+    ],
+    "uuid": "a278ffca-bf12-53e5-82fa-43051be4adcc"
+  },
+  "fetched_at": "2026-07-03T19:19:57.518343+00:00",
+  "parent_uuid": "74992ab8-2456-5299-9b77-355c41f08e90"
+}

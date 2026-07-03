@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Grave Peak",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 46.39596,
+          "lng": -114.73031
+        },
+        "name": "North Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "77854c03-873d-5513-8304-09a60acaa9b2"
+      }
+    ],
+    "metadata": {
+      "lat": 46.39596,
+      "lng": -114.73031
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Bitterroot Mountains",
+      "Grave Peak"
+    ],
+    "uuid": "f75fb731-e4c8-5636-ad80-d30c3d371325"
+  },
+  "fetched_at": "2026-07-03T19:20:15.741060+00:00",
+  "parent_uuid": "2ca45daa-bf1a-5c24-8087-4ca55ccfa863"
+}

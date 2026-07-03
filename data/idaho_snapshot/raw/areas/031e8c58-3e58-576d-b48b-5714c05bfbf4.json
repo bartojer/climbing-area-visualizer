@@ -1,0 +1,30 @@
+{
+  "area": {
+    "area_name": "Gunsight Peak",
+    "children": [
+      {
+        "area_name": "North Face Gunsight Peak",
+        "uuid": "c397109e-52de-58df-aada-a433e1754481"
+      },
+      {
+        "area_name": "East Face of Gunsight Peak",
+        "uuid": "769aac49-45b8-591b-869e-70ad0b474ead"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 48.58484,
+      "lng": -116.693605
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Selkirk Crest, The",
+      "Gunsight Peak"
+    ],
+    "uuid": "031e8c58-3e58-576d-b48b-5714c05bfbf4"
+  },
+  "fetched_at": "2026-07-03T19:20:12.784309+00:00",
+  "parent_uuid": "ad2a37f4-8c08-5e60-910d-bfbb1b703748"
+}

@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "South Fork Canyon",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.8709,
+      "lng": -112.4476
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "South Fork Canyon"
+    ],
+    "uuid": "977b82ad-8d21-533e-badf-edc8e35e217b"
+  },
+  "fetched_at": "2026-07-03T19:20:18.705095+00:00",
+  "parent_uuid": "97e572f4-a0e6-55fa-aa4d-4aedf4dee8a6"
+}

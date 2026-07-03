@@ -1,0 +1,30 @@
+{
+  "area": {
+    "area_name": "Eagle Wall",
+    "children": [
+      {
+        "area_name": "Eagle Wall - Right",
+        "uuid": "8edc3c75-27e3-5f3b-aac9-fb57a83ab547"
+      },
+      {
+        "area_name": "Eagle Wall - Left & Center",
+        "uuid": "13e0d04f-c628-550c-827b-2de7975010e9"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.68142,
+      "lng": -113.004475
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Eagle Wall"
+    ],
+    "uuid": "fd25b180-b70e-5fc8-bd33-6bbc1a00e1a2"
+  },
+  "fetched_at": "2026-07-03T19:20:19.989098+00:00",
+  "parent_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+}

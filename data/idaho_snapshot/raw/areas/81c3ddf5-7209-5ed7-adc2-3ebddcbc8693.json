@@ -1,0 +1,81 @@
+{
+  "area": {
+    "area_name": "6. Far South",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.82818,
+          "lng": -112.4073
+        },
+        "name": "Black Hook",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1a3bbbaa-7f83-560b-96b2-4cf709ab0d51"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.82818,
+          "lng": -112.4073
+        },
+        "name": "Ghost Hands",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "20ee8d2c-d76b-59ad-b9f3-e04d6f9ccd2f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.82818,
+          "lng": -112.4073
+        },
+        "name": "Firehouse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b8a5900d-9a8a-5e80-a5dc-c777867ee620"
+      }
+    ],
+    "metadata": {
+      "lat": 42.82818,
+      "lng": -112.4073
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Tumbleweeds, The",
+      "Main Corridor",
+      "6. Far South"
+    ],
+    "uuid": "81c3ddf5-7209-5ed7-adc2-3ebddcbc8693"
+  },
+  "fetched_at": "2026-07-03T19:20:58.781400+00:00",
+  "parent_uuid": "86772cd4-58b8-5ce0-ae51-96fb734f8b16"
+}

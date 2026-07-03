@@ -1,0 +1,174 @@
+{
+  "area": {
+    "area_name": "Tragic Alley",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.60216,
+          "lng": -114.42856
+        },
+        "name": "Unicorn Glue Factory",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "020aed3c-c137-5417-bb76-dfa5dee1676d"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.60216,
+          "lng": -114.42856
+        },
+        "name": "Vomito de Gatito",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1f9c168d-1bc3-5ecd-bf38-2c23ed1ceb0f"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.60216,
+          "lng": -114.42856
+        },
+        "name": "Forest Fire Picnic",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "40ac9ff6-5576-5c82-984d-0d9981993139"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.60216,
+          "lng": -114.42856
+        },
+        "name": "Leukemia for Lollipops",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6046d052-8070-586a-a57a-16248ac6054d"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.60216,
+          "lng": -114.42856
+        },
+        "name": "Chestnuts Roasting on a Dumpster Fire",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "89b31f76-21ad-5d20-82c2-79dab45b5993"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.60216,
+          "lng": -114.42856
+        },
+        "name": "Shitty Kitty Litter Glitter",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bca4282f-4282-5398-aafc-ee97bcbd0711"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.60216,
+          "lng": -114.42856
+        },
+        "name": "Bulging Bedbug Bank",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d33dc2a7-b9f8-5255-b2f6-e4fbfdd1b8a4"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.60216,
+          "lng": -114.42856
+        },
+        "name": "Presidential Pussygrabber",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e3440aed-2447-5a58-9271-662dadb72177"
+      }
+    ],
+    "metadata": {
+      "lat": 42.60216,
+      "lng": -114.42856
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Tragic Alley"
+    ],
+    "uuid": "bf475ee1-94c2-597f-8f8a-6f2acef95ecb"
+  },
+  "fetched_at": "2026-07-03T19:20:05.566674+00:00",
+  "parent_uuid": "33ef9968-1363-5930-96e6-07b124cace10"
+}

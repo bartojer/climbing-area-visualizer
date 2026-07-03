@@ -1,0 +1,43 @@
+{
+  "area": {
+    "area_name": "Upper Comp Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.1359,
+          "lng": -113.6689
+        },
+        "name": "Sancho Rama",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7bcfb39b-0114-5135-9bb0-d24fdcf033a2"
+      }
+    ],
+    "metadata": {
+      "lat": 42.1359,
+      "lng": -113.6689
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "Comp Rock",
+      "Upper Comp Rock"
+    ],
+    "uuid": "4d65bba2-5a84-5b3e-9753-800a963e5342"
+  },
+  "fetched_at": "2026-07-03T19:20:58.084137+00:00",
+  "parent_uuid": "17364357-af19-5c53-9397-9f4f8da25523"
+}

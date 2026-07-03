@@ -1,0 +1,23 @@
+{
+  "area": {
+    "area_name": "Parasite Wall",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 45.82036,
+      "lng": -115.85298
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "South Fork of the Clearwater",
+      "Lightning Dome",
+      "Lightning Dome - Left Side",
+      "Parasite Wall"
+    ],
+    "uuid": "dd6c40dd-2650-5c97-8f68-2b32b0829a43"
+  },
+  "fetched_at": "2026-07-03T19:20:56.568285+00:00",
+  "parent_uuid": "05545efe-f26a-561c-9a78-e7cee62e121d"
+}

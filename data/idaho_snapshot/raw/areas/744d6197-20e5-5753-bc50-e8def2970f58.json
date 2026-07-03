@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Mount Breitenbach - North Face",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 44.06753,
+          "lng": -113.67213
+        },
+        "name": "Cowboy Poetry",
+        "type": {
+          "bouldering": null,
+          "mixed": true,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1c2d7a8b-c432-5f8f-b277-c5b336a2e0e6"
+      }
+    ],
+    "metadata": {
+      "lat": 44.06753,
+      "lng": -113.67213
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Mount Breitenbach - North Face"
+    ],
+    "uuid": "744d6197-20e5-5753-bc50-e8def2970f58"
+  },
+  "fetched_at": "2026-07-03T19:19:57.894867+00:00",
+  "parent_uuid": "74992ab8-2456-5299-9b77-355c41f08e90"
+}

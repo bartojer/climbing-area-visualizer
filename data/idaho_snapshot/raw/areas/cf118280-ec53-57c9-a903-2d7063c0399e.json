@@ -1,0 +1,423 @@
+{
+  "area": {
+    "area_name": "2. Main Section",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Out of the Furnace",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "00b9ee07-a903-59a3-b390-ba26b7801d62"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Kamehameha Roof",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1cca2e02-04e0-5377-b207-f03ee194493d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Famous Potatoes",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2242cd90-97b6-5de5-b4d5-4f9a744f8352"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Salamander Send Off",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "25fa597a-371b-5cd6-a95c-a648e2bcb381"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Sagre Del Tigre",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "31f4d106-e40b-53f2-bbff-6c6e7c91cd34"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Oreo Blaster",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3320d0e4-fbff-5d11-b742-28318391c68c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Sangre Directo",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "37ff3153-b76f-5291-aa67-bb8388021fe0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Senorita",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7318e20c-443e-5b3a-9c1a-76d65c5cc3a9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Lion's Den",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "75062830-38ed-5bdd-a019-8ea75a32e196"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Punji Spikes",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "756b977b-a4c9-51b6-8644-d227a1a1260f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "The Illusionist",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "851d06bf-9463-5b61-abfd-843d4ecc129f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Bear Grab",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9a5763d1-f5f5-5dcd-8363-cc6cf0bd3a65"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6-"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Dragonfly Tattoo",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a92d0ce0-c134-536e-9436-ecd6989bfb5d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Knees on Wheels",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c521b1ed-f27a-5bb9-aab4-7b11680e973b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Covid Crack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d422de10-f00a-58af-a72e-95454bdd2039"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Panda Watch!",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dc13b22a-0a24-59df-beb4-9b9d9c89ca5b"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "The Bengali",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e863607b-ea82-586b-a0cd-ce92e0efbede"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Band From Idaho",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ebf41cfb-fc38-53db-abea-7e0a805c7404"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Loss Of Control",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f0609e43-9317-5b20-baae-6fb9464a1a9a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Svety Balls",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f1611bd3-f949-5e89-843e-2f3ff1697435"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.82884,
+          "lng": -112.40798
+        },
+        "name": "Tumble In The Weeds",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f2f3c957-a42f-5832-a58c-b2aafdd8cd65"
+      }
+    ],
+    "metadata": {
+      "lat": 42.82884,
+      "lng": -112.40798
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Tumbleweeds, The",
+      "Main Corridor",
+      "2. Main Section"
+    ],
+    "uuid": "cf118280-ec53-57c9-a903-2d7063c0399e"
+  },
+  "fetched_at": "2026-07-03T19:20:59.063649+00:00",
+  "parent_uuid": "86772cd4-58b8-5ce0-ae51-96fb734f8b16"
+}

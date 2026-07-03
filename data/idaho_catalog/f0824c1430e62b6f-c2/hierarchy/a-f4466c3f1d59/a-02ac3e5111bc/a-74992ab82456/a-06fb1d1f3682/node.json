@@ -1,0 +1,80 @@
+{
+  "node_id": "06fb1d1f-3682-592c-afd2-4aaa0fec8135",
+  "source_area_uuid": "06fb1d1f-3682-592c-afd2-4aaa0fec8135",
+  "parent_id": "74992ab8-2456-5299-9b77-355c41f08e90",
+  "name": "Pass Creek Canyon",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Lost River Range",
+    "Pass Creek Canyon"
+  ],
+  "child_ids": [
+    "372e3949-5eca-5915-879f-0ed25f9e764b",
+    "3cebb5a0-b3ba-5e98-9d33-b7cb90b0d9aa",
+    "423acf68-5980-5c81-be75-cc6a2a921a31",
+    "4a0e9f9d-1d0c-5289-9146-20a536cefe45"
+  ],
+  "runtime_child_ids": [
+    "372e3949-5eca-5915-879f-0ed25f9e764b",
+    "3cebb5a0-b3ba-5e98-9d33-b7cb90b0d9aa",
+    "423acf68-5980-5c81-be75-cc6a2a921a31",
+    "4a0e9f9d-1d0c-5289-9146-20a536cefe45"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 10,
+  "included_count": 10,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.9537375,
+  "longitude": -113.44405499999999,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.4457,
+    43.94034,
+    -113.4412,
+    43.96066
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 13,
+  "icon_id": "chart-c0130e910e7b78f8"
+}

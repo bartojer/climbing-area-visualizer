@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "Left Side, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.9876,
+          "lng": -113.49358
+        },
+        "name": "The Extortionist",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5197f1fe-cee2-5050-9dc6-c2a8fc41ed52"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.9876,
+          "lng": -113.49358
+        },
+        "name": "Fourth route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "57bd3c6e-6b45-551b-a868-d8ef002a5289"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.9876,
+          "lng": -113.49358
+        },
+        "name": "Center Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "960bf667-daf2-54d9-be44-5acc07869c38"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.9876,
+          "lng": -113.49358
+        },
+        "name": "Fifth route (duplicate please delete)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a3e2ce8b-a34d-57d0-b87f-1dc7af01e440"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.9876,
+          "lng": -113.49358
+        },
+        "name": "Fifth route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a9cb03bb-7acd-55ff-ba48-10d136c46a88"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 43.9876,
+          "lng": -113.49358
+        },
+        "name": "Feature Creep",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d32a45b8-5be7-5452-8748-2f21899000e9"
+      }
+    ],
+    "metadata": {
+      "lat": 43.9876,
+      "lng": -113.49358
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Bear Creek Wall",
+      "Left Side, The"
+    ],
+    "uuid": "3a7e3872-d7f2-5060-a8b5-74908498b732"
+  },
+  "fetched_at": "2026-07-03T19:20:23.606753+00:00",
+  "parent_uuid": "7498becc-451e-5984-b08b-2d04a9d5f36f"
+}

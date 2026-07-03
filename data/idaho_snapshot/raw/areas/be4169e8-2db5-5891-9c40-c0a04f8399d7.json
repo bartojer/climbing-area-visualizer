@@ -1,0 +1,66 @@
+{
+  "area": {
+    "area_name": "South Hills",
+    "children": [
+      {
+        "area_name": "True Grit",
+        "uuid": "68d4a30d-1580-51c7-a6d6-42551e2c86d3"
+      },
+      {
+        "area_name": "Stonehenge -CLOSED TO CLIMBING!!",
+        "uuid": "53a51618-f378-5391-909b-267421f64227"
+      },
+      {
+        "area_name": "Sourcerer's Stone - CLOSED TO CLIMBING!!",
+        "uuid": "bc70514b-4c2a-5c43-8caf-923c2df7d22f"
+      },
+      {
+        "area_name": "Sandcastle, The",
+        "uuid": "af6106cc-4474-53dd-8bac-a9deb0529fe0"
+      },
+      {
+        "area_name": "Purcy's Pillar",
+        "uuid": "0ddeb273-10dd-53b0-8916-a7b0ad29f54c"
+      },
+      {
+        "area_name": "Jug Wall - CLOSED TO CLIMBING!!",
+        "uuid": "91540e09-bc5b-5473-a5a8-b75d69c82394"
+      },
+      {
+        "area_name": "Flaring Chosswidth Tower - CLOSED TO CLIMBING!!",
+        "uuid": "572b3fcf-fec5-5fa1-b967-26c69f8de058"
+      },
+      {
+        "area_name": "Duke Complex, The",
+        "uuid": "9d77b94a-b2f0-529b-9aae-115164a56d44"
+      },
+      {
+        "area_name": "Chamber of Secrets - CLOSED TO CLIMBING!!",
+        "uuid": "871f3980-017a-56d9-98fa-b98a61645fb0"
+      },
+      {
+        "area_name": "Bracksiek's Pillar",
+        "uuid": "741268e0-09cc-5a73-b56c-4d371f7ed55b"
+      },
+      {
+        "area_name": "Blarney Stone - CLOSED TO CLIMBING!!, The",
+        "uuid": "44311394-491e-5cff-af5c-b9d59d0df67f"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.133244545454545,
+      "lng": -113.6737209090909
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "South Hills"
+    ],
+    "uuid": "be4169e8-2db5-5891-9c40-c0a04f8399d7"
+  },
+  "fetched_at": "2026-07-03T19:20:11.864219+00:00",
+  "parent_uuid": "fa4cb753-db92-5c55-a1c5-a6d400b57edd"
+}

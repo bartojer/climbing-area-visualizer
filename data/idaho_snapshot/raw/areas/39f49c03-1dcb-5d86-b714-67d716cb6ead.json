@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Nausea Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.04138,
+          "lng": -113.71662
+        },
+        "name": "Stagefright",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3e7a6b06-2664-5064-9e54-b8f01b43ef87"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.04138,
+          "lng": -113.71662
+        },
+        "name": "Barf Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ab75351d-6d82-5fe3-9573-0de45a822f5e"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10c/d"
+        },
+        "metadata": {
+          "lat": 42.04138,
+          "lng": -113.71662
+        },
+        "name": "Unknown",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "fdc6f4be-b757-5664-9a97-b1062ebc39b7"
+      }
+    ],
+    "metadata": {
+      "lat": 42.04138,
+      "lng": -113.71662
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Nausea Wall"
+    ],
+    "uuid": "39f49c03-1dcb-5d86-b714-67d716cb6ead"
+  },
+  "fetched_at": "2026-07-03T19:20:08.334006+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

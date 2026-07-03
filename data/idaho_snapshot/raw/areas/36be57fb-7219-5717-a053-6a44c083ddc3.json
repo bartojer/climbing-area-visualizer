@@ -1,0 +1,27 @@
+{
+  "area": {
+    "area_name": "Aquatic Complex/Zoo",
+    "children": [
+      {
+        "area_name": "Zoo York Boulder",
+        "uuid": "2057c73e-a76c-598e-ada2-9923f70d6e3c"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.84034,
+      "lng": -112.42033
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Ross Park Bouldering",
+      "Aquatic Complex/Zoo"
+    ],
+    "uuid": "36be57fb-7219-5717-a053-6a44c083ddc3"
+  },
+  "fetched_at": "2026-07-03T19:20:53.995721+00:00",
+  "parent_uuid": "42e8f463-4dfc-51da-9161-42cacd85f3db"
+}

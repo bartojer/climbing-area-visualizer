@@ -1,0 +1,156 @@
+{
+  "area": {
+    "area_name": "Parking Lot Rock - East",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72222
+        },
+        "name": "Tow Away Zone",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "12572117-a93a-5f2c-992a-41aef08623e1"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72222
+        },
+        "name": "Spud Meets Hammerhead",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "37934838-f102-58e9-8c5b-dc15972ae33b"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72222
+        },
+        "name": "Cougar Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3c3c20f1-7f22-53bb-ab7c-3765dfea0af6"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72222
+        },
+        "name": "Stress Fracture",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9bb41d91-61f3-514f-be84-3a53650f49fe"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10c/d"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72222
+        },
+        "name": "Just Another Pretty Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "aaec0c6b-7479-5ab1-bc2a-60d36c5a94c6"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72222
+        },
+        "name": "Beauty and the Beast",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ac9e41ae-33cc-5cef-9069-a9bddce765ca"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72222
+        },
+        "name": "Funky Bolt",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e447d3bd-7272-5e84-a9e5-fc65d2bfefca"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08342,
+      "lng": -113.72222
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Parking Lot Rock",
+      "Parking Lot Rock - East"
+    ],
+    "uuid": "0022e0b9-b1cd-5309-996d-009b1f888ade"
+  },
+  "fetched_at": "2026-07-03T19:20:28.727204+00:00",
+  "parent_uuid": "d0354d7c-706f-5def-89b0-a411d217be01"
+}

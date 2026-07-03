@@ -1,0 +1,118 @@
+{
+  "area": {
+    "area_name": "Funky Buddha Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 45.383,
+          "lng": -116.45447
+        },
+        "name": "Voice of the Voiceless",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1e354b03-e1e7-55c8-8f4a-00770d1cff60"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 45.383,
+          "lng": -116.45447
+        },
+        "name": "What Is, Is",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "45ca1bb6-f38e-5d3a-b14c-b79d7ca0c86c"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 45.383,
+          "lng": -116.45447
+        },
+        "name": "Rage Against the Janine",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "652b4cbc-6d09-50b1-93e3-eab93d8f4887"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 45.383,
+          "lng": -116.45447
+        },
+        "name": "Funky Buddha",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "88a5a148-72d6-5a5e-9e22-3895bc578486"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 45.383,
+          "lng": -116.45447
+        },
+        "name": "Misty and Dale's Excellent Adventure",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ec332ee5-8da2-5649-86d6-751b8887a826"
+      }
+    ],
+    "metadata": {
+      "lat": 45.383,
+      "lng": -116.45447
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Riggins Limestone",
+      "Projects, The",
+      "Funky Buddha Area"
+    ],
+    "uuid": "3e3e0a10-b755-59ac-81ce-8d6313dce262"
+  },
+  "fetched_at": "2026-07-03T19:20:24.556993+00:00",
+  "parent_uuid": "1513c56c-d3b1-5a01-87f9-34c9a545ee4a"
+}

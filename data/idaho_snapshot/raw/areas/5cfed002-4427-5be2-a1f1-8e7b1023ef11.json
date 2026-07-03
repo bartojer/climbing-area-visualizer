@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Mount Heyburn",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 44.10101,
+          "lng": -114.9762
+        },
+        "name": "Stur Chimney",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "88283ce2-f2ae-5fc1-b2d8-8b6f3a83c901"
+      }
+    ],
+    "metadata": {
+      "lat": 44.10101,
+      "lng": -114.9762
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Sawtooth Range, The",
+      "Mount Heyburn"
+    ],
+    "uuid": "5cfed002-4427-5be2-a1f1-8e7b1023ef11"
+  },
+  "fetched_at": "2026-07-03T19:19:58.523679+00:00",
+  "parent_uuid": "8266fe69-367d-5b54-85ff-1179675b468e"
+}

@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Outer Rim",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 42.68431,
+          "lng": -112.97913
+        },
+        "name": "Space Force",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7797fdf8-6914-5d84-937b-b7b9e4a47788"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.68431,
+          "lng": -112.97913
+        },
+        "name": "Stellar Abyss",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c220bcf5-9e01-5b6d-9c11-346fc2ded1dc"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68431,
+      "lng": -112.97913
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Outer Rim"
+    ],
+    "uuid": "5c1d44ec-881f-5460-82de-31d384dc6c00"
+  },
+  "fetched_at": "2026-07-03T19:20:52.587655+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

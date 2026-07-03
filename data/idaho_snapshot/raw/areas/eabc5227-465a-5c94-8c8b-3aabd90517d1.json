@@ -1,0 +1,29 @@
+{
+  "area": {
+    "area_name": "Palisades Creek",
+    "children": [
+      {
+        "area_name": "Weeping Cave",
+        "uuid": "924e0d2b-671c-5209-9109-e754cc2be100"
+      },
+      {
+        "area_name": "Pines, The",
+        "uuid": "0f716076-9cc5-5761-846d-f1eae7a72c7f"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.389675,
+      "lng": -111.2208
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Palisades Creek"
+    ],
+    "uuid": "eabc5227-465a-5c94-8c8b-3aabd90517d1"
+  },
+  "fetched_at": "2026-07-03T19:19:54.670321+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

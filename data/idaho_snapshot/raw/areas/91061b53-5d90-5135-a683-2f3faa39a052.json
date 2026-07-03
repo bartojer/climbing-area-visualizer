@@ -1,0 +1,364 @@
+{
+  "area": {
+    "area_name": "Elephant's Perch, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "Direct Beckey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "164bed72-6da3-5444-9dbc-3d10a53f0783"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "Sunrise Book",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2017321e-377a-5bae-b897-8a2db9834551"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "The Fine Line",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2e3ff81c-1539-53f5-b63d-f010decbb303"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "Unknown",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "321c546d-82d9-5f69-aa19-81b089b7cccd"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "Mountaineer's Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3d5e65f5-8dcf-5cb0-be85-ca6490c0b4b2"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "Mojo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "4a6a83dd-c0d3-58ac-b39a-aabd9488ac8f"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "Chasing the Dragon",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "542fe521-9d99-5320-bc70-5fceb1360ef1"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "Divine Guidance",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6802da38-daf2-59d9-a7d9-81dd96b16cc4"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "The Thorn Bush",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "715563e2-f04c-50ec-b1c7-19d33e32d835"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "Trunkline",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7d4beda9-6d1e-580c-87d6-4fcacb99d500"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "Splittgerber-March Direct",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "88194ae5-1791-5b5a-845a-a74f239ed43e"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13-"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "Boomers Story",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "898a5939-c42e-5b1f-b49b-9e543b680715"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "Wendy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8a1c4f40-f145-560d-a69c-cef5635c94ba"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "E.P. Arete",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9ead4272-7f4a-54dc-99d8-53635009876e"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "Original Beckey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "aa49ac16-a0c6-50e1-9e8a-474d0590f683"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "Myopia",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "adbf2793-c106-540f-a3af-bf96f7f2beb1"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "Astro Elephant",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b44d05a3-5655-565f-be70-8c338d28e083"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 44.06857,
+          "lng": -114.97445
+        },
+        "name": "Sideline",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "eb3e77bf-cba9-5d34-b9d0-912ad5e98578"
+      }
+    ],
+    "metadata": {
+      "lat": 44.06857,
+      "lng": -114.97445
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Sawtooth Range, The",
+      "Elephant's Perch, The"
+    ],
+    "uuid": "91061b53-5d90-5135-a683-2f3faa39a052"
+  },
+  "fetched_at": "2026-07-03T19:19:59.113862+00:00",
+  "parent_uuid": "8266fe69-367d-5b54-85ff-1179675b468e"
+}

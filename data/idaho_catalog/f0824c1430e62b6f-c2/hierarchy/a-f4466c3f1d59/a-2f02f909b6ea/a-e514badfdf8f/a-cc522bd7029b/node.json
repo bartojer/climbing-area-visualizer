@@ -1,0 +1,74 @@
+{
+  "node_id": "cc522bd7-029b-59a8-9375-8994027d3a4e",
+  "source_area_uuid": "cc522bd7-029b-59a8-9375-8994027d3a4e",
+  "parent_id": "e514badf-df8f-53a6-bfb3-917122c37528",
+  "name": "Brush Lake crags",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Boundary County Climbing Areas",
+    "Brush Lake crags"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 5,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 3,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 5,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 3,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 9,
+  "candidate_count": 9,
+  "included_count": 8,
+  "direct_exclusions": {
+    "bouldering": 1
+  },
+  "exclusions": {
+    "bouldering": 1
+  },
+  "latitude": 48.89701,
+  "longitude": -116.32991,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.32991,
+    48.89701,
+    -116.32991,
+    48.89701
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 9,
+  "max_zoom": 17,
+  "icon_id": "chart-bcb5e1c94241a8de"
+}

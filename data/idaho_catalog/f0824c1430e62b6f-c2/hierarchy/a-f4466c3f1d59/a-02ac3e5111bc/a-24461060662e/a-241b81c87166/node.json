@@ -1,0 +1,70 @@
+{
+  "node_id": "241b81c8-7166-54c5-a9c0-d1c3b1218c19",
+  "source_area_uuid": "241b81c8-7166-54c5-a9c0-d1c3b1218c19",
+  "parent_id": "24461060-662e-5615-8e14-dbc0132a0f8d",
+  "name": "Roadside Crag",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Trail Creek - Sun Valley, Idaho",
+    "Roadside Crag"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 0,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.80739,
+  "longitude": -114.25852,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.25852,
+    43.80739,
+    -114.25852,
+    43.80739
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

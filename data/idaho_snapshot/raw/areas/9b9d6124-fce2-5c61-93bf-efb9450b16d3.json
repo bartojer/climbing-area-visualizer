@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Meadow Muffin - Cyclops",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.0842,
+          "lng": -113.7082
+        },
+        "name": "Too Cool For The Cobbler",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "02ebda63-c335-5e8a-b528-bd36f28abbef"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.0842,
+          "lng": -113.7082
+        },
+        "name": "Under Toucan's Nose",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "59e6444d-f6be-5ea4-b49c-38454b1617d5"
+      }
+    ],
+    "metadata": {
+      "lat": 42.0842,
+      "lng": -113.7082
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Meadow Muffin - Cyclops"
+    ],
+    "uuid": "9b9d6124-fce2-5c61-93bf-efb9450b16d3"
+  },
+  "fetched_at": "2026-07-03T19:20:08.697244+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

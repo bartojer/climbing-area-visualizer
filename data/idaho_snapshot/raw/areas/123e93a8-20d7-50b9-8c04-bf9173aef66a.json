@@ -1,0 +1,384 @@
+{
+  "area": {
+    "area_name": "Funny Business Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "Just For Laughs",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "00b363b3-dae2-5077-a1c8-116e5f50aff9"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "Hee Haw",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "16f9eaf9-1a36-5c46-a398-bc6bbbe90150"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "Good For A Laugh Or Two",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "20718428-e51c-5d8c-9b98-4e970f04a232"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "Giggles",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "25bab490-6f8e-534e-b283-15e86590f9cc"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "Joke'em if They Can't Take a Fuck",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6218b0af-87e2-50a6-b0e1-ca1cf7789d7e"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "Jokes On You",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "65ad4ea0-95bd-5870-8a1c-39e6f34423bc"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9-"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "No Laughing Matter",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "75334e7e-4ac0-5b07-8800-7f7ff61399ba"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "Kamikaze",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7f1e8b3b-b7d2-591e-904e-dc105fc7f6c5"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "Stand-Up Comedy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8566daf1-11cb-5f27-afb5-8ed2c62b60a0"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "Kermit The Frog",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8d7db0be-c913-5aa2-9667-06f8ce8a19d1"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "Vegematic",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9ba49ec4-d7a9-5f17-8f6e-ae35538eb524"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "The Improv",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a2601587-47c4-527a-90f7-d1a681b68bf4"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "What a Crack Up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "a29f4d4a-1d0f-59e6-aee9-2e3e15432082"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "Die Laughing",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "a3ce27b4-811e-5b9b-870b-ba2bd79fb051"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "Funny Business",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ab2253c7-d77f-528d-80a2-f0d1d3a756b0"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "Sick Humor",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b7b593ca-f088-5152-8340-c8bc7a73c4b9"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "The Punchline",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ebffab5d-1802-5794-9f69-e0205dbf4160"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "Yuk It Up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f08bce1c-b196-5dee-a15a-9c126c46b30f"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.6827,
+          "lng": -113.00584
+        },
+        "name": "Slab Stick",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fe40f2a7-01d9-5310-bc71-210e8227f2de"
+      }
+    ],
+    "metadata": {
+      "lat": 42.6827,
+      "lng": -113.00584
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Funny Business Area",
+      "Funny Business Wall"
+    ],
+    "uuid": "123e93a8-20d7-50b9-8c04-bf9173aef66a"
+  },
+  "fetched_at": "2026-07-03T19:20:55.869952+00:00",
+  "parent_uuid": "ef18e865-f8b2-5e85-a63a-3a1b6ac7d160"
+}

@@ -1,0 +1,193 @@
+{
+  "area": {
+    "area_name": "Practice Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "3",
+          "yds": "5.2"
+        },
+        "metadata": {
+          "lat": 42.07125,
+          "lng": -113.70772
+        },
+        "name": "Beginner Slab",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "36e6dc15-a8ea-5402-9de3-37a90fd052a9"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.07125,
+          "lng": -113.70772
+        },
+        "name": "First Lead",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5509d012-58b6-584a-9654-e4be84eed538"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.07125,
+          "lng": -113.70772
+        },
+        "name": "Touchy Feely",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "58e43300-a74f-5b43-b6ce-227c43ea61a0"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.07125,
+          "lng": -113.70772
+        },
+        "name": "Topropes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "7abdeb5f-59a1-5a1a-9494-3816b7490970"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.07125,
+          "lng": -113.70772
+        },
+        "name": "Far Left",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "a4701445-c1d8-50e1-a2e5-7541b5f42442"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.07125,
+          "lng": -113.70772
+        },
+        "name": "Little Problem",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "ae3cd5cb-7d74-58b0-b863-3b8aaadba774"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.07125,
+          "lng": -113.70772
+        },
+        "name": "Original Left",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "aff23880-4587-5405-b1cb-99e058f9ba10"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.07125,
+          "lng": -113.70772
+        },
+        "name": "Groove",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "dce18539-0ce6-5f98-9d5e-29ebd1d56436"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.07125,
+          "lng": -113.70772
+        },
+        "name": "Step Left",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "e3511501-166e-5c6b-a786-863533f98b06"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07125,
+      "lng": -113.70772
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Practice Rock"
+    ],
+    "uuid": "fb387c83-df77-5eb3-9cab-946534c75ae1"
+  },
+  "fetched_at": "2026-07-03T19:20:07.783463+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

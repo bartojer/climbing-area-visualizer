@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Mt. Borah",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "1-",
+          "yds": "3rd"
+        },
+        "metadata": {
+          "lat": 44.13762,
+          "lng": -113.78038
+        },
+        "name": "Southwest Ridge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "152cbabb-04b9-5797-aad4-1c3385f6a16e"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 44.13762,
+          "lng": -113.78038
+        },
+        "name": "MullladyMillsap",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "35a96134-39b9-53ab-b140-b550f367a23f"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 44.13762,
+          "lng": -113.78038
+        },
+        "name": "Psycho Therapy",
+        "type": {
+          "bouldering": null,
+          "mixed": true,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "48636ec8-d204-5bad-ae11-051d762b9151"
+      }
+    ],
+    "metadata": {
+      "lat": 44.13762,
+      "lng": -113.78038
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Mt. Borah"
+    ],
+    "uuid": "a6813b74-2eff-58a2-9fbd-8dc5e399ce72"
+  },
+  "fetched_at": "2026-07-03T19:19:57.518343+00:00",
+  "parent_uuid": "74992ab8-2456-5299-9b77-355c41f08e90"
+}

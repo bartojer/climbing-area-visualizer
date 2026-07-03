@@ -1,0 +1,175 @@
+{
+  "area": {
+    "area_name": "11. Stone Temple",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 43.722,
+          "lng": -113.07765
+        },
+        "name": "Papa Was a Rolling Stone",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1ff7db64-1230-539b-9908-b20570bac1a9"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 43.722,
+          "lng": -113.07765
+        },
+        "name": "Hold On Loosely But Don't Let Go",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2e474fef-8679-51bf-ad2e-17294c754215"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 43.722,
+          "lng": -113.07765
+        },
+        "name": "Perdida",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7b0783c0-4866-52dc-b924-fd15ba076275"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 43.722,
+          "lng": -113.07765
+        },
+        "name": "STP (Stone Temple Pilots)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a8a296ca-a51f-5083-b1eb-5eadbebef507"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 43.722,
+          "lng": -113.07765
+        },
+        "name": "Riders On The Storm",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "abbc7203-d204-5205-b0cb-bfe710f9c2ec"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.722,
+          "lng": -113.07765
+        },
+        "name": "Creep",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ac5323e4-820c-56e0-addc-b129273358b6"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.722,
+          "lng": -113.07765
+        },
+        "name": "The Art of Letting Go",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ebfa3710-a68a-5c2d-acd2-34994fed359d"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.722,
+          "lng": -113.07765
+        },
+        "name": "Tiny Dancer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ef707a8f-9ea6-5b05-b4a0-c2a1d903d053"
+      }
+    ],
+    "metadata": {
+      "lat": 43.722,
+      "lng": -113.07765
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Mortal Earth",
+      "11. Stone Temple"
+    ],
+    "uuid": "ba511b94-44d1-5efa-bfc2-ecffef0d4c7a"
+  },
+  "fetched_at": "2026-07-03T19:20:22.157646+00:00",
+  "parent_uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+}

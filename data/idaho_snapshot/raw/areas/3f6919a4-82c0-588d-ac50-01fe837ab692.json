@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Bell Mountain",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "3+",
+          "yds": "5.3"
+        },
+        "metadata": {
+          "lat": 44.23627,
+          "lng": -113.19519
+        },
+        "name": "South Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "20ef143a-29e1-5155-9e3e-d639573ed0e7"
+      },
+      {
+        "grades": {
+          "french": "1",
+          "yds": "4th"
+        },
+        "metadata": {
+          "lat": 44.23627,
+          "lng": -113.19519
+        },
+        "name": "Southwest Gully",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "554f6339-3354-507b-8aa5-9a19a0e2e097"
+      },
+      {
+        "grades": {
+          "french": "1-",
+          "yds": "3rd"
+        },
+        "metadata": {
+          "lat": 44.23627,
+          "lng": -113.19519
+        },
+        "name": "West Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "70fd4fc9-b4b6-513d-bafb-e4a121d9cea2"
+      }
+    ],
+    "metadata": {
+      "lat": 44.23627,
+      "lng": -113.19519
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lemhi Range",
+      "Bell Mountain"
+    ],
+    "uuid": "3f6919a4-82c0-588d-ac50-01fe837ab692"
+  },
+  "fetched_at": "2026-07-03T19:19:56.770388+00:00",
+  "parent_uuid": "adecc309-9c54-5f6e-95a5-3dc8bf795a41"
+}

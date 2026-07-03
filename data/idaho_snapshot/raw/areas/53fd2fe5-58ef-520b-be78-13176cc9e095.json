@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "North-East Face, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.59601,
+          "lng": -116.14292
+        },
+        "name": "Pocket Paradise",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "45eb5acd-86c7-5b24-ae91-6a884062c9f9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1+"
+        },
+        "metadata": {
+          "lat": 43.59601,
+          "lng": -116.14292
+        },
+        "name": "Rhino's horn",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "693fe263-f92c-5b80-83c0-9efac2f36e73"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.59601,
+          "lng": -116.14292
+        },
+        "name": "Oyster Bar",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dadda06d-9d27-5352-babc-b0419ff563d9"
+      }
+    ],
+    "metadata": {
+      "lat": 43.59601,
+      "lng": -116.14292
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Table Rock",
+      "North-East Face, The"
+    ],
+    "uuid": "53fd2fe5-58ef-520b-be78-13176cc9e095"
+  },
+  "fetched_at": "2026-07-03T19:20:00.328318+00:00",
+  "parent_uuid": "ede80cab-7601-5f2f-801b-6ab48c26d132"
+}

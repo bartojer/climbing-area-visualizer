@@ -1,0 +1,70 @@
+{
+  "node_id": "a2cc67d3-bdae-58e5-a21f-94b25f235e82",
+  "source_area_uuid": "a2cc67d3-bdae-58e5-a21f-94b25f235e82",
+  "parent_id": "948ebe41-ebb2-591c-af7c-9714e770e94f",
+  "name": "West Face",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Lion's Head",
+    "West Face"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.78687,
+  "longitude": -116.71792,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.71792,
+    48.78687,
+    -116.71792,
+    48.78687
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-e79f75ea5d394832"
+}

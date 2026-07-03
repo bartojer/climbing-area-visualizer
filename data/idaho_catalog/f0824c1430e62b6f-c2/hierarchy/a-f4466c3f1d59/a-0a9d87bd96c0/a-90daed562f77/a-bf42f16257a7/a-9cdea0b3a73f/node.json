@@ -1,0 +1,71 @@
+{
+  "node_id": "9cdea0b3-a73f-5303-b03a-18eb7db84e1e",
+  "source_area_uuid": "9cdea0b3-a73f-5303-b03a-18eb7db84e1e",
+  "parent_id": "bf42f162-57a7-5c8a-810e-2aadccaa39ea",
+  "name": "02. Left Section",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Teddy Bear Cove",
+    "06. Power Line Crag",
+    "02. Left Section"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 5,
+  "candidate_count": 5,
+  "included_count": 5,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.71789,
+  "longitude": -113.0689,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.0689,
+    42.71789,
+    -113.0689,
+    42.71789
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-cfd5522c6cc838f7"
+}

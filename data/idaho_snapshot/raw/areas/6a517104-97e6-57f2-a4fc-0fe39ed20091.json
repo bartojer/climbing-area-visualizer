@@ -1,0 +1,250 @@
+{
+  "area": {
+    "area_name": "Gawker Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.59432,
+          "lng": -114.3968
+        },
+        "name": "\"Howdy Pardner\"",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "027f4d1a-7d99-503e-a64d-6ea82f7bb842"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.59432,
+          "lng": -114.3968
+        },
+        "name": "\"Where do you keep your balls?\"",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0707709b-0728-59c4-91ad-c66e5cc026e9"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.59432,
+          "lng": -114.3968
+        },
+        "name": "Fit Old Ladies",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0c8bf6be-7f5c-5aaf-b682-ccd051baf365"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.59432,
+          "lng": -114.3968
+        },
+        "name": "\"Hi Mom\"",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3a3e6a38-984e-56ed-a174-150bd2e4b116"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 42.59432,
+          "lng": -114.3968
+        },
+        "name": "\"Woot, woot!\"",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "42e169a4-9b69-5ef3-9f6c-cd78ecf4858f"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.59432,
+          "lng": -114.3968
+        },
+        "name": "\"Looks fun up there\"",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7ad03d82-c75f-54ed-b245-5213219b3c66"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.59432,
+          "lng": -114.3968
+        },
+        "name": "\"Don't drink the water!\"",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b281badc-d842-51f6-b9bc-37b38f840d14"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.59432,
+          "lng": -114.3968
+        },
+        "name": "\"I'm new to town\"",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bc0d6257-087d-550d-bd18-55f1e6aba718"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 42.59432,
+          "lng": -114.3968
+        },
+        "name": "\"Cute bum, where ya from?\"",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bdc9b369-9eb7-5201-97f0-ab72d1c9929d"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.59432,
+          "lng": -114.3968
+        },
+        "name": "\"Hey\" (aka For Emily)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c4120e03-0667-5f5d-baef-e0dc58d0b704"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.59432,
+          "lng": -114.3968
+        },
+        "name": "\"Check out those guys\"",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d0af86c1-d075-5499-a892-1f3f8c82d75d"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.59432,
+          "lng": -114.3968
+        },
+        "name": "The Old Man and His Stick",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e9fc4445-8a91-53aa-922e-bbf5fe383d0a"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59432,
+      "lng": -114.3968
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Gawker Wall"
+    ],
+    "uuid": "6a517104-97e6-57f2-a4fc-0fe39ed20091"
+  },
+  "fetched_at": "2026-07-03T19:20:06.553197+00:00",
+  "parent_uuid": "33ef9968-1363-5930-96e6-07b124cace10"
+}

@@ -1,0 +1,70 @@
+{
+  "node_id": "89f3c83b-f157-5c06-92c2-362e1f91efcc",
+  "source_area_uuid": "89f3c83b-f157-5c06-92c2-362e1f91efcc",
+  "parent_id": "4f1004e9-b96c-5f00-937a-57896aba7430",
+  "name": "Amphitheater, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Riggins Limestone",
+    "Amphitheater, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 8,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 11,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 8,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 11,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 19,
+  "candidate_count": 19,
+  "included_count": 19,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.38849,
+  "longitude": -116.43532,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.43532,
+    45.38849,
+    -116.43532,
+    45.38849
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-2b4d59343559863a"
+}

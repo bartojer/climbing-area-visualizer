@@ -1,0 +1,19 @@
+climb_id,climb_name,included,exclusion_reason,original_yds,original_french,effective_yds,grade_source,difficulty_group,climbing_type,original_type_flags,country,state_province,region,area,crag,latitude,longitude
+e1e29ff9-dd39-5be5-b808-86834a54a321,Beware of Nesting Egos,True,,5.11b,6c,5.11b,yds,5.10-5.12,Trad,trad,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06716,-113.7094
+b1396d27-a4e0-525c-a5fb-05df0eae3043,Columbian Crack,True,,5.7,5a,5.7,yds,5.9 and lower,Trad,trad,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06739,-113.70894
+e8299fe6-d9e8-5bf8-b1d9-c35561b1f0bf,Greenwall,True,,5.7+,5a,5.7+,yds,5.9 and lower,Trad,trad,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06716,-113.7094
+dee7e784-4b6d-597f-8699-663cdca2e827,Heironimous Bosch,True,,5.11a,6c,5.11a,yds,5.10-5.12,Sport,sport,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06739,-113.70894
+5224e2af-34b1-59c6-b59e-96bd432f1e99,Just Say Go,True,,5.10a,6a,5.10a,yds,5.10-5.12,Sport,sport+trad,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06716,-113.7094
+c4a91616-d35c-5678-9e50-e3fc79599005,Just Say No,True,,5.9,5c,5.9,yds,5.9 and lower,Sport,sport,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06739,-113.70894
+a869b75c-2196-5530-bea0-63befa5f5d50,New School,True,,5.10a,6a,5.10a,yds,5.10-5.12,Sport,sport,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06716,-113.7094
+0b298328-c2fd-5270-8323-2cc084e7c0fa,Prepare for Soaring Seagulls,True,,5.10d,6b+,5.10d,yds,5.10-5.12,Trad,trad,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06716,-113.7094
+68bf5b55-0f44-5b61-a7ad-34f4b2551055,Pretzel Logic,True,,5.10a/b,6a+,5.10a/b,yds,5.10-5.12,Sport,sport+trad,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06739,-113.70894
+a57dc59c-fe72-57d0-9f27-e87fbaf539bc,Rye Crisp,True,,5.8,5b,5.8,yds,5.9 and lower,Trad,trad,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06739,-113.70894
+6db7ce08-c8f1-5a61-b1cd-06ccda503401,Sinsemilla,True,,5.8,5b,5.8,yds,5.9 and lower,Trad,trad,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06739,-113.70894
+8a232567-f449-5137-81ce-fd92621e1e17,Strawberry Fields,True,,5.9,5c,5.9,yds,5.9 and lower,Sport,sport,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06716,-113.7094
+43ce376e-f7d4-5282-b7c3-6973cea8e60e,Strawberry Jam,True,,5.10,6b,5.10,yds,5.10-5.12,Trad,trad,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06716,-113.7094
+c750e740-ffd6-5637-970c-c2143a9fdcd9,The Pygmies Got Stoned,True,,5.10a,6a,5.10a,yds,5.10-5.12,Sport,sport,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06739,-113.70894
+d4662ef7-32e9-5eab-a0ec-9e0fc23524a2,Tres Amigos,True,,5.10+,6b+,5.10+,yds,5.10-5.12,Sport,sport,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06739,-113.70894
+4539668f-08f3-56cc-9117-4ccb93d64a44,Wash Out,True,,5.10,6b,5.10,yds,5.10-5.12,Trad,trad,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06739,-113.70894
+f57e2f21-f72a-5a45-ab47-37fd0c3a43cf,Wheat Thin,True,,5.7,5a,5.7,yds,5.9 and lower,Trad,trad,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06739,-113.70894
+3c2f6f25-c81c-5390-a405-433355ce9596,Where Egos Sore,True,,5.11c,6c+,5.11c,yds,5.10-5.12,Trad,trad,USA,Idaho,South Idaho,City of Rocks,Elephant Rock,42.06716,-113.7094

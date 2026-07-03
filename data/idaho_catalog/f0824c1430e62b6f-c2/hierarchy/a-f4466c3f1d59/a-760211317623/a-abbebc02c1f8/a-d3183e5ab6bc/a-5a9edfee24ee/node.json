@@ -1,0 +1,71 @@
+{
+  "node_id": "5a9edfee-24ee-50e9-90ee-a8c6890464db",
+  "source_area_uuid": "5a9edfee-24ee-50e9-90ee-a8c6890464db",
+  "parent_id": "d3183e5a-b6bc-5168-8b9b-512c68f16a6f",
+  "name": "Drilling Fields - Lost World",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Drilling Fields",
+    "Drilling Fields - Lost World"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 13,
+  "candidate_count": 13,
+  "included_count": 13,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.0823,
+  "longitude": -113.7177,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.7177,
+    42.0823,
+    -113.7177,
+    42.0823
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-1dfa25f1e785906d"
+}

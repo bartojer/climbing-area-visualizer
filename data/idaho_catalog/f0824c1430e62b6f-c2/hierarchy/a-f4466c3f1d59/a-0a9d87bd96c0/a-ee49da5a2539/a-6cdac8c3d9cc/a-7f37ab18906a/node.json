@@ -1,0 +1,71 @@
+{
+  "node_id": "7f37ab18-906a-5952-b260-4ee0eab3b3f7",
+  "source_area_uuid": "7f37ab18-906a-5952-b260-4ee0eab3b3f7",
+  "parent_id": "6cdac8c3-d9cc-5613-898d-8b81f7e499ef",
+  "name": "Cling/Clang Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Owl Cove Area",
+    "Cling/Clang Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 9,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 9,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 11,
+  "candidate_count": 11,
+  "included_count": 11,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.673,
+  "longitude": -113.00156,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.00156,
+    42.673,
+    -113.00156,
+    42.673
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-42a3630b2ac30c3f"
+}

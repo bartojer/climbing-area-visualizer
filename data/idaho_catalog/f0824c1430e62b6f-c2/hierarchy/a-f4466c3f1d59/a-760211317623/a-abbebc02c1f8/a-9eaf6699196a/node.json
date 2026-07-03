@@ -1,0 +1,76 @@
+{
+  "node_id": "9eaf6699-196a-584d-82d7-b273c524bbe6",
+  "source_area_uuid": "9eaf6699-196a-584d-82d7-b273c524bbe6",
+  "parent_id": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2",
+  "name": "Anteater Rock",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Anteater Rock"
+  ],
+  "child_ids": [
+    "cc6ffa6f-94b2-58b4-9709-bfffafb6d351",
+    "c9c9a958-a499-5e76-b6eb-5900c835495a"
+  ],
+  "runtime_child_ids": [
+    "cc6ffa6f-94b2-58b4-9709-bfffafb6d351",
+    "c9c9a958-a499-5e76-b6eb-5900c835495a"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 1,
+      "Trad": 4
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 4
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 12,
+  "included_count": 12,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.08229,
+  "longitude": -113.7218,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.7218,
+    42.08229,
+    -113.7218,
+    42.08229
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 16,
+  "icon_id": "chart-08190c9ea981792b"
+}

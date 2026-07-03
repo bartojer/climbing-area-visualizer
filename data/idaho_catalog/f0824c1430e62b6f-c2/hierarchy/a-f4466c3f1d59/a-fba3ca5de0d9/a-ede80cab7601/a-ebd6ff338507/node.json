@@ -1,0 +1,74 @@
+{
+  "node_id": "ebd6ff33-8507-5a91-b11f-5d8ec53806e3",
+  "source_area_uuid": "ebd6ff33-8507-5a91-b11f-5d8ec53806e3",
+  "parent_id": "ede80cab-7601-5f2f-801b-6ab48c26d132",
+  "name": "Propeller Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Table Rock",
+    "Propeller Area"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 3,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 1,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 3,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 9,
+  "candidate_count": 9,
+  "included_count": 4,
+  "direct_exclusions": {
+    "bouldering": 5
+  },
+  "exclusions": {
+    "bouldering": 5
+  },
+  "latitude": 43.593,
+  "longitude": -116.1458,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.1458,
+    43.593,
+    -116.1458,
+    43.593
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-924b6cdba2c5887f"
+}

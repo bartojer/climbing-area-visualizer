@@ -1,0 +1,84 @@
+{
+  "node_id": "016bf552-895c-5457-baee-c47b6382ae93",
+  "source_area_uuid": "016bf552-895c-5457-baee-c47b6382ae93",
+  "parent_id": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad",
+  "name": "McCall Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "McCall Area"
+  ],
+  "child_ids": [
+    "e3fd5f96-5278-5cf1-bd6b-e41c3bbf5145",
+    "cc659ff0-445b-5b1d-88c4-ddf45009030e",
+    "0b071f07-4ccf-53a4-b53a-1a9f9313c888",
+    "4de6aee5-04bf-5395-9e6f-fd24bf3b3603",
+    "f56d1efa-df41-563b-9d2e-ca8208847e25",
+    "11c8619e-99c3-566b-a70b-7a9b6ee4c20c",
+    "3ff7e3be-4269-568f-bf10-8d2f8a474185"
+  ],
+  "runtime_child_ids": [
+    "e3fd5f96-5278-5cf1-bd6b-e41c3bbf5145",
+    "cc659ff0-445b-5b1d-88c4-ddf45009030e",
+    "4de6aee5-04bf-5395-9e6f-fd24bf3b3603",
+    "f56d1efa-df41-563b-9d2e-ca8208847e25"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 3,
+      "Sport": 4,
+      "Trad": 7
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 15,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 43,
+  "included_count": 33,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 10
+  },
+  "latitude": 44.93138523809523,
+  "longitude": -116.01331714285713,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.0981,
+    44.84735,
+    -115.94934,
+    45.00345
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 11,
+  "icon_id": "chart-56fdf044e7406d4a"
+}

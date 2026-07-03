@@ -1,0 +1,74 @@
+{
+  "node_id": "4d91ca09-da4f-54c7-bb80-2e08b6a3b54d",
+  "source_area_uuid": "4d91ca09-da4f-54c7-bb80-2e08b6a3b54d",
+  "parent_id": "79b04311-2adb-5ce1-8b17-22e366cef64b",
+  "name": "Big Dam Boulder",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Teton Dam (Lower Teton River Canyon)",
+    "Big Dam Boulder"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 10,
+  "candidate_count": 10,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 10
+  },
+  "exclusions": {
+    "bouldering": 10
+  },
+  "latitude": 43.9032,
+  "longitude": -111.553,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.553,
+    43.9032,
+    -111.553,
+    43.9032
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

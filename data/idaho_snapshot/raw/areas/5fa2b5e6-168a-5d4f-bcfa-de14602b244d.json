@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "West Pull Out",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 48.15573,
+          "lng": -116.80097
+        },
+        "name": "Attitude Problem",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "26337d5e-2593-5d56-9c65-93bc86d63cfc"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 48.15573,
+          "lng": -116.80097
+        },
+        "name": "Shark Bait",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2fceb247-3eea-5a7a-8fb7-16a8200b719d"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 48.15573,
+          "lng": -116.80097
+        },
+        "name": "Sensitive Destruction",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ba1bef05-3bdc-50d6-8c88-d1097be9614a"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 48.15573,
+          "lng": -116.80097
+        },
+        "name": "Jugs to Jugs",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f02e7774-f341-519b-bdaf-bfd180707d45"
+      }
+    ],
+    "metadata": {
+      "lat": 48.15573,
+      "lng": -116.80097
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Laclede",
+      "West Pull Out"
+    ],
+    "uuid": "5fa2b5e6-168a-5d4f-bcfa-de14602b244d"
+  },
+  "fetched_at": "2026-07-03T19:20:13.996359+00:00",
+  "parent_uuid": "05045982-a97d-5e4d-a227-507e9f26aed7"
+}

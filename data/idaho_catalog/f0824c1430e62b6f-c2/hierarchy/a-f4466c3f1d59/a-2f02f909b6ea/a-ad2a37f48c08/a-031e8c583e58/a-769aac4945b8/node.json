@@ -1,0 +1,71 @@
+{
+  "node_id": "769aac49-45b8-591b-869e-70ad0b474ead",
+  "source_area_uuid": "769aac49-45b8-591b-869e-70ad0b474ead",
+  "parent_id": "031e8c58-3e58-576d-b48b-5714c05bfbf4",
+  "name": "East Face of Gunsight Peak",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Selkirk Crest, The",
+    "Gunsight Peak",
+    "East Face of Gunsight Peak"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.58419,
+  "longitude": -116.69307,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.69307,
+    48.58419,
+    -116.69307,
+    48.58419
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-711bcfc7ef02494c"
+}

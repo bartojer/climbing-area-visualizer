@@ -1,0 +1,71 @@
+{
+  "node_id": "6349be71-e26c-533c-aec4-4a5c3c40f19d",
+  "source_area_uuid": "6349be71-e26c-533c-aec4-4a5c3c40f19d",
+  "parent_id": "7498becc-451e-5984-b08b-2d04a9d5f36f",
+  "name": "Main Wall, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Lost River Range",
+    "Bear Creek Wall",
+    "Main Wall, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 11
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 11
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 11,
+  "candidate_count": 11,
+  "included_count": 11,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.98802,
+  "longitude": -113.49442,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.49442,
+    43.98802,
+    -113.49442,
+    43.98802
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-51d9fe59de75d0c0"
+}

@@ -1,0 +1,174 @@
+{
+  "area": {
+    "area_name": "Roadside Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.8002,
+          "lng": -116.0865
+        },
+        "name": "Deliverance",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "058572d1-9da5-596f-9c92-9c8559a487ff"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.8002,
+          "lng": -116.0865
+        },
+        "name": "Backslide",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1b217725-036f-5665-9140-0c618ad837c2"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.8002,
+          "lng": -116.0865
+        },
+        "name": "Heart of Darkness",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "45ff30aa-2da8-57d6-9027-2f90fa3fd0de"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.8002,
+          "lng": -116.0865
+        },
+        "name": "Midnight Visitor",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "808ec84c-6410-5308-80f5-bedc0ae824ba"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.8002,
+          "lng": -116.0865
+        },
+        "name": "Computer Girl",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ae6781bf-4d04-5162-8a17-f4c94940b3c2"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.8002,
+          "lng": -116.0865
+        },
+        "name": "For Whom the Bell Tolls",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cee3ba07-1ba5-58ee-a667-4222833ae215"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.8002,
+          "lng": -116.0865
+        },
+        "name": "After Midnight",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d74a6f6b-6e41-51c6-9fe3-2660691bdc06"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.8002,
+          "lng": -116.0865
+        },
+        "name": "Life Without Beer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fbe04790-cb63-5d24-b282-eb03277f08eb"
+      }
+    ],
+    "metadata": {
+      "lat": 43.8002,
+      "lng": -116.0865
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Mores Mountain",
+      "Roadside Rock"
+    ],
+    "uuid": "24a374f0-a704-5cc2-a997-031dfed6604f"
+  },
+  "fetched_at": "2026-07-03T19:20:02.885964+00:00",
+  "parent_uuid": "7b3f8a11-d169-5cfe-acf8-877c731ab11a"
+}

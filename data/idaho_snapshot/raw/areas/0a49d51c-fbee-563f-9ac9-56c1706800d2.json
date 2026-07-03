@@ -1,0 +1,155 @@
+{
+  "area": {
+    "area_name": "Main Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.5964,
+          "lng": -111.63301
+        },
+        "name": "Smug Alert",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "298f17bf-4e58-5c10-8552-0b7a6bf58582"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 43.5964,
+          "lng": -111.63301
+        },
+        "name": "Cartman",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "674b1b20-204d-5d46-ae5c-01d751063dee"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.5964,
+          "lng": -111.63301
+        },
+        "name": "Make Love Not Warcraft",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8850b0a3-c4c6-56d6-81d5-3ae88ffb2ad8"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.5964,
+          "lng": -111.63301
+        },
+        "name": "Hippy Digger",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8ac03de5-9494-5822-82d6-d737e039bb27"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.5964,
+          "lng": -111.63301
+        },
+        "name": "Who Killed Kenny",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d2899ee3-e969-5dc9-9a13-773c069c87a3"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.5964,
+          "lng": -111.63301
+        },
+        "name": "Scary Rattlesnake",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e3355dee-b775-562d-ae8d-a48cd3c496f4"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.5964,
+          "lng": -111.63301
+        },
+        "name": "Big Gay Al",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fe607110-bd0c-5e54-997d-0cbd4e53ecc7"
+      }
+    ],
+    "metadata": {
+      "lat": 43.5964,
+      "lng": -111.63301
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "South Park",
+      "Main Wall"
+    ],
+    "uuid": "0a49d51c-fbee-563f-9ac9-56c1706800d2"
+  },
+  "fetched_at": "2026-07-03T19:20:17.947229+00:00",
+  "parent_uuid": "ff20106e-0efa-5922-9dba-5a1d85725e96"
+}

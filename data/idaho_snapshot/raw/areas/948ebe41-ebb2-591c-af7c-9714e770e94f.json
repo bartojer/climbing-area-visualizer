@@ -1,0 +1,33 @@
+{
+  "area": {
+    "area_name": "Lion's Head",
+    "children": [
+      {
+        "area_name": "West Face",
+        "uuid": "a2cc67d3-bdae-58e5-a21f-94b25f235e82"
+      },
+      {
+        "area_name": "South Face",
+        "uuid": "d1f99479-5e53-5cc1-9c51-8bbc42609143"
+      },
+      {
+        "area_name": "North Face",
+        "uuid": "4728bba1-b34f-59c9-8d2e-dff06ae43dd8"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 48.78618666666667,
+      "lng": -116.71958666666667
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Lion's Head"
+    ],
+    "uuid": "948ebe41-ebb2-591c-af7c-9714e770e94f"
+  },
+  "fetched_at": "2026-07-03T19:19:53.072066+00:00",
+  "parent_uuid": "2f02f909-b6ea-50fb-ac23-8155de306359"
+}

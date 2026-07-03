@@ -1,0 +1,71 @@
+{
+  "node_id": "123e93a8-20d7-50b9-8c04-bf9173aef66a",
+  "source_area_uuid": "123e93a8-20d7-50b9-8c04-bf9173aef66a",
+  "parent_id": "ef18e865-f8b2-5e85-a63a-3a1b6ac7d160",
+  "name": "Funny Business Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks",
+    "Funny Business Area",
+    "Funny Business Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 2,
+      "Sport": 15,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 2,
+      "Sport": 15,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 19,
+  "candidate_count": 19,
+  "included_count": 19,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.6827,
+  "longitude": -113.00584,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.00584,
+    42.6827,
+    -113.00584,
+    42.6827
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-a6f4db6ac8cba05b"
+}

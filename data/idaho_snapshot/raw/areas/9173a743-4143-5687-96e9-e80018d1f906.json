@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Grotto, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 47.70378,
+          "lng": -116.95698
+        },
+        "name": "Chimney Sweep",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "852e1329-48e4-5385-acec-53783dc9bfe3"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 47.70378,
+          "lng": -116.95698
+        },
+        "name": "Chimney",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "abb5ce14-85a9-5f83-b9c4-5083efc3a89d"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 47.70378,
+          "lng": -116.95698
+        },
+        "name": "The Words of the Prophet",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fd98cc51-ed78-53d0-a390-ed048734d045"
+      }
+    ],
+    "metadata": {
+      "lat": 47.70378,
+      "lng": -116.95698
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park",
+      "Grotto, The"
+    ],
+    "uuid": "9173a743-4143-5687-96e9-e80018d1f906"
+  },
+  "fetched_at": "2026-07-03T19:20:13.073205+00:00",
+  "parent_uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+}

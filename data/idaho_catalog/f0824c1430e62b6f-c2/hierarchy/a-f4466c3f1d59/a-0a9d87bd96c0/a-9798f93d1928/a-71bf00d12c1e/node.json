@@ -1,0 +1,74 @@
+{
+  "node_id": "71bf00d1-2c1e-55a5-b2ee-9ab5f79737eb",
+  "source_area_uuid": "71bf00d1-2c1e-55a5-b2ee-9ab5f79737eb",
+  "parent_id": "9798f93d-1928-52cc-8cb6-8426f088411e",
+  "name": "Bloom Boulders",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Bloomington Lake",
+    "Bloom Boulders"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 6,
+  "candidate_count": 6,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 6
+  },
+  "exclusions": {
+    "bouldering": 6
+  },
+  "latitude": 42.14423,
+  "longitude": -111.57794,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.57794,
+    42.14423,
+    -111.57794,
+    42.14423
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

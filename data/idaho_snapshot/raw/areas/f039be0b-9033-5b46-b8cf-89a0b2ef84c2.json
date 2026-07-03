@@ -1,0 +1,37 @@
+{
+  "area": {
+    "area_name": "Heise Rock",
+    "children": [
+      {
+        "area_name": "West Wall",
+        "uuid": "41239c9d-0bd4-5952-9ae6-f97a657a6dd6"
+      },
+      {
+        "area_name": "South Wall",
+        "uuid": "c34fc436-005e-5df0-8393-59e016717a91"
+      },
+      {
+        "area_name": "Northeast Wall",
+        "uuid": "4d0811ce-9e42-55a4-b015-2e8b7aca9b8c"
+      },
+      {
+        "area_name": "East Wall",
+        "uuid": "f33efed9-4cd1-56fe-a8a0-1d0dd9065777"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.6361,
+      "lng": -111.6744
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Heise Rock"
+    ],
+    "uuid": "f039be0b-9033-5b46-b8cf-89a0b2ef84c2"
+  },
+  "fetched_at": "2026-07-03T19:19:54.670321+00:00",
+  "parent_uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+}

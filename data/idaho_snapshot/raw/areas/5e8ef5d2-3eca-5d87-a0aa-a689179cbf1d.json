@@ -1,0 +1,30 @@
+{
+  "area": {
+    "area_name": "Lightning Dome",
+    "children": [
+      {
+        "area_name": "Lightning Dome - Right Side",
+        "uuid": "16f53e9c-f7bc-5a40-92e2-6d975649e417"
+      },
+      {
+        "area_name": "Lightning Dome - Left Side",
+        "uuid": "05545efe-f26a-561c-9a78-e7cee62e121d"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 45.82052,
+      "lng": -115.85304083333332
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "South Fork of the Clearwater",
+      "Lightning Dome"
+    ],
+    "uuid": "5e8ef5d2-3eca-5d87-a0aa-a689179cbf1d"
+  },
+  "fetched_at": "2026-07-03T19:20:02.612547+00:00",
+  "parent_uuid": "f956d297-58e8-5dcd-86e2-1c544d110fad"
+}

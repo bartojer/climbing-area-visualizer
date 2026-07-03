@@ -1,0 +1,43 @@
+{
+  "area": {
+    "area_name": "Comp Rock",
+    "children": [
+      {
+        "area_name": "Upper Comp Rock",
+        "uuid": "4d65bba2-5a84-5b3e-9753-800a963e5342"
+      },
+      {
+        "area_name": "NW Face",
+        "uuid": "a45eacb4-e430-5079-aa15-ea02d767066e"
+      },
+      {
+        "area_name": "Comp Wall, The",
+        "uuid": "dd008ca6-ad59-51c9-b54f-16dca536dac0"
+      },
+      {
+        "area_name": "Comp Rock - East Face",
+        "uuid": "d8c9d2a5-871d-50c8-9187-5735603f0b9c"
+      },
+      {
+        "area_name": "Comp Rock - Dihedrals",
+        "uuid": "a76fc430-476a-5d92-8d02-f864627bf367"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.135754,
+      "lng": -113.669066
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "Comp Rock"
+    ],
+    "uuid": "17364357-af19-5c53-9397-9f4f8da25523"
+  },
+  "fetched_at": "2026-07-03T19:20:33.353673+00:00",
+  "parent_uuid": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611"
+}

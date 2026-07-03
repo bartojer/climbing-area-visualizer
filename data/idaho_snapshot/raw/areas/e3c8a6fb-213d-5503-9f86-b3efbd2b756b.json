@@ -1,0 +1,193 @@
+{
+  "area": {
+    "area_name": "Spice Girls Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Rifleman",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "369cdf8d-a93a-53cf-aab4-0b8bf4d51a82"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Scary Spice",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "643a7342-057d-59dd-a778-b5bdc76fc580"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Mountaineering",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "86a6d996-11e7-5ed4-934c-f32fbd32c9bb"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Spice World Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8bdc4a5c-bf5c-5c52-b458-6827d309fe28"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0-"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Two Finger",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8da1c62d-0384-5a5b-ae45-6e1a59ffad11"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2+"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Sporty Spice",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9a49153b-f3fc-59e0-bc0c-9065f297ad98"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Make it F**** up",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a218dbe4-4268-58cb-a7d5-48c66c6a205e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Slot Traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d411d07c-af92-51d2-ad28-d7f586091f42"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.2494,
+          "lng": -116.3772
+        },
+        "name": "Spice Rack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "df4172c6-943a-5faa-872b-b0b4c0e97989"
+      }
+    ],
+    "metadata": {
+      "lat": 43.2494,
+      "lng": -116.3772
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Swan Falls",
+      "Spice Girls Area"
+    ],
+    "uuid": "e3c8a6fb-213d-5503-9f86-b3efbd2b756b"
+  },
+  "fetched_at": "2026-07-03T19:20:01.201823+00:00",
+  "parent_uuid": "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8"
+}

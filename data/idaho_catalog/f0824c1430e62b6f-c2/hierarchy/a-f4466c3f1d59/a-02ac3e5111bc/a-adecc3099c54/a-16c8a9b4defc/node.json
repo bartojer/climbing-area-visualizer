@@ -1,0 +1,70 @@
+{
+  "node_id": "16c8a9b4-defc-546f-ae7d-c220daafb583",
+  "source_area_uuid": "16c8a9b4-defc-546f-ae7d-c220daafb583",
+  "parent_id": "adecc309-9c54-5f6e-95a5-3dc8bf795a41",
+  "name": "Saddle's Horn, The",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Lemhi Range",
+    "Saddle's Horn, The"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.89506,
+  "longitude": -112.95145,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.95145,
+    43.89506,
+    -112.95145,
+    43.89506
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 9,
+  "max_zoom": 17,
+  "icon_id": "chart-e79f75ea5d394832"
+}

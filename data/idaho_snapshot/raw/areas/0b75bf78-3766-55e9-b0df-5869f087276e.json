@@ -1,0 +1,269 @@
+{
+  "area": {
+    "area_name": "Garden Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 47.70393,
+          "lng": -116.96313
+        },
+        "name": "Organic  3",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "093271fe-ff7c-54cf-b37e-874c11f87f44"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 47.70393,
+          "lng": -116.96313
+        },
+        "name": "Peabody",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "28efa8dd-e4ff-55a7-838b-e6acdedd626d"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 47.70393,
+          "lng": -116.96313
+        },
+        "name": "Between Good and Evil",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "30f76b5b-fe7c-551f-ad99-7af5e64ba58b"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 47.70393,
+          "lng": -116.96313
+        },
+        "name": "Sherman",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "3251ce79-c519-52ef-bbc7-661ea85ea3dd"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 47.70393,
+          "lng": -116.96313
+        },
+        "name": "The Last of the Summer Wine",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "509bbe41-dfda-5f4e-8d15-37c683782a37"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 47.70393,
+          "lng": -116.96313
+        },
+        "name": "Organic  1",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "5ca283b5-2a6f-5639-980e-b1a929cf1c99"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 47.70393,
+          "lng": -116.96313
+        },
+        "name": "Organic  2",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "8bbb8112-fc66-571f-9f03-e7d8f7dac3e7"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 47.70393,
+          "lng": -116.96313
+        },
+        "name": "Spinich Free Flinty",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "8f642dc7-6f41-5467-8e2a-cbb639a56612"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 47.70393,
+          "lng": -116.96313
+        },
+        "name": "Tulip",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "a71d536f-e727-50b7-976c-d9a431b1f7ac"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 47.70393,
+          "lng": -116.96313
+        },
+        "name": "Tossed Salad",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "c35f183f-1b9e-5a75-a525-006880dde982"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 47.70393,
+          "lng": -116.96313
+        },
+        "name": "Organic  4",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "c74ef261-e84d-5359-8024-55085397e208"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 47.70393,
+          "lng": -116.96313
+        },
+        "name": "Eat Your Roofage AKA Sandra Bullock",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d5589501-b546-5957-8ac2-df498af3be30"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 47.70393,
+          "lng": -116.96313
+        },
+        "name": "The Jagged Edge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d94dc656-f3b4-5422-bc5f-f938cfdd6d35"
+      }
+    ],
+    "metadata": {
+      "lat": 47.70393,
+      "lng": -116.96313
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park",
+      "Garden Wall"
+    ],
+    "uuid": "0b75bf78-3766-55e9-b0df-5869f087276e"
+  },
+  "fetched_at": "2026-07-03T19:20:13.692960+00:00",
+  "parent_uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+}

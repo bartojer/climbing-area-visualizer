@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "Amphitheater Boulders",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.14369,
+      "lng": -111.57336
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Bloomington Lake",
+      "Amphitheater Boulders"
+    ],
+    "uuid": "c59cf384-84dd-58f7-963e-4e0da9c4c3cb"
+  },
+  "fetched_at": "2026-07-03T19:20:20.645263+00:00",
+  "parent_uuid": "9798f93d-1928-52cc-8cb6-8426f088411e"
+}

@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Private Idaho",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.0778,
+          "lng": -113.724
+        },
+        "name": "White Line Fever",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1aaa625e-193e-57e6-8123-762c238d4f4e"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.0778,
+          "lng": -113.724
+        },
+        "name": "Crotchbound",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a04c48bc-e12b-58a6-b652-eee8802ba77f"
+      }
+    ],
+    "metadata": {
+      "lat": 42.0778,
+      "lng": -113.724
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Private Idaho"
+    ],
+    "uuid": "38f50b62-141a-5a90-965e-529dd9ebdca4"
+  },
+  "fetched_at": "2026-07-03T19:20:07.783463+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

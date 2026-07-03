@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Warbonnet Peak",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 44.07987,
+          "lng": -115.05359
+        },
+        "name": "SE Face",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ba22fa5b-68f3-5fa8-8f18-93b248fb6dc7"
+      }
+    ],
+    "metadata": {
+      "lat": 44.07987,
+      "lng": -115.05359
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Sawtooth Range, The",
+      "Warbonnet Peak"
+    ],
+    "uuid": "c2d882c0-b368-5bd4-a0fa-c743119c56d0"
+  },
+  "fetched_at": "2026-07-03T19:19:58.794724+00:00",
+  "parent_uuid": "8266fe69-367d-5b54-85ff-1179675b468e"
+}

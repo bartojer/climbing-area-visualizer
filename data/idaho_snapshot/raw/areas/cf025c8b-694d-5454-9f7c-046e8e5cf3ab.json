@@ -1,0 +1,251 @@
+{
+  "area": {
+    "area_name": "Parking Lot Rock - West",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72294
+        },
+        "name": "Road Rage",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "384b652d-33e1-51ac-b72c-b0a86b06bdf7"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72294
+        },
+        "name": "Delay of Game",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "38bfe347-e0c3-5996-a3e6-d88a1ceb8e61"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72294
+        },
+        "name": "Solo Mission",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6efa9efc-dd82-59a5-b19f-9ca1021263f5"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72294
+        },
+        "name": "No Parking",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7d6b0340-0be4-519e-90dd-485fbb0b51ef"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7+"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72294
+        },
+        "name": "Suprise",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8e052e6b-b636-5e08-88ce-0dfa130147da"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72294
+        },
+        "name": "Pave Paradise",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9fce5413-1fe5-57ce-bac6-78e069d90a7c"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72294
+        },
+        "name": "Batwings",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "bc52228f-4fb9-5bc7-9e4c-4fdb0af511d6"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72294
+        },
+        "name": "Batwings Direct",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "de447a01-2c3d-5769-bb54-0b244f1c4da6"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72294
+        },
+        "name": "Solstice",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ea5236b3-50f8-5343-afab-f19a61968887"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72294
+        },
+        "name": "Norma's Book",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "eb0bf5e3-cb88-53d7-9539-aa9ab6fd26a6"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72294
+        },
+        "name": "Suburban Sprawl",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f1d41128-a7ba-5875-b84c-a1d9ba9720c5"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08342,
+          "lng": -113.72294
+        },
+        "name": "Behold",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "fa9da489-b0f9-51fd-b404-afa71290bbc9"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08342,
+      "lng": -113.72294
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Parking Lot Rock",
+      "Parking Lot Rock - West"
+    ],
+    "uuid": "cf025c8b-694d-5454-9f7c-046e8e5cf3ab"
+  },
+  "fetched_at": "2026-07-03T19:20:27.945535+00:00",
+  "parent_uuid": "d0354d7c-706f-5def-89b0-a411d217be01"
+}

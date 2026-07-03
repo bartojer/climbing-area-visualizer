@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Wart, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V?"
+        },
+        "metadata": {
+          "lat": 42.07699,
+          "lng": -113.72211
+        },
+        "name": "Camp Site 55",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "172e6cab-d010-56e5-b306-1e1f851f8c93"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.07699,
+          "lng": -113.72211
+        },
+        "name": "Right Side",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "695fd997-3908-50ea-9fbe-56467aab0fa4"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.07699,
+          "lng": -113.72211
+        },
+        "name": "The Flake",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7551d39f-f4d6-51a6-bb4a-93b87aa0b8ab"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.07699,
+          "lng": -113.72211
+        },
+        "name": "Move with a View",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "95dd1748-0446-5a9f-95fc-dfd3e04a9e72"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07699,
+      "lng": -113.72211
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Wart, The"
+    ],
+    "uuid": "4147d707-398c-5cb1-8305-ca92857e4584"
+  },
+  "fetched_at": "2026-07-03T19:20:07.200048+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Quator Lake",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11b/c"
+        },
+        "metadata": {
+          "lat": 45.04336,
+          "lng": -115.42408
+        },
+        "name": "At First Glance",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "260f9545-3781-52d2-8b9a-f826700fab3d"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13a/b"
+        },
+        "metadata": {
+          "lat": 45.04336,
+          "lng": -115.42408
+        },
+        "name": "Solitude",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6a73af82-b511-55cb-916d-9daac3b657f5"
+      }
+    ],
+    "metadata": {
+      "lat": 45.04336,
+      "lng": -115.42408
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Yellow Pine to Big Creek",
+      "Quator Lake"
+    ],
+    "uuid": "2acb35fd-8774-5e95-b1ee-da8e260483f8"
+  },
+  "fetched_at": "2026-07-03T19:19:57.518343+00:00",
+  "parent_uuid": "61e8c36e-57e7-5cf7-a129-f6af07afbb4d"
+}

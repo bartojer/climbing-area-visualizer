@@ -1,0 +1,250 @@
+{
+  "area": {
+    "area_name": "\"Little\" Cave, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.16163,
+          "lng": -114.33191
+        },
+        "name": "Churning in the Choss",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "322b5b78-01ec-583e-b357-78de5cd9035f"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 43.16163,
+          "lng": -114.33191
+        },
+        "name": "Tube Steak",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "35270183-ac25-5aa7-9e17-7b93c486c607"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.16163,
+          "lng": -114.33191
+        },
+        "name": "Pig Iron",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4948c132-0dd4-5023-b763-d90348620856"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.16163,
+          "lng": -114.33191
+        },
+        "name": "Small Axe",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "516a4540-16cd-541b-bf43-e5850f6fdf4c"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 43.16163,
+          "lng": -114.33191
+        },
+        "name": "Dirty Sheets",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "555f0948-ce8e-515e-91c7-1cd5ea80c8ed"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 43.16163,
+          "lng": -114.33191
+        },
+        "name": "Plate tectonics",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6be64049-c6fd-57bb-9f64-330f7d3d7528"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 43.16163,
+          "lng": -114.33191
+        },
+        "name": "Sour Grapes",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8964136b-7009-59c8-9193-bb7e12ba42a6"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 43.16163,
+          "lng": -114.33191
+        },
+        "name": "Corporate Death Burger",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "97a2d6a6-8edf-5d3a-9f59-34b007ab18c7"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.16163,
+          "lng": -114.33191
+        },
+        "name": "The Frog",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bd524eea-f61f-5a73-bea1-345bfaed71a2"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 43.16163,
+          "lng": -114.33191
+        },
+        "name": "Telache",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c154a7e2-3146-5d4c-85f1-b605c90659ef"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13b"
+        },
+        "metadata": {
+          "lat": 43.16163,
+          "lng": -114.33191
+        },
+        "name": "Fate Tectonics",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e281f413-3667-5fb3-a6a7-21ff0c6147de"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.16163,
+          "lng": -114.33191
+        },
+        "name": "Tube Top",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eb687817-5d34-51ea-b772-97c9ac84100e"
+      }
+    ],
+    "metadata": {
+      "lat": 43.16163,
+      "lng": -114.33191
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Shoshone Lava Tubes",
+      "\"Little\" Cave, The"
+    ],
+    "uuid": "8946bba7-609c-57f6-92d2-a5e08aa94a6d"
+  },
+  "fetched_at": "2026-07-03T19:20:06.887517+00:00",
+  "parent_uuid": "309f11b3-a3b4-5f83-9d1d-74e4f9d650e9"
+}

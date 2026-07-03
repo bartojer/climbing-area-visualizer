@@ -1,0 +1,70 @@
+{
+  "node_id": "2acb35fd-8774-5e95-b1ee-da8e260483f8",
+  "source_area_uuid": "2acb35fd-8774-5e95-b1ee-da8e260483f8",
+  "parent_id": "61e8c36e-57e7-5cf7-a129-f6af07afbb4d",
+  "name": "Quator Lake",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Yellow Pine to Big Creek",
+    "Quator Lake"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 2,
+  "candidate_count": 2,
+  "included_count": 2,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.04336,
+  "longitude": -115.42408,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -115.42408,
+    45.04336,
+    -115.42408,
+    45.04336
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 6,
+  "max_zoom": 17,
+  "icon_id": "chart-8f39191f29442467"
+}

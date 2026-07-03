@@ -1,0 +1,76 @@
+{
+  "node_id": "b07ed935-4a5c-5c99-abc0-b99414c0903d",
+  "source_area_uuid": "b07ed935-4a5c-5c99-abc0-b99414c0903d",
+  "parent_id": "86772cd4-58b8-5ce0-ae51-96fb734f8b16",
+  "name": "4. Bed Chamber",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Pocatello Area Bouldering",
+    "Tumbleweeds, The",
+    "Main Corridor",
+    "4. Bed Chamber"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 4,
+  "candidate_count": 4,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 4
+  },
+  "exclusions": {
+    "bouldering": 4
+  },
+  "latitude": 42.8285,
+  "longitude": -112.40769,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.40769,
+    42.8285,
+    -112.40769,
+    42.8285
+  ],
+  "depth": 5,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

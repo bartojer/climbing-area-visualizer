@@ -1,0 +1,16 @@
+{
+  "area_count": 759,
+  "atomic_snapshot": false,
+  "capture_completed_at": "2026-07-03T19:21:00.081819+00:00",
+  "capture_id": "f0824c1430e62b6f",
+  "capture_started_at": "2026-07-03T19:18:41.418302+00:00",
+  "climb_count": 3920,
+  "files": {
+    "areas_parquet": "areas.parquet",
+    "climbs_parquet": "climbs.parquet"
+  },
+  "first_response_at": "2026-07-03T19:18:41.767214+00:00",
+  "last_response_at": "2026-07-03T19:21:00.052823+00:00",
+  "root_area_uuid": "f4466c3f-1d59-56da-9fa9-8ef51d12d53e",
+  "schema_version": 1
+}

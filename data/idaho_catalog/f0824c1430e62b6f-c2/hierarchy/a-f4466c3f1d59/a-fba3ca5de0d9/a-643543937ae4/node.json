@@ -1,0 +1,75 @@
+{
+  "node_id": "64354393-7ae4-55da-becb-e4e5b4174030",
+  "source_area_uuid": "64354393-7ae4-55da-becb-e4e5b4174030",
+  "parent_id": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad",
+  "name": "Reynolds Creek",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Reynolds Creek"
+  ],
+  "child_ids": [
+    "fb41211c-2264-573c-b17e-15f385264c83",
+    "affb574c-2ff5-5c55-a839-6c57f943a8bc",
+    "306fa72e-b285-5b0f-819e-e468031bc696"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 11,
+  "included_count": 2,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 9
+  },
+  "latitude": 43.278259999999996,
+  "longitude": -116.70438,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.709,
+    43.25947,
+    -116.69726,
+    43.31371
+  ],
+  "depth": 2,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": "chart-0cddb8aad45715cc"
+}

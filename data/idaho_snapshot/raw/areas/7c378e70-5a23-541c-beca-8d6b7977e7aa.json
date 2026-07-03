@@ -1,0 +1,54 @@
+{
+  "area": {
+    "area_name": "Main Wall",
+    "children": [
+      {
+        "area_name": "8 The Wild Life Preserve",
+        "uuid": "ca6f289f-fde3-5cf5-848c-005b22c98fa8"
+      },
+      {
+        "area_name": "7 Bop and Beta Wall",
+        "uuid": "c721512b-b630-581e-937e-97393ee1461f"
+      },
+      {
+        "area_name": "6 Controversy Wall",
+        "uuid": "f83ac1e6-5c4d-5228-aee7-5ef19bfb1516"
+      },
+      {
+        "area_name": "5 Long Wall",
+        "uuid": "32f98e2d-83db-5828-bf81-1ce136b684a1"
+      },
+      {
+        "area_name": "4 All Star Wall",
+        "uuid": "f18e1adb-c96a-50ec-8bee-7e01bef23ccd"
+      },
+      {
+        "area_name": "3 Air Thee Wall",
+        "uuid": "65fe9549-b9fe-5484-8e8a-e83ed225ea68"
+      },
+      {
+        "area_name": "2 Dog Wall",
+        "uuid": "be1b6270-51b6-519f-a6fc-5d244937dfc1"
+      },
+      {
+        "area_name": "1 Left Wing Wall",
+        "uuid": "04075f03-de07-51a1-bb40-7ef8194fd003"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.675090000000004,
+      "lng": -112.99827000000002
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Main Wall"
+    ],
+    "uuid": "7c378e70-5a23-541c-beca-8d6b7977e7aa"
+  },
+  "fetched_at": "2026-07-03T19:20:19.989098+00:00",
+  "parent_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+}

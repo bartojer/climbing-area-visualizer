@@ -1,0 +1,62 @@
+{
+  "area": {
+    "area_name": "Midnight Fright Area",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 45.82119,
+          "lng": -115.85306
+        },
+        "name": "Midnight Fright",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5023a68e-afc9-5b9e-93c8-d1acba0fb6a6"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 45.82119,
+          "lng": -115.85306
+        },
+        "name": "Two Minutes to Midnight",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bbef3263-24ec-57a1-a451-efb0f01ac330"
+      }
+    ],
+    "metadata": {
+      "lat": 45.82119,
+      "lng": -115.85306
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "South Fork of the Clearwater",
+      "Lightning Dome",
+      "Lightning Dome - Left Side",
+      "Midnight Fright Area"
+    ],
+    "uuid": "79d6de1b-5659-521d-aebc-9047c2cdeaa0"
+  },
+  "fetched_at": "2026-07-03T19:20:56.851278+00:00",
+  "parent_uuid": "05545efe-f26a-561c-9a78-e7cee62e121d"
+}

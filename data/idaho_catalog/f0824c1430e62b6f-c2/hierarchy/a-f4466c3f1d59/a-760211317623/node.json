@@ -1,0 +1,82 @@
+{
+  "node_id": "76021131-7623-5f5b-9efb-5dda911ccca8",
+  "source_area_uuid": "76021131-7623-5f5b-9efb-5dda911ccca8",
+  "parent_id": "f4466c3f-1d59-56da-9fa9-8ef51d12d53e",
+  "name": "South Idaho",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho"
+  ],
+  "child_ids": [
+    "33ef9968-1363-5930-96e6-07b124cace10",
+    "abc312e1-a83c-55ed-9903-26850c546e2f",
+    "309f11b3-a3b4-5f83-9d1d-74e4f9d650e9",
+    "abbebc02-c1f8-57b0-bcba-ee8efb064ed2",
+    "fa4cb753-db92-5c55-a1c5-a6d400b57edd"
+  ],
+  "runtime_child_ids": [
+    "33ef9968-1363-5930-96e6-07b124cace10",
+    "abc312e1-a83c-55ed-9903-26850c546e2f",
+    "309f11b3-a3b4-5f83-9d1d-74e4f9d650e9",
+    "abbebc02-c1f8-57b0-bcba-ee8efb064ed2",
+    "fa4cb753-db92-5c55-a1c5-a6d400b57edd"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 25,
+      "Sport": 130,
+      "Trad": 232
+    },
+    "5.10-5.12": {
+      "Top rope": 14,
+      "Sport": 380,
+      "Trad": 170
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 13,
+      "Trad": 1
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 1138,
+  "included_count": 965,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 173
+  },
+  "latitude": 42.46228264579045,
+  "longitude": -113.92395464163978,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.51874,
+    42.04009,
+    -112.64555,
+    43.16163
+  ],
+  "depth": 1,
+  "display": true,
+  "min_zoom": 5,
+  "max_zoom": 7,
+  "icon_id": "chart-9cf172d3bce0d1fb"
+}

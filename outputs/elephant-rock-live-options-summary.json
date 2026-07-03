@@ -1,0 +1,51 @@
+{
+  "title": "Elephant Rock",
+  "selectors": [
+    {
+      "label": "Elephant Rock",
+      "path_tokens": [
+        "USA",
+        "Idaho",
+        "South Idaho",
+        "City of Rocks",
+        "Elephant Rock"
+      ],
+      "uuid": "76d5c5ba-8b18-5226-85cc-ec15ed04cb89"
+    }
+  ],
+  "parquet_file": "C:\\Users\\barto\\OneDrive\\Documents\\Climbing project\\openbeta-climbs.parquet",
+  "graphql_endpoint": "https://api.openbeta.io/graphql",
+  "mixed_exclusion_verified": true,
+  "candidate_routes": 18,
+  "included_routes": 18,
+  "excluded_routes": 0,
+  "exclusions": {},
+  "overlapping_type_routes_assigned_by_precedence": 2,
+  "french_grades_converted": 0,
+  "type_precedence": [
+    "top rope",
+    "sport",
+    "trad"
+  ],
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 5
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 5
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "outputs": {
+    "svg": "C:\\Users\\barto\\OneDrive\\Documents\\Climbing project\\outputs\\elephant-rock-live-options.svg",
+    "routes_csv": "C:\\Users\\barto\\OneDrive\\Documents\\Climbing project\\outputs\\elephant-rock-live-options-routes.csv"
+  }
+}

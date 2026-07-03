@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "Bee's Knees",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 43.73431,
+          "lng": -116.13827
+        },
+        "name": "Wide Boi",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "04c89230-a827-5176-a0a2-5aa02271ad2d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.73431,
+          "lng": -116.13827
+        },
+        "name": "Worm Burner",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "19f790d6-bb5b-5f8c-ab8a-2cf25703356d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.73431,
+          "lng": -116.13827
+        },
+        "name": "The cat's pajamas",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "413cc338-c90d-5bb7-8a15-d172a326f5dc"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-2"
+        },
+        "metadata": {
+          "lat": 43.73431,
+          "lng": -116.13827
+        },
+        "name": "Shwarm up",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "662640ac-a226-5a15-8bd5-004ccba8b60d"
+      }
+    ],
+    "metadata": {
+      "lat": 43.73431,
+      "lng": -116.13827
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Bogus Boulders",
+      "Playground, The",
+      "Bee's Knees"
+    ],
+    "uuid": "c9a7431a-06af-50c4-91dd-39b35f088f50"
+  },
+  "fetched_at": "2026-07-03T19:20:24.870463+00:00",
+  "parent_uuid": "e8b28eda-0e30-5e27-bc40-960712c4fa33"
+}

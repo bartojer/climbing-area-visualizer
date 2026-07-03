@@ -1,0 +1,156 @@
+{
+  "area": {
+    "area_name": "09. Sea of Joy",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 43.72123,
+          "lng": -113.07765
+        },
+        "name": "Magic Carpet Ride",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1914a3f1-92bb-56f3-bf0f-b668778b311d"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 43.72123,
+          "lng": -113.07765
+        },
+        "name": "Sea of Joy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2aa6fbf3-987f-5ca6-93fc-a04fbcc85d0f"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.72123,
+          "lng": -113.07765
+        },
+        "name": "Under My Thumb",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "313dc585-1990-500d-8c4d-87a4729a5162"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.72123,
+          "lng": -113.07765
+        },
+        "name": "Sledge Hammer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "617480b6-d8fe-5b68-9ef6-53ad995ff742"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.72123,
+          "lng": -113.07765
+        },
+        "name": "Don't Fear the Reaper",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "97d68fc8-2810-54e0-a21e-0c891db241c4"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.72123,
+          "lng": -113.07765
+        },
+        "name": "Space Cowboy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9a3e5a5f-9bff-5528-97f2-b7071acf9291"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.72123,
+          "lng": -113.07765
+        },
+        "name": "Cross Faded",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eb3942e4-d839-5990-8865-825857a8ab27"
+      }
+    ],
+    "metadata": {
+      "lat": 43.72123,
+      "lng": -113.07765
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Mortal Earth",
+      "09. Sea of Joy"
+    ],
+    "uuid": "06b8ed2a-d0a8-5b6d-b215-a3652839568f"
+  },
+  "fetched_at": "2026-07-03T19:20:21.581670+00:00",
+  "parent_uuid": "61cc963b-a61e-52d7-880c-7b28bf97241f"
+}

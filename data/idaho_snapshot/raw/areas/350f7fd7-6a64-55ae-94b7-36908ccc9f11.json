@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Pythagorean Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0-1"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -112.98893
+        },
+        "name": "Pythagorean Left",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "70bb88f4-3012-5b1a-bd77-54ebdbdf72bb"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.67658,
+          "lng": -112.98893
+        },
+        "name": "Pythagorean",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c270012d-104a-5534-8e0d-4c46be369d0a"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67658,
+      "lng": -112.98893
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Pythagorean Boulder"
+    ],
+    "uuid": "350f7fd7-6a64-55ae-94b7-36908ccc9f11"
+  },
+  "fetched_at": "2026-07-03T19:20:52.212307+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

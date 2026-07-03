@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "South Face of the Flatiron, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10c/d"
+        },
+        "metadata": {
+          "lat": 45.1313,
+          "lng": -116.732
+        },
+        "name": "Mental Wounds",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4904b160-3801-578a-b315-012064f7028c"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 45.1313,
+          "lng": -116.732
+        },
+        "name": "Propitious",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ab702567-9414-5b13-978d-fd77af153984"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8-"
+        },
+        "metadata": {
+          "lat": 45.1313,
+          "lng": -116.732
+        },
+        "name": "Moon Shadow",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dfc84e21-e2bc-50d1-87ad-5a5c2e39fe58"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 45.1313,
+          "lng": -116.732
+        },
+        "name": "Wild Bills Flying Circus",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e3ed5d78-a186-5e83-bb02-14d065dca46c"
+      }
+    ],
+    "metadata": {
+      "lat": 45.1313,
+      "lng": -116.732
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Hells Canyon",
+      "South Face of the Flatiron, The"
+    ],
+    "uuid": "0ab558bb-b346-5f50-a0d3-2d4a23bb6099"
+  },
+  "fetched_at": "2026-07-03T19:20:04.124893+00:00",
+  "parent_uuid": "588fba6f-e19b-5192-a258-1d7b8c34795a"
+}

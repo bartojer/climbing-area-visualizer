@@ -1,0 +1,92 @@
+{
+  "node_id": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea",
+  "source_area_uuid": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea",
+  "parent_id": "33ef9968-1363-5930-96e6-07b124cace10",
+  "name": "Dierkes Lake",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "Twin Falls and the Snake River Canyon",
+    "Dierkes Lake"
+  ],
+  "child_ids": [
+    "fecb5d00-f064-525d-b1de-1677b9fece29",
+    "462eb107-f96e-55f4-9818-c22ea1e0f814",
+    "1faa8fa8-5cb8-5b85-af0c-e94f8abbd27d",
+    "9224896c-ae34-50f3-8f60-ecbde5bb7263",
+    "0f76da40-5b85-5aa3-8115-3accf28ca4fa",
+    "f6e9da14-a801-5aa4-a155-b97a9035b66a",
+    "ca3f2207-4116-58a6-9f46-f5f951ff4e48",
+    "5b788696-ff9d-5318-bb7a-fdb3b02be3cf",
+    "5cd701e0-8cc6-5598-ace0-01ec1951f50a",
+    "d2a6b039-19b6-5858-9467-e53bc5dce787"
+  ],
+  "runtime_child_ids": [
+    "fecb5d00-f064-525d-b1de-1677b9fece29",
+    "462eb107-f96e-55f4-9818-c22ea1e0f814",
+    "1faa8fa8-5cb8-5b85-af0c-e94f8abbd27d",
+    "9224896c-ae34-50f3-8f60-ecbde5bb7263",
+    "0f76da40-5b85-5aa3-8115-3accf28ca4fa",
+    "f6e9da14-a801-5aa4-a155-b97a9035b66a",
+    "ca3f2207-4116-58a6-9f46-f5f951ff4e48",
+    "5b788696-ff9d-5318-bb7a-fdb3b02be3cf",
+    "5cd701e0-8cc6-5598-ace0-01ec1951f50a",
+    "d2a6b039-19b6-5858-9467-e53bc5dce787"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 5,
+      "Sport": 11,
+      "Trad": 5
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 81,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 109,
+  "included_count": 109,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.596364,
+  "longitude": -114.38852899999999,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.39631,
+    42.59245,
+    -114.38274,
+    42.59755
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 14,
+  "icon_id": "chart-c21e16e2f06d4209"
+}

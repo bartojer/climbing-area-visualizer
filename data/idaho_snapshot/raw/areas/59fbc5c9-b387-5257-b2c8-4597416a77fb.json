@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Chipmunk Perch",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 44.0604,
+          "lng": -114.9813
+        },
+        "name": "Four Horsemen",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5b6d8172-2135-564b-a4a8-360e6dee0b96"
+      }
+    ],
+    "metadata": {
+      "lat": 44.0604,
+      "lng": -114.9813
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Sawtooth Range, The",
+      "Chipmunk Perch"
+    ],
+    "uuid": "59fbc5c9-b387-5257-b2c8-4597416a77fb"
+  },
+  "fetched_at": "2026-07-03T19:19:59.113862+00:00",
+  "parent_uuid": "8266fe69-367d-5b54-85ff-1179675b468e"
+}

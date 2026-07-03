@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Chimney Rock Area Bouldering",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 48.61607,
+          "lng": -116.70335
+        },
+        "name": "Pika Crack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "098bddeb-3600-5999-a3cb-b88666ab1012"
+      }
+    ],
+    "metadata": {
+      "lat": 48.61607,
+      "lng": -116.70335
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Chimney Rock",
+      "Chimney Rock Area Bouldering"
+    ],
+    "uuid": "347a6f4b-226c-516a-a8b8-22f31e19815f"
+  },
+  "fetched_at": "2026-07-03T19:20:14.575392+00:00",
+  "parent_uuid": "1e77ee73-5196-5665-9dd6-fea631efdec2"
+}

@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Spice of Life",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 47.70272,
+          "lng": -116.96253
+        },
+        "name": "Hot Salsa",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "314b30f2-441f-5a00-a9c3-8eb605b615ca"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 47.70272,
+          "lng": -116.96253
+        },
+        "name": "Spice of Life",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6ae77ce5-32ae-5996-bd79-7f20672bcf87"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 47.70272,
+          "lng": -116.96253
+        },
+        "name": "Salsa",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a451823f-ad02-5253-b193-46ad53c5ed0b"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 47.70272,
+          "lng": -116.96253
+        },
+        "name": "Ring of Fire",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b39b255d-d5d7-5b71-a2eb-89fe3949a804"
+      }
+    ],
+    "metadata": {
+      "lat": 47.70272,
+      "lng": -116.96253
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park",
+      "Spice of Life"
+    ],
+    "uuid": "c558f775-90e9-590c-a6c2-d41168048ff5"
+  },
+  "fetched_at": "2026-07-03T19:20:12.784309+00:00",
+  "parent_uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+}

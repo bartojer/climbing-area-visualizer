@@ -1,0 +1,74 @@
+{
+  "node_id": "ed83cdd2-3b64-54d5-9cf2-468f792a434b",
+  "source_area_uuid": "ed83cdd2-3b64-54d5-9cf2-468f792a434b",
+  "parent_id": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3",
+  "name": "Billiard Hall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Rock Creek (Croy) Bouldering",
+    "Billiard Hall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 3,
+  "candidate_count": 3,
+  "included_count": 0,
+  "direct_exclusions": {
+    "bouldering": 3
+  },
+  "exclusions": {
+    "bouldering": 3
+  },
+  "latitude": 43.4575,
+  "longitude": -114.34805,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.34805,
+    43.4575,
+    -114.34805,
+    43.4575
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

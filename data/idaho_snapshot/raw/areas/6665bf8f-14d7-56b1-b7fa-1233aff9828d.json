@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Odyssey",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.08032,
+          "lng": -113.70666
+        },
+        "name": "Hang Ten",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0a80fa22-9ecb-58b3-a9d3-b340386da7c3"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.08032,
+          "lng": -113.70666
+        },
+        "name": "Odyssey",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0d9256de-2e26-5585-a959-9f4264ae397b"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.08032,
+          "lng": -113.70666
+        },
+        "name": "Half Moon",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "19fbd7f2-7423-505c-96c0-e38024cad0cd"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08032,
+          "lng": -113.70666
+        },
+        "name": "Driving at Night",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3d496e12-b0db-53c7-8fe0-86c9d32a3ed5"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08032,
+          "lng": -113.70666
+        },
+        "name": "Ouch",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "79db73be-ec15-5bc9-aec9-34467210cf36"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08032,
+      "lng": -113.70666
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Odyssey"
+    ],
+    "uuid": "6665bf8f-14d7-56b1-b7fa-1233aff9828d"
+  },
+  "fetched_at": "2026-07-03T19:20:08.044247+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

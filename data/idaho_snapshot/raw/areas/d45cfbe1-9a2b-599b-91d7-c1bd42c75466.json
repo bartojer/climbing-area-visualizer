@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Silver Dollar Peak",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4a",
+          "yds": "5.4"
+        },
+        "metadata": {
+          "lat": 48.63188,
+          "lng": -116.67288
+        },
+        "name": "West Ridge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b4d450a3-1d99-5922-a3a5-48a1742e43fd"
+      }
+    ],
+    "metadata": {
+      "lat": 48.63188,
+      "lng": -116.67288
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Selkirk Crest, The",
+      "Silver Dollar Peak"
+    ],
+    "uuid": "d45cfbe1-9a2b-599b-91d7-c1bd42c75466"
+  },
+  "fetched_at": "2026-07-03T19:20:12.174035+00:00",
+  "parent_uuid": "ad2a37f4-8c08-5e60-910d-bfbb1b703748"
+}

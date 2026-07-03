@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Beef Jello",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.10017,
+          "lng": -113.71275
+        },
+        "name": "Beef Jello",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0ce822f5-bd34-53d6-8d6a-086b72da55e8"
+      }
+    ],
+    "metadata": {
+      "lat": 42.10017,
+      "lng": -113.71275
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Beef Jello"
+    ],
+    "uuid": "223621d0-4ab2-595b-af3b-47832604ea53"
+  },
+  "fetched_at": "2026-07-03T19:20:11.218448+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

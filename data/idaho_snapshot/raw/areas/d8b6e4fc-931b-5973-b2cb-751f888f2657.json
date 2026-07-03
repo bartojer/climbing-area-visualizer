@@ -1,0 +1,250 @@
+{
+  "area": {
+    "area_name": "Flaming Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.07673,
+          "lng": -113.7137
+        },
+        "name": "Puzzle Wall",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "00ae19da-a2e5-5c9c-94ec-d4df228a54df"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.07673,
+          "lng": -113.7137
+        },
+        "name": "Reservations",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0578dcc0-d5c4-5b72-a2a2-ab33be0db471"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.07673,
+          "lng": -113.7137
+        },
+        "name": "Radachello",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "0b2e14b6-19be-591d-bd48-e0088e46fafc"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.07673,
+          "lng": -113.7137
+        },
+        "name": "Micro Pillar",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4e3dcb71-4cf4-5d70-968f-6e8f241fb22a"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.07673,
+          "lng": -113.7137
+        },
+        "name": "Smoke Signal",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "60d84884-55aa-58b9-a707-aecc49ae6efb"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.07673,
+          "lng": -113.7137
+        },
+        "name": "Raindance",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6b4436da-52e0-56a5-99b1-c6762e2e8257"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11-"
+        },
+        "metadata": {
+          "lat": 42.07673,
+          "lng": -113.7137
+        },
+        "name": "Tither's Jam",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "86f1431d-fc7f-51a6-9123-6a8eccae602a"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.07673,
+          "lng": -113.7137
+        },
+        "name": "Quest for Fire",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "90c34a95-95f6-5ba4-98fc-da952c76c725"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.07673,
+          "lng": -113.7137
+        },
+        "name": "Tribal Boundaries",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "b9809894-52e9-5632-8acb-0bc178ce9a58"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.07673,
+          "lng": -113.7137
+        },
+        "name": "Tail Feather",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ba66343b-078f-55b7-803e-ef304fa33ccc"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.07673,
+          "lng": -113.7137
+        },
+        "name": "City Girls",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c2d177ef-2b2a-5134-84a4-1014d0f0cb55"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.07673,
+          "lng": -113.7137
+        },
+        "name": "Firewater",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d3aeaa93-ae0c-5136-9f3d-97799e92c6f3"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07673,
+      "lng": -113.7137
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Flaming Rock"
+    ],
+    "uuid": "d8b6e4fc-931b-5973-b2cb-751f888f2657"
+  },
+  "fetched_at": "2026-07-03T19:20:09.739317+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

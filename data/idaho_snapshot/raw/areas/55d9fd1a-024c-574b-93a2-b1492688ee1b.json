@@ -1,0 +1,212 @@
+{
+  "area": {
+    "area_name": "Willy Wonka\u2019s Dynamic Fist",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.46225,
+          "lng": -114.35077
+        },
+        "name": "Gobstopper",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "11dd60f7-eddd-5bac-937e-705d9e6ed67e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46225,
+          "lng": -114.35077
+        },
+        "name": "Pixy Stix",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "256215af-b1a2-59a5-ab36-805a4a8bbe24"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46225,
+          "lng": -114.35077
+        },
+        "name": "Wonka bar",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2d5c28ab-fb5f-5b85-84fc-cb58dee6532f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46225,
+          "lng": -114.35077
+        },
+        "name": "Laffy Taffy",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2de72fa6-38da-549e-b301-753d7fc13b00"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46225,
+          "lng": -114.35077
+        },
+        "name": "Runts",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "379c83c2-691a-50a7-965f-de00287d64ab"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46225,
+          "lng": -114.35077
+        },
+        "name": "Fun Dip",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3a800a7b-2302-57cf-b87e-d3095a178118"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.46225,
+          "lng": -114.35077
+        },
+        "name": "Sticky fingers",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "851c63c5-c3f0-5bb3-ba3a-13eb5b2cce46"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46225,
+          "lng": -114.35077
+        },
+        "name": "Sweet Tarts",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a2850243-dacb-5dd3-8eab-1783aa4adc9c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.46225,
+          "lng": -114.35077
+        },
+        "name": "Everlasting Gobstopper traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ac632d6d-2550-5ff6-b8fb-d773714bfd40"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.46225,
+          "lng": -114.35077
+        },
+        "name": "Gumballs",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "da6f09a1-21f3-535c-8f2f-c879b7d08fa7"
+      }
+    ],
+    "metadata": {
+      "lat": 43.46225,
+      "lng": -114.35077
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Rock Creek (Croy) Bouldering",
+      "Willy Wonka\u2019s Dynamic Fist"
+    ],
+    "uuid": "55d9fd1a-024c-574b-93a2-b1492688ee1b"
+  },
+  "fetched_at": "2026-07-03T19:19:55.408043+00:00",
+  "parent_uuid": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3"
+}

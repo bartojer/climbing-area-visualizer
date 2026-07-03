@@ -1,0 +1,75 @@
+{
+  "node_id": "e0e049b8-e56d-563d-8f92-5bcb071616b0",
+  "source_area_uuid": "e0e049b8-e56d-563d-8f92-5bcb071616b0",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "Arcane",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Arcane"
+  ],
+  "child_ids": [
+    "55361d37-7364-5234-86b4-8bd4aa65bd32",
+    "853a1151-515e-5706-a116-ff4f81c55625"
+  ],
+  "runtime_child_ids": [
+    "55361d37-7364-5234-86b4-8bd4aa65bd32",
+    "853a1151-515e-5706-a116-ff4f81c55625"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 6,
+  "included_count": 6,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.61569,
+  "longitude": -111.53955,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.53955,
+    43.61569,
+    -111.53955,
+    43.61569
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 16,
+  "icon_id": "chart-9f31b10c9ea93bbf"
+}

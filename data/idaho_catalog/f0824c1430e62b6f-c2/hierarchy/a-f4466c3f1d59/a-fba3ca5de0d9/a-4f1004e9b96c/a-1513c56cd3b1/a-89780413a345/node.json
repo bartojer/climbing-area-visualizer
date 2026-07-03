@@ -1,0 +1,71 @@
+{
+  "node_id": "89780413-a345-5101-987c-116a7b2a1be3",
+  "source_area_uuid": "89780413-a345-5101-987c-116a7b2a1be3",
+  "parent_id": "1513c56c-d3b1-5a01-87f9-34c9a545ee4a",
+  "name": "Head of Sasquatch Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Riggins Limestone",
+    "Projects, The",
+    "Head of Sasquatch Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.383,
+  "longitude": -116.45446,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.45446,
+    45.383,
+    -116.45446,
+    45.383
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-7ce87d028dab7441"
+}

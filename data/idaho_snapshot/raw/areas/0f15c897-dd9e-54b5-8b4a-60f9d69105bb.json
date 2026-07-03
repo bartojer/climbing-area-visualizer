@@ -1,0 +1,26 @@
+{
+  "area": {
+    "area_name": "North Side",
+    "children": [
+      {
+        "area_name": "East Gully",
+        "uuid": "6273ba51-3e05-5bd9-a459-4b012dc84bbf"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.57385,
+      "lng": -112.30914
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Garden Creek Gap",
+      "North Side"
+    ],
+    "uuid": "0f15c897-dd9e-54b5-8b4a-60f9d69105bb"
+  },
+  "fetched_at": "2026-07-03T19:20:20.645263+00:00",
+  "parent_uuid": "d2c35978-ea3c-580b-b371-f10ab493e741"
+}

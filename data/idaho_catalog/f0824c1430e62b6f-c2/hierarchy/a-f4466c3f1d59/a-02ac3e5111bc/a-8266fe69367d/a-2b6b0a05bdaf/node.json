@@ -1,0 +1,70 @@
+{
+  "node_id": "2b6b0a05-bdaf-589c-86b3-1921c67102d5",
+  "source_area_uuid": "2b6b0a05-bdaf-589c-86b3-1921c67102d5",
+  "parent_id": "8266fe69-367d-5b54-85ff-1179675b468e",
+  "name": "Mt. Ne'er-do-well",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Sawtooth Range, The",
+    "Mt. Ne'er-do-well"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 44.1487,
+  "longitude": -114.9184,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.9184,
+    44.1487,
+    -114.9184,
+    44.1487
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 9,
+  "max_zoom": 17,
+  "icon_id": "chart-711bcfc7ef02494c"
+}

@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Great Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 42.09522,
+          "lng": -113.70837
+        },
+        "name": "Modelo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "568b9505-a5fb-5965-9721-ea5f56ff12d5"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.09522,
+          "lng": -113.70837
+        },
+        "name": "Old Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8e5c059b-2e1c-5c5b-895d-c21de747fa0e"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.09522,
+          "lng": -113.70837
+        },
+        "name": "Three Star Corner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f3576754-cbfd-5b36-be88-0b4a5a64ecca"
+      }
+    ],
+    "metadata": {
+      "lat": 42.09522,
+      "lng": -113.70837
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Great Wall"
+    ],
+    "uuid": "1e69dbd5-dc71-521a-8b50-c76e7be18149"
+  },
+  "fetched_at": "2026-07-03T19:20:09.366866+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

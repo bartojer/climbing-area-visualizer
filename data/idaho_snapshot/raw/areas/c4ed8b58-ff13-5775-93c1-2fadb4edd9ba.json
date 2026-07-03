@@ -1,0 +1,81 @@
+{
+  "area": {
+    "area_name": "Branz Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 44.65803,
+          "lng": -114.21525
+        },
+        "name": "Cluckers variation",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "1bb21e63-f5d5-5de8-a7b5-60583563b25b"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 44.65803,
+          "lng": -114.21525
+        },
+        "name": "Event Horizon",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "6dccaa2b-d6a2-5ead-ad60-74ee71bf298f"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10+"
+        },
+        "metadata": {
+          "lat": 44.65803,
+          "lng": -114.21525
+        },
+        "name": "Event Horizon variation",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "fc402769-88a8-5ea6-9f8e-06d29d9a28e1"
+      }
+    ],
+    "metadata": {
+      "lat": 44.65803,
+      "lng": -114.21525
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Morgan Creek",
+      "4 Mile Area",
+      "Branz Wall"
+    ],
+    "uuid": "c4ed8b58-ff13-5775-93c1-2fadb4edd9ba"
+  },
+  "fetched_at": "2026-07-03T19:20:56.568285+00:00",
+  "parent_uuid": "d878e151-85af-52fa-b2ae-6c72379a95cc"
+}

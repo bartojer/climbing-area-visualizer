@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Island Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.67835,
+          "lng": -112.98716
+        },
+        "name": "Tidal Pool",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "db60141a-f81b-53b5-b4ac-ce297a41c412"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.67835,
+          "lng": -112.98716
+        },
+        "name": "Tsunami",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eec1699a-d4c6-5408-98f1-da7ba7f2e335"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67835,
+      "lng": -112.98716
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Massacre Rocks State Park",
+      "Island Boulder"
+    ],
+    "uuid": "2ad1e3fa-177e-58d0-84b2-fe900a7b47f0"
+  },
+  "fetched_at": "2026-07-03T19:20:52.918207+00:00",
+  "parent_uuid": "a6cb674e-69e3-5fc2-83da-88a12bda8020"
+}

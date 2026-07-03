@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Super Slab",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 44.08519,
+          "lng": -114.97802
+        },
+        "name": "Regular Route (aka Central Gully)",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "71a30572-43ae-5890-9d71-a1b24fbb0c58"
+      }
+    ],
+    "metadata": {
+      "lat": 44.08519,
+      "lng": -114.97802
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Sawtooth Range, The",
+      "Super Slab"
+    ],
+    "uuid": "66191725-d2e2-5c59-a45b-f110f640f91c"
+  },
+  "fetched_at": "2026-07-03T19:19:58.523679+00:00",
+  "parent_uuid": "8266fe69-367d-5b54-85ff-1179675b468e"
+}

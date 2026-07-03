@@ -1,0 +1,35 @@
+{
+  "area": {
+    "area_name": "Checkered Demon",
+    "children": [
+      {
+        "area_name": "Giant Cube Boulder",
+        "uuid": "6b0cb784-da65-5066-b4a7-9694b69200f7"
+      },
+      {
+        "area_name": "Demon Daze Boulder",
+        "uuid": "b6d0554c-b94b-5cad-871b-07dc81737dd4"
+      },
+      {
+        "area_name": "Declo Boulder",
+        "uuid": "03a1a10c-cd47-50de-a6eb-877dfcf7905f"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.06537333333333,
+      "lng": -113.70969333333333
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "City of Rocks Bouldering",
+      "Checkered Demon"
+    ],
+    "uuid": "f5d3a149-5ed9-54c5-b0f2-e24bd8046e18"
+  },
+  "fetched_at": "2026-07-03T19:20:29.821230+00:00",
+  "parent_uuid": "987547f7-de1b-591f-99e9-37b4393b3eec"
+}

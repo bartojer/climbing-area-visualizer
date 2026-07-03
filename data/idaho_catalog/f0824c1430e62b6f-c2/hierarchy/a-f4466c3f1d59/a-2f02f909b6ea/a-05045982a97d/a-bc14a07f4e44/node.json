@@ -1,0 +1,80 @@
+{
+  "node_id": "bc14a07f-4e44-5df3-b9f9-4d26446db141",
+  "source_area_uuid": "bc14a07f-4e44-5df3-b9f9-4d26446db141",
+  "parent_id": "05045982-a97d-5e4d-a227-507e9f26aed7",
+  "name": "East Pull Out",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "North Idaho",
+    "Laclede",
+    "East Pull Out"
+  ],
+  "child_ids": [
+    "d4a67048-ec90-5a94-9426-8dd74d4547f7",
+    "e767aa80-6951-5fa5-aebb-fd2f08ecc6d1",
+    "1e9792f7-737d-529d-984a-2154000a80f8",
+    "c7ab5ada-438f-5415-84f7-1d7fe7890236"
+  ],
+  "runtime_child_ids": [
+    "d4a67048-ec90-5a94-9426-8dd74d4547f7",
+    "e767aa80-6951-5fa5-aebb-fd2f08ecc6d1",
+    "1e9792f7-737d-529d-984a-2154000a80f8",
+    "c7ab5ada-438f-5415-84f7-1d7fe7890236"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 4,
+      "Sport": 2,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 4,
+      "Sport": 4,
+      "Trad": 1
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 17,
+  "included_count": 17,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 48.15734,
+  "longitude": -116.79465,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.79519,
+    48.15665,
+    -116.79387,
+    48.15814
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 15,
+  "max_zoom": 16,
+  "icon_id": "chart-08d5d430655f1793"
+}

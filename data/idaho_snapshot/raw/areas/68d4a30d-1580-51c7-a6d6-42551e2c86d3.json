@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "True Grit",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.13133,
+          "lng": -113.67157
+        },
+        "name": "Western Family Values",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0728d7c1-b407-5972-b5e5-8dc9c42d6337"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.13133,
+          "lng": -113.67157
+        },
+        "name": "Brokeback",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5c9b1da9-c8c2-5704-9090-12f8ca7a2131"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 42.13133,
+          "lng": -113.67157
+        },
+        "name": "Rat Writ",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "68bcf8f9-4807-57f5-ab80-fde38aed463f"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.13133,
+          "lng": -113.67157
+        },
+        "name": "True Grit",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b59ff673-b293-5dd0-8729-46aee9c4e733"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13133,
+      "lng": -113.67157
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "South Hills",
+      "True Grit"
+    ],
+    "uuid": "68d4a30d-1580-51c7-a6d6-42551e2c86d3"
+  },
+  "fetched_at": "2026-07-03T19:20:31.259019+00:00",
+  "parent_uuid": "be4169e8-2db5-5891-9c40-c0a04f8399d7"
+}

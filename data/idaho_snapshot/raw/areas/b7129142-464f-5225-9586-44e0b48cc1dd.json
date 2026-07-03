@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "Sailor Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 42.13649,
+          "lng": -113.66699
+        },
+        "name": "Handsome Sailor Boy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "040093c0-1055-5192-ba9e-a6dc79703daf"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.13649,
+          "lng": -113.66699
+        },
+        "name": "Ancient Mariner",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a430d5e0-a699-5027-a74d-459612ffdf10"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.13649,
+          "lng": -113.66699
+        },
+        "name": "Sirens of Almo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b491ba72-920a-5245-a116-da596f70302d"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13649,
+      "lng": -113.66699
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "East Sector",
+      "Sailor Wall"
+    ],
+    "uuid": "b7129142-464f-5225-9586-44e0b48cc1dd"
+  },
+  "fetched_at": "2026-07-03T19:20:32.309121+00:00",
+  "parent_uuid": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611"
+}

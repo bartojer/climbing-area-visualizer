@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Balance Boulder and Shamalama",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.77007,
+          "lng": -116.10716
+        },
+        "name": "Can't turn left",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7a980d3d-653c-5252-8a34-ff12bb68d4e1"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.77007,
+          "lng": -116.10716
+        },
+        "name": "Combobulation Nation",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8df9ca81-e57e-5c82-819c-e784305d2a2a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4+"
+        },
+        "metadata": {
+          "lat": 43.77007,
+          "lng": -116.10716
+        },
+        "name": "Can't turn right",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cb653d0a-3d5b-5de1-b8cf-5b166a0d1fcf"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.77007,
+          "lng": -116.10716
+        },
+        "name": "Daniel and Vlad's V2",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ce15a8c5-fafd-5418-88f2-aedff8f74cdf"
+      }
+    ],
+    "metadata": {
+      "lat": 43.77007,
+      "lng": -116.10716
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Bogus Boulders",
+      "Balance Boulder and Shamalama"
+    ],
+    "uuid": "8e2f5af6-add6-546f-b489-aa26512b2299"
+  },
+  "fetched_at": "2026-07-03T19:20:04.500484+00:00",
+  "parent_uuid": "ec2fe27f-3c61-557c-bb29-9d7b0e7ed570"
+}

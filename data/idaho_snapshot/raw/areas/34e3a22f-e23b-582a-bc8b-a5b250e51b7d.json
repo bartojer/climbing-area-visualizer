@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Narrows Right Side, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.86941,
+          "lng": -112.91581
+        },
+        "name": "Rite of Passage",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "cc36e73d-a71c-56a9-81db-7bef00ba8f42"
+      }
+    ],
+    "metadata": {
+      "lat": 43.86941,
+      "lng": -112.91581
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Box Canyon",
+      "Narrows Right Side, The"
+    ],
+    "uuid": "34e3a22f-e23b-582a-bc8b-a5b250e51b7d"
+  },
+  "fetched_at": "2026-07-03T19:19:59.395352+00:00",
+  "parent_uuid": "c9b92ca8-27ab-5725-80f5-7c6302875b3c"
+}

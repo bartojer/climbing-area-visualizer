@@ -1,0 +1,71 @@
+{
+  "node_id": "ba511b94-44d1-5efa-bfc2-ecffef0d4c7a",
+  "source_area_uuid": "ba511b94-44d1-5efa-bfc2-ecffef0d4c7a",
+  "parent_id": "61cc963b-a61e-52d7-880c-7b28bf97241f",
+  "name": "11. Stone Temple",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Fins, The",
+    "Mortal Earth",
+    "11. Stone Temple"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 2,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 6,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 8,
+  "candidate_count": 8,
+  "included_count": 8,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.722,
+  "longitude": -113.07765,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.07765,
+    43.722,
+    -113.07765,
+    43.722
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-4bb2aac7950aaebe"
+}

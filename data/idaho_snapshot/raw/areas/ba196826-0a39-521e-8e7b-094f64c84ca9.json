@@ -1,0 +1,441 @@
+{
+  "area": {
+    "area_name": "Stairs Left/North",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Star Bulge",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "23c37215-761b-506a-9019-a66c88bd0b0a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Tweaker",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "286548cd-fb50-5771-b990-74575b0384c9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Chocolate Eliminates",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "29fd14bc-5434-57d6-84ba-ee95e5ad0259"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Chocolate Crack Right",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3a24d87b-b4c1-5b43-81f1-00af8e882e11"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Chocolate Left",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3b844288-13c0-5cf6-ab9f-3b9684a5a2f9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "The Mono Problem",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "51a58413-c541-51f4-8b54-93952220c663"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Left Hand Mono",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5bc4d5ee-a938-5a7f-a70c-536fdef306fe"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Star Right",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "622da48c-f86b-5d53-be54-86410f477b3f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Bucket List",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "63b92ebd-e400-5361-aaf6-382cfc2f3256"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Chocolate Center",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "69e9b1a9-1290-5c71-82c7-ad4e75995993"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Chocolate Crack",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "75e77347-4d90-5c1a-9bcf-cb42b6cca859"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Pocket Change",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8a3140b6-4dd6-5c27-963b-930276e263de"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Chocolate Flake",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8fba7cca-7abf-5d0d-859b-f007ab292188"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Undercling King",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9530052d-4351-56ad-bdc9-cc1df2572146"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "The Yaniro Problem",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9577fb58-3ba7-5936-b026-7b20e1d5a6c4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Slab Arete",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9ec28601-5393-5775-9d21-5a6bb862195d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Shallow Pocket Warmup",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a4f45d43-a042-5c72-b181-59546461f00c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Evil Twin",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b9768739-66f2-5023-8d71-2151ab7758f3"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Hueco Slugfest",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "da789498-eead-5fe8-a45e-aaf11827994f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Honeycomb",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f2229360-5a4a-57e6-a0a8-ebf88d151e19"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Shallow Pocket Right",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fa51d6da-56a1-56ef-a477-325fd1396cfc"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.59713,
+          "lng": -114.38967
+        },
+        "name": "Clean and Crank  3",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fc8d7fce-7d17-520f-a87d-bce69e732507"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59713,
+      "lng": -114.38967
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake Bouldering",
+      "Stairs Left/North"
+    ],
+    "uuid": "ba196826-0a39-521e-8e7b-094f64c84ca9"
+  },
+  "fetched_at": "2026-07-03T19:20:25.267638+00:00",
+  "parent_uuid": "17c5670f-1249-5c73-8098-e4965c74a559"
+}

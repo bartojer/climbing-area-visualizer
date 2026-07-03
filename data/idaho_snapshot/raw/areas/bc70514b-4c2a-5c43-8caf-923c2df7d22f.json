@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Sourcerer's Stone - CLOSED TO CLIMBING!!",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.13237,
+          "lng": -113.67623
+        },
+        "name": "Pole Cat - PERMANENTLY CLOSED TO CLIMBING!!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "510edf58-33fa-531a-8132-845cfdc3d5b4"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.13237,
+          "lng": -113.67623
+        },
+        "name": "Pole Dancer - PERMANENTLY CLOSED TO CLIMBING!!",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f5df10cb-f922-53db-9ced-51814971b27b"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13237,
+      "lng": -113.67623
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "South Hills",
+      "Sourcerer's Stone - CLOSED TO CLIMBING!!"
+    ],
+    "uuid": "bc70514b-4c2a-5c43-8caf-923c2df7d22f"
+  },
+  "fetched_at": "2026-07-03T19:20:31.259019+00:00",
+  "parent_uuid": "be4169e8-2db5-5891-9c40-c0a04f8399d7"
+}

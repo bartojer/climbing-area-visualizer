@@ -1,0 +1,73 @@
+{
+  "node_id": "ea7b1d3f-afe5-5fea-bde5-271b1f281dc1",
+  "source_area_uuid": "ea7b1d3f-afe5-5fea-bde5-271b1f281dc1",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "Pointless Crag",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Pointless Crag"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 13,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 4,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 13,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 19,
+  "candidate_count": 19,
+  "included_count": 18,
+  "direct_exclusions": {
+    "not top rope, sport, or trad": 1
+  },
+  "exclusions": {
+    "not top rope, sport, or trad": 1
+  },
+  "latitude": 43.60011,
+  "longitude": -111.64161,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -111.64161,
+    43.60011,
+    -111.64161,
+    43.60011
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 17,
+  "icon_id": "chart-0a7836a2fb9040a9"
+}

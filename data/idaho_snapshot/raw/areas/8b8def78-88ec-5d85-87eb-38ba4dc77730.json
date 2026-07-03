@@ -1,0 +1,80 @@
+{
+  "area": {
+    "area_name": "Squish Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.13416,
+          "lng": -113.67806
+        },
+        "name": "Cartwheel",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1b147e6b-dd4a-51ae-ac3a-2c20006b6959"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.13416,
+          "lng": -113.67806
+        },
+        "name": "Handstand",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2d275c65-ea34-5200-90f7-3eadbe7dc091"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.13416,
+          "lng": -113.67806
+        },
+        "name": "Squish",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fc1ce89a-e749-52de-a01d-9b19541dc03f"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13416,
+      "lng": -113.67806
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "Johnson Creek Trail",
+      "Squish Rock"
+    ],
+    "uuid": "8b8def78-88ec-5d85-87eb-38ba4dc77730"
+  },
+  "fetched_at": "2026-07-03T19:20:31.931526+00:00",
+  "parent_uuid": "a3eb93ca-a520-5278-8e1d-c8cb48a9bbde"
+}

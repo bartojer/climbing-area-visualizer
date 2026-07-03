@@ -1,0 +1,77 @@
+{
+  "node_id": "a25769e9-3d4d-5f78-8367-776dae32b752",
+  "source_area_uuid": "a25769e9-3d4d-5f78-8367-776dae32b752",
+  "parent_id": "4f5a3076-706d-521b-83c3-58541dca297f",
+  "name": "North Area",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Pocatello Area Bouldering",
+    "Tumbleweeds, The",
+    "North Area"
+  ],
+  "child_ids": [
+    "fb19781c-2702-5d22-bfdf-44634d0ca80d",
+    "568d191a-553f-5d15-b0d1-daf99b561b1c",
+    "e8202e3b-bdff-560b-86ae-6432561b0d06"
+  ],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 17,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 17
+  },
+  "latitude": 42.83006,
+  "longitude": -112.40853333333332,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -112.40876,
+    42.82973,
+    -112.40827,
+    42.83036
+  ],
+  "depth": 4,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

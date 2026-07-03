@@ -1,0 +1,156 @@
+{
+  "area": {
+    "area_name": "Upper Breadloaves - West",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08797,
+          "lng": -113.72939
+        },
+        "name": "Stretch Marks",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "45f66b67-e43e-5e4a-a6fa-3205a83e8b17"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08797,
+          "lng": -113.72939
+        },
+        "name": "Muffin Top",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "49ade009-d3ec-577e-8030-f9d3e8009aa5"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.08797,
+          "lng": -113.72939
+        },
+        "name": "Built for Comfort",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6faaab77-a0da-5218-a6b7-a2da3e8bacfd"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 42.08797,
+          "lng": -113.72939
+        },
+        "name": "Telaviv",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "70dd25b5-08c5-5f5c-a78a-52111c8641af"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08797,
+          "lng": -113.72939
+        },
+        "name": "Aspen Leaf",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "804d8b86-31c3-58e8-a082-212704ef3dcb"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.08797,
+          "lng": -113.72939
+        },
+        "name": "Love Handles",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dadc21a9-9502-5cc0-9648-984ea3467a02"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08797,
+          "lng": -113.72939
+        },
+        "name": "Bad Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f0cb11a9-0eff-5038-9c05-c533c036577a"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08797,
+      "lng": -113.72939
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Breadloaves",
+      "Upper Breadloaves - West"
+    ],
+    "uuid": "ef2362af-af40-5df7-b166-52a554b6a839"
+  },
+  "fetched_at": "2026-07-03T19:20:30.200134+00:00",
+  "parent_uuid": "d666a404-5c2b-5e93-b458-e8e3b80f63ed"
+}

@@ -1,0 +1,76 @@
+{
+  "node_id": "d3183e5a-b6bc-5168-8b9b-512c68f16a6f",
+  "source_area_uuid": "d3183e5a-b6bc-5168-8b9b-512c68f16a6f",
+  "parent_id": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2",
+  "name": "Drilling Fields",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "Drilling Fields"
+  ],
+  "child_ids": [
+    "f9a8fcd8-85f8-5614-8668-ff99c9e95161",
+    "5a9edfee-24ee-50e9-90ee-a8c6890464db"
+  ],
+  "runtime_child_ids": [
+    "f9a8fcd8-85f8-5614-8668-ff99c9e95161",
+    "5a9edfee-24ee-50e9-90ee-a8c6890464db"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 7,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 9,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 18,
+  "included_count": 18,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 42.082065,
+  "longitude": -113.71791999999999,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.71814,
+    42.08183,
+    -113.7177,
+    42.0823
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 16,
+  "icon_id": "chart-b8499b90e0718df4"
+}

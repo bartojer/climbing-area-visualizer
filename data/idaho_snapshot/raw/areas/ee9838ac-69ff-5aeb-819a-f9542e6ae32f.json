@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Roadside Boulders.",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 44.20453,
+          "lng": -116.14547
+        },
+        "name": "Grazing Allotment",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b27aeefc-f916-5d0e-9b56-4808efd28a2d"
+      }
+    ],
+    "metadata": {
+      "lat": 44.20453,
+      "lng": -116.14547
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "High Valley",
+      "FR 643 Boulders",
+      "Roadside Boulders."
+    ],
+    "uuid": "ee9838ac-69ff-5aeb-819a-f9542e6ae32f"
+  },
+  "fetched_at": "2026-07-03T19:20:25.267638+00:00",
+  "parent_uuid": "d93d32ab-72f5-5588-9267-3014213d7777"
+}

@@ -1,0 +1,137 @@
+{
+  "area": {
+    "area_name": "Moss Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 42.62379,
+          "lng": -114.51493
+        },
+        "name": "Sunshine Silhouette",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "30eee388-a8ed-5db4-a026-a3c9cc81e31c"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.62379,
+          "lng": -114.51493
+        },
+        "name": "Gage's Slab",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "5cbbe746-17fb-5f8f-9c24-4a3a3940d72a"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 42.62379,
+          "lng": -114.51493
+        },
+        "name": "Crack In Skulls",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "c64c3978-ba26-5087-b5d0-264eab281a3e"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8-"
+        },
+        "metadata": {
+          "lat": 42.62379,
+          "lng": -114.51493
+        },
+        "name": "Hero Roof",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "dcaf3e67-9d36-5432-9f45-f18847fdf4ef"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.62379,
+          "lng": -114.51493
+        },
+        "name": "Clean and Ready",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "e0194a67-74fc-585b-8b5a-d3f05f1dff5e"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.62379,
+          "lng": -114.51493
+        },
+        "name": "Scrubbed with Love",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "e5a87b16-a44a-5da9-a77c-282d122b7f7e"
+      }
+    ],
+    "metadata": {
+      "lat": 42.62379,
+      "lng": -114.51493
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Auger Falls Park",
+      "Moss Rock"
+    ],
+    "uuid": "1f99c861-e505-5005-9725-7b0016f75c3d"
+  },
+  "fetched_at": "2026-07-03T19:20:26.948638+00:00",
+  "parent_uuid": "b744ebcb-cf71-5e46-8260-0782e39f6b96"
+}

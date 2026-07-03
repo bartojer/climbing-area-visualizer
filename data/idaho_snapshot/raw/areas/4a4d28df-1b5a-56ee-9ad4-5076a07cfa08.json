@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "Main Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 44.12278,
+          "lng": -113.80789
+        },
+        "name": "34/24",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1c46b5f2-1c6e-58de-85bb-56279dc15663"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 44.12278,
+          "lng": -113.80789
+        },
+        "name": "Drink Up Buttercup",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3ccc37a6-f532-5a0a-819c-a33fcf2ed96b"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 44.12278,
+          "lng": -113.80789
+        },
+        "name": "Song of Nine Winds",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a03d6c00-7f78-559c-a5fc-df164c18f8fa"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 44.12278,
+          "lng": -113.80789
+        },
+        "name": "Ataya",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "be27b5a1-93f6-5c52-b437-efdadb7b3cd0"
+      }
+    ],
+    "metadata": {
+      "lat": 44.12278,
+      "lng": -113.80789
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Cedar Creek",
+      "Main Wall"
+    ],
+    "uuid": "4a4d28df-1b5a-56ee-9ad4-5076a07cfa08"
+  },
+  "fetched_at": "2026-07-03T19:20:23.331217+00:00",
+  "parent_uuid": "204e9db8-1bac-50d1-a0fa-1f105adc9eed"
+}

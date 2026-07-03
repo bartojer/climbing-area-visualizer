@@ -1,0 +1,25 @@
+{
+  "area": {
+    "area_name": "Highway 21 Boise",
+    "children": [
+      {
+        "area_name": "Right Side, The",
+        "uuid": "486a5e91-f1e7-54a8-9b8b-1347e5c87677"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.54339,
+      "lng": -116.11134
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Highway 21 Boise"
+    ],
+    "uuid": "734efc68-d82f-56d5-ba2f-1dc146ebd80d"
+  },
+  "fetched_at": "2026-07-03T19:19:51.394259+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

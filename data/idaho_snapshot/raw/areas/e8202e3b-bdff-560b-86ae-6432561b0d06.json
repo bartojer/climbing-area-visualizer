@@ -1,0 +1,100 @@
+{
+  "area": {
+    "area_name": "North",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.83036,
+          "lng": -112.40876
+        },
+        "name": "Cyclops",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "525450b2-d687-5e5e-a1a7-ca3746a42a5f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.83036,
+          "lng": -112.40876
+        },
+        "name": "Polaris",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5b7bb033-1b36-5a31-a48e-9e2330fe9186"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.83036,
+          "lng": -112.40876
+        },
+        "name": "Young, Wet and Overhung",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6e8cd33d-1744-5da3-bf2a-03c7c969e0ba"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.83036,
+          "lng": -112.40876
+        },
+        "name": "Fins",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "fd0b137f-311a-58d5-ac59-e65e45d27f97"
+      }
+    ],
+    "metadata": {
+      "lat": 42.83036,
+      "lng": -112.40876
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Pocatello Area Bouldering",
+      "Tumbleweeds, The",
+      "North Area",
+      "North"
+    ],
+    "uuid": "e8202e3b-bdff-560b-86ae-6432561b0d06"
+  },
+  "fetched_at": "2026-07-03T19:20:58.781400+00:00",
+  "parent_uuid": "a25769e9-3d4d-5f78-8367-776dae32b752"
+}

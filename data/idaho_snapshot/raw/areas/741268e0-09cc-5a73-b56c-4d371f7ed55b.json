@@ -1,0 +1,289 @@
+{
+  "area": {
+    "area_name": "Bracksiek's Pillar",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 42.13496,
+          "lng": -113.67163
+        },
+        "name": "Mid-Eye Collision",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "04e93a52-9969-5ef6-a57c-1b6da32eeee9"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.13496,
+          "lng": -113.67163
+        },
+        "name": "Mano Izquierda",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "15b6c76b-7888-5746-816d-d61f287ca608"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 42.13496,
+          "lng": -113.67163
+        },
+        "name": "Coo Coo Cachoo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "28060224-5960-5a53-a2bf-7d5ad593bee1"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12-"
+        },
+        "metadata": {
+          "lat": 42.13496,
+          "lng": -113.67163
+        },
+        "name": "Oatmeal Stout",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "393c1b35-df1d-53ad-b970-f90bc0a7ca85"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13496,
+          "lng": -113.67163
+        },
+        "name": "Eye-Full Tower",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5727ffd8-00ec-5360-8342-b1076210f3e7"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.13496,
+          "lng": -113.67163
+        },
+        "name": "Twilight Years",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9a6c4925-ada9-5fdc-ae62-9dd419ae8095"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.13496,
+          "lng": -113.67163
+        },
+        "name": "High Center",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "afcd74b0-7bc0-5b8d-bce3-593628319130"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.13496,
+          "lng": -113.67163
+        },
+        "name": "Lucy in the Sky",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b56b762a-2afd-5421-8156-5927b665b4b3"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.13496,
+          "lng": -113.67163
+        },
+        "name": "L'il Buckeroo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b9dac6eb-3dbc-5bb6-a659-ea308864c231"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.13496,
+          "lng": -113.67163
+        },
+        "name": "B Bro",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cb4d5c48-08c5-59b9-81c8-b6217901e428"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.13496,
+          "lng": -113.67163
+        },
+        "name": "Pre-Emptive Strike",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e1c35011-0604-5edd-802b-31c6284b6c70"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.13496,
+          "lng": -113.67163
+        },
+        "name": "Cool Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ee872551-7905-5b37-ab7e-c94a9f090070"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.13496,
+          "lng": -113.67163
+        },
+        "name": "Alpinista Sista",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f0eeeff3-6d07-5fd9-a349-3e18d6346d76"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.13496,
+          "lng": -113.67163
+        },
+        "name": "Crack Class",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f6295ec9-8940-5d91-93c8-89c3e2aeb919"
+      }
+    ],
+    "metadata": {
+      "lat": 42.13496,
+      "lng": -113.67163
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks",
+      "South Hills",
+      "Bracksiek's Pillar"
+    ],
+    "uuid": "741268e0-09cc-5a73-b56c-4d371f7ed55b"
+  },
+  "fetched_at": "2026-07-03T19:20:31.931526+00:00",
+  "parent_uuid": "be4169e8-2db5-5891-9c40-c0a04f8399d7"
+}

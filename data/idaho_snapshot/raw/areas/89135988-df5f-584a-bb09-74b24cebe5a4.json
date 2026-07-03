@@ -1,0 +1,78 @@
+{
+  "area": {
+    "area_name": "Lenville Road Boulders",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 46.61189,
+          "lng": -116.802
+        },
+        "name": "My First Boul",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "236259c3-36ac-5bbc-b135-d861e6871f74"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0+"
+        },
+        "metadata": {
+          "lat": 46.61189,
+          "lng": -116.802
+        },
+        "name": "Short Warmup",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "30985051-ef03-588d-b3ca-54b20a5cb9dc"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5-6"
+        },
+        "metadata": {
+          "lat": 46.61189,
+          "lng": -116.802
+        },
+        "name": "Standoff",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "faab41f1-95af-526b-acf0-fd882a674dc4"
+      }
+    ],
+    "metadata": {
+      "lat": 46.61189,
+      "lng": -116.802
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Lenville Road Boulders"
+    ],
+    "uuid": "89135988-df5f-584a-bb09-74b24cebe5a4"
+  },
+  "fetched_at": "2026-07-03T19:19:52.453383+00:00",
+  "parent_uuid": "2f02f909-b6ea-50fb-ac23-8155de306359"
+}

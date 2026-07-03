@@ -1,0 +1,175 @@
+{
+  "area": {
+    "area_name": "Bath Rock - East",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4a",
+          "yds": "5.4"
+        },
+        "metadata": {
+          "lat": 42.07583,
+          "lng": -113.72191
+        },
+        "name": "Easy Way Up",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "081a164d-827d-5c41-935b-933374209cc5"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.07583,
+          "lng": -113.72191
+        },
+        "name": "Epic",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "1d920a73-e1bf-5fe1-afab-21f96ba12061"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.07583,
+          "lng": -113.72191
+        },
+        "name": "Eastside Groove",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "24e5da63-522b-5437-accf-67a59397ae12"
+      },
+      {
+        "grades": {
+          "french": "4a",
+          "yds": "5.4"
+        },
+        "metadata": {
+          "lat": 42.07583,
+          "lng": -113.72191
+        },
+        "name": "Cowdog",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "30a9cdb1-f8af-5a63-b7e8-7cfaf8128cb3"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.07583,
+          "lng": -113.72191
+        },
+        "name": "Tree Start",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "60f4173a-090d-58ed-a087-23195f51ae71"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.07583,
+          "lng": -113.72191
+        },
+        "name": "Cowboy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "68447523-0b2e-51aa-a673-f08299f0b042"
+      },
+      {
+        "grades": {
+          "french": "4b",
+          "yds": "5.5"
+        },
+        "metadata": {
+          "lat": 42.07583,
+          "lng": -113.72191
+        },
+        "name": "Cowgirl",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a2fe2a31-e136-5ae9-9340-74b900a0b62f"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 42.07583,
+          "lng": -113.72191
+        },
+        "name": "Soap on a Rope",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "d56767ba-0d84-577a-996f-16e419ee3f6e"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07583,
+      "lng": -113.72191
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Bath Rock",
+      "Bath Rock - East"
+    ],
+    "uuid": "2fb03539-0c12-500f-9308-b6589486a1f2"
+  },
+  "fetched_at": "2026-07-03T19:20:30.937073+00:00",
+  "parent_uuid": "01dd8e0f-2fb2-5c5f-9917-7c996dc01b1d"
+}

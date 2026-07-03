@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Bastille Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Welcome to the Clearwater",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8feb100e-5a16-58f2-bcbe-c5db57e698f0"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Bastille Wall",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "efc923a8-4e71-58ef-8cb1-802906bef9f7"
+      }
+    ],
+    "metadata": {
+      "lat": 45.82036,
+      "lng": -115.85298
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "South Fork of the Clearwater",
+      "Bastille Wall"
+    ],
+    "uuid": "2e4a7d5c-4338-5056-9eeb-4201387a0e23"
+  },
+  "fetched_at": "2026-07-03T19:20:02.612547+00:00",
+  "parent_uuid": "f956d297-58e8-5dcd-86e2-1c544d110fad"
+}

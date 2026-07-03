@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Aromatherapy Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 43.90315,
+          "lng": -111.55326
+        },
+        "name": "Aromatherapy",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "00e3c263-8d47-5453-adfe-088dd0f1cd69"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.90315,
+          "lng": -111.55326
+        },
+        "name": "Aroma Lip Traverse",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "19d23e2e-1efc-5b33-acbc-29cbe3ab74a9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 43.90315,
+          "lng": -111.55326
+        },
+        "name": "The Secret Garden",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9cf31556-afd5-5f9d-8c26-41c51b263b7d"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 43.90315,
+          "lng": -111.55326
+        },
+        "name": "Brett's Aroma",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "aa616011-4d44-5da6-98c6-e89237e30cfb"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8-9"
+        },
+        "metadata": {
+          "lat": 43.90315,
+          "lng": -111.55326
+        },
+        "name": "The Dainty Morsel",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e675bfd0-2d61-5fca-9301-77644d1cafbf"
+      }
+    ],
+    "metadata": {
+      "lat": 43.90315,
+      "lng": -111.55326
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teton Dam (Lower Teton River Canyon)",
+      "Aromatherapy Boulder"
+    ],
+    "uuid": "0dd69fa1-81db-58bc-80e7-b72df24fd379"
+  },
+  "fetched_at": "2026-07-03T19:20:17.184702+00:00",
+  "parent_uuid": "79b04311-2adb-5ce1-8b17-22e366cef64b"
+}

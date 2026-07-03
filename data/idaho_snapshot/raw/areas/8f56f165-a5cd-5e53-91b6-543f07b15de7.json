@@ -1,0 +1,61 @@
+{
+  "area": {
+    "area_name": "Rabbit's Tail",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 42.08287,
+          "lng": -113.71975
+        },
+        "name": "Variable",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3e9f927b-2bed-519a-b568-fba84f831be2"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12+"
+        },
+        "metadata": {
+          "lat": 42.08287,
+          "lng": -113.71975
+        },
+        "name": "Permutation",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ac89be40-6a3f-5e3d-a13f-b01aec7cc0f6"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08287,
+      "lng": -113.71975
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Rabbit Rock",
+      "Rabbit's Tail"
+    ],
+    "uuid": "8f56f165-a5cd-5e53-91b6-543f07b15de7"
+  },
+  "fetched_at": "2026-07-03T19:20:27.434653+00:00",
+  "parent_uuid": "52463b99-18c4-5cdb-bcec-8fade08baf21"
+}

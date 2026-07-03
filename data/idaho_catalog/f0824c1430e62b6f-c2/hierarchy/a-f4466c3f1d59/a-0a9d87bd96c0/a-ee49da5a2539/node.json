@@ -1,0 +1,105 @@
+{
+  "node_id": "ee49da5a-2539-54e5-b190-7ad5ece21316",
+  "source_area_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316",
+  "parent_id": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c",
+  "name": "Massacre Rocks",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "East Idaho",
+    "Massacre Rocks"
+  ],
+  "child_ids": [
+    "2e802f03-1c12-587e-9256-9878b50f753d",
+    "b2fc1a4f-2ee7-5e09-90b0-c1d53700d24e",
+    "1f50c541-1bef-5ee9-ac88-ca9a640ecc62",
+    "5d0f0910-de49-58fd-b288-601102627f0b",
+    "61d44286-1fd3-5d92-81dc-c0c4678075d3",
+    "cedab042-a5e0-50c4-a5a9-30c146c8f75c",
+    "b15e326d-0ba6-5d45-a9e5-cd5d84c65d8e",
+    "ad562ef9-0fb9-57f4-9f53-a9c930f4f19e",
+    "5fcc6898-0fcb-56fe-90dc-3e353d03e586",
+    "e27d9d4a-4379-5baf-a8e2-5cafd3be6caa",
+    "603e6fee-44d4-5fdc-b485-c6d9965440da",
+    "6cdac8c3-d9cc-5613-898d-8b81f7e499ef",
+    "7c378e70-5a23-541c-beca-8d6b7977e7aa",
+    "86f60d04-5764-5d82-bc26-b2c2c33ea2a0",
+    "ef18e865-f8b2-5e85-a63a-3a1b6ac7d160",
+    "fd25b180-b70e-5fc8-bd33-6bbc1a00e1a2",
+    "40b9201e-c77a-5f36-8f31-31a644afd84e"
+  ],
+  "runtime_child_ids": [
+    "2e802f03-1c12-587e-9256-9878b50f753d",
+    "1f50c541-1bef-5ee9-ac88-ca9a640ecc62",
+    "61d44286-1fd3-5d92-81dc-c0c4678075d3",
+    "cedab042-a5e0-50c4-a5a9-30c146c8f75c",
+    "b15e326d-0ba6-5d45-a9e5-cd5d84c65d8e",
+    "ad562ef9-0fb9-57f4-9f53-a9c930f4f19e",
+    "5fcc6898-0fcb-56fe-90dc-3e353d03e586",
+    "e27d9d4a-4379-5baf-a8e2-5cafd3be6caa",
+    "603e6fee-44d4-5fdc-b485-c6d9965440da",
+    "6cdac8c3-d9cc-5613-898d-8b81f7e499ef",
+    "7c378e70-5a23-541c-beca-8d6b7977e7aa",
+    "86f60d04-5764-5d82-bc26-b2c2c33ea2a0",
+    "ef18e865-f8b2-5e85-a63a-3a1b6ac7d160",
+    "fd25b180-b70e-5fc8-bd33-6bbc1a00e1a2",
+    "40b9201e-c77a-5f36-8f31-31a644afd84e"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 8,
+      "Sport": 26,
+      "Trad": 5
+    },
+    "5.10-5.12": {
+      "Top rope": 8,
+      "Sport": 376,
+      "Trad": 33
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 11,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 475,
+  "included_count": 467,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 8
+  },
+  "latitude": 42.67797759803922,
+  "longitude": -113.00809647058823,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.01773,
+    42.67265,
+    -112.99827,
+    42.6827
+  ],
+  "depth": 2,
+  "display": true,
+  "min_zoom": 7,
+  "max_zoom": 13,
+  "icon_id": "chart-d965a22650ad3548"
+}

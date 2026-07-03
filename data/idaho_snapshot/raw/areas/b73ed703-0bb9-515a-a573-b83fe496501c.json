@@ -1,0 +1,250 @@
+{
+  "area": {
+    "area_name": "Lower Central",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.16915,
+          "lng": -116.50871
+        },
+        "name": "Cow girl",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "59e390f2-3aa2-536d-ae7c-fcacdd911384"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1"
+        },
+        "metadata": {
+          "lat": 42.16915,
+          "lng": -116.50871
+        },
+        "name": "Dry your eye",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5d1916ba-54e4-5647-9ad3-821695ea457a"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.16915,
+          "lng": -116.50871
+        },
+        "name": "Don't forget the Party Gnome's",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7766cc3b-7292-5a80-951b-d02968858728"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3-4"
+        },
+        "metadata": {
+          "lat": 42.16915,
+          "lng": -116.50871
+        },
+        "name": "don't tell mom",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "87d53074-2890-5c35-8cfe-774336435b74"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V8-9"
+        },
+        "metadata": {
+          "lat": 42.16915,
+          "lng": -116.50871
+        },
+        "name": "Open Project",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b020536c-fd64-5ee8-9542-314155fcafe6"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.16915,
+          "lng": -116.50871
+        },
+        "name": "Wind of liberty",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b1311f69-19cb-57c5-94a2-578eb056e9f9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 42.16915,
+          "lng": -116.50871
+        },
+        "name": "The Block",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ccd25fd1-a315-56bb-96b1-2cf63494d6a0"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 42.16915,
+          "lng": -116.50871
+        },
+        "name": "Premature chalkulation",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d460d5dd-7828-5c88-8864-c1a9aed97051"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5-6"
+        },
+        "metadata": {
+          "lat": 42.16915,
+          "lng": -116.50871
+        },
+        "name": "Nose goes",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "da3540b7-ea3b-579a-ae09-fe87b97c130e"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.16915,
+          "lng": -116.50871
+        },
+        "name": "Follow your nose",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "dbf6f791-5a5c-54ed-bb40-02b07c9198e5"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 42.16915,
+          "lng": -116.50871
+        },
+        "name": "Blue Belly",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e076c7af-0852-5942-ac5a-bab9ac620524"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 42.16915,
+          "lng": -116.50871
+        },
+        "name": "Moped",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ef4bcfa9-889b-5193-9479-7162f25f6aa6"
+      }
+    ],
+    "metadata": {
+      "lat": 42.16915,
+      "lng": -116.50871
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Projects, The",
+      "Lower Central"
+    ],
+    "uuid": "b73ed703-0bb9-515a-a573-b83fe496501c"
+  },
+  "fetched_at": "2026-07-03T19:20:03.500063+00:00",
+  "parent_uuid": "3db46c22-91bb-501b-9293-601cfce4ef4f"
+}

@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Heartbreaker",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11"
+        },
+        "metadata": {
+          "lat": 42.082,
+          "lng": -113.70761
+        },
+        "name": "Surfing the Orgasmic Wave",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "82fd2ba3-f273-5881-b4d0-59f47438ce84"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.082,
+          "lng": -113.70761
+        },
+        "name": "Heartbreaker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e2abd423-8c23-5640-b7e1-697043b85c63"
+      }
+    ],
+    "metadata": {
+      "lat": 42.082,
+      "lng": -113.70761
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Heartbreaker"
+    ],
+    "uuid": "f3f0f577-007a-5681-bd7a-376d57cdc4eb"
+  },
+  "fetched_at": "2026-07-03T19:20:09.366866+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

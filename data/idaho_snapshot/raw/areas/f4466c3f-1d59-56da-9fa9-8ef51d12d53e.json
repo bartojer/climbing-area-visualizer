@@ -1,0 +1,39 @@
+{
+  "area": {
+    "area_name": "Idaho",
+    "children": [
+      {
+        "area_name": "Central Idaho",
+        "uuid": "02ac3e51-11bc-5ac4-a837-7c27e05506b4"
+      },
+      {
+        "area_name": "West Idaho",
+        "uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+      },
+      {
+        "area_name": "South Idaho",
+        "uuid": "76021131-7623-5f5b-9efb-5dda911ccca8"
+      },
+      {
+        "area_name": "North Idaho",
+        "uuid": "2f02f909-b6ea-50fb-ac23-8155de306359"
+      },
+      {
+        "area_name": "East Idaho",
+        "uuid": "0a9d87bd-96c0-5cb6-8090-01a1a7a2ee4c"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.37712556504569,
+      "lng": -114.56469454607934
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho"
+    ],
+    "uuid": "f4466c3f-1d59-56da-9fa9-8ef51d12d53e"
+  },
+  "fetched_at": "2026-07-03T19:18:41.767214+00:00",
+  "parent_uuid": null
+}

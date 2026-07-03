@@ -1,0 +1,175 @@
+{
+  "area": {
+    "area_name": "Building Blocks - West",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.08494,
+          "lng": -113.69766
+        },
+        "name": "Technicon",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1c783805-23eb-5f2b-94f8-b9b1dcbd18e5"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10-"
+        },
+        "metadata": {
+          "lat": 42.08494,
+          "lng": -113.69766
+        },
+        "name": "Lowe Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "475f2c97-ddb7-55ed-94fb-d7852ddc2174"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 42.08494,
+          "lng": -113.69766
+        },
+        "name": "Vise Grips",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9927fb4b-f8e1-5289-b81e-d7b8b03ea4d3"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.08494,
+          "lng": -113.69766
+        },
+        "name": "Stereotypic Behavior",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a86af0f4-02c5-594a-9a6b-4ea11d6e4537"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08494,
+          "lng": -113.69766
+        },
+        "name": "Lego",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b516cbbf-a13e-5ced-930b-7f652bebf9a6"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08494,
+          "lng": -113.69766
+        },
+        "name": "Birthday Boy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c61891b4-85a2-5217-8e46-17a7a3bf61e4"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08494,
+          "lng": -113.69766
+        },
+        "name": "Scraps",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e13fd305-37b0-57e7-b40a-a94993fa2d5e"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08494,
+          "lng": -113.69766
+        },
+        "name": "Acid Rain",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "ec74717f-7717-5655-bd65-b983859dc2c1"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08494,
+      "lng": -113.69766
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Building Blocks",
+      "Building Blocks - West"
+    ],
+    "uuid": "8e476770-24cb-54ec-acbf-66c0c239e2fc"
+  },
+  "fetched_at": "2026-07-03T19:20:30.200134+00:00",
+  "parent_uuid": "5cadf096-bc1b-5718-9ad2-33d2e79839d9"
+}

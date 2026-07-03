@@ -1,0 +1,117 @@
+{
+  "area": {
+    "area_name": "Pe\u00f1a Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6-7"
+        },
+        "metadata": {
+          "lat": 45.21745,
+          "lng": -113.94277
+        },
+        "name": "Camel's Back",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2ea48830-60ee-548b-9bd6-a2df509ff513"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4-5"
+        },
+        "metadata": {
+          "lat": 45.21745,
+          "lng": -113.94277
+        },
+        "name": "Thick-Neck",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "446454dd-bc42-5f56-ad6c-2539346974e9"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V3"
+        },
+        "metadata": {
+          "lat": 45.21745,
+          "lng": -113.94277
+        },
+        "name": "Long Boy",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8bdf7b2c-c41a-535d-8055-96bf2c5c1c37"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 45.21745,
+          "lng": -113.94277
+        },
+        "name": "Little Pe\u00f1a",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9301f167-c7ea-5428-80af-0d1cd53c2e1c"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 45.21745,
+          "lng": -113.94277
+        },
+        "name": "Little Ninja",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f2ecfcea-5e4c-5a09-bc84-56e2b6afee7a"
+      }
+    ],
+    "metadata": {
+      "lat": 45.21745,
+      "lng": -113.94277
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Salmon Idaho Bouldering",
+      "Pe\u00f1a Boulder"
+    ],
+    "uuid": "1e9ee297-79d2-5f2a-abc5-036ad8ceeb71"
+  },
+  "fetched_at": "2026-07-03T19:20:00.031679+00:00",
+  "parent_uuid": "1ac30e92-c6eb-577d-aea3-56bc61879d8a"
+}

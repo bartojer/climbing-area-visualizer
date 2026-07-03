@@ -1,0 +1,73 @@
+{
+  "area": {
+    "area_name": "Rock Creek (Croy) Bouldering",
+    "children": [
+      {
+        "area_name": "Willy Wonka\u2019s Dynamic Fist",
+        "uuid": "55d9fd1a-024c-574b-93a2-b1492688ee1b"
+      },
+      {
+        "area_name": "West crag",
+        "uuid": "cdb5464d-6178-50f2-acc6-05705b29fd45"
+      },
+      {
+        "area_name": "Volcom Boulder",
+        "uuid": "92f8d6de-b6d1-53a3-8d5e-d786e6626933"
+      },
+      {
+        "area_name": "Triangle Boulder",
+        "uuid": "bd351cce-8768-50e8-98f1-8f0b53d41e52"
+      },
+      {
+        "area_name": "Press boulder",
+        "uuid": "4931a931-9a9e-5cc5-a3fd-5f41bba09913"
+      },
+      {
+        "area_name": "Knob Hill",
+        "uuid": "e0bfb138-31ac-5f98-9c29-d8e17853cebf"
+      },
+      {
+        "area_name": "Gothmog",
+        "uuid": "b23d502d-d257-55d3-a20f-1906749dc257"
+      },
+      {
+        "area_name": "East crag",
+        "uuid": "efa1f318-dff1-5aa5-8364-3461555264d6"
+      },
+      {
+        "area_name": "Billiard Hall",
+        "uuid": "ed83cdd2-3b64-54d5-9cf2-468f792a434b"
+      },
+      {
+        "area_name": "Big Nose",
+        "uuid": "748f1b34-6c45-5a5f-acac-94357e34f645"
+      },
+      {
+        "area_name": "Betty Boop Boulder",
+        "uuid": "9206b0fb-f478-5aaf-be6e-fd876f5f8f70"
+      },
+      {
+        "area_name": "Bert and Ernie",
+        "uuid": "47af27f2-9507-5622-8efb-ccab23c278b2"
+      },
+      {
+        "area_name": "Bedrock",
+        "uuid": "7e505490-9c4d-5738-b0ff-6d7001b7567d"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.460451538461534,
+      "lng": -114.34881615384614
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Rock Creek (Croy) Bouldering"
+    ],
+    "uuid": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3"
+  },
+  "fetched_at": "2026-07-03T19:19:48.710358+00:00",
+  "parent_uuid": "02ac3e51-11bc-5ac4-a837-7c27e05506b4"
+}

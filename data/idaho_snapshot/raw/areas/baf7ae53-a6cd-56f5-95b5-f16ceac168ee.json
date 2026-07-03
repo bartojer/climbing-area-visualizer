@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Cave, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 43.86331,
+          "lng": -111.1521
+        },
+        "name": "Black Skimmer",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "39a22566-e3ba-55f0-a5e3-a53c85d295be"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2"
+        },
+        "metadata": {
+          "lat": 43.86331,
+          "lng": -111.1521
+        },
+        "name": "Galileo",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "62cf2333-460b-50ab-938c-2786901c0a96"
+      }
+    ],
+    "metadata": {
+      "lat": 43.86331,
+      "lng": -111.1521
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Badger Creek Boulders",
+      "Cave, The"
+    ],
+    "uuid": "baf7ae53-a6cd-56f5-95b5-f16ceac168ee"
+  },
+  "fetched_at": "2026-07-03T19:20:21.286764+00:00",
+  "parent_uuid": "d5598407-4a9e-5e5c-b1fd-d3f7f0aea680"
+}

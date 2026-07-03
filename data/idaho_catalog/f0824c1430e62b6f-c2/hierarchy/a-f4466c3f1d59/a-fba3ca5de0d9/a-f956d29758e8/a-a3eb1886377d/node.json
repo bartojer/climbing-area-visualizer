@@ -1,0 +1,70 @@
+{
+  "node_id": "a3eb1886-377d-5871-9689-fc61de31deb3",
+  "source_area_uuid": "a3eb1886-377d-5871-9689-fc61de31deb3",
+  "parent_id": "f956d297-58e8-5dcd-86e2-1c544d110fad",
+  "name": "Road Warrior Wall",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "South Fork of the Clearwater",
+    "Road Warrior Wall"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 4,
+  "candidate_count": 4,
+  "included_count": 4,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.82036,
+  "longitude": -115.85298,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -115.85298,
+    45.82036,
+    -115.85298,
+    45.82036
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 16,
+  "max_zoom": 17,
+  "icon_id": "chart-6768e2b084ea81e8"
+}

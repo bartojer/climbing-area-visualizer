@@ -1,0 +1,70 @@
+{
+  "node_id": "03baa950-5487-5729-8f2b-6ee217384a57",
+  "source_area_uuid": "03baa950-5487-5729-8f2b-6ee217384a57",
+  "parent_id": "588fba6f-e19b-5192-a258-1d7b8c34795a",
+  "name": "War and Peace Cave",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Hells Canyon",
+    "War and Peace Cave"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 1,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 45.1292,
+  "longitude": -116.738,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -116.738,
+    45.1292,
+    -116.738,
+    45.1292
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-2714894bc418dcbd"
+}

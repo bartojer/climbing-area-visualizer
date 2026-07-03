@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "Solstice",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.73145,
+          "lng": -113.08445
+        },
+        "name": "Blue Tape Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "02826b5b-bc96-5d86-b867-361dddd1ff77"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.73145,
+          "lng": -113.08445
+        },
+        "name": "Huck You",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "18540cdd-58e1-5867-aaf8-0b4ce3032d1f"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 43.73145,
+          "lng": -113.08445
+        },
+        "name": "Wings for Marry",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "472d68de-a5ea-5cfa-b31e-a16afbab02f6"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 43.73145,
+          "lng": -113.08445
+        },
+        "name": "Solstice",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "96169326-9d6d-511e-b424-f69dd441cae3"
+      },
+      {
+        "grades": {
+          "french": "8b",
+          "yds": "5.13c/d"
+        },
+        "metadata": {
+          "lat": 43.73145,
+          "lng": -113.08445
+        },
+        "name": "Enter the Dragon",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "9b1f7481-0a45-5670-9eeb-e9ae258e75d0"
+      },
+      {
+        "grades": {
+          "french": "8b+",
+          "yds": "5.14a"
+        },
+        "metadata": {
+          "lat": 43.73145,
+          "lng": -113.08445
+        },
+        "name": "Mind Your Manners",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9b5f8828-aa04-586e-bce0-95f2ea700dba"
+      }
+    ],
+    "metadata": {
+      "lat": 43.73145,
+      "lng": -113.08445
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Fins, The",
+      "Solstice"
+    ],
+    "uuid": "0487be35-e81d-5baa-8e10-726d321f3874"
+  },
+  "fetched_at": "2026-07-03T19:19:56.770388+00:00",
+  "parent_uuid": "fef9ebc1-ba84-53b0-b5ac-b9919207aeb6"
+}

@@ -1,0 +1,535 @@
+{
+  "area": {
+    "area_name": "West Car Body Canyon",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Watts Up?",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "01daf747-3754-568e-9b0b-438b74ab5e34"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Wounded Knee",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "0533e0ec-dc59-5c9e-95b8-f501be9ff4c8"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Bolts-n-Burger",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "23353b02-950a-5abc-9e58-5431e8b9749e"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Velcro Fly",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "35e492de-f22e-5f72-90af-ed93e6dd7261"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "The Flying Circus",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "3bfb9d96-00a1-5702-8b89-f78632a65ddf"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Nemesis",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "3ef78eec-ba21-522b-bf03-84db9db1f7fc"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Dawn Patrol",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3fde6d4f-c000-5d85-abe1-e51cf65f4314"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Excalibur",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "412e2302-31f0-59c4-8783-8248e45c5a1d"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Stretch Armstrong",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4acc4413-8236-5a36-b1b4-5c296f53cc09"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Generic Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5430292e-2d43-524a-8864-3c57f50fa888"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "The Throb",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "767c3f59-4c47-5a27-ae0c-9c5e86e04554"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Steve\u2019s Offwidth",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "7debcd57-af34-52d1-8e28-62c0a4bc0ae4"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Lizard Breath",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8dff2363-0ce2-5b76-a594-07e84493341c"
+      },
+      {
+        "grades": {
+          "french": "5a",
+          "yds": "5.7"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Lancelot",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "91a226f7-f432-56fe-ba14-9deedfc29464"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "The Doug Scott Route",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a0292ce0-3661-5407-b23d-b6e2f31b3131"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Barry, Barry",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a34667aa-aac2-58c7-9b9b-c98faf5f6f1d"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Constant Current",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a35223a9-70e0-5030-9ec7-6e215dec4581"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Dos Pescadores",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a9d86828-7731-5094-b698-fbfe3b1301f6"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Row Your Boat",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c06174ce-9693-5862-8235-3193eb78340c"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10a/b"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "French Fried",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c4ca0951-be70-5386-98c0-e50b48c2ae76"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Crunchy Frogs",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "c79c9aa6-d9d8-5af7-9019-805c81b5610d"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Ohm's Law",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "cf4de5e7-a756-5b7f-ae33-f7659523c90e"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Pictures of Lily",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d73eed1e-9af3-577f-bacf-52fadce8ac7c"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Thursday Knights",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "db1887cd-3bc2-5c87-a6a4-8bdf0b12191d"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Pabst Smear",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "dc5fca9e-4f40-5dd0-987f-0f56daa165fb"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "Circuit Breaker",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ed815a8b-c17b-588d-8e15-814cad25edcc"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 43.53485,
+          "lng": -116.08234
+        },
+        "name": "The Standard",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "f0dd3d9a-ecc3-58d1-b66c-824a4a977015"
+      }
+    ],
+    "metadata": {
+      "lat": 43.53485,
+      "lng": -116.08234
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Black Cliffs",
+      "West Car Body Canyon"
+    ],
+    "uuid": "4a8c8430-8f3a-518c-a846-323a4eda30d9"
+  },
+  "fetched_at": "2026-07-03T19:20:04.500484+00:00",
+  "parent_uuid": "c71c95ce-5b44-56d2-b8b4-737c8dbf127c"
+}

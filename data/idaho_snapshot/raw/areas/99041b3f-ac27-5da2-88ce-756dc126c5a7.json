@@ -1,0 +1,308 @@
+{
+  "area": {
+    "area_name": "French Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67787,
+          "lng": -113.00141
+        },
+        "name": "All Naturale",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "034c28f8-dd02-5740-b7c2-ced1a44cc354"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.67787,
+          "lng": -113.00141
+        },
+        "name": "Pepe La'Peau",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "33369b1b-f594-5e94-a306-4482630c74c6"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.67787,
+          "lng": -113.00141
+        },
+        "name": "The Guillotine",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "534e05e0-e968-5f31-ba7d-445db44a0f7f"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11c/d"
+        },
+        "metadata": {
+          "lat": 42.67787,
+          "lng": -113.00141
+        },
+        "name": "Solitaire",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "548ccc26-badc-5a26-819f-e074c8d70ad1"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12b/c"
+        },
+        "metadata": {
+          "lat": 42.67787,
+          "lng": -113.00141
+        },
+        "name": "Water Louie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "674103ba-2ac2-5b6c-adbd-29d1d981502a"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.67787,
+          "lng": -113.00141
+        },
+        "name": "French Kissing",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6f3e4ccb-1446-52ef-8fa9-a8b60466abdf"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67787,
+          "lng": -113.00141
+        },
+        "name": "Mon Amie",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "71662ac0-44b2-5caf-9c1f-467497e88ec3"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.67787,
+          "lng": -113.00141
+        },
+        "name": "Honor Amongst Fiends",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7ce5110b-35d9-5a06-a6f6-c340a58a019c"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67787,
+          "lng": -113.00141
+        },
+        "name": "Mr. McGoo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "82845b99-8352-5650-8a21-a1bbe7024f45"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.67787,
+          "lng": -113.00141
+        },
+        "name": "Water Lilly",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a60d9bbf-7642-524d-834a-5cb5f3652a65"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.67787,
+          "lng": -113.00141
+        },
+        "name": "French Toast",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ade3af1c-10fe-5eef-b008-a5ebd882346f"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12a/b"
+        },
+        "metadata": {
+          "lat": 42.67787,
+          "lng": -113.00141
+        },
+        "name": "Totally French",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b987a943-6176-5a70-88fe-7ce1eda770ee"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.67787,
+          "lng": -113.00141
+        },
+        "name": "Truffles",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "be15f837-23eb-592f-880d-12b3fce6ef50"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.67787,
+          "lng": -113.00141
+        },
+        "name": "Whee-Whee",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e4148e67-07ef-589e-8916-45a34a53e098"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 42.67787,
+          "lng": -113.00141
+        },
+        "name": "This Schmoo's For You",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f078c98c-ab5c-59a6-8964-b9ad8b2bc26d"
+      }
+    ],
+    "metadata": {
+      "lat": 42.67787,
+      "lng": -113.00141
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Le Petite Covette",
+      "French Wall"
+    ],
+    "uuid": "99041b3f-ac27-5da2-88ce-756dc126c5a7"
+  },
+  "fetched_at": "2026-07-03T19:20:55.869952+00:00",
+  "parent_uuid": "86f60d04-5764-5d82-bc26-b2c2c33ea2a0"
+}

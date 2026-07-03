@@ -1,0 +1,78 @@
+{
+  "node_id": "6418f078-2f13-5a29-97eb-07e1ff3d6df3",
+  "source_area_uuid": "6418f078-2f13-5a29-97eb-07e1ff3d6df3",
+  "parent_id": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2",
+  "name": "King on the Throne",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "South Idaho",
+    "City of Rocks",
+    "King on the Throne"
+  ],
+  "child_ids": [
+    "78e5f77d-0fa7-5ed9-99a1-9581bfe114b7",
+    "29a68900-0f5e-5f4c-9e42-897010be9848"
+  ],
+  "runtime_child_ids": [
+    "78e5f77d-0fa7-5ed9-99a1-9581bfe114b7",
+    "29a68900-0f5e-5f4c-9e42-897010be9848"
+  ],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 3
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 1,
+      "Trad": 5
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 12,
+  "included_count": 10,
+  "direct_exclusions": {},
+  "exclusions": {
+    "bouldering": 2
+  },
+  "latitude": 42.08476,
+  "longitude": -113.72663,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -113.72663,
+    42.08476,
+    -113.72663,
+    42.08476
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 11,
+  "max_zoom": 16,
+  "icon_id": "chart-a9a10ce8ba6c839f"
+}

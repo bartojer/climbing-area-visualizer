@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Mondo",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.25541,
+          "lng": -116.38674
+        },
+        "name": "Campus",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "61192c0d-d8af-547c-b349-b0cd51a7a552"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V5"
+        },
+        "metadata": {
+          "lat": 43.25541,
+          "lng": -116.38674
+        },
+        "name": "Monkey Swing",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7e43dbc9-3611-5587-981f-82b42867dbfd"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V6"
+        },
+        "metadata": {
+          "lat": 43.25541,
+          "lng": -116.38674
+        },
+        "name": "Mondo Generator",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "813ebc0c-b5d5-5b52-bd9f-cea2c4d73daf"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V7"
+        },
+        "metadata": {
+          "lat": 43.25541,
+          "lng": -116.38674
+        },
+        "name": "Mondola",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f8ead7c4-cd2f-5049-b2bc-67c3f24c179b"
+      }
+    ],
+    "metadata": {
+      "lat": 43.25541,
+      "lng": -116.38674
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Swan Falls",
+      "Mondo"
+    ],
+    "uuid": "a72b6365-b91f-58fb-9b6f-46f80d4ec2fa"
+  },
+  "fetched_at": "2026-07-03T19:20:01.727053+00:00",
+  "parent_uuid": "2d790ecd-67f5-5695-ad1b-dfbf7ef6e5b8"
+}

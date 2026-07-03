@@ -1,0 +1,42 @@
+{
+  "area": {
+    "area_name": "Lightning Dome - Right Side",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 45.82036,
+          "lng": -115.85298
+        },
+        "name": "Stony Staircase",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a51f6be3-485d-5ed0-9aca-4b48bdc864c9"
+      }
+    ],
+    "metadata": {
+      "lat": 45.82036,
+      "lng": -115.85298
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "South Fork of the Clearwater",
+      "Lightning Dome",
+      "Lightning Dome - Right Side"
+    ],
+    "uuid": "16f53e9c-f7bc-5a40-92e2-6d975649e417"
+  },
+  "fetched_at": "2026-07-03T19:20:23.868748+00:00",
+  "parent_uuid": "5e8ef5d2-3eca-5d87-a0aa-a689179cbf1d"
+}

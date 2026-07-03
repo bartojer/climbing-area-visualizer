@@ -1,0 +1,60 @@
+{
+  "area": {
+    "area_name": "Cookie Jar Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V1-2"
+        },
+        "metadata": {
+          "lat": 45.28142,
+          "lng": -113.94629
+        },
+        "name": "RIP Pants",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ad071d3c-a5b2-5c0d-8f53-9a86b82e03e3"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V4"
+        },
+        "metadata": {
+          "lat": 45.28142,
+          "lng": -113.94629
+        },
+        "name": "Dead Bird",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "be4e9dab-257a-5e60-a0e5-27384dec6e97"
+      }
+    ],
+    "metadata": {
+      "lat": 45.28142,
+      "lng": -113.94629
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Salmon Idaho Bouldering",
+      "Cookie Jar Boulder"
+    ],
+    "uuid": "e9e29bc0-41ad-5b32-a795-626f6f21f75c"
+  },
+  "fetched_at": "2026-07-03T19:20:00.031679+00:00",
+  "parent_uuid": "1ac30e92-c6eb-577d-aea3-56bc61879d8a"
+}

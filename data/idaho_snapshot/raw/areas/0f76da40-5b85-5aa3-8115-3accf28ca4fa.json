@@ -1,0 +1,346 @@
+{
+  "area": {
+    "area_name": "Prow, The",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "\"51\"",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1be9dda0-4dbd-5e27-86c8-1843edd24bbb"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11d"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "RP52",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2684e1ed-9ef1-5a29-916b-e8b871017e5e"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "Back to Front",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2d5a3006-6f6d-5aa3-96a5-e1ae0bbb8f3d"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "Vacation Day",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "36948be9-e87e-5aa1-b757-0eb4cafabd17"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "Two Pound Sledge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3959430a-f5ec-5af4-9361-a0e3c6067f5b"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "American Grafitti",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4378f854-585d-5865-a2a1-113bc1155df8"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "Ten Pound Sledge",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5fa5393c-6f91-5ae9-aedd-78c2276e3e97"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "Forgotten One",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6030a05d-2f6a-56ae-893a-655940da4740"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "Forgotten Two",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "662e720e-abf5-52d6-a893-63e23449198e"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "Over the Falls  3",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7cb2c797-b1d5-5af0-be3b-57db222e9a87"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "Gypsy",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8065a32f-5c9f-59e9-8713-475ae0a23927"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "Small Arms Fire",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8e30d010-1864-5220-ae7b-59ce0050753d"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "Over the Falls  1",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ada2a91d-d8d5-5e31-8eba-639a9c9dd56e"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "Crack Head",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "b2d26756-7c45-51fb-b40b-95c0930acbed"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "Stone Throwers of Palestine",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c965c7ff-ff98-53d9-a603-393a4ee715d3"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "Abby's Lead",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d655efd7-3ba5-5f65-b89b-a6c42ffcdc30"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 42.59598,
+          "lng": -114.39631
+        },
+        "name": "Over the Falls  2",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f91e8df9-59a4-5c7f-9673-4ae926dc0743"
+      }
+    ],
+    "metadata": {
+      "lat": 42.59598,
+      "lng": -114.39631
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Twin Falls and the Snake River Canyon",
+      "Dierkes Lake",
+      "Prow, The"
+    ],
+    "uuid": "0f76da40-5b85-5aa3-8115-3accf28ca4fa"
+  },
+  "fetched_at": "2026-07-03T19:20:26.458398+00:00",
+  "parent_uuid": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea"
+}

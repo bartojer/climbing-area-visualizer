@@ -1,0 +1,45 @@
+{
+  "area": {
+    "area_name": "Castle Rocks",
+    "children": [
+      {
+        "area_name": "West Sector / The Sanctuary",
+        "uuid": "fd40f58f-81a3-55fd-9658-ce1a475b36d3"
+      },
+      {
+        "area_name": "South Hills",
+        "uuid": "be4169e8-2db5-5891-9c40-c0a04f8399d7"
+      },
+      {
+        "area_name": "Johnson Creek Trail",
+        "uuid": "a3eb93ca-a520-5278-8e1d-c8cb48a9bbde"
+      },
+      {
+        "area_name": "East Sector",
+        "uuid": "9e95fbb2-aa80-5ff4-ae3d-7b4d07d36611"
+      },
+      {
+        "area_name": "Castle Rocks Bouldering",
+        "uuid": "a55b47ad-8d37-5aba-a8c1-c9a74482c738"
+      },
+      {
+        "area_name": "Castle Rocks",
+        "uuid": "3fdd7cbd-008d-5ca8-95c2-359bcbc914aa"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.13695152272728,
+      "lng": -113.66735211363635
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "Castle Rocks"
+    ],
+    "uuid": "fa4cb753-db92-5c55-a1c5-a6d400b57edd"
+  },
+  "fetched_at": "2026-07-03T19:19:52.453383+00:00",
+  "parent_uuid": "76021131-7623-5f5b-9efb-5dda911ccca8"
+}

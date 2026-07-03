@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "BFD Rock",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 42.0422,
+          "lng": -113.7178
+        },
+        "name": "The Smell",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5336c478-8835-56dd-856a-1e7dde743ed4"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 42.0422,
+          "lng": -113.7178
+        },
+        "name": "NBD",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8a644a41-cdce-5d4a-a1aa-58de28950f6e"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 42.0422,
+          "lng": -113.7178
+        },
+        "name": "WTF",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "e525ba00-5798-58a0-a1ce-118885d31958"
+      }
+    ],
+    "metadata": {
+      "lat": 42.0422,
+      "lng": -113.7178
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "BFD Rock"
+    ],
+    "uuid": "efb5183a-5a07-5e06-8fea-1c190e96dddb"
+  },
+  "fetched_at": "2026-07-03T19:20:10.676579+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

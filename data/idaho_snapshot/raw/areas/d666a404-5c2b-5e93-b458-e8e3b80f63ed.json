@@ -1,0 +1,54 @@
+{
+  "area": {
+    "area_name": "Breadloaves",
+    "children": [
+      {
+        "area_name": "Upper Broadloaves - North",
+        "uuid": "34306b1a-0019-524f-b971-d3ff62d204df"
+      },
+      {
+        "area_name": "Upper Breadloaves - West",
+        "uuid": "ef2362af-af40-5df7-b166-52a554b6a839"
+      },
+      {
+        "area_name": "Upper Breadloaves - East",
+        "uuid": "3b911420-bda5-5af2-be4b-3297b23cad4d"
+      },
+      {
+        "area_name": "Super Hits - Bloody Fingers",
+        "uuid": "6346cd21-dc9b-574d-8d31-bb9a6a0dd2d0"
+      },
+      {
+        "area_name": "Lower Decadent - Asian Wall",
+        "uuid": "8eeccf4e-c140-5515-a8f9-568bca89cccf"
+      },
+      {
+        "area_name": "Lower Breadloaves - Provo Wall",
+        "uuid": "46c60ec0-7f06-530c-885e-21d68dd19d45"
+      },
+      {
+        "area_name": "Decadent Wall",
+        "uuid": "e0737e7a-fa07-5cfd-926c-17d08fcf85f9"
+      },
+      {
+        "area_name": "Bloody Fingers Corridor",
+        "uuid": "d897b8bf-b46e-527c-8778-172d49f38c3e"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.087255000000006,
+      "lng": -113.72918624999998
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Breadloaves"
+    ],
+    "uuid": "d666a404-5c2b-5e93-b458-e8e3b80f63ed"
+  },
+  "fetched_at": "2026-07-03T19:20:11.531422+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

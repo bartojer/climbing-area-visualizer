@@ -1,0 +1,99 @@
+{
+  "area": {
+    "area_name": "Parking Lot Rock - Northeast",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.08386,
+          "lng": -113.72246
+        },
+        "name": "Cairo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "287839e5-2063-5b0c-88c9-947afead1825"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.08386,
+          "lng": -113.72246
+        },
+        "name": "Inspiration or Perspiration",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5d9f6a9e-b48c-59b3-bb8d-826e670fae41"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.08386,
+          "lng": -113.72246
+        },
+        "name": "Thin Slice",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "b09f0dce-57d2-50a3-b886-fbe6ecd84e73"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.08386,
+          "lng": -113.72246
+        },
+        "name": "Bombs Over Tripoli",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f779863c-4188-5dda-8ec5-5139d2e648c0"
+      }
+    ],
+    "metadata": {
+      "lat": 42.08386,
+      "lng": -113.72246
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Parking Lot Rock",
+      "Parking Lot Rock - Northeast"
+    ],
+    "uuid": "2f29efba-2638-5f85-b086-34d1896eba4b"
+  },
+  "fetched_at": "2026-07-03T19:20:27.945535+00:00",
+  "parent_uuid": "d0354d7c-706f-5def-89b0-a411d217be01"
+}

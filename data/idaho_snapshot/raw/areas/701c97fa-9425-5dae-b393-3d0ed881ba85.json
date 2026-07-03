@@ -1,0 +1,34 @@
+{
+  "area": {
+    "area_name": "05. The Nose",
+    "children": [
+      {
+        "area_name": "03. The Snarl",
+        "uuid": "01ff6f47-6747-5532-9e2d-308dd1e31447"
+      },
+      {
+        "area_name": "02. The Snort",
+        "uuid": "684b1445-ad7b-50a0-9696-10c7fd4741a0"
+      },
+      {
+        "area_name": "01. The Snout",
+        "uuid": "814a7ced-6c5a-5d4a-adac-af91f6b7583c"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.72032333333333,
+      "lng": -113.06535333333333
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Teddy Bear Cove",
+      "05. The Nose"
+    ],
+    "uuid": "701c97fa-9425-5dae-b393-3d0ed881ba85"
+  },
+  "fetched_at": "2026-07-03T19:20:17.947229+00:00",
+  "parent_uuid": "90daed56-2f77-5441-ab9f-234bade219df"
+}

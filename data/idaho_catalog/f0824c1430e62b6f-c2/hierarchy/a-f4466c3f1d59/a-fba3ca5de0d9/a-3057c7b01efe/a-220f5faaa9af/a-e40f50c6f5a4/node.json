@@ -1,0 +1,71 @@
+{
+  "node_id": "e40f50c6-f5a4-5d62-b6eb-b70d9afed7f9",
+  "source_area_uuid": "e40f50c6-f5a4-5d62-b6eb-b70d9afed7f9",
+  "parent_id": "220f5faa-a9af-5155-a5ca-cbc251506f3a",
+  "name": "Terrapin",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "West Idaho",
+    "Pins And Needles (McCall Area)",
+    "Pins, The",
+    "Terrapin"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 9,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 5,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 9,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 5,
+      "Trad": 2
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 18,
+  "candidate_count": 18,
+  "included_count": 18,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 44.73299,
+  "longitude": -115.86198,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -115.86198,
+    44.73299,
+    -115.86198,
+    44.73299
+  ],
+  "depth": 4,
+  "display": true,
+  "min_zoom": 13,
+  "max_zoom": 17,
+  "icon_id": "chart-4ece5f4758db227f"
+}

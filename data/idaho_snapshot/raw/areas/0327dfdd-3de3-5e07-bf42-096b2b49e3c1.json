@@ -1,0 +1,136 @@
+{
+  "area": {
+    "area_name": "Cannibal Corridor",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.07757,
+          "lng": -113.71282
+        },
+        "name": "Cannabinoid",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "184a7af0-6ac7-5c53-a202-2216e60eba5f"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.07757,
+          "lng": -113.71282
+        },
+        "name": "Upper Cannibal Left",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "2f627529-2393-5905-974f-94d712d18eaa"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 42.07757,
+          "lng": -113.71282
+        },
+        "name": "Get Over It",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3aa68dc2-fa68-5ee1-816f-28ea39293b91"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.07757,
+          "lng": -113.71282
+        },
+        "name": "Upper Cannibal Middle",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "8844735c-e92f-59cd-9aaa-e33fd4cf78ef"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8+"
+        },
+        "metadata": {
+          "lat": 42.07757,
+          "lng": -113.71282
+        },
+        "name": "Kung Fu",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a3f6b495-94d2-5ae5-9871-2bc7359f42e6"
+      },
+      {
+        "grades": {
+          "french": "7b",
+          "yds": "5.12b"
+        },
+        "metadata": {
+          "lat": 42.07757,
+          "lng": -113.71282
+        },
+        "name": "Cannibal's Delight",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "c093306b-a940-520c-b58f-0064324f9e19"
+      }
+    ],
+    "metadata": {
+      "lat": 42.07757,
+      "lng": -113.71282
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Cannibal Corridor"
+    ],
+    "uuid": "0327dfdd-3de3-5e07-bf42-096b2b49e3c1"
+  },
+  "fetched_at": "2026-07-03T19:20:10.392866+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

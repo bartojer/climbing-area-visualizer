@@ -1,0 +1,21 @@
+{
+  "area": {
+    "area_name": "Muscle Beach",
+    "children": [],
+    "climbs": [],
+    "metadata": {
+      "lat": 43.80754,
+      "lng": -114.25781
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Trail Creek - Sun Valley, Idaho",
+      "Muscle Beach"
+    ],
+    "uuid": "7aaab5ef-5363-5182-a192-872a07af160f"
+  },
+  "fetched_at": "2026-07-03T19:19:58.216386+00:00",
+  "parent_uuid": "24461060-662e-5615-8e14-dbc0132a0f8d"
+}

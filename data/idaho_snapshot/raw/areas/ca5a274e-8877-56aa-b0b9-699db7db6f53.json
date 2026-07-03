@@ -1,0 +1,326 @@
+{
+  "area": {
+    "area_name": "Lower Fifth Canyon",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 47.70363,
+          "lng": -116.96275
+        },
+        "name": "Bugaboo aka Rusty Trombone",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "0bc5751c-ca85-5bea-800b-1594457a3a7a"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 47.70363,
+          "lng": -116.96275
+        },
+        "name": "Schizo",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1b154d33-b908-5e0a-9834-d4ee17d6286a"
+      },
+      {
+        "grades": {
+          "french": "7a",
+          "yds": "5.11+"
+        },
+        "metadata": {
+          "lat": 47.70363,
+          "lng": -116.96275
+        },
+        "name": "Coup De Poing",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "331abbbe-ef0d-58fa-86cb-69c468aea518"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 47.70363,
+          "lng": -116.96275
+        },
+        "name": "Blunderbuss",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "353e8f71-89cc-5db1-a90b-484aa37564f4"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10c/d"
+        },
+        "metadata": {
+          "lat": 47.70363,
+          "lng": -116.96275
+        },
+        "name": "Hang It Out",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": true
+        },
+        "uuid": "3f9dbf62-3d06-5a6e-b810-ef71ec83dd20"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 47.70363,
+          "lng": -116.96275
+        },
+        "name": "A Little Bit Country Music",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "5734e7e1-2c0e-5c31-b9c6-78614bd13ed1"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 47.70363,
+          "lng": -116.96275
+        },
+        "name": "Pack It out",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "70fc825c-cfe0-5d0f-aded-4730dc4a70cb"
+      },
+      {
+        "grades": {
+          "french": "6c+",
+          "yds": "5.11c"
+        },
+        "metadata": {
+          "lat": 47.70363,
+          "lng": -116.96275
+        },
+        "name": "No Pryor Experience",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "71543813-ccf6-5c62-96a4-5a679a2fd696"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 47.70363,
+          "lng": -116.96275
+        },
+        "name": "3 Musketeers",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "9a9cac32-5f26-5b4e-a89d-8e5c28c3079f"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10c"
+        },
+        "metadata": {
+          "lat": 47.70363,
+          "lng": -116.96275
+        },
+        "name": "Northwest Passage",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a631aadb-2f31-56c8-b854-348d5267f94d"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 47.70363,
+          "lng": -116.96275
+        },
+        "name": "Cacophony",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "bed8c256-9c15-5146-872b-2743ebd6ccec"
+      },
+      {
+        "grades": {
+          "french": "6b+",
+          "yds": "5.10d"
+        },
+        "metadata": {
+          "lat": 47.70363,
+          "lng": -116.96275
+        },
+        "name": "Out of Juice.",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "d18c627f-7fcd-5b34-b1c0-28e0960b391e"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 47.70363,
+          "lng": -116.96275
+        },
+        "name": "Little Bit Rock & Roll",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "e157b152-4d4c-5e57-a576-9512e0aaa4e2"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 47.70363,
+          "lng": -116.96275
+        },
+        "name": "Snaphaunce",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": true,
+          "trad": null
+        },
+        "uuid": "e7a2477c-8431-5917-89a8-8da887bd5dbe"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 47.70363,
+          "lng": -116.96275
+        },
+        "name": "Betty Cragger",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "eb09ba76-b820-50d0-a384-a1a358589eca"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 47.70363,
+          "lng": -116.96275
+        },
+        "name": "Harquebus",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f7748ae7-e88e-5513-b53d-79c3bf781ede"
+      }
+    ],
+    "metadata": {
+      "lat": 47.70363,
+      "lng": -116.96275
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park",
+      "Lower Fifth Canyon"
+    ],
+    "uuid": "ca5a274e-8877-56aa-b0b9-699db7db6f53"
+  },
+  "fetched_at": "2026-07-03T19:20:13.073205+00:00",
+  "parent_uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+}

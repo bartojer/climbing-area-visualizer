@@ -1,0 +1,79 @@
+{
+  "area": {
+    "area_name": "Shangri La",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.0961,
+          "lng": -113.7193
+        },
+        "name": "Rat Crack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "6037f65f-7287-5768-bf56-c8a1b314e8df"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.0961,
+          "lng": -113.7193
+        },
+        "name": "God-Stopper",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "7fc04663-0bf6-56bf-940b-799a7015a7eb"
+      },
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10"
+        },
+        "metadata": {
+          "lat": 42.0961,
+          "lng": -113.7193
+        },
+        "name": "Checkerboard Wall",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "a58ffa9f-67f9-521a-93f3-d2a187d6893b"
+      }
+    ],
+    "metadata": {
+      "lat": 42.0961,
+      "lng": -113.7193
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Shangri La"
+    ],
+    "uuid": "0e244bfc-e937-542d-b9d0-25d759fd2a23"
+  },
+  "fetched_at": "2026-07-03T19:20:07.783463+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

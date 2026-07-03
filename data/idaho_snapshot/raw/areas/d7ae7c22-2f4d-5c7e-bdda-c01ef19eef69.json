@@ -1,0 +1,193 @@
+{
+  "area": {
+    "area_name": "Outlaw Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 47.70104,
+          "lng": -116.96286
+        },
+        "name": "Wallflower",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2a42f9fe-ddf4-5c17-8fae-3b6a6969ce96"
+      },
+      {
+        "grades": {
+          "french": "5b",
+          "yds": "5.8"
+        },
+        "metadata": {
+          "lat": 47.70104,
+          "lng": -116.96286
+        },
+        "name": "K27",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "5d1d4846-938c-53da-9d37-0e1ca8f030f4"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-"
+        },
+        "metadata": {
+          "lat": 47.70104,
+          "lng": -116.96286
+        },
+        "name": "Leonard the Dragon",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "82cffb66-4fe3-5990-aeab-59c746f25a2f"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-3"
+        },
+        "metadata": {
+          "lat": 47.70104,
+          "lng": -116.96286
+        },
+        "name": "Lahaina Noon",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "8c648c0c-f052-5317-83df-cc0def040238"
+      },
+      {
+        "grades": {
+          "french": null,
+          "yds": "V2-"
+        },
+        "metadata": {
+          "lat": 47.70104,
+          "lng": -116.96286
+        },
+        "name": "She\u2019s a Keeper",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "941741f4-fc05-54f9-ad3d-dac5cf8edb21"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9"
+        },
+        "metadata": {
+          "lat": 47.70104,
+          "lng": -116.96286
+        },
+        "name": "Just A Tease",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9df4bc6f-7e84-580d-a3a2-55c0e98d72d1"
+      },
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 47.70104,
+          "lng": -116.96286
+        },
+        "name": "Greybeard",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "a0178203-9a75-59ac-a2b0-299b0da0f0d8"
+      },
+      {
+        "grades": {
+          "french": "4c",
+          "yds": "5.6"
+        },
+        "metadata": {
+          "lat": 47.70104,
+          "lng": -116.96286
+        },
+        "name": "Variety Pack",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "dd8d6fd6-81a2-5ef7-a160-b9aed3a37a91"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a/b"
+        },
+        "metadata": {
+          "lat": 47.70104,
+          "lng": -116.96286
+        },
+        "name": "Expanding Doubt",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "f0489afa-8e0d-55a9-9a82-7fcccd7c4ca7"
+      }
+    ],
+    "metadata": {
+      "lat": 47.70104,
+      "lng": -116.96286
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "North Idaho",
+      "Q'Emilin Park",
+      "Outlaw Wall"
+    ],
+    "uuid": "d7ae7c22-2f4d-5c7e-bdda-c01ef19eef69"
+  },
+  "fetched_at": "2026-07-03T19:20:13.073205+00:00",
+  "parent_uuid": "7e1daa1b-a808-51b0-aa7f-12b53cfd267b"
+}

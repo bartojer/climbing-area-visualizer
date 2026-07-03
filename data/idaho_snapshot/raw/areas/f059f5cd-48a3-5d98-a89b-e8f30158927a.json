@@ -1,0 +1,25 @@
+{
+  "area": {
+    "area_name": "Salmon River - South Fork",
+    "children": [
+      {
+        "area_name": "Caton Creek Roadside Ice",
+        "uuid": "bfc2be16-53c6-5a51-9646-42560baa6260"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 44.94559,
+      "lng": -115.60832
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Salmon River - South Fork"
+    ],
+    "uuid": "f059f5cd-48a3-5d98-a89b-e8f30158927a"
+  },
+  "fetched_at": "2026-07-03T19:19:50.220738+00:00",
+  "parent_uuid": "fba3ca5d-e0d9-5b59-848b-ac98e6d3b3ad"
+}

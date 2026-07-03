@@ -1,0 +1,98 @@
+{
+  "area": {
+    "area_name": "Summer Wall",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 42.68063,
+          "lng": -113.00582
+        },
+        "name": "Summer Hummer",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "361b259a-8ac6-5a5d-84ce-b560190f384d"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.68063,
+          "lng": -113.00582
+        },
+        "name": "Shady Lady",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "4f95865c-efac-547d-9a6f-6cb9cfe9265b"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 42.68063,
+          "lng": -113.00582
+        },
+        "name": "The Picnic",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "74daf718-74da-588c-8e1a-3e8013622052"
+      },
+      {
+        "grades": {
+          "french": "7a+",
+          "yds": "5.12a"
+        },
+        "metadata": {
+          "lat": 42.68063,
+          "lng": -113.00582
+        },
+        "name": "The Weenie Roast",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "971a10a6-79df-5dbe-8486-42da7e125508"
+      }
+    ],
+    "metadata": {
+      "lat": 42.68063,
+      "lng": -113.00582
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Massacre Rocks",
+      "Summer Wall"
+    ],
+    "uuid": "1f50c541-1bef-5ee9-ac88-ca9a640ecc62"
+  },
+  "fetched_at": "2026-07-03T19:20:19.335120+00:00",
+  "parent_uuid": "ee49da5a-2539-54e5-b190-7ad5ece21316"
+}

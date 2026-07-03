@@ -1,0 +1,70 @@
+{
+  "node_id": "efa1f318-dff1-5aa5-8364-3461555264d6",
+  "source_area_uuid": "efa1f318-dff1-5aa5-8364-3461555264d6",
+  "parent_id": "e1853f9a-b4a5-5aa6-b6d0-1d8b692bcde3",
+  "name": "East crag",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Rock Creek (Croy) Bouldering",
+    "East crag"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 0,
+  "candidate_count": 0,
+  "included_count": 0,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 43.46002,
+  "longitude": -114.34829,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -114.34829,
+    43.46002,
+    -114.34829,
+    43.46002
+  ],
+  "depth": 3,
+  "display": false,
+  "min_zoom": 4,
+  "max_zoom": 17,
+  "icon_id": null
+}

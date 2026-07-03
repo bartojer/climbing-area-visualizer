@@ -1,0 +1,70 @@
+{
+  "node_id": "085573af-7db1-52be-8993-afb74d68474f",
+  "source_area_uuid": "085573af-7db1-52be-8993-afb74d68474f",
+  "parent_id": "8266fe69-367d-5b54-85ff-1179675b468e",
+  "name": "Cirque Lake Peak (Central Tower)",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Sawtooth Range, The",
+    "Cirque Lake Peak (Central Tower)"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 1,
+  "candidate_count": 1,
+  "included_count": 1,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 44.07755,
+  "longitude": -115.05187,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -115.05187,
+    44.07755,
+    -115.05187,
+    44.07755
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 9,
+  "max_zoom": 17,
+  "icon_id": "chart-e79f75ea5d394832"
+}

@@ -1,0 +1,30 @@
+{
+  "area": {
+    "area_name": "Elephant Rock",
+    "children": [
+      {
+        "area_name": "Elephant Rock - North",
+        "uuid": "7e173fc3-4056-5ca2-a7ce-74398439c9b0"
+      },
+      {
+        "area_name": "Elephant Rock - East",
+        "uuid": "4bbf05df-0a67-5e80-8cea-b7f30119ecbd"
+      }
+    ],
+    "climbs": [],
+    "metadata": {
+      "lat": 42.067275,
+      "lng": -113.70917
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "South Idaho",
+      "City of Rocks",
+      "Elephant Rock"
+    ],
+    "uuid": "76d5c5ba-8b18-5226-85cc-ec15ed04cb89"
+  },
+  "fetched_at": "2026-07-03T19:20:11.218448+00:00",
+  "parent_uuid": "abbebc02-c1f8-57b0-bcba-ee8efb064ed2"
+}

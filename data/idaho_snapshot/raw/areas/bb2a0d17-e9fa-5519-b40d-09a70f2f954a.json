@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Mt Idaho",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "6b",
+          "yds": "5.10b/c"
+        },
+        "metadata": {
+          "lat": 44.1054,
+          "lng": -113.7763
+        },
+        "name": "East Face Direct",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": true
+        },
+        "uuid": "66c99e22-81ed-5f6d-b5e3-48e046a3f22a"
+      }
+    ],
+    "metadata": {
+      "lat": 44.1054,
+      "lng": -113.7763
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "Central Idaho",
+      "Lost River Range",
+      "Mt Idaho"
+    ],
+    "uuid": "bb2a0d17-e9fa-5519-b40d-09a70f2f954a"
+  },
+  "fetched_at": "2026-07-03T19:19:57.894867+00:00",
+  "parent_uuid": "74992ab8-2456-5299-9b77-355c41f08e90"
+}

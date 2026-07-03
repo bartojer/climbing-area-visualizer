@@ -1,0 +1,41 @@
+{
+  "area": {
+    "area_name": "Trail Boulder",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": null,
+          "yds": "V0"
+        },
+        "metadata": {
+          "lat": 43.5962,
+          "lng": -116.14839
+        },
+        "name": "Ol' Pen",
+        "type": {
+          "bouldering": true,
+          "mixed": null,
+          "sport": null,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "3fa44153-ea29-5277-b5d1-2d2c6a3dc028"
+      }
+    ],
+    "metadata": {
+      "lat": 43.5962,
+      "lng": -116.14839
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "West Idaho",
+      "Table Rock",
+      "Trail Boulder"
+    ],
+    "uuid": "5876e532-748e-539a-b8b4-d4bb16b78933"
+  },
+  "fetched_at": "2026-07-03T19:20:00.328318+00:00",
+  "parent_uuid": "ede80cab-7601-5f2f-801b-6ab48c26d132"
+}

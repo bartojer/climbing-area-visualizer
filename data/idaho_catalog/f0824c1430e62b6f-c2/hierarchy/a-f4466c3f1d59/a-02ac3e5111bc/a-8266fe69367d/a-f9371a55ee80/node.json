@@ -1,0 +1,70 @@
+{
+  "node_id": "f9371a55-ee80-50fa-beee-fb3ddca27f2b",
+  "source_area_uuid": "f9371a55-ee80-50fa-beee-fb3ddca27f2b",
+  "parent_id": "8266fe69-367d-5b54-85ff-1179675b468e",
+  "name": "Baron Spire aka Old Smoothie",
+  "kind": "area",
+  "synthetic": false,
+  "path_tokens": [
+    "USA",
+    "Idaho",
+    "Central Idaho",
+    "Sawtooth Range, The",
+    "Baron Spire aka Old Smoothie"
+  ],
+  "child_ids": [],
+  "runtime_child_ids": [],
+  "direct_matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 4
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "matrix": {
+    "5.9 and lower": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 1
+    },
+    "5.10-5.12": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 4
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 0,
+      "Trad": 0
+    }
+  },
+  "direct_candidate_count": 5,
+  "candidate_count": 5,
+  "included_count": 5,
+  "direct_exclusions": {},
+  "exclusions": {},
+  "latitude": 44.08542,
+  "longitude": -115.04384,
+  "coordinate_source": "openbeta",
+  "bounds": [
+    -115.04384,
+    44.08542,
+    -115.04384,
+    44.08542
+  ],
+  "depth": 3,
+  "display": true,
+  "min_zoom": 9,
+  "max_zoom": 17,
+  "icon_id": "chart-ce8d3ea593e2efd0"
+}

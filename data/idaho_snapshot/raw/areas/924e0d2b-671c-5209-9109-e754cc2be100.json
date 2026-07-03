@@ -1,0 +1,231 @@
+{
+  "area": {
+    "area_name": "Weeping Cave",
+    "children": [],
+    "climbs": [
+      {
+        "grades": {
+          "french": "5c",
+          "yds": "5.9+"
+        },
+        "metadata": {
+          "lat": 43.39052,
+          "lng": -111.21981
+        },
+        "name": "Easy Street",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "0c602914-92be-5c3d-becd-bd2033878e0f"
+      },
+      {
+        "grades": {
+          "french": "7b+",
+          "yds": "5.12c"
+        },
+        "metadata": {
+          "lat": 43.39052,
+          "lng": -111.21981
+        },
+        "name": "Quart of Blood Technique",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "1b300dab-6b76-532c-9b61-80829c416c01"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.39052,
+          "lng": -111.21981
+        },
+        "name": "Kaya",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "2fc12cdd-f232-5020-bdb3-4c4731a38ae1"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13a/b"
+        },
+        "metadata": {
+          "lat": 43.39052,
+          "lng": -111.21981
+        },
+        "name": "Hoss, Moss, and Chaos",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "6e654958-2772-53da-ac79-99bfe5135cb2"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11b"
+        },
+        "metadata": {
+          "lat": 43.39052,
+          "lng": -111.21981
+        },
+        "name": "[Redacted]",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "7b49d8bf-d639-53fd-b0f3-5731f2d54c6a"
+      },
+      {
+        "grades": {
+          "french": "6a+",
+          "yds": "5.10b"
+        },
+        "metadata": {
+          "lat": 43.39052,
+          "lng": -111.21981
+        },
+        "name": "Sasquatch",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "82daa8f5-a3e0-5e5a-9dbe-64a1e7b8d445"
+      },
+      {
+        "grades": {
+          "french": "6a",
+          "yds": "5.10a"
+        },
+        "metadata": {
+          "lat": 43.39052,
+          "lng": -111.21981
+        },
+        "name": "Backscratcher",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "932dd55f-606d-5a95-8580-d26a7001ae10"
+      },
+      {
+        "grades": {
+          "french": "6c",
+          "yds": "5.11a"
+        },
+        "metadata": {
+          "lat": 43.39052,
+          "lng": -111.21981
+        },
+        "name": "Grovel Road",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "97e480e5-aadb-515f-a9ab-9af041b33fa9"
+      },
+      {
+        "grades": {
+          "french": "7c",
+          "yds": "5.12d"
+        },
+        "metadata": {
+          "lat": 43.39052,
+          "lng": -111.21981
+        },
+        "name": "Chupacabra",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9af61f29-a6ba-544c-b4c3-225dcee0a917"
+      },
+      {
+        "grades": {
+          "french": "8a",
+          "yds": "5.13"
+        },
+        "metadata": {
+          "lat": 43.39052,
+          "lng": -111.21981
+        },
+        "name": "Bandwagon",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "9d331b16-9c93-5397-8f1f-a10483558471"
+      },
+      {
+        "grades": {
+          "french": "7c+",
+          "yds": "5.13a"
+        },
+        "metadata": {
+          "lat": 43.39052,
+          "lng": -111.21981
+        },
+        "name": "Choss Choking Hoss",
+        "type": {
+          "bouldering": null,
+          "mixed": null,
+          "sport": true,
+          "tr": null,
+          "trad": null
+        },
+        "uuid": "ee264723-d5f4-5281-854d-76a153bd91fd"
+      }
+    ],
+    "metadata": {
+      "lat": 43.39052,
+      "lng": -111.21981
+    },
+    "pathTokens": [
+      "USA",
+      "Idaho",
+      "East Idaho",
+      "Palisades Creek",
+      "Weeping Cave"
+    ],
+    "uuid": "924e0d2b-671c-5209-9109-e754cc2be100"
+  },
+  "fetched_at": "2026-07-03T19:20:19.014275+00:00",
+  "parent_uuid": "eabc5227-465a-5c94-8c8b-3aabd90517d1"
+}
