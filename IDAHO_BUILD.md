@@ -88,10 +88,15 @@ appears anywhere outside `runtime/icons/*.svg`.
 ## Next Boundary
 
 The validated Dierkes PMTiles pilot and its source audit are documented in
-`DIERKES_BASEMAP_AUDIT.md`. The next phase can consume that small archive and
-the stable catalog contract to add:
+`DIERKES_BASEMAP_AUDIT.md`. The implementation-ready rendering architecture is
+documented in `DIERKES_RENDERING_DESIGN.md`; the recommended scalable
+alternative is analyzed in `DIERKES_RENDERING_RECONSIDERATION.md`, and the
+accepted V1.5 architecture is recorded in `DIERKES_RENDERING_DECISION.md`. The
+next phase can consume that small archive and the stable catalog contract to add:
 
-1. a localized sprite-free basemap style and its label glyphs
-2. a chart-only raster sprite atlas assembled from the SVG sources
-3. a minimal offline MapLibre application
+1. a localized label-free and sprite-free basemap style
+2. a Dierkes pack with a monotonic zoom tree and chart matrix registry
+3. on-demand generated circle charts in a minimal offline MapLibre application
 4. an Idaho Protomaps extract after the Dierkes airplane-mode test passes
+
+Basemap labels and glyph packaging remain a separate later decision.
