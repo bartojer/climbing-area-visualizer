@@ -10,6 +10,11 @@ are now rendered at 96 pixels with a 2x pixel ratio, collision clearance
 increased from 36 to 54 pixels, and the terminal-crag band moved to zoom 17.
 This preserves readability, exact route conservation, and non-overlap.
 
+Amended: 2026-07-04. OpenBeta area names are rendered above charts representing
+individual areas. Aggregate cluster charts remain unlabeled. Labels are
+generated from GeoJSON properties at runtime, so the offline application still
+requires no glyph package or static label assets.
+
 ## Context
 
 The V1 renderer design chose a chart-only raster sprite, independent per-zoom
@@ -88,7 +93,7 @@ scale, use a separate `climbing.pmtiles`; do not merge it into the basemap.
 - local-only assets with no CDN or network fallback
 - visible OpenStreetMap attribution
 - explicit pack and range-request errors
-- no labels, glyphs, POI imagery, popups, search, or route details
+- no basemap labels, glyph packages, POI imagery, popups, search, or route details
 - no React requirement
 - Idaho download deferred until Dierkes airplane-mode rendering succeeds
 

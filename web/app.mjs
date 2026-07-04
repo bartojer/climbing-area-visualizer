@@ -1,4 +1,8 @@
 import {renderChartImage} from "/web/chart-renderer.mjs";
+import {
+  collectAreaLabels,
+  renderAreaLabelImage,
+} from "/web/area-label-renderer.mjs";
 
 const BUILD_ROOT = "/data/dierkes_render/f0824c1430e62b6f-c2-dierkes-r3";
 const BASEMAP_PATH = "/data/basemaps/dierkes/20260703/dierkes-z0-15.pmtiles";
@@ -52,6 +56,7 @@ async function start() {
   const zoomCollections = await Promise.all(
     zoomEntries.map(async ([zoom, path]) => [zoom, await loadJson(`${BUILD_ROOT}/${path}`)]),
   );
+  const areaLabels = collectAreaLabels(zoomCollections.map(([, collection]) => collection));
 
   const protocol = new window.pmtiles.Protocol({metadata: true});
   window.maplibregl.addProtocol("pmtiles", protocol.tile);
@@ -71,10 +76,18 @@ async function start() {
 
   map.on("styleimagemissing", (event) => {
     const chart = charts.get(event.id);
-    if (!chart || map.hasImage(event.id)) return;
-    map.addImage(event.id, renderChartImage(chart, registry), {
-      pixelRatio: registry.pixel_ratio,
-    });
+    if (chart && !map.hasImage(event.id)) {
+      map.addImage(event.id, renderChartImage(chart, registry), {
+        pixelRatio: registry.pixel_ratio,
+      });
+      return;
+    }
+    const areaName = areaLabels.get(event.id);
+    if (areaName && !map.hasImage(event.id)) {
+      map.addImage(event.id, renderAreaLabelImage(areaName, registry.pixel_ratio), {
+        pixelRatio: registry.pixel_ratio,
+      });
+    }
   });
 
   let mapLoaded = false;
@@ -104,6 +117,22 @@ async function start() {
         maxzoom: zoom === manifest.max_zoom ? 18 : zoom + 1,
         layout: {
           "icon-image": ["get", "icon_id"],
+          "icon-allow-overlap": true,
+          "icon-ignore-placement": true,
+          "icon-padding": 0,
+        },
+      });
+      map.addLayer({
+        id: `${sourceId}-area-labels`,
+        type: "symbol",
+        source: sourceId,
+        minzoom: zoom,
+        maxzoom: zoom === manifest.max_zoom ? 18 : zoom + 1,
+        filter: ["==", ["get", "kind"], "area"],
+        layout: {
+          "icon-image": ["concat", "area-label:", ["get", "feature_id"]],
+          "icon-anchor": "bottom",
+          "icon-offset": [0, -30],
           "icon-allow-overlap": true,
           "icon-ignore-placement": true,
           "icon-padding": 0,

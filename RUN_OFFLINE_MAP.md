@@ -46,6 +46,8 @@ external URL in the interface; it is not requested unless opened.
 - Zoom 17 and higher shows the 10 terminal crags.
 - Every zoom represents the same 109 routes exactly once.
 - Charts display at 48 CSS pixels using crisp 96-pixel source images.
+- OpenBeta names appear above charts for individual areas; aggregate cluster
+  charts remain unlabeled.
 - The inner ring is difficulty; the outer ring is top rope, sport, or trad.
 - Bouldering and mixed routes are not represented.
 

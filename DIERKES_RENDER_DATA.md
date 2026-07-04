@@ -69,8 +69,10 @@ parent and child relationships, zoom lifetimes, coordinates, bounds, matrices,
 and totals. A coarse feature is always the exact union of its finer children.
 
 Each zoom GeoJSON contains only the point features visible in that band. Its
-properties reference `icon_id`; the browser renderer creates the corresponding
-96-pixel image at 2x density for a 48 CSS-pixel chart.
+properties include the OpenBeta-derived `name` and `kind` and reference
+`icon_id`. The browser renderer creates the corresponding 96-pixel image at 2x
+density for a 48 CSS-pixel chart and generates labels for individual area
+features at runtime.
 
 `manifest.json` pins the source catalog build, root UUID, root matrix, zoom-file
 paths, SHA-256 hashes, route-conservation checks, monotonic-membership result,
@@ -93,4 +95,6 @@ immutable-output conflict detection, and the absence of PNG or SVG assets.
 
 The package contains only data. It does not retain screenshots, basemap labels,
 sprites, SVG charts, or PNG charts. Circle charts remain the only intended map
-symbol and will be generated from `charts.json` at runtime.
+marker and will be generated from `charts.json` at runtime. Individual-area
+labels are generated from GeoJSON properties without packaged glyphs or static
+label assets.
