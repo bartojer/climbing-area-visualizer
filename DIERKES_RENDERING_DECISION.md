@@ -47,7 +47,7 @@ sideways between unrelated clusters.
 
 ### 3. Declarative zoom layers
 
-Preload the six Dierkes zoom bands and give each one a non-overlapping MapLibre
+Preload the seven Dierkes zoom bands and give each one a non-overlapping MapLibre
 layer zoom range. Do not swap GeoJSON through `zoomend` application logic.
 
 This choice applies to Dierkes and Idaho while their total zoom payload remains
