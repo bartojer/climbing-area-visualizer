@@ -1,0 +1,103 @@
+{
+  "schema_version": 3,
+  "build_id": "f0824c1430e62b6f-c2-dierkes-r3",
+  "source_catalog_build_id": "f0824c1430e62b6f-c2",
+  "root_node_id": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea",
+  "root_name": "Dierkes Lake",
+  "min_zoom": 11,
+  "max_zoom": 17,
+  "root_matrix": {
+    "5.9 and lower": {
+      "Top rope": 5,
+      "Sport": 11,
+      "Trad": 5
+    },
+    "5.10-5.12": {
+      "Top rope": 1,
+      "Sport": 81,
+      "Trad": 3
+    },
+    "5.13+": {
+      "Top rope": 0,
+      "Sport": 3,
+      "Trad": 0
+    }
+  },
+  "included_route_count": 109,
+  "chart_registry": "climbing/charts.json",
+  "feature_tree": "climbing/feature-tree.json",
+  "zoom_files": {
+    "11": "climbing/zoom/z11.geojson",
+    "12": "climbing/zoom/z12.geojson",
+    "13": "climbing/zoom/z13.geojson",
+    "14": "climbing/zoom/z14.geojson",
+    "15": "climbing/zoom/z15.geojson",
+    "16": "climbing/zoom/z16.geojson",
+    "17": "climbing/zoom/z17.geojson"
+  },
+  "files": {
+    "climbing/charts.json": {
+      "bytes": 3977,
+      "sha256": "fd638cfcfaf013dd42dac4bda644b7de12e7cec45aab1a265e6d26d317589d5f"
+    },
+    "climbing/feature-tree.json": {
+      "bytes": 14989,
+      "sha256": "979837737abb1f986b08bf9663cc23476cf58adad963c58c10c758455646c630"
+    },
+    "climbing/zoom/z11.geojson": {
+      "bytes": 765,
+      "sha256": "54ab351173fc7e0e1bd811e6f87940e909e03d7e3f1583bb31a4d03920895d6d"
+    },
+    "climbing/zoom/z12.geojson": {
+      "bytes": 765,
+      "sha256": "54ab351173fc7e0e1bd811e6f87940e909e03d7e3f1583bb31a4d03920895d6d"
+    },
+    "climbing/zoom/z13.geojson": {
+      "bytes": 765,
+      "sha256": "54ab351173fc7e0e1bd811e6f87940e909e03d7e3f1583bb31a4d03920895d6d"
+    },
+    "climbing/zoom/z14.geojson": {
+      "bytes": 1391,
+      "sha256": "90e0530c503365231829140598415016e7a55f65461e6c5499b6441f25518aff"
+    },
+    "climbing/zoom/z15.geojson": {
+      "bytes": 1391,
+      "sha256": "90e0530c503365231829140598415016e7a55f65461e6c5499b6441f25518aff"
+    },
+    "climbing/zoom/z16.geojson": {
+      "bytes": 2977,
+      "sha256": "dc0cd66e0b6983b2327d1d5a8543589b74b26d55fcd6726cbf752b1102859f26"
+    },
+    "climbing/zoom/z17.geojson": {
+      "bytes": 3643,
+      "sha256": "79ad5d37fa701ee06279fb8ad77305ddfd76f19a3c251eb191a6772fb902783b"
+    }
+  },
+  "validation": {
+    "root_included_count": 109,
+    "root_candidate_count": 109,
+    "leaf_count": 10,
+    "matrix_conservation": true,
+    "candidate_conservation": true,
+    "monotonic_membership": true,
+    "collision_threshold_pixels": 54.0,
+    "zoom_feature_counts": {
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 3,
+      "15": 3,
+      "16": 8,
+      "17": 10
+    },
+    "minimum_distance_pixels": {
+      "11": null,
+      "12": null,
+      "13": null,
+      "14": 75.666,
+      "15": 151.331,
+      "16": 77.726,
+      "17": 75.593
+    }
+  }
+}

@@ -4,6 +4,12 @@ Status: accepted
 
 Date: 2026-07-03
 
+Amended: 2026-07-03. After testing the initial 32 CSS-pixel charts on a real
+desktop display, chart size increased by 50% to 48 CSS pixels. Runtime images
+are now rendered at 96 pixels with a 2x pixel ratio, collision clearance
+increased from 36 to 54 pixels, and the terminal-crag band moved to zoom 17.
+This preserves readability, exact route conservation, and non-overlap.
+
 ## Context
 
 The V1 renderer design chose a chart-only raster sprite, independent per-zoom
@@ -51,7 +57,7 @@ PMTiles archive.
 ### 4. Generated chart images
 
 Make matrix data, not PNG or SVG files, the runtime chart contract. When
-MapLibre requests an `icon_id`, synchronously generate a 64-pixel chart image
+MapLibre requests an `icon_id`, synchronously generate a 96-pixel chart image
 from its nine counts and register it at 2x density.
 
 The existing Python SVG renderer remains the canonical visual oracle. Browser
@@ -78,7 +84,7 @@ scale, use a separate `climbing.pmtiles`; do not merge it into the basemap.
 
 - audited and pinned Dierkes basemap
 - immutable pack manifest with hashes and provenance
-- 32 CSS-pixel charts
+- 48 CSS-pixel charts rendered at 96 physical pixels for 2x displays
 - local-only assets with no CDN or network fallback
 - visible OpenStreetMap attribution
 - explicit pack and range-request errors

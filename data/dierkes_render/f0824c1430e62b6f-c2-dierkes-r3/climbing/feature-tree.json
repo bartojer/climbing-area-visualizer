@@ -1,0 +1,615 @@
+{
+  "schema_version": 1,
+  "root_feature_id": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea",
+  "features": [
+    {
+      "feature_id": "0f76da40-5b85-5aa3-8115-3accf28ca4fa",
+      "name": "Prow, The",
+      "kind": "area",
+      "member_node_ids": [
+        "0f76da40-5b85-5aa3-8115-3accf28ca4fa"
+      ],
+      "parent_feature_id": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea",
+      "child_feature_ids": [],
+      "min_zoom": 14,
+      "max_zoom": 18,
+      "coordinates": [
+        -114.39631,
+        42.59598
+      ],
+      "bounds": [
+        -114.39631,
+        42.59598,
+        -114.39631,
+        42.59598
+      ],
+      "icon_id": "chart-3e8c8a4a7a1c6e58",
+      "matrix": {
+        "5.9 and lower": {
+          "Top rope": 0,
+          "Sport": 6,
+          "Trad": 0
+        },
+        "5.10-5.12": {
+          "Top rope": 0,
+          "Sport": 11,
+          "Trad": 0
+        },
+        "5.13+": {
+          "Top rope": 0,
+          "Sport": 0,
+          "Trad": 0
+        }
+      },
+      "included_count": 17
+    },
+    {
+      "feature_id": "1faa8fa8-5cb8-5b85-af0c-e94f8abbd27d",
+      "name": "Short Subject",
+      "kind": "area",
+      "member_node_ids": [
+        "1faa8fa8-5cb8-5b85-af0c-e94f8abbd27d"
+      ],
+      "parent_feature_id": "cluster-z16-95ad30630b8a8b5a",
+      "child_feature_ids": [],
+      "min_zoom": 17,
+      "max_zoom": 18,
+      "coordinates": [
+        -114.38767,
+        42.59644
+      ],
+      "bounds": [
+        -114.38767,
+        42.59644,
+        -114.38767,
+        42.59644
+      ],
+      "icon_id": "chart-00d2b36c0ae7a808",
+      "matrix": {
+        "5.9 and lower": {
+          "Top rope": 0,
+          "Sport": 0,
+          "Trad": 0
+        },
+        "5.10-5.12": {
+          "Top rope": 0,
+          "Sport": 2,
+          "Trad": 0
+        },
+        "5.13+": {
+          "Top rope": 0,
+          "Sport": 0,
+          "Trad": 0
+        }
+      },
+      "included_count": 2
+    },
+    {
+      "feature_id": "462eb107-f96e-55f4-9818-c22ea1e0f814",
+      "name": "Skunk Cave",
+      "kind": "area",
+      "member_node_ids": [
+        "462eb107-f96e-55f4-9818-c22ea1e0f814"
+      ],
+      "parent_feature_id": "cluster-z15-d344be7c837c41d9",
+      "child_feature_ids": [],
+      "min_zoom": 16,
+      "max_zoom": 18,
+      "coordinates": [
+        -114.38383,
+        42.59755
+      ],
+      "bounds": [
+        -114.38383,
+        42.59755,
+        -114.38383,
+        42.59755
+      ],
+      "icon_id": "chart-9f31b10c9ea93bbf",
+      "matrix": {
+        "5.9 and lower": {
+          "Top rope": 0,
+          "Sport": 0,
+          "Trad": 0
+        },
+        "5.10-5.12": {
+          "Top rope": 0,
+          "Sport": 6,
+          "Trad": 0
+        },
+        "5.13+": {
+          "Top rope": 0,
+          "Sport": 0,
+          "Trad": 0
+        }
+      },
+      "included_count": 6
+    },
+    {
+      "feature_id": "5b788696-ff9d-5318-bb7a-fdb3b02be3cf",
+      "name": "Left of the Alcove",
+      "kind": "area",
+      "member_node_ids": [
+        "5b788696-ff9d-5318-bb7a-fdb3b02be3cf"
+      ],
+      "parent_feature_id": "cluster-z16-8c92efb2629d433b",
+      "child_feature_ids": [],
+      "min_zoom": 17,
+      "max_zoom": 18,
+      "coordinates": [
+        -114.39102,
+        42.59693
+      ],
+      "bounds": [
+        -114.39102,
+        42.59693,
+        -114.39102,
+        42.59693
+      ],
+      "icon_id": "chart-8d9ddc453ee3302e",
+      "matrix": {
+        "5.9 and lower": {
+          "Top rope": 5,
+          "Sport": 0,
+          "Trad": 0
+        },
+        "5.10-5.12": {
+          "Top rope": 0,
+          "Sport": 7,
+          "Trad": 0
+        },
+        "5.13+": {
+          "Top rope": 0,
+          "Sport": 1,
+          "Trad": 0
+        }
+      },
+      "included_count": 13
+    },
+    {
+      "feature_id": "5cd701e0-8cc6-5598-ace0-01ec1951f50a",
+      "name": "Hidden Cliff",
+      "kind": "area",
+      "member_node_ids": [
+        "5cd701e0-8cc6-5598-ace0-01ec1951f50a"
+      ],
+      "parent_feature_id": "cluster-z15-d344be7c837c41d9",
+      "child_feature_ids": [],
+      "min_zoom": 16,
+      "max_zoom": 18,
+      "coordinates": [
+        -114.38546,
+        42.59729
+      ],
+      "bounds": [
+        -114.38546,
+        42.59729,
+        -114.38546,
+        42.59729
+      ],
+      "icon_id": "chart-ced9d0db5124398b",
+      "matrix": {
+        "5.9 and lower": {
+          "Top rope": 0,
+          "Sport": 2,
+          "Trad": 0
+        },
+        "5.10-5.12": {
+          "Top rope": 0,
+          "Sport": 4,
+          "Trad": 0
+        },
+        "5.13+": {
+          "Top rope": 0,
+          "Sport": 0,
+          "Trad": 0
+        }
+      },
+      "included_count": 6
+    },
+    {
+      "feature_id": "9224896c-ae34-50f3-8f60-ecbde5bb7263",
+      "name": "Roman Wall",
+      "kind": "area",
+      "member_node_ids": [
+        "9224896c-ae34-50f3-8f60-ecbde5bb7263"
+      ],
+      "parent_feature_id": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea",
+      "child_feature_ids": [],
+      "min_zoom": 14,
+      "max_zoom": 18,
+      "coordinates": [
+        -114.39193,
+        42.59245
+      ],
+      "bounds": [
+        -114.39193,
+        42.59245,
+        -114.39193,
+        42.59245
+      ],
+      "icon_id": "chart-74b324a155877afc",
+      "matrix": {
+        "5.9 and lower": {
+          "Top rope": 0,
+          "Sport": 1,
+          "Trad": 0
+        },
+        "5.10-5.12": {
+          "Top rope": 0,
+          "Sport": 9,
+          "Trad": 0
+        },
+        "5.13+": {
+          "Top rope": 0,
+          "Sport": 0,
+          "Trad": 0
+        }
+      },
+      "included_count": 10
+    },
+    {
+      "feature_id": "ca3f2207-4116-58a6-9f46-f5f951ff4e48",
+      "name": "Little Italy",
+      "kind": "area",
+      "member_node_ids": [
+        "ca3f2207-4116-58a6-9f46-f5f951ff4e48"
+      ],
+      "parent_feature_id": "cluster-z15-d344be7c837c41d9",
+      "child_feature_ids": [],
+      "min_zoom": 16,
+      "max_zoom": 18,
+      "coordinates": [
+        -114.38898,
+        42.59653
+      ],
+      "bounds": [
+        -114.38898,
+        42.59653,
+        -114.38898,
+        42.59653
+      ],
+      "icon_id": "chart-f737fc0dc3e09d09",
+      "matrix": {
+        "5.9 and lower": {
+          "Top rope": 0,
+          "Sport": 0,
+          "Trad": 0
+        },
+        "5.10-5.12": {
+          "Top rope": 0,
+          "Sport": 3,
+          "Trad": 2
+        },
+        "5.13+": {
+          "Top rope": 0,
+          "Sport": 0,
+          "Trad": 0
+        }
+      },
+      "included_count": 5
+    },
+    {
+      "feature_id": "cluster-z15-d344be7c837c41d9",
+      "name": "8 nearby crags",
+      "kind": "cluster",
+      "member_node_ids": [
+        "1faa8fa8-5cb8-5b85-af0c-e94f8abbd27d",
+        "462eb107-f96e-55f4-9818-c22ea1e0f814",
+        "5b788696-ff9d-5318-bb7a-fdb3b02be3cf",
+        "5cd701e0-8cc6-5598-ace0-01ec1951f50a",
+        "ca3f2207-4116-58a6-9f46-f5f951ff4e48",
+        "d2a6b039-19b6-5858-9467-e53bc5dce787",
+        "f6e9da14-a801-5aa4-a155-b97a9035b66a",
+        "fecb5d00-f064-525d-b1de-1677b9fece29"
+      ],
+      "parent_feature_id": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea",
+      "child_feature_ids": [
+        "462eb107-f96e-55f4-9818-c22ea1e0f814",
+        "5cd701e0-8cc6-5598-ace0-01ec1951f50a",
+        "ca3f2207-4116-58a6-9f46-f5f951ff4e48",
+        "cluster-z16-8c92efb2629d433b",
+        "cluster-z16-95ad30630b8a8b5a",
+        "fecb5d00-f064-525d-b1de-1677b9fece29"
+      ],
+      "min_zoom": 14,
+      "max_zoom": 16,
+      "coordinates": [
+        -114.38687999999999,
+        42.596995
+      ],
+      "bounds": [
+        -114.39102,
+        42.59644,
+        -114.38274,
+        42.59755
+      ],
+      "icon_id": "chart-0b3f54df5d77851c",
+      "matrix": {
+        "5.9 and lower": {
+          "Top rope": 5,
+          "Sport": 4,
+          "Trad": 5
+        },
+        "5.10-5.12": {
+          "Top rope": 1,
+          "Sport": 61,
+          "Trad": 3
+        },
+        "5.13+": {
+          "Top rope": 0,
+          "Sport": 3,
+          "Trad": 0
+        }
+      },
+      "included_count": 82
+    },
+    {
+      "feature_id": "cluster-z16-8c92efb2629d433b",
+      "name": "2 nearby crags",
+      "kind": "cluster",
+      "member_node_ids": [
+        "5b788696-ff9d-5318-bb7a-fdb3b02be3cf",
+        "d2a6b039-19b6-5858-9467-e53bc5dce787"
+      ],
+      "parent_feature_id": "cluster-z15-d344be7c837c41d9",
+      "child_feature_ids": [
+        "5b788696-ff9d-5318-bb7a-fdb3b02be3cf",
+        "d2a6b039-19b6-5858-9467-e53bc5dce787"
+      ],
+      "min_zoom": 16,
+      "max_zoom": 17,
+      "coordinates": [
+        -114.390755,
+        42.597175
+      ],
+      "bounds": [
+        -114.39102,
+        42.59693,
+        -114.39049,
+        42.59742
+      ],
+      "icon_id": "chart-000e4c228527697c",
+      "matrix": {
+        "5.9 and lower": {
+          "Top rope": 5,
+          "Sport": 0,
+          "Trad": 0
+        },
+        "5.10-5.12": {
+          "Top rope": 0,
+          "Sport": 37,
+          "Trad": 0
+        },
+        "5.13+": {
+          "Top rope": 0,
+          "Sport": 2,
+          "Trad": 0
+        }
+      },
+      "included_count": 44
+    },
+    {
+      "feature_id": "cluster-z16-95ad30630b8a8b5a",
+      "name": "2 nearby crags",
+      "kind": "cluster",
+      "member_node_ids": [
+        "1faa8fa8-5cb8-5b85-af0c-e94f8abbd27d",
+        "f6e9da14-a801-5aa4-a155-b97a9035b66a"
+      ],
+      "parent_feature_id": "cluster-z15-d344be7c837c41d9",
+      "child_feature_ids": [
+        "1faa8fa8-5cb8-5b85-af0c-e94f8abbd27d",
+        "f6e9da14-a801-5aa4-a155-b97a9035b66a"
+      ],
+      "min_zoom": 16,
+      "max_zoom": 17,
+      "coordinates": [
+        -114.387265,
+        42.596455
+      ],
+      "bounds": [
+        -114.38767,
+        42.59644,
+        -114.38686,
+        42.59647
+      ],
+      "icon_id": "chart-1a872d6d313f8e4f",
+      "matrix": {
+        "5.9 and lower": {
+          "Top rope": 0,
+          "Sport": 2,
+          "Trad": 3
+        },
+        "5.10-5.12": {
+          "Top rope": 1,
+          "Sport": 10,
+          "Trad": 1
+        },
+        "5.13+": {
+          "Top rope": 0,
+          "Sport": 1,
+          "Trad": 0
+        }
+      },
+      "included_count": 18
+    },
+    {
+      "feature_id": "d2a6b039-19b6-5858-9467-e53bc5dce787",
+      "name": "Alcove, The",
+      "kind": "area",
+      "member_node_ids": [
+        "d2a6b039-19b6-5858-9467-e53bc5dce787"
+      ],
+      "parent_feature_id": "cluster-z16-8c92efb2629d433b",
+      "child_feature_ids": [],
+      "min_zoom": 17,
+      "max_zoom": 18,
+      "coordinates": [
+        -114.39049,
+        42.59742
+      ],
+      "bounds": [
+        -114.39049,
+        42.59742,
+        -114.39049,
+        42.59742
+      ],
+      "icon_id": "chart-8ff637da407009f5",
+      "matrix": {
+        "5.9 and lower": {
+          "Top rope": 0,
+          "Sport": 0,
+          "Trad": 0
+        },
+        "5.10-5.12": {
+          "Top rope": 0,
+          "Sport": 30,
+          "Trad": 0
+        },
+        "5.13+": {
+          "Top rope": 0,
+          "Sport": 1,
+          "Trad": 0
+        }
+      },
+      "included_count": 31
+    },
+    {
+      "feature_id": "d6e7edcc-eb04-5ecb-bd8d-ac8766e916ea",
+      "name": "Dierkes Lake",
+      "kind": "area",
+      "member_node_ids": [
+        "0f76da40-5b85-5aa3-8115-3accf28ca4fa",
+        "1faa8fa8-5cb8-5b85-af0c-e94f8abbd27d",
+        "462eb107-f96e-55f4-9818-c22ea1e0f814",
+        "5b788696-ff9d-5318-bb7a-fdb3b02be3cf",
+        "5cd701e0-8cc6-5598-ace0-01ec1951f50a",
+        "9224896c-ae34-50f3-8f60-ecbde5bb7263",
+        "ca3f2207-4116-58a6-9f46-f5f951ff4e48",
+        "d2a6b039-19b6-5858-9467-e53bc5dce787",
+        "f6e9da14-a801-5aa4-a155-b97a9035b66a",
+        "fecb5d00-f064-525d-b1de-1677b9fece29"
+      ],
+      "parent_feature_id": null,
+      "child_feature_ids": [
+        "0f76da40-5b85-5aa3-8115-3accf28ca4fa",
+        "9224896c-ae34-50f3-8f60-ecbde5bb7263",
+        "cluster-z15-d344be7c837c41d9"
+      ],
+      "min_zoom": 11,
+      "max_zoom": 14,
+      "coordinates": [
+        -114.38852899999999,
+        42.596364
+      ],
+      "bounds": [
+        -114.39631,
+        42.59245,
+        -114.38274,
+        42.59755
+      ],
+      "icon_id": "chart-c21e16e2f06d4209",
+      "matrix": {
+        "5.9 and lower": {
+          "Top rope": 5,
+          "Sport": 11,
+          "Trad": 5
+        },
+        "5.10-5.12": {
+          "Top rope": 1,
+          "Sport": 81,
+          "Trad": 3
+        },
+        "5.13+": {
+          "Top rope": 0,
+          "Sport": 3,
+          "Trad": 0
+        }
+      },
+      "included_count": 109
+    },
+    {
+      "feature_id": "f6e9da14-a801-5aa4-a155-b97a9035b66a",
+      "name": "North Shore",
+      "kind": "area",
+      "member_node_ids": [
+        "f6e9da14-a801-5aa4-a155-b97a9035b66a"
+      ],
+      "parent_feature_id": "cluster-z16-95ad30630b8a8b5a",
+      "child_feature_ids": [],
+      "min_zoom": 17,
+      "max_zoom": 18,
+      "coordinates": [
+        -114.38686,
+        42.59647
+      ],
+      "bounds": [
+        -114.38686,
+        42.59647,
+        -114.38686,
+        42.59647
+      ],
+      "icon_id": "chart-680a48390db1fd56",
+      "matrix": {
+        "5.9 and lower": {
+          "Top rope": 0,
+          "Sport": 2,
+          "Trad": 3
+        },
+        "5.10-5.12": {
+          "Top rope": 1,
+          "Sport": 8,
+          "Trad": 1
+        },
+        "5.13+": {
+          "Top rope": 0,
+          "Sport": 1,
+          "Trad": 0
+        }
+      },
+      "included_count": 16
+    },
+    {
+      "feature_id": "fecb5d00-f064-525d-b1de-1677b9fece29",
+      "name": "Tall Cliffs",
+      "kind": "area",
+      "member_node_ids": [
+        "fecb5d00-f064-525d-b1de-1677b9fece29"
+      ],
+      "parent_feature_id": "cluster-z15-d344be7c837c41d9",
+      "child_feature_ids": [],
+      "min_zoom": 16,
+      "max_zoom": 18,
+      "coordinates": [
+        -114.38274,
+        42.59658
+      ],
+      "bounds": [
+        -114.38274,
+        42.59658,
+        -114.38274,
+        42.59658
+      ],
+      "icon_id": "chart-012a67644ada5e12",
+      "matrix": {
+        "5.9 and lower": {
+          "Top rope": 0,
+          "Sport": 0,
+          "Trad": 2
+        },
+        "5.10-5.12": {
+          "Top rope": 0,
+          "Sport": 1,
+          "Trad": 0
+        },
+        "5.13+": {
+          "Top rope": 0,
+          "Sport": 0,
+          "Trad": 0
+        }
+      },
+      "included_count": 3
+    }
+  ]
+}

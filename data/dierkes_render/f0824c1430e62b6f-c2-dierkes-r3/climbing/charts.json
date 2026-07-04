@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "pixel_size": 96,
+  "pixel_ratio": 2,
+  "display_size_css_pixels": 48,
+  "matrix_order": {
+    "difficulties": [
+      "5.9 and lower",
+      "5.10-5.12",
+      "5.13+"
+    ],
+    "types": [
+      "Top rope",
+      "Sport",
+      "Trad"
+    ]
+  },
+  "palette": {
+    "difficulties": {
+      "5.9 and lower": "#A8C85A",
+      "5.10-5.12": "#E17854",
+      "5.13+": "#983B5B"
+    },
+    "types": {
+      "Top rope": "#0B8F87",
+      "Sport": "#173F73",
+      "Trad": "#E2B33D"
+    }
+  },
+  "charts": [
+    {
+      "icon_id": "chart-000e4c228527697c",
+      "counts": [
+        5,
+        0,
+        0,
+        0,
+        37,
+        0,
+        0,
+        2,
+        0
+      ],
+      "total": 44,
+      "compact_count": "44"
+    },
+    {
+      "icon_id": "chart-00d2b36c0ae7a808",
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 2,
+      "compact_count": "2"
+    },
+    {
+      "icon_id": "chart-012a67644ada5e12",
+      "counts": [
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 3,
+      "compact_count": "3"
+    },
+    {
+      "icon_id": "chart-0b3f54df5d77851c",
+      "counts": [
+        5,
+        4,
+        5,
+        1,
+        61,
+        3,
+        0,
+        3,
+        0
+      ],
+      "total": 82,
+      "compact_count": "82"
+    },
+    {
+      "icon_id": "chart-1a872d6d313f8e4f",
+      "counts": [
+        0,
+        2,
+        3,
+        1,
+        10,
+        1,
+        0,
+        1,
+        0
+      ],
+      "total": 18,
+      "compact_count": "18"
+    },
+    {
+      "icon_id": "chart-3e8c8a4a7a1c6e58",
+      "counts": [
+        0,
+        6,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 17,
+      "compact_count": "17"
+    },
+    {
+      "icon_id": "chart-680a48390db1fd56",
+      "counts": [
+        0,
+        2,
+        3,
+        1,
+        8,
+        1,
+        0,
+        1,
+        0
+      ],
+      "total": 16,
+      "compact_count": "16"
+    },
+    {
+      "icon_id": "chart-74b324a155877afc",
+      "counts": [
+        0,
+        1,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 10,
+      "compact_count": "10"
+    },
+    {
+      "icon_id": "chart-8d9ddc453ee3302e",
+      "counts": [
+        5,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        1,
+        0
+      ],
+      "total": 13,
+      "compact_count": "13"
+    },
+    {
+      "icon_id": "chart-8ff637da407009f5",
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        30,
+        0,
+        0,
+        1,
+        0
+      ],
+      "total": 31,
+      "compact_count": "31"
+    },
+    {
+      "icon_id": "chart-9f31b10c9ea93bbf",
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 6,
+      "compact_count": "6"
+    },
+    {
+      "icon_id": "chart-c21e16e2f06d4209",
+      "counts": [
+        5,
+        11,
+        5,
+        1,
+        81,
+        3,
+        0,
+        3,
+        0
+      ],
+      "total": 109,
+      "compact_count": "109"
+    },
+    {
+      "icon_id": "chart-ced9d0db5124398b",
+      "counts": [
+        0,
+        2,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 6,
+      "compact_count": "6"
+    },
+    {
+      "icon_id": "chart-f737fc0dc3e09d09",
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        2,
+        0,
+        0,
+        0
+      ],
+      "total": 5,
+      "compact_count": "5"
+    }
+  ]
+}

@@ -18,7 +18,11 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--snapshot-dir", default="data/idaho_snapshot")
     parser.add_argument("--flat-parquet", default="openbeta-climbs.parquet")
-    parser.add_argument("--catalog-manifest")
+    parser.add_argument(
+        "--catalog-manifest",
+        required=True,
+        help="Catalog manifest to include in the persisted cross-check",
+    )
     return parser.parse_args()
 
 
@@ -158,15 +162,14 @@ def main() -> int:
         "missing_from_normalized": counts[5],
         "shared_field_mismatches": mismatch_count,
     }
-    if args.catalog_manifest:
-        catalog_path = Path(args.catalog_manifest)
-        catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
-        report["catalog_build_id"] = catalog["build_id"]
-        report["catalog_candidate_route_count"] = catalog["candidate_route_count"]
-        report["catalog_zoom_conservation"] = catalog["validation"][
-            "zoom_conservation"
-        ]
-        report.update(inspect_catalog_assets(catalog_path))
+    catalog_path = Path(args.catalog_manifest)
+    catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+    report["catalog_build_id"] = catalog["build_id"]
+    report["catalog_candidate_route_count"] = catalog["candidate_route_count"]
+    report["catalog_zoom_conservation"] = catalog["validation"][
+        "zoom_conservation"
+    ]
+    report.update(inspect_catalog_assets(catalog_path))
 
     failures = {
         key: value
@@ -188,17 +191,16 @@ def main() -> int:
     }:
         if report.get(key, 0) != 0:
             failures[key] = report[key]
-    if args.catalog_manifest:
-        if not report["catalog_zoom_conservation"]:
-            failures["catalog_zoom_conservation"] = False
-        if (
-            report["catalog_manifest_icon_count"]
-            != report["catalog_circle_chart_file_count"]
-        ):
-            failures["catalog_icon_manifest_mismatch"] = {
-                "manifest": report["catalog_manifest_icon_count"],
-                "files": report["catalog_circle_chart_file_count"],
-            }
+    if not report["catalog_zoom_conservation"]:
+        failures["catalog_zoom_conservation"] = False
+    if (
+        report["catalog_manifest_icon_count"]
+        != report["catalog_circle_chart_file_count"]
+    ):
+        failures["catalog_icon_manifest_mismatch"] = {
+            "manifest": report["catalog_manifest_icon_count"],
+            "files": report["catalog_circle_chart_file_count"],
+        }
     report["passed"] = not failures
     report["failures"] = failures
     output = snapshot_dir / "crosscheck.json"

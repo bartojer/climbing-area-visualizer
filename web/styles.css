@@ -1,0 +1,140 @@
+:root {
+  --ink: #17231f;
+  --paper: #fffdf7;
+  --line: rgba(23, 35, 31, 0.16);
+  --easy: #a8c85a;
+  --moderate: #e17854;
+  --hard: #983b5b;
+  --top-rope: #0b8f87;
+  --sport: #173f73;
+  --trad: #e2b33d;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #map {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  color: var(--ink);
+  background: #e8e2d3;
+  font-family: "Trebuchet MS", "Avenir Next", sans-serif;
+}
+
+.title-card, .legend, .status, .error-panel {
+  position: fixed;
+  z-index: 2;
+  border: 1px solid var(--line);
+  background: rgba(255, 253, 247, 0.92);
+  box-shadow: 0 10px 28px rgba(40, 49, 39, 0.14);
+  backdrop-filter: blur(9px);
+}
+
+.title-card {
+  top: max(16px, env(safe-area-inset-top));
+  left: max(16px, env(safe-area-inset-left));
+  padding: 14px 18px 13px;
+  border-radius: 4px 18px 18px 18px;
+}
+
+.eyebrow, .subtitle { margin: 0; }
+.eyebrow {
+  color: #65736b;
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 2px 0 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.55rem, 4vw, 2.1rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.subtitle { color: #526159; font-size: 0.8rem; }
+
+.legend {
+  left: max(16px, env(safe-area-inset-left));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 12px 14px;
+  border-radius: 16px 16px 16px 4px;
+  font-size: 0.72rem;
+}
+
+.legend-group { display: grid; gap: 5px; }
+.legend-title { margin-bottom: 2px; color: #65736b; font-weight: 700; }
+.swatch {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  border-radius: 50%;
+}
+.easy { background: var(--easy); }
+.moderate { background: var(--moderate); }
+.hard { background: var(--hard); }
+.top-rope { background: var(--top-rope); }
+.sport { background: var(--sport); }
+.trad { background: var(--trad); }
+
+.status {
+  top: max(16px, env(safe-area-inset-top));
+  right: 58px;
+  padding: 7px 10px;
+  border-radius: 99px;
+  color: #59665f;
+  font-size: 0.7rem;
+  transition: opacity 500ms ease 1.5s;
+}
+.status.ready { opacity: 0.72; }
+
+.error-panel {
+  top: 50%;
+  left: 50%;
+  display: grid;
+  width: min(88vw, 420px);
+  gap: 8px;
+  padding: 20px;
+  border-color: rgba(152, 59, 91, 0.4);
+  border-radius: 18px;
+  transform: translate(-50%, -50%);
+}
+.error-panel[hidden] { display: none; }
+.error-panel span { color: #6b4b55; font-size: 0.85rem; }
+.error-panel.runtime-error {
+  top: 68px;
+  right: 16px;
+  left: auto;
+  width: min(88vw, 340px);
+  padding: 14px 16px;
+  transform: none;
+}
+
+.maplibregl-ctrl-top-right { top: max(56px, env(safe-area-inset-top)); }
+.maplibregl-ctrl-group { border-radius: 12px; overflow: hidden; }
+.maplibregl-ctrl-attrib { font-family: "Trebuchet MS", sans-serif; }
+
+@media (max-width: 620px) {
+  .title-card { padding: 11px 14px; }
+  .subtitle { display: none; }
+  .legend {
+    right: max(12px, env(safe-area-inset-right));
+    bottom: max(12px, env(safe-area-inset-bottom));
+    left: max(12px, env(safe-area-inset-left));
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 12px;
+  }
+  .status { top: 92px; right: auto; bottom: auto; left: 16px; }
+  .maplibregl-ctrl-bottom-right { bottom: 104px; }
+}

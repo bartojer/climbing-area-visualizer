@@ -91,12 +91,17 @@ The validated Dierkes PMTiles pilot and its source audit are documented in
 `DIERKES_BASEMAP_AUDIT.md`. The implementation-ready rendering architecture is
 documented in `DIERKES_RENDERING_DESIGN.md`; the recommended scalable
 alternative is analyzed in `DIERKES_RENDERING_RECONSIDERATION.md`, and the
-accepted V1.5 architecture is recorded in `DIERKES_RENDERING_DECISION.md`. The
-next phase can consume that small archive and the stable catalog contract to add:
+accepted V1.5 architecture is recorded in `DIERKES_RENDERING_DECISION.md`.
+The first implementation slice and its measured output are documented in
+`DIERKES_RENDER_DATA.md`. The runnable laptop pilot is documented in
+`RUN_OFFLINE_MAP.md`. It now consumes the audited archive and stable render-data
+contract with:
 
 1. a localized label-free and sprite-free basemap style
-2. a Dierkes pack with a monotonic zoom tree and chart matrix registry
-3. on-demand generated circle charts in a minimal offline MapLibre application
-4. an Idaho Protomaps extract after the Dierkes airplane-mode test passes
+2. on-demand generated circle charts in a minimal offline MapLibre application
+3. a range-capable loopback server and responsive laptop/phone browser layout
+
+The next data milestone is an Idaho Protomaps extract after the Dierkes pilot is
+used outside the development environment.
 
 Basemap labels and glyph packaging remain a separate later decision.
