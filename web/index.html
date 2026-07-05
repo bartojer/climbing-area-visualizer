@@ -4,9 +4,10 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#e8e2d3">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' blob: data:; connect-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; worker-src blob:">
     <title>Dierkes Climbing Options</title>
-    <link rel="stylesheet" href="/node_modules/maplibre-gl/dist/maplibre-gl.css">
-    <link rel="stylesheet" href="/web/styles.css">
+    <link rel="stylesheet" href="../node_modules/maplibre-gl/dist/maplibre-gl.css">
+    <link rel="stylesheet" href="./styles.css">
   </head>
   <body>
     <main id="map" aria-label="Interactive map of Dierkes Lake climbing options"></main>
@@ -34,8 +35,8 @@
       <strong id="error-title">Map could not start</strong>
       <span id="error-message"></span>
     </div>
-    <script src="/node_modules/maplibre-gl/dist/maplibre-gl.js"></script>
-    <script src="/node_modules/pmtiles/dist/pmtiles.js"></script>
-    <script type="module" src="/web/app.mjs"></script>
+    <script src="../node_modules/maplibre-gl/dist/maplibre-gl.js"></script>
+    <script src="../node_modules/pmtiles/dist/pmtiles.js"></script>
+    <script type="module" src="./app.mjs"></script>
   </body>
 </html>

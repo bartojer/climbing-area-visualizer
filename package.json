@@ -4,6 +4,7 @@
   "private": true,
   "description": "Offline OpenBeta climbing options map pilot",
   "scripts": {
+    "build:ios-runtime": ".venv\\Scripts\\python.exe -B build_mobile_runtime.py",
     "start": ".venv\\Scripts\\python.exe -B serve_offline_map.py",
     "test:web": "node --test web/test/*.test.mjs"
   },
