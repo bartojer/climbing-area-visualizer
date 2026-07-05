@@ -24,7 +24,10 @@ struct WebMapView: UIViewRepresentable {
             )
         }
 
-        let metadata = ["basemapSha256": pack.manifest.basemapSha256]
+        let metadata = [
+            "basemapPath": pack.manifest.basemapPath,
+            "basemapSha256": pack.manifest.basemapSha256,
+        ]
         if let data = try? JSONSerialization.data(withJSONObject: metadata),
            let json = String(data: data, encoding: .utf8) {
             configuration.userContentController.addUserScript(

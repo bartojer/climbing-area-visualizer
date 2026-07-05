@@ -24,6 +24,13 @@ function createSessionId(globalObject) {
   return `${Date.now().toString(36)}-${random}`;
 }
 
+function normalizedRootPath(path) {
+  if (typeof path !== "string" || !path) {
+    throw new TypeError("Basemap path must be a non-empty string");
+  }
+  return path.startsWith("/") ? path : `/${path}`;
+}
+
 export class NativeRangeSource {
   constructor({
     handler,
@@ -144,12 +151,14 @@ export class RuntimeEnvironment {
     return response.json();
   }
 
-  configureBasemap(protocol, pmtilesLibrary, {etag} = {}) {
+  configureBasemap(protocol, pmtilesLibrary, {etag, path = BASEMAP_PATH} = {}) {
+    const basemapPath = normalizedRootPath(path);
     if (!this.nativeHandler) {
-      return `pmtiles://${this.resolve(BASEMAP_PATH)}`;
+      return `pmtiles://${this.resolve(basemapPath)}`;
     }
     const source = new NativeRangeSource({
       handler: this.nativeHandler,
+      path: basemapPath,
       etag,
       globalObject: this.globalObject,
     });

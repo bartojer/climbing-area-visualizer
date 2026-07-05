@@ -85,13 +85,17 @@ test("native runtime registers a PMTiles archive backed by the bridge", () => {
   const url = environment.configureBasemap(
     {add(archive) { addedArchive = archive; }},
     {PMTiles: FakePMTiles},
-    {etag: "verified-hash"},
+    {
+      etag: "verified-hash",
+      path: "data/basemaps/dierkes/replacement.pmtiles",
+    },
   );
 
   assert.equal(url, "pmtiles://native-basemap");
   assert.ok(addedArchive instanceof FakePMTiles);
   assert.ok(addedArchive.source instanceof NativeRangeSource);
   assert.equal(addedArchive.source.etag, "verified-hash");
+  assert.equal(addedArchive.source.path, "/data/basemaps/dierkes/replacement.pmtiles");
   assert.equal(environment.resolve("/data/test.json"), "offline-map://app/data/test.json");
   assert.equal(environment.readyLabel(109), "109 routes · verified on device");
 });

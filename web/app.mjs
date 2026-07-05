@@ -59,10 +59,14 @@ async function start() {
 
   const protocol = new window.pmtiles.Protocol({metadata: true});
   window.maplibregl.addProtocol("pmtiles", protocol.tile);
+  const packMetadata = window.__DIERKES_PACK_METADATA__;
   const basemapUrl = environment.configureBasemap(
     protocol,
     window.pmtiles,
-    {etag: window.__DIERKES_PACK_METADATA__?.basemapSha256},
+    {
+      etag: packMetadata?.basemapSha256,
+      path: packMetadata?.basemapPath,
+    },
   );
   const map = new window.maplibregl.Map({
     container: "map",
