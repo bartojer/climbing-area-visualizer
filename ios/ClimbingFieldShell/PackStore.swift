@@ -13,6 +13,10 @@ final class PackStore: ObservableObject {
 
     @Published private(set) var state: State = .idle
 
+    func fail(_ message: String) {
+        state = .failed(message)
+    }
+
     func verify() async {
         state = .verifying
         do {

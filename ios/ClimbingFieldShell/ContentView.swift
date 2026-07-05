@@ -9,7 +9,9 @@ struct ContentView: View {
             case .idle, .verifying:
                 VerificationView()
             case .ready(let pack):
-                WebMapView(pack: pack)
+                WebMapView(pack: pack) { message in
+                    packStore.fail(message)
+                }
                     .ignoresSafeArea()
             case .failed(let message):
                 FailureView(message: message) {

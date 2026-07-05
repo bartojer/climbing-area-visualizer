@@ -4,6 +4,7 @@ import WebKit
 
 struct WebMapView: UIViewRepresentable {
     let pack: VerifiedPack
+    let onFailure: @MainActor (String) -> Void
 
     func makeCoordinator() -> Coordinator {
         Coordinator(pack: pack)
@@ -16,10 +17,12 @@ struct WebMapView: UIViewRepresentable {
             context.coordinator.schemeHandler,
             forURLScheme: OfflineSchemeHandler.scheme
         )
-        configuration.userContentController.add(
-            context.coordinator.packBridge,
-            name: PackBridge.handlerName
-        )
+        if let packBridge = context.coordinator.packBridge {
+            configuration.userContentController.add(
+                packBridge,
+                name: PackBridge.handlerName
+            )
+        }
 
         let metadata = ["basemapSha256": pack.manifest.basemapSha256]
         if let data = try? JSONSerialization.data(withJSONObject: metadata),
@@ -38,7 +41,14 @@ struct WebMapView: UIViewRepresentable {
         webView.backgroundColor = UIColor(red: 0.91, green: 0.89, blue: 0.83, alpha: 1)
         webView.scrollView.isScrollEnabled = false
         webView.navigationDelegate = context.coordinator
-        context.coordinator.packBridge.webView = webView
+        context.coordinator.packBridge?.webView = webView
+
+        if let initializationError = context.coordinator.initializationError {
+            Task { @MainActor in
+                onFailure(initializationError.localizedDescription)
+            }
+            return webView
+        }
 
         var components = URLComponents()
         components.scheme = OfflineSchemeHandler.scheme
@@ -54,22 +64,27 @@ struct WebMapView: UIViewRepresentable {
 
     static func dismantleUIView(_ webView: WKWebView, coordinator: Coordinator) {
         webView.stopLoading()
-        webView.configuration.userContentController.removeScriptMessageHandler(
-            forName: PackBridge.handlerName
-        )
-        coordinator.packBridge.webView = nil
+        if coordinator.packBridge != nil {
+            webView.configuration.userContentController.removeScriptMessageHandler(
+                forName: PackBridge.handlerName
+            )
+        }
+        coordinator.packBridge?.webView = nil
     }
 
     final class Coordinator: NSObject, WKNavigationDelegate {
         let schemeHandler: OfflineSchemeHandler
-        let packBridge: PackBridge
+        let packBridge: PackBridge?
+        let initializationError: Error?
 
         init(pack: VerifiedPack) {
             schemeHandler = OfflineSchemeHandler(pack: pack)
             do {
                 packBridge = try PackBridge(pack: pack)
+                initializationError = nil
             } catch {
-                fatalError("Verified pack could not initialize bridge: \(error)")
+                packBridge = nil
+                initializationError = error
             }
         }
 

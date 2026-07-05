@@ -15,7 +15,10 @@ final class PackBridge: NSObject, WKScriptMessageHandler {
         self.pack = pack
         basemapURL = try pack.fileURL(for: pack.manifest.basemapPath)
         let values = try basemapURL.resourceValues(forKeys: [.fileSizeKey])
-        basemapSize = UInt64(values.fileSize ?? 0)
+        guard let fileSize = values.fileSize, fileSize > 0 else {
+            throw PackError.invalidSize(pack.manifest.basemapPath)
+        }
+        basemapSize = UInt64(fileSize)
     }
 
     func userContentController(
@@ -40,7 +43,7 @@ final class PackBridge: NSObject, WKScriptMessageHandler {
                   length <= Self.maximumReadLength,
                   offset <= basemapSize,
                   length <= basemapSize - offset else {
-                throw PackError.invalidPMTiles
+                throw PackError.invalidRange
             }
             read(requestID: requestID, offset: offset, length: length)
         } catch {

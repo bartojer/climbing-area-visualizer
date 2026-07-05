@@ -48,4 +48,11 @@ final class RuntimeManifestTests: XCTestCase {
         XCTAssertEqual(manifest.packId, "test")
         XCTAssertEqual(manifest.includedRouteCount, 109)
     }
+
+    func testInvalidRangeHasSpecificDiagnostic() {
+        XCTAssertEqual(
+            PackError.invalidRange.errorDescription,
+            "The map requested an invalid PMTiles byte range."
+        )
+    }
 }

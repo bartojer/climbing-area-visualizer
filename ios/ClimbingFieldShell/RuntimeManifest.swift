@@ -60,6 +60,7 @@ enum PackError: LocalizedError {
     case invalidSize(String)
     case invalidHash(String)
     case invalidPMTiles
+    case invalidRange
 
     var errorDescription: String? {
         switch self {
@@ -77,6 +78,8 @@ enum PackError: LocalizedError {
             return "An offline file failed integrity verification: \(path)"
         case .invalidPMTiles:
             return "The basemap is not a supported PMTiles v3 archive."
+        case .invalidRange:
+            return "The map requested an invalid PMTiles byte range."
         }
     }
 }
