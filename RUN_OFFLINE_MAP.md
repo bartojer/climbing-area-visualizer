@@ -45,6 +45,17 @@ map, PMTiles archive, climbing GeoJSON, chart matrices, JavaScript, and CSS are
 all read from this repository. The OpenStreetMap attribution link is the only
 external URL in the interface; it is not requested unless opened.
 
+## Windows Prototype Launchers
+
+For a clean Windows computer, run `Install_Dierkes_Map.cmd`. It uses `winget`
+to install Git, Python, and Node.js, clones the repository, installs the pinned
+browser packages, and starts the map.
+
+After installation, use `Start_Dierkes_Map.cmd` for normal startup. It does not
+download updates or reinstall packages. Run `Update_Dierkes_Map.cmd` separately
+when you want to pull repository updates and reinstall the pinned browser
+packages.
+
 ## What to Expect
 
 - Zoom 11 through 13 shows one Dierkes Lake chart with 109 routes.
@@ -77,10 +88,8 @@ npm.cmd run test:web
   --catalog-manifest data\idaho_catalog\f0824c1430e62b6f-c2\manifest.json
 ```
 
-If startup reports missing browser packages, rerun the first-time setup. If it
-reports a missing PMTiles archive, restore the audited local archive described
-in `DIERKES_BASEMAP_AUDIT.md`; the large archive is intentionally excluded from
-Git.
+If startup reports missing browser packages, run `Update_Dierkes_Map.cmd`. The
+prototype's audited Dierkes PMTiles archive is included in the repository.
 
 ## Dependency Provenance
 
