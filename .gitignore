@@ -13,3 +13,4 @@ ios/Generated/
 # Audited external binaries and regenerable basemap archives stay local.
 tools/pmtiles/
 data/basemaps/**/*.pmtiles
+!data/basemaps/dierkes/20260703/dierkes-z0-15.pmtiles

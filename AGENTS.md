@@ -41,6 +41,8 @@ Python tests use `unittest`; JavaScript uses Node's built-in `node:test`. Name P
 
 History uses short, imperative, title-case subjects such as `Build runnable offline Dierkes map pilot`. Keep each commit scoped to one coherent change. Pull requests should explain behavior and data-contract impacts, list verification commands, link relevant issues or design documents, and include screenshots for visible map or responsive-layout changes. Do not commit `.venv/`, `node_modules/`, transient outputs, or local PMTiles archives.
 
+Do not use the GitHub CLI (`gh`) for this repository. Use local Git for branches, commits, and pushes, and use the connected GitHub tools for pull-request operations.
+
 ## Security & Configuration
 
 Keep the development server bound to loopback unless network exposure is explicitly designed and reviewed. Preserve exact dependency pins and use `npm.cmd audit --audit-level=moderate` and `pip-audit` when dependencies change.
