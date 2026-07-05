@@ -1,11 +1,13 @@
-import {renderChartImage} from "/web/chart-renderer.mjs";
+import {renderChartImage} from "./chart-renderer.mjs";
 import {
   collectAreaLabels,
   renderAreaLabelImage,
-} from "/web/area-label-renderer.mjs";
+} from "./area-label-renderer.mjs";
+import {
+  BUILD_ROOT,
+  createRuntimeEnvironment,
+} from "./runtime-environment.mjs";
 
-const BUILD_ROOT = "/data/dierkes_render/f0824c1430e62b6f-c2-dierkes-r3";
-const BASEMAP_PATH = "/data/basemaps/dierkes/20260703/dierkes-z0-15.pmtiles";
 const CENTER = [-114.388529, 42.596364];
 
 const status = document.querySelector("#status");
@@ -13,14 +15,13 @@ const errorPanel = document.querySelector("#error");
 const errorTitle = document.querySelector("#error-title");
 const errorMessage = document.querySelector("#error-message");
 
-function basemapStyle() {
-  const archiveUrl = `${window.location.origin}${BASEMAP_PATH}`;
+function basemapStyle(basemapUrl) {
   return {
     version: 8,
     sources: {
       basemap: {
         type: "vector",
-        url: `pmtiles://${archiveUrl}`,
+        url: basemapUrl,
         attribution: "© OpenStreetMap contributors",
       },
     },
@@ -38,31 +39,38 @@ function basemapStyle() {
   };
 }
 
-async function loadJson(path) {
-  const response = await fetch(path);
-  if (!response.ok) throw new Error(`${path} returned HTTP ${response.status}`);
-  return response.json();
-}
-
 async function start() {
   if (!window.maplibregl || !window.pmtiles) {
     throw new Error("Local MapLibre or PMTiles library is missing");
   }
 
-  const manifest = await loadJson(`${BUILD_ROOT}/manifest.json`);
-  const registry = await loadJson(`${BUILD_ROOT}/${manifest.chart_registry}`);
+  const environment = createRuntimeEnvironment();
+  const manifest = await environment.loadJson(`${BUILD_ROOT}/manifest.json`);
+  const registry = await environment.loadJson(`${BUILD_ROOT}/${manifest.chart_registry}`);
   const charts = new Map(registry.charts.map((chart) => [chart.icon_id, chart]));
   const zoomEntries = Object.entries(manifest.zoom_files);
   const zoomCollections = await Promise.all(
-    zoomEntries.map(async ([zoom, path]) => [zoom, await loadJson(`${BUILD_ROOT}/${path}`)]),
+    zoomEntries.map(async ([zoom, path]) => [
+      zoom,
+      await environment.loadJson(`${BUILD_ROOT}/${path}`),
+    ]),
   );
   const areaLabels = collectAreaLabels(zoomCollections.map(([, collection]) => collection));
 
   const protocol = new window.pmtiles.Protocol({metadata: true});
   window.maplibregl.addProtocol("pmtiles", protocol.tile);
+  const packMetadata = window.__DIERKES_PACK_METADATA__;
+  const basemapUrl = environment.configureBasemap(
+    protocol,
+    window.pmtiles,
+    {
+      etag: packMetadata?.basemapSha256,
+      path: packMetadata?.basemapPath,
+    },
+  );
   const map = new window.maplibregl.Map({
     container: "map",
-    style: basemapStyle(),
+    style: basemapStyle(basemapUrl),
     center: CENTER,
     zoom: 13.2,
     minZoom: manifest.min_zoom,
@@ -97,7 +105,7 @@ async function start() {
       ? "Local map data disconnected"
       : "Map could not start";
     errorMessage.textContent = mapLoaded
-      ? "Restart the local server and reload this page."
+      ? environment.runtimeErrorMessage()
       : message;
     errorPanel.classList.toggle("runtime-error", mapLoaded);
     errorPanel.hidden = false;
@@ -139,7 +147,7 @@ async function start() {
         },
       });
     });
-    status.textContent = `${manifest.included_route_count} routes · stored locally`;
+    status.textContent = environment.readyLabel(manifest.included_route_count);
     status.classList.add("ready");
     window.__DIERKES_MAP_READY__ = true;
   });

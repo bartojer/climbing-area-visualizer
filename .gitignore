@@ -8,6 +8,7 @@ __pycache__/
 data/idaho_catalog/f0824c1430e62b6f-c1/
 data/dierkes_render/f0824c1430e62b6f-c2-dierkes-r2/
 outputs/
+ios/Generated/
 
 # Audited external binaries and regenerable basemap archives stay local.
 tools/pmtiles/

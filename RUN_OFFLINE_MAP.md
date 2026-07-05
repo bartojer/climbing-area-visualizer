@@ -32,6 +32,14 @@ The equivalent npm command is:
 npm.cmd start
 ```
 
+## iPhone and iPad
+
+The native iOS field shell keeps this web renderer but packages it with a
+verified, device-local PMTiles byte source. See `ios/README.md` for Windows
+staging, XcodeGen project creation, signing, and physical-device airplane-mode
+gates. The generated iOS runtime is derived from the same immutable Dierkes
+manifest and is not committed.
+
 No internet connection is required after first-time package installation. The
 map, PMTiles archive, climbing GeoJSON, chart matrices, JavaScript, and CSS are
 all read from this repository. The OpenStreetMap attribution link is the only

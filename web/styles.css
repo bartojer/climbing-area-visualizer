@@ -89,7 +89,7 @@ h1 {
 
 .status {
   top: max(16px, env(safe-area-inset-top));
-  right: 58px;
+  right: calc(58px + env(safe-area-inset-right));
   padding: 7px 10px;
   border-radius: 99px;
   color: #59665f;
@@ -112,15 +112,19 @@ h1 {
 .error-panel[hidden] { display: none; }
 .error-panel span { color: #6b4b55; font-size: 0.85rem; }
 .error-panel.runtime-error {
-  top: 68px;
-  right: 16px;
+  top: max(68px, calc(env(safe-area-inset-top) + 52px));
+  right: max(16px, env(safe-area-inset-right));
   left: auto;
   width: min(88vw, 340px);
   padding: 14px 16px;
   transform: none;
 }
 
-.maplibregl-ctrl-top-right { top: max(56px, env(safe-area-inset-top)); }
+.maplibregl-ctrl-top-right {
+  top: max(56px, env(safe-area-inset-top));
+  right: env(safe-area-inset-right);
+}
+.maplibregl-ctrl-bottom-right { right: env(safe-area-inset-right); }
 .maplibregl-ctrl-group { border-radius: 12px; overflow: hidden; }
 .maplibregl-ctrl-attrib { font-family: "Trebuchet MS", sans-serif; }
 
@@ -135,6 +139,13 @@ h1 {
     gap: 10px;
     padding: 10px 12px;
   }
-  .status { top: 92px; right: auto; bottom: auto; left: 16px; }
-  .maplibregl-ctrl-bottom-right { bottom: 104px; }
+  .status {
+    top: 92px;
+    right: auto;
+    bottom: auto;
+    left: max(16px, env(safe-area-inset-left));
+  }
+  .maplibregl-ctrl-bottom-right {
+    bottom: calc(104px + env(safe-area-inset-bottom));
+  }
 }
