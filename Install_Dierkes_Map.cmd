@@ -78,7 +78,7 @@ if errorlevel 1 goto :restart_required
 echo.
 echo [4/4] Downloading the map...
 if exist "%INSTALL_DIR%\.git\" (
-  echo The map repository is already present. It will be updated when it starts.
+  echo The map repository is already present. It will be updated during setup.
 ) else (
   if exist "%INSTALL_DIR%\" (
     echo ERROR: This folder already exists but is not a Git repository:
@@ -97,6 +97,15 @@ if not exist "%INSTALL_DIR%\Start_Dierkes_Map.cmd" (
   echo ERROR: The downloaded repository does not contain Start_Dierkes_Map.cmd.
   goto :failed
 )
+if not exist "%INSTALL_DIR%\Update_Dierkes_Map.cmd" (
+  echo ERROR: The downloaded repository does not contain Update_Dierkes_Map.cmd.
+  goto :failed
+)
+
+echo.
+echo Installing the map's browser components...
+call "%INSTALL_DIR%\Update_Dierkes_Map.cmd" --no-pause
+if errorlevel 1 goto :failed
 
 echo.
 echo Setup is complete. Starting the map...
