@@ -1,0 +1,190 @@
+DIERKES LAKE CLIMBING MAP - WINDOWS SETUP
+===========================================
+
+This guide installs and runs the Dierkes Lake climbing-map pilot on a
+Windows 10 or Windows 11 computer. You do not need an IDE or any programming
+experience. You will copy commands into Windows PowerShell.
+
+The first setup requires an internet connection. The map itself runs locally
+on your computer.
+
+
+PART 1 - OPEN POWERSHELL
+------------------------
+
+1. Open the Start menu.
+2. Type: PowerShell
+3. Open "Windows PowerShell".
+
+You can use a normal PowerShell window. You do not need to select
+"Run as administrator." Windows may ask for administrator permission while
+installing software.
+
+
+PART 2 - INSTALL THE REQUIRED SOFTWARE (ONE TIME ONLY)
+-------------------------------------------------------
+
+Copy each command below, paste it into PowerShell, and press Enter. Wait for
+each command to finish before running the next one.
+
+Install Git:
+
+winget install --exact --id Git.Git --source winget
+
+Install Python:
+
+winget install --exact --id Python.Python.3.13 --source winget
+
+Install the long-term-support version of Node.js:
+
+winget install --exact --id OpenJS.NodeJS.LTS --source winget
+
+Accept any normal Windows installation or license prompts.
+
+When all three installations finish, CLOSE PowerShell. Open a new PowerShell
+window before continuing. This allows Windows to recognize the new commands.
+
+
+PART 3 - CHECK THE INSTALLATIONS
+--------------------------------
+
+Run these commands one at a time:
+
+git --version
+py -3 --version
+node --version
+npm.cmd --version
+
+Each command should display a version number. The exact version numbers are
+not important.
+
+
+PART 4 - DOWNLOAD THE MAP (ONE TIME ONLY)
+-----------------------------------------
+
+Run these commands one at a time:
+
+$documents = [Environment]::GetFolderPath("MyDocuments")
+
+Set-Location $documents
+
+git clone https://github.com/bartojer/climbing-area-visualizer.git
+
+Set-Location .\climbing-area-visualizer
+
+npm.cmd ci --ignore-scripts
+
+The npm command downloads the exact browser components used by the map. It
+may take a few minutes. Warnings about packages asking for funding can be
+ignored. Do not close PowerShell until the command finishes.
+
+
+PART 5 - START THE MAP
+----------------------
+
+In the same PowerShell window, run:
+
+py -3 -B .\serve_offline_map.py
+
+The map should open automatically in your default web browser. If it does not,
+open this address yourself:
+
+http://127.0.0.1:8765/web/
+
+Keep the PowerShell window open while using the map.
+
+To stop the map, return to PowerShell and press Ctrl+C. You can then close the
+PowerShell window.
+
+The server is restricted to this computer. If Windows Firewall asks whether
+to allow Python on a network, network access is not required for this map.
+
+
+PART 6 - USE THE MAP AGAIN AND GET UPDATES
+------------------------------------------
+
+Open PowerShell and run these commands one at a time:
+
+$documents = [Environment]::GetFolderPath("MyDocuments")
+
+Set-Location "$documents\climbing-area-visualizer"
+
+git pull --ff-only
+
+npm.cmd ci --ignore-scripts
+
+py -3 -B .\serve_offline_map.py
+
+The git command downloads the map owner's latest changes. The npm command
+makes sure the required browser components match those changes. The final
+command starts the map.
+
+Do not edit, rename, or move files inside the climbing-area-visualizer folder.
+Doing so may prevent updates from installing cleanly.
+
+
+WHAT YOU SHOULD SEE
+-------------------
+
+The pilot covers the Dierkes Lake climbing area. Depending on zoom level, it
+shows circular charts for the entire area, groups of crags, or individual
+crags. The charts represent 109 eligible roped climbing routes.
+
+
+COMMON PROBLEMS
+---------------
+
+"winget is not recognized"
+
+Your version of Windows may be missing Microsoft's App Installer. Install or
+update "App Installer" from the Microsoft Store, restart PowerShell, and try
+again. Alternatively, download the installers from these official sites:
+
+Git:     https://git-scm.com/download/win
+Python:  https://www.python.org/downloads/windows/
+Node.js: https://nodejs.org/en/download
+
+Choose the normal recommended 64-bit Windows installer and accept its default
+options. For Node.js, choose the LTS release. Then close and reopen PowerShell.
+
+
+"git", "py", "node", or "npm.cmd" is not recognized
+
+Close every PowerShell window and open a new one. Run the checks in Part 3
+again. If a command is still missing, reinstall that program using Part 2.
+
+
+"destination path ... already exists"
+
+The map has probably already been downloaded. Do not run git clone again.
+Follow Part 6 instead.
+
+
+"Offline map files are missing" or a missing PMTiles file is reported
+
+This means the downloaded repository does not contain all of the map data.
+Copy the complete error message and send it to the map owner. Reinstalling
+Python or Node.js will not fix a missing map-data file.
+
+
+"address already in use"
+
+Another copy of the map server is probably running. Find its PowerShell
+window and press Ctrl+C, then try starting the map again. Restarting the
+computer will also stop the old server.
+
+
+The browser says it cannot connect
+
+Make sure the PowerShell window running serve_offline_map.py is still open and
+does not show an error. Try opening this address again:
+
+http://127.0.0.1:8765/web/
+
+
+GETTING HELP
+------------
+
+If a command fails, do not repeatedly reinstall everything. Take a screenshot
+that includes the command and the complete red error text, then send it to the
+map owner.
