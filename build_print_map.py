@@ -7,6 +7,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+from openbeta_map.print_basemap import DEFAULT_BASEMAP_PROVENANCE, load_print_basemap
 from openbeta_map.print_features import (
     DEFAULT_CATALOG_PATH,
     DIERKES_ROOT_UUID,
@@ -58,6 +59,20 @@ def build_parser() -> argparse.ArgumentParser:
         help="Output PDF path. Parent directories are created when needed.",
     )
     parser.add_argument(
+        "--basemap-provenance",
+        type=Path,
+        default=DEFAULT_BASEMAP_PROVENANCE,
+        help=(
+            "Local PMTiles provenance JSON used for print basemap geometry "
+            f"(default: {DEFAULT_BASEMAP_PROVENANCE})"
+        ),
+    )
+    parser.add_argument(
+        "--no-basemap",
+        action="store_true",
+        help="Render only the climbing overlay, frame, legend, and provenance.",
+    )
+    parser.add_argument(
         "--generated-at",
         help="UTC ISO-8601 timestamp override for deterministic output.",
     )
@@ -70,7 +85,8 @@ def main(argv: list[str] | None = None) -> int:
     try:
         generated_at = parse_generated_at(args.generated_at)
         selection = select_print_features(args.catalog, args.root_uuid)
-        scene = build_print_scene(selection, args.preset, generated_at)
+        basemap = None if args.no_basemap else load_print_basemap(args.basemap_provenance)
+        scene = build_print_scene(selection, args.preset, generated_at, basemap)
         render_pdf(scene, args.output)
     except Exception as exc:
         print(f"Error: {exc}", file=sys.stderr)

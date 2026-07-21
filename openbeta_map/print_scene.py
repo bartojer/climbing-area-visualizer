@@ -71,6 +71,22 @@ class PositionedChart:
 
 
 @dataclass(frozen=True)
+class SceneBasemapPath:
+    layer: str
+    geometry_type: str
+    paths: tuple[tuple[tuple[float, float], ...], ...]
+    properties: dict[str, object]
+
+
+@dataclass(frozen=True)
+class SceneBasemap:
+    attribution: str
+    source_version: str
+    source_date: str
+    paths: tuple[SceneBasemapPath, ...]
+
+
+@dataclass(frozen=True)
 class PrintScene:
     preset: PagePreset
     title: str
@@ -86,4 +102,5 @@ class PrintScene:
     map_frame: Rect
     legend_frame: Rect
     transform: MapTransform
+    basemap: SceneBasemap | None
     charts: tuple[PositionedChart, ...]

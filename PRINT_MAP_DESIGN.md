@@ -1,6 +1,9 @@
 # Print Map Design Notes
 
-Status: planning
+Status: implemented MVP
+
+See `PRINT_MAP_MVP.md` for the current operating guide, source-data contract,
+verification commands, and known limitations.
 
 ## MVP Decisions
 

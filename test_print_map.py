@@ -7,6 +7,7 @@ from pathlib import Path
 
 from openbeta_map.catalog import matrix_icon_id
 from openbeta_map.classification import empty_matrix, matrix_add, matrix_total
+from openbeta_map.print_basemap import load_print_basemap
 from openbeta_map.print_features import (
     DIERKES_ROOT_UUID,
     DEFAULT_CATALOG_PATH,
@@ -130,15 +131,51 @@ class PrintMapTests(unittest.TestCase):
         scene = build_print_scene(selection, "field-letter", "2026-07-21T00:00:00+00:00")
 
         self.assertEqual(scene.preset, PAGE_PRESETS["field-letter"])
+        self.assertGreater(scene.map_frame.width / scene.preset.width, 0.94)
+        self.assertGreater(scene.map_frame.height / scene.preset.height, 0.86)
+        self.assertGreaterEqual(scene.legend_frame.left, scene.map_frame.left)
+        self.assertLessEqual(scene.legend_frame.right, scene.map_frame.right)
+        self.assertGreaterEqual(scene.legend_frame.bottom, scene.map_frame.bottom)
+        self.assertLessEqual(scene.legend_frame.top, scene.map_frame.top)
         for chart in scene.charts:
             self.assertGreaterEqual(chart.x, scene.map_frame.left)
             self.assertLessEqual(chart.x, scene.map_frame.right)
             self.assertGreaterEqual(chart.y, scene.map_frame.bottom)
             self.assertLessEqual(chart.y, scene.map_frame.top)
 
+    def test_dierkes_basemap_decodes_printable_layers(self) -> None:
+        basemap = load_print_basemap()
+        layers = {geometry.layer for geometry in basemap.geometries}
+
+        self.assertIn("water", layers)
+        self.assertIn("roads", layers)
+        self.assertIn("landuse", layers)
+        self.assertIn("pois", layers)
+        self.assertIn("OpenStreetMap", basemap.attribution)
+
+    def test_print_scene_projects_basemap_paths(self) -> None:
+        selection = select_print_features(DEFAULT_CATALOG_PATH, DIERKES_ROOT_UUID)
+        basemap = load_print_basemap()
+        scene = build_print_scene(
+            selection,
+            "field-letter",
+            "2026-07-21T00:00:00+00:00",
+            basemap,
+        )
+
+        self.assertIsNotNone(scene.basemap)
+        assert scene.basemap is not None
+        self.assertTrue(scene.basemap.paths)
+        self.assertIn("OpenStreetMap", scene.basemap.attribution)
+
     def test_pdf_generation_creates_parseable_single_page_pdf(self) -> None:
         selection = select_print_features(DEFAULT_CATALOG_PATH, DIERKES_ROOT_UUID)
-        scene = build_print_scene(selection, "field-letter", "2026-07-21T00:00:00+00:00")
+        scene = build_print_scene(
+            selection,
+            "field-letter",
+            "2026-07-21T00:00:00+00:00",
+            load_print_basemap(),
+        )
         with tempfile.TemporaryDirectory() as temporary:
             output = Path(temporary) / "dierkes.pdf"
             render_pdf(scene, output)
@@ -151,6 +188,7 @@ class PrintMapTests(unittest.TestCase):
             text = reader.pages[0].extract_text()
             self.assertIn("Dierkes Lake Climbing Map", text)
             self.assertIn("OpenBeta", text)
+            self.assertIn("OpenStreetMap", text)
 
     def test_synthetic_direct_route_leaf_fails_clearly(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:

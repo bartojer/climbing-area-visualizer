@@ -5,8 +5,17 @@ from __future__ import annotations
 import math
 
 from .classification import matrix_total
+from .print_basemap import PrintBasemap
 from .print_features import PrintFeature, PrintSelection
-from .print_scene import MapTransform, PagePreset, PositionedChart, PrintScene, Rect
+from .print_scene import (
+    MapTransform,
+    PagePreset,
+    PositionedChart,
+    PrintScene,
+    Rect,
+    SceneBasemap,
+    SceneBasemapPath,
+)
 
 
 PAGE_PRESETS = {
@@ -14,27 +23,27 @@ PAGE_PRESETS = {
         name="field-letter",
         width=792.0,
         height=612.0,
-        margin=36.0,
-        header_height=50.0,
-        footer_height=48.0,
-        legend_width=156.0,
+        margin=14.0,
+        header_height=28.0,
+        footer_height=22.0,
+        legend_width=128.0,
         chart_radius=12.0,
         label_size=7.8,
-        body_size=7.2,
-        title_size=18.0,
+        body_size=5.8,
+        title_size=12.5,
     ),
     "poster-11x17": PagePreset(
         name="poster-11x17",
         width=1224.0,
         height=792.0,
-        margin=42.0,
-        header_height=58.0,
-        footer_height=52.0,
-        legend_width=178.0,
+        margin=16.0,
+        header_height=30.0,
+        footer_height=24.0,
+        legend_width=136.0,
         chart_radius=13.0,
         label_size=7.2,
-        body_size=7.0,
-        title_size=22.0,
+        body_size=5.8,
+        title_size=14.0,
     ),
 }
 
@@ -75,16 +84,18 @@ def _map_frame(preset: PagePreset) -> Rect:
     left = preset.margin
     bottom = preset.margin + preset.footer_height
     top = preset.height - preset.margin - preset.header_height
-    right = preset.width - preset.margin - preset.legend_width - 22.0
+    right = preset.width - preset.margin
     return Rect(left, bottom, right - left, top - bottom)
 
 
 def _legend_frame(preset: PagePreset, map_frame: Rect) -> Rect:
+    height = 115.0
+    inset = 8.0
     return Rect(
-        map_frame.right + 22.0,
-        map_frame.bottom,
+        map_frame.left + inset,
+        map_frame.top - height - inset,
         preset.legend_width,
-        map_frame.height,
+        height,
     )
 
 
@@ -125,6 +136,43 @@ def _project(
 ) -> tuple[float, float]:
     x, y = mercator_meters(latitude, longitude)
     return offset_x + (x - min_x) * scale, offset_y + (y - min_y) * scale
+
+
+def _project_basemap(
+    basemap: PrintBasemap | None,
+    min_x: float,
+    min_y: float,
+    scale: float,
+    offset_x: float,
+    offset_y: float,
+) -> SceneBasemap | None:
+    if basemap is None:
+        return None
+    paths: list[SceneBasemapPath] = []
+    for geometry in basemap.geometries:
+        projected_paths: list[tuple[tuple[float, float], ...]] = []
+        for path in geometry.paths:
+            projected = tuple(
+                _project(latitude, longitude, min_x, min_y, scale, offset_x, offset_y)
+                for longitude, latitude in path
+            )
+            if len(projected) >= 1:
+                projected_paths.append(projected)
+        if projected_paths:
+            paths.append(
+                SceneBasemapPath(
+                    layer=geometry.layer,
+                    geometry_type=geometry.geometry_type,
+                    paths=tuple(projected_paths),
+                    properties=geometry.properties,
+                )
+            )
+    return SceneBasemap(
+        attribution=basemap.attribution,
+        source_version=basemap.source_version,
+        source_date=basemap.source_date,
+        paths=tuple(paths),
+    )
 
 
 def _assert_chart_spacing(charts: list[PositionedChart], radius: float) -> None:
@@ -279,7 +327,10 @@ def _place_labels(
 
 
 def build_print_scene(
-    selection: PrintSelection, preset_name: str, generated_at: str
+    selection: PrintSelection,
+    preset_name: str,
+    generated_at: str,
+    basemap: PrintBasemap | None = None,
 ) -> PrintScene:
     if preset_name not in PAGE_PRESETS:
         raise ValueError(f"Unknown print preset: {preset_name}")
@@ -292,6 +343,7 @@ def build_print_scene(
     bounds = _expanded_bounds(points)
     fit = _fit_transform(bounds, map_frame, preset.chart_radius + 12.0)
     transform, min_x, min_y, scale, offset_x, offset_y = fit
+    scene_basemap = _project_basemap(basemap, min_x, min_y, scale, offset_x, offset_y)
 
     positioned: list[tuple[PrintFeature, float, float]] = []
     for feature in selection.features:
@@ -322,5 +374,6 @@ def build_print_scene(
         map_frame=map_frame,
         legend_frame=legend_frame,
         transform=transform,
+        basemap=scene_basemap,
         charts=tuple(charts),
     )

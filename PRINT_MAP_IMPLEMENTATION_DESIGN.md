@@ -1,6 +1,10 @@
 # Print Map Implementation Design
 
-Status: proposed
+Status: implemented MVP
+
+The implemented handoff and operating contract now lives in
+`PRINT_MAP_MVP.md`. Keep this file as design background and update
+`PRINT_MAP_MVP.md` when behavior, commands, source data, or limitations change.
 
 ## Objective
 
@@ -140,8 +144,11 @@ geometry from the existing local Dierkes PMTiles archive:
 data/basemaps/dierkes/20260703/dierkes-z0-15.pmtiles
 ```
 
-Useful layers for print are `earth`, `landuse`, `water`, `roads`, and possibly
-`boundaries`. Avoid `pois` and basemap text labels for the MVP.
+Useful layers for print are `earth`, `landuse`, `water`, `roads`,
+`boundaries`, `buildings`, and selected `pois`. The implemented MVP decodes
+these layers from the local PMTiles archive with a pure-Python PMTiles v3/MVT
+subset decoder. It draws a small deduplicated set of labels for water, roads,
+paths, parks, water POIs, and picnic sites.
 
 ## Dependency Strategy
 
@@ -215,9 +222,11 @@ map frame, root area extent, scale bar, selected area charts, area labels,
 legend, and provenance. A temporary no-basemap layout spike is acceptable during
 development, but it is not the target deliverable.
 
-Detailed basemap geometry should be a second implementation slice unless a
-simple decoder path is already available. That slice should draw selected local
-PMTiles-derived vector geometry into the print scene.
+Detailed basemap geometry is implemented. The default CLI path reads the local
+Dierkes PMTiles provenance, validates the archive size and SHA-256, decodes
+zoom-15 MVT geometry, projects it through the same Web Mercator transform as
+the climbing features, and renders it behind charts. `--no-basemap` keeps the
+climbing-only fallback available.
 
 The print renderer should keep basemap styling subdued so chart colors remain
 dominant:
@@ -226,7 +235,7 @@ dominant:
 - light blue water
 - warm gray roads/trails
 - thin boundary/context lines
-- no basemap labels
+- selected low-density basemap labels
 - no POI icons
 
 ## Layout Rules
